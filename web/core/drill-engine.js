@@ -65,7 +65,7 @@ export function queueRequeueItem(deck, curIdx, item, gap = 2) {
  */
 export function sanitizeKotobaPoolFilter(val) {
   const s = String(val || "all");
-  return s === "unmastered" || s === "review" ? s : "all";
+  return s === "unmastered" || s === "review" || s === "mastered" ? s : "all";
 }
 
 /**
@@ -79,16 +79,25 @@ export function filterKotobaPool(words, poolFilter, masteredIds, reviewIds) {
   const list = Array.isArray(words) ? words : [];
   const mSet = masteredIds instanceof Set ? masteredIds : new Set(Array.isArray(masteredIds) ? masteredIds : []);
   const rSet = reviewIds instanceof Set ? reviewIds : new Set(Array.isArray(reviewIds) ? reviewIds : []);
+  const masteredList = list.filter((w) => w && mSet.has(w.id));
   const unmasteredList = list.filter((w) => w && !mSet.has(w.id));
   const reviewList = list.filter((w) => w && rSet.has(w.id));
   const mode = sanitizeKotobaPoolFilter(poolFilter);
-  const filtered = mode === "unmastered" ? unmasteredList : mode === "review" ? reviewList : list;
+  const filtered =
+    mode === "unmastered"
+      ? unmasteredList
+      : mode === "review"
+      ? reviewList
+      : mode === "mastered"
+      ? masteredList
+      : list;
 
   return {
     mode,
     filtered,
     counts: {
       all: list.length,
+      mastered: masteredList.length,
       unmastered: unmasteredList.length,
       review: reviewList.length
     }

@@ -24,12 +24,13 @@ export function getQuestionQuickAnswer(q) {
  * Merender kartu analisis tiap opsi A/B/C/D dengan status benar/pilihan salah/salah.
  * @param {Record<string, any>} q
  * @param {number | null | undefined} pickedIdx
- * @param {{ clsPrefix?: string, showRomaji?: boolean }} [opts]
+ * @param {{ clsPrefix?: string, showRomaji?: boolean, showOptionId?: boolean }} [opts]
  */
 export function renderOptionBreakdownHtml(q, pickedIdx, opts = {}) {
   if (!q || !Array.isArray(q.options) || q.options.length === 0) return "";
   const cls = opts.clsPrefix || "opt-exp";
   const showRomaji = opts.showRomaji !== false;
+  const showOptionId = opts.showOptionId !== false;
   const letters = ["A", "B", "C", "D"];
   const hasManual = Array.isArray(q.optionExplains) && q.optionExplains.length === q.options.length;
   const correctRaw = q.options[q.answer];
@@ -51,12 +52,16 @@ export function renderOptionBreakdownHtml(q, pickedIdx, opts = {}) {
         : `Kurang tepat untuk konteks soal ini — bentuk yang tepat adalah 「${correctClean}」.`;
 
       const romHtml = showRomaji && romaji ? ` <span class="${escapeHtml(cls)}-romaji">(${escapeHtml(romaji)})</span>` : "";
+      const idHtml =
+        showOptionId && Array.isArray(q.optionsId) && q.optionsId[idx]
+          ? ` <span class="${escapeHtml(cls)}-id"> — 🇮🇩 ${escapeHtml(q.optionsId[idx])}</span>`
+          : "";
 
       return `
         <div class="${escapeHtml(cls)}-item ${stateCls}">
           <div class="${escapeHtml(cls)}-head">
             <span class="${escapeHtml(cls)}-letter">${letters[idx] || idx + 1}</span>
-            <span class="${escapeHtml(cls)}-jp">${renderFuriganaHtml(jp)}${romHtml}</span>
+            <span class="${escapeHtml(cls)}-jp">${renderFuriganaHtml(jp)}${romHtml}${idHtml}</span>
             <span class="${escapeHtml(cls)}-badge ${stateCls}">${badgeText}</span>
           </div>
           <p class="${escapeHtml(cls)}-text">${renderFuriganaHtml(reason)}</p>

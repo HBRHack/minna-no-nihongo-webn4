@@ -669,6 +669,7 @@ test("N4 Upgrade Engines: shuffle optionExplains lockstep, drill-engine, questio
 
   const kw = [{ id: "w1" }, { id: "w2" }, { id: "w3" }];
   assert.deepEqual(filterKotobaPool(kw, "unmastered", ["w1"], ["w2"]).filtered.map((x) => x.id), ["w2", "w3"]);
+  assert.deepEqual(filterKotobaPool(kw, "mastered", ["w1"], ["w2"]).filtered.map((x) => x.id), ["w1"]);
   assert.deepEqual(filterKotobaPool(kw, "review", ["w1"], ["w2"]).filtered.map((x) => x.id), ["w2"]);
 
   const kanjiSample = [
@@ -693,6 +694,7 @@ test("N4 Upgrade Engines: shuffle optionExplains lockstep, drill-engine, questio
   const brk = renderOptionBreakdownHtml(
     {
       options: [{ jp: "X" }, { jp: "Y" }],
+      optionsId: ["Arti X", "Arti Y"],
       answer: 1,
       optionExplains: ["Alasan X", "Alasan Y"]
     },
@@ -702,6 +704,21 @@ test("N4 Upgrade Engines: shuffle optionExplains lockstep, drill-engine, questio
   assert.match(brk, /is-picked-wrong/);
   assert.match(brk, /is-correct/);
   assert.match(brk, /Alasan X/);
+  assert.match(brk, /Arti X/);
+
+  // Dokkai: analisis opsi tetap Jepang (tanpa duplikat terjemahan opsi).
+  const brkNoId = renderOptionBreakdownHtml(
+    {
+      options: [{ jp: "X" }, { jp: "Y" }],
+      optionsId: ["Arti X", "Arti Y"],
+      answer: 1,
+      optionExplains: ["Alasan X", "Alasan Y"]
+    },
+    0,
+    { clsPrefix: "opt-exp", showOptionId: false }
+  );
+  assert.doesNotMatch(brkNoId, /Arti X/);
+  assert.match(brkNoId, /Alasan X/);
 
   // 4. store history cap & kanjiWrite progress + backward-compat import
   const p = createEmptyProfile({ id: "u_hist", name: "Tester" });

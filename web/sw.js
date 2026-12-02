@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261202-n4-v8";
+const CACHE_VERSION = "20261202-n4-v12";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */
@@ -44,6 +44,7 @@ const PRECACHE_URLS = [
   `./manifest.webmanifest?v=${CACHE_VERSION}`,
   `./styles.css?v=${CACHE_VERSION}`,
   `./app.js?v=${CACHE_VERSION}`,
+  `./core/boot-watchdog.js?v=${CACHE_VERSION}`,
   `./icons/icon.svg?v=${CACHE_VERSION}`,
   `./data/bootstrap.js?v=${CACHE_VERSION}`,
   `./data/modul-26-30.js?v=${CACHE_VERSION}`,
@@ -101,12 +102,23 @@ const PRECACHE_URLS = [
   ...BANK_JS_ASSETS
 ];
 
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_URLS))
-      .then(() => self.skipWaiting())
+/* Precache toleran: satu aset yang gagal (404/jaringan) TIDAK boleh menggagalkan
+ * seluruh instalasi SW. Dulu `cache.addAll` membuat SW baru batal terpasang,
+ * sehingga SW lama terus menyajikan app.js basi dan pengguna harus Ctrl+Shift+R. */
+async function precacheShell() {
+  const cache = await caches.open(CACHE_NAME);
+  await Promise.allSettled(
+    PRECACHE_URLS.map((url) => cache.add(new Request(url, { cache: "reload" })))
   );
+}
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(precacheShell().then(() => self.skipWaiting()));
+});
+
+/* Izinkan halaman meminta SW yang menunggu untuk langsung aktif. */
+self.addEventListener("message", (event) => {
+  if (event?.data?.type === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
@@ -130,6 +142,14 @@ self.addEventListener("fetch", (event) => {
     url.pathname.endsWith("/mobile/index.html");
   const isRootPage = url.pathname === "/" || url.pathname.endsWith("/index.html");
   const isNavigation = req.mode === "navigate" || isRootPage || isMobilePage;
+  /* Shell/app code: selalu utamakan jaringan supaya rilis baru langsung tampil
+   * walau CACHE_VERSION lupa dinaikkan. Data materi tetap SWR agar hemat kuota. */
+  const isShellAsset =
+    url.pathname.endsWith("/app.js") ||
+    url.pathname.endsWith("/mobile/mobile.js") ||
+    url.pathname.endsWith("/styles.css") ||
+    url.pathname.endsWith("/mobile/mobile.css") ||
+    url.pathname.includes("/core/");
   const isLocalDev =
     url.hostname === "localhost" ||
     url.hostname === "127.0.0.1" ||
@@ -157,6 +177,22 @@ self.addEventListener("fetch", (event) => {
   if (isLocalDev) {
     event.respondWith(
       fetch(req, { cache: "no-store" })
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+
+  // Shell/app code: network-first dengan fallback cache (anti-basi setelah rilis).
+  if (isShellAsset) {
+    event.respondWith(
+      fetch(req, { cache: "no-cache" })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();

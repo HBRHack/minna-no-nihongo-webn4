@@ -6,7 +6,7 @@ import {
   READING_AID_MODES
 } from "../core/config.js";
 import { canSwitchToDesktop, detectDeviceProfile, isMobileTabAllowed } from "../core/device.js";
-import { filterTestablePool } from "../core/edition.js";
+import { filterTestablePool, isLegacyOnlyItem } from "../core/edition.js";
 import { inferKotobaEmoji, KOTOBA_EMOJI_SIZES } from "../core/emot-visual.js";
 import { clampChapterQuizCount, sampleChapterQuizQuestions } from "../core/final-exam.js";
 import { editionBadgeHtml, escapeHtml, renderFuriganaHtml, stripFuriganaForTts } from "../core/furigana.js";
@@ -69,9 +69,19 @@ const state = {
   bab: BAB_RANGE.MIN,
   kotobaSearch: "",
   kotobaShowLegacy: false,
-  kotobaPoolFilter: "all", // "all" | "unmastered" | "review"
-  kotobaMode: "list", // "list" | "flash"
+  kotobaPoolFilter: "all", // "all" | "unmastered" | "mastered" | "review"
+  kotobaMode: "flip", // "flip" | "list" | "flash"
   kotobaWave: "10",
+  kotobaBatchSize: "10", // "5" | "10" | "15" | "all"
+  kotobaGridPage: 0,
+  kotobaFlippedMap: {},
+  kotobaFlipDir: "jp2id", // "jp2id" | "id2jp"
+  kotobaAutoAudio: false,
+  kotobaRomajiMode: "on", // "on" | "back" | "off"
+  kotobaSettingsOpen: false,
+  kotobaShuffledOrder: null,
+  kotobaTableHideMeaning: false,
+  kotobaTableRevealed: {},
   flashSession: null,
   kquizScope: "chapter", // "chapter" | "unmastered" | "review" | "all"
   kquizCount: 10,
@@ -171,6 +181,10 @@ function setBabRoute(value) {
   state.kaiwaQuiz = null;
   state.kotobaShowLegacy = false;
   state.kotobaSearch = "";
+  state.kotobaGridPage = 0;
+  state.kotobaFlippedMap = {};
+  state.kotobaShuffledOrder = null;
+  state.kotobaTableRevealed = {};
 }
 
 /** Pindah tab tanpa membangun ulang tampilan bila tab-nya sudah aktif. */
@@ -619,54 +633,122 @@ function mobEmojiChipsHtml() {
   return KOTOBA_EMOJI_SIZES.map((s) => `<button type="button" class="m-chip ${active === s ? "is-active" : ""}" data-memoji="${s}">${s === "large" ? "😀 Gede" : s === "normal" ? "🙂 Normal" : "🚫 OFF"}</button>`).join("");
 }
 
+function getMobOrderedKotobaList(visibleList) {
+  if (!Array.isArray(state.kotobaShuffledOrder) || state.kotobaShuffledOrder.length === 0) return visibleList;
+  const orderMap = new Map(state.kotobaShuffledOrder.map((id, i) => [id, i]));
+  return [...visibleList].sort((a, b) => (orderMap.get(a.id) ?? 9999) - (orderMap.get(b.id) ?? 9999));
+}
+
+function getMobFilteredGridPool() {
+  const rawList = orderKotobaEd2First(getKotobaRaw(state.bab));
+  const testable = getKotoba(state.bab);
+  const visibleList = getMobOrderedKotobaList(state.kotobaShowLegacy ? rawList : testable);
+  const prof = getActiveProfile();
+  const mSet = new Set(prof.kotoba?.masteredIds || []);
+  const rSet = new Set(prof.kotoba?.reviewIds || []);
+  const poolStats = filterKotobaPool(visibleList, state.kotobaPoolFilter, mSet, rSet);
+  const q = state.kotobaSearch.trim().toLowerCase();
+  const filtered = q
+    ? poolStats.filtered.filter((w) => [w.kana, w.kanji, w.romaji, w.arti].some((f) => String(f || "").toLowerCase().includes(q)))
+    : poolStats.filtered;
+  const batchRaw = String(state.kotobaBatchSize || "10");
+  const perPage = batchRaw === "all" ? Math.max(1, filtered.length) : Math.max(5, Number(batchRaw) || 10);
+  const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+  const page = Math.max(0, Math.min(totalPages - 1, state.kotobaGridPage || 0));
+  state.kotobaGridPage = page;
+  const visible = filtered.slice(page * perPage, page * perPage + perPage);
+  return { rawList, testable, visibleList, poolStats, filtered, visible, page, totalPages, perPage };
+}
+
 function renderKotobaTab() {
   const rawList = orderKotobaEd2First(getKotobaRaw(state.bab));
   const testable = getKotoba(state.bab);
   const legacyCount = Math.max(0, rawList.length - testable.length);
-  const visibleList = state.kotobaShowLegacy ? rawList : testable;
+  const visibleList = getMobOrderedKotobaList(state.kotobaShowLegacy ? rawList : testable);
   const prof = getActiveProfile();
-  const masteredSet = new Set(prof.kotoba?.masteredIds || []);
-  const reviewSet = new Set(prof.kotoba?.reviewIds || []);
+  const kStats = prof.kotoba || {};
+  const masteredSet = new Set(kStats.masteredIds || []);
+  const reviewSet = new Set(kStats.reviewIds || []);
   const poolStats = filterKotobaPool(visibleList, state.kotobaPoolFilter, masteredSet, reviewSet);
+  const masteredInBab = visibleList.filter((w) => masteredSet.has(w.id)).length;
+  const pct = visibleList.length ? Math.round((masteredInBab / visibleList.length) * 100) : 0;
+  const activeMode = state.kotobaMode || "flip";
 
-  const modeSwitch = `
-    <div class="m-chip-row" style="margin-bottom:8px;">
-      <button type="button" class="m-chip ${state.kotobaMode === "list" ? "is-active" : ""}" data-mkotoba-mode="list">📋 Daftar (${visibleList.length})</button>
-      <button type="button" class="m-chip ${state.kotobaMode === "flash" ? "is-active" : ""}" data-mkotoba-mode="flash">🃏 Flashcard (${testable.length})</button>
-    </div>
-    <div class="m-chip-row" style="margin-bottom:8px;">
-      <button type="button" class="m-chip ${poolStats.mode === "all" ? "is-active" : ""}" data-mkpool="all">Semua (${poolStats.counts.all})</button>
-      <button type="button" class="m-chip ${poolStats.mode === "unmastered" ? "is-active" : ""}" data-mkpool="unmastered">🎯 Belum Hafal (${poolStats.counts.unmastered})</button>
-      <button type="button" class="m-chip ${poolStats.mode === "review" ? "is-active" : ""}" data-mkpool="review">🔁 Ditandai (${poolStats.counts.review})</button>
-    </div>
-    <div class="m-chip-row" style="margin-bottom:10px;align-items:center;">
-      ${mobEmojiChipsHtml()}
-      ${legacyCount > 0 ? `<button type="button" class="m-chip ${state.kotobaShowLegacy ? "is-active" : ""}" id="btnMobToggleLegacy">${state.kotobaShowLegacy ? "🙈 Tutup Ed.1" : `📦 Ed.1 (${legacyCount})`}</button>` : ""}
-    </div>
+  const settingsDrawerHtml = state.kotobaSettingsOpen
+    ? `
+      <div class="m-settings-grid">
+        <div class="m-setting-group">
+          <span class="m-setting-label">😀 Emot Visual</span>
+          <div class="m-chip-row">
+            ${mobEmojiChipsHtml()}
+          </div>
+        </div>
+        <div class="m-setting-group">
+          <span class="m-setting-label">Romaji &amp; Audio</span>
+          <div class="m-chip-row">
+            ${[["on", "Romaji: ON"], ["back", "Intip"], ["off", "OFF"]].map(([m, l]) => `<button type="button" class="m-chip ${state.kotobaRomajiMode === m ? "is-active" : ""}" data-mkromaji="${m}">${l}</button>`).join("")}
+            <button type="button" class="m-chip ${state.kotobaAutoAudio ? "is-active" : ""}" id="btnMobAutoAudio">🔊 Auto: ${state.kotobaAutoAudio ? "ON" : "OFF"}</button>
+            ${legacyCount > 0 ? `<button type="button" class="m-chip ${state.kotobaShowLegacy ? "is-active" : ""}" id="btnMobToggleLegacy">${state.kotobaShowLegacy ? "🙈 Tutup Ed.1" : `📦 Ed.1 (${legacyCount})`}</button>` : ""}
+          </div>
+        </div>
+      </div>
+    `
+    : "";
+
+  const headerHtml = `
+    <article class="m-controls-card">
+      <div class="m-row-between">
+        <select id="mSelectBab" class="m-select" aria-label="Pilih Bab Kotoba">${babOptionsHtml(state.bab)}</select>
+        <button type="button" class="m-btn-soft" id="btnMobShuffleKotoba" style="min-height:38px;padding:6px 10px;">🔀 Acak</button>
+        <button type="button" class="m-btn-soft ${state.kotobaSettingsOpen ? "is-active" : ""}" id="btnMobKotobaSettings" style="min-height:38px;padding:6px 10px;">⚙️</button>
+      </div>
+
+      <div class="m-progress-wrap">
+        <div class="m-row-between" style="font-size:12px;font-weight:700;">
+          <span>Hafal Bab ${state.bab}: ${masteredInBab}/${visibleList.length} kata (${pct}%)</span>
+          <span>🔥 ${kStats.bestStreak || 0}</span>
+        </div>
+        <div class="m-progress-track"><div class="m-progress-fill" style="width:${pct}%"></div></div>
+      </div>
+
+      <div class="m-mode-rail" role="tablist" aria-label="Mode Hafalan Kotoba">
+        <button type="button" class="m-mode-btn ${activeMode === "flip" ? "is-active" : ""}" data-mkotoba-mode="flip">🃏 Flip Grid</button>
+        <button type="button" class="m-mode-btn ${activeMode === "list" ? "is-active" : ""}" data-mkotoba-mode="list">📋 Daftar</button>
+        <button type="button" class="m-mode-btn ${activeMode === "flash" ? "is-active" : ""}" data-mkotoba-mode="flash">👆 1-Kartu</button>
+      </div>
+
+      <div class="m-chip-row" aria-label="Filter Status Kotoba">
+        <button type="button" class="m-chip ${poolStats.mode === "all" ? "is-active" : ""}" data-mkpool="all">Semua (${poolStats.counts.all})</button>
+        <button type="button" class="m-chip ${poolStats.mode === "unmastered" ? "is-active" : ""}" data-mkpool="unmastered">🎯 Belum (${poolStats.counts.unmastered})</button>
+        <button type="button" class="m-chip ${poolStats.mode === "mastered" ? "is-active" : ""}" data-mkpool="mastered">✅ Hafal (${poolStats.counts.mastered || 0})</button>
+        <button type="button" class="m-chip ${poolStats.mode === "review" ? "is-active" : ""}" data-mkpool="review">🔁 Ulang (${poolStats.counts.review})</button>
+      </div>
+
+      ${settingsDrawerHtml}
+    </article>
   `;
 
-  if (state.kotobaMode === "flash") {
+  if (activeMode === "flash") {
     const fs = state.flashSession;
     if (!fs) {
       const flashSourceCount = poolStats.mode !== "all" && poolStats.filtered.length ? poolStats.filtered.length : testable.length;
       return `
+        ${headerHtml}
         <article class="m-card">
-          ${modeSwitch}
           <div class="m-row-between" style="margin-bottom:10px;">
-            <select id="mSelectBab" class="m-select">${babOptionsHtml(state.bab)}</select>
             <select id="mSelectWave" class="m-select">
               ${["5", "10", "15", "all"].map((w) => `<option value="${w}" ${state.kotobaWave === w ? "selected" : ""}>${w === "all" ? `Semua (${flashSourceCount})` : `${w} Kartu`}</option>`).join("")}
             </select>
           </div>
-          <p style="font-size:12.5px;">Kartu Belum Hafal diulang maksimal ${MAX_FLASHCARD_REQUEUE}×. Mengikuti filter Belum Hafal / Ditandai jika aktif.</p>
-          <button type="button" class="m-btn-primary" id="btnStartMobileFlash" style="margin-top:10px;width:100%;">Mulai Flashcard Bab ${state.bab}</button>
+          <p style="font-size:12.5px;">Mode 1-Kartu bergiliran (ulang maks ${MAX_FLASHCARD_REQUEUE}× bila Belum Hafal). Gunakan tab <strong>🃏 Flip Grid</strong> di atas untuk belajar 5/10/15 kartu sekaligus.</p>
+          <button type="button" class="m-btn-primary" id="btnStartMobileFlash" style="margin-top:10px;width:100%;">Mulai 1-Kartu Bab ${state.bab}</button>
         </article>
       `;
     }
     if (fs.finished) {
       return `
+        ${headerHtml}
         <article class="m-card">
-          ${modeSwitch}
           <h2>Gelombang Selesai!</h2>
           <p>Hafal: ${fs.masteredIds.length} · Perlu ulang: ${fs.reviewIds.length}</p>
           <button type="button" class="m-btn-primary" id="btnStartMobileFlash" style="margin-top:12px;width:100%;">Gelombang Baru</button>
@@ -711,21 +793,125 @@ function renderKotobaTab() {
     ? poolStats.filtered.filter((w) => [w.kana, w.kanji, w.romaji, w.arti].some((f) => String(f || "").toLowerCase().includes(q)))
     : poolStats.filtered;
 
+  if (activeMode === "flip") {
+    const batchRaw = String(state.kotobaBatchSize || "10");
+    const perPage = batchRaw === "all" ? Math.max(1, list.length) : Math.max(5, Number(batchRaw) || 10);
+    const totalPages = Math.max(1, Math.ceil(list.length / perPage));
+    const page = Math.max(0, Math.min(totalPages - 1, state.kotobaGridPage || 0));
+    state.kotobaGridPage = page;
+    const visible = list.slice(page * perPage, page * perPage + perPage);
+    const frontIsJp = state.kotobaFlipDir !== "id2jp";
+    const showFrontRomaji = state.kotobaRomajiMode === "on";
+    const showBackRomaji = state.kotobaRomajiMode !== "off";
+    const allOpen = visible.length > 0 && visible.every((w) => !!state.kotobaFlippedMap[w.id]);
+    const waveMastered = visible.length > 0 && visible.every((w) => masteredSet.has(w.id));
+    const nextWaveCount = Math.min(perPage, Math.max(0, list.length - (page + 1) * perPage));
+
+    const gridControls = `
+      <article class="m-card" style="display:flex;flex-direction:column;gap:8px;">
+        <div class="m-chip-row" aria-label="Pilih Jumlah Kartu">
+          ${[["5", "🎯 5"], ["10", "10 Kartu"], ["15", "15 Kartu"], ["all", `Semua (${list.length})`]].map(([v, l]) => `
+            <button type="button" class="m-chip ${batchRaw === v ? "is-active" : ""}" data-mkbatch="${v}">${l}</button>
+          `).join("")}
+        </div>
+        <div class="m-chip-row">
+          <button type="button" class="m-chip ${frontIsJp ? "is-active" : ""}" data-mkflip-dir="jp2id">🇯🇵→🇮🇩</button>
+          <button type="button" class="m-chip ${!frontIsJp ? "is-active" : ""}" data-mkflip-dir="id2jp">🇮🇩→🇯🇵</button>
+          <button type="button" class="m-chip" id="btnMobFlipAllOpen">${allOpen ? "🙈 Tutup Semua" : "👀 Buka Semua"}</button>
+          <button type="button" class="m-chip" id="btnMobFlipAllClose">↺ Balik</button>
+        </div>
+        <input type="search" id="mSearchKotoba" class="m-search" placeholder="🔍 Cari kana / kanji / romaji / arti..." value="${escapeHtml(state.kotobaSearch)}">
+        ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
+      </article>
+    `;
+
+    const waveBanner = waveMastered
+      ? `
+        <div class="m-wave-banner">
+          <span>🎉 Mantap! Semua ${visible.length} kartu di kelompok ini sudah hafal.</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${page + 1 < totalPages ? `<button type="button" class="m-btn-primary" id="btnMobNextWaveBanner">⏭️ Lanjut ${nextWaveCount} Berikutnya →</button>` : ""}
+            <button type="button" class="m-btn-soft" id="btnMobDoneGoQuiz">⚡ Uji di Kuis Kotoba</button>
+          </div>
+        </div>
+      `
+      : "";
+
+    const multiCards = visible.length === 0
+      ? `<article class="m-card" style="text-align:center;"><p>Tidak ada kartu cocok pada filter ini.</p><button type="button" class="m-btn-primary" id="btnMobResetKotobaFilter" style="margin-top:8px;">Tampilkan Semua (${poolStats.counts.all})</button></article>`
+      : `<div class="m-multi-grid">
+          ${visible.map((w) => {
+            const flipped = Boolean(state.kotobaFlippedMap[w.id]);
+            const isM = masteredSet.has(w.id);
+            const isR = !isM && reviewSet.has(w.id);
+            const jp = w.kanji || w.kana;
+            const kChars = extractKanjiChars(w.kanji || "");
+            return `
+              <article class="m-multi-card ${flipped ? "is-flipped" : ""} ${isM ? "is-mastered" : isR ? "is-review" : ""} ${isLegacyOnlyItem(w) ? "is-ed1-archive" : ""}">
+                <div class="m-multi-face" role="button" tabindex="0" data-mkcard-flip="${escapeHtml(w.id)}" aria-pressed="${flipped}">
+                  <div class="m-multi-top">
+                    <span>${isM ? "✅ Hafal" : isR ? "🔁 Ulang" : `Bab ${w.bab}`} ${editionBadgeHtml(w, "m-ed-pill")}</span>
+                    <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(jp)}" aria-label="Audio">🔊</button>
+                  </div>
+                  ${mobEmojiHtml(w)}
+                  ${
+                    !flipped
+                      ? frontIsJp
+                        ? `
+                          <div class="m-multi-jp">${renderFuriganaHtml(jp)}</div>
+                          ${w.kanji && w.kanji !== w.kana ? `<div style="font-size:12.5px;color:var(--color-ink-muted);">${escapeHtml(w.kana)}</div>` : ""}
+                          ${showFrontRomaji ? `<div class="romaji">${escapeHtml(w.romaji || "")}</div>` : ""}
+                        `
+                        : `<div class="m-multi-arti">${escapeHtml(w.arti || "")}</div>`
+                      : `
+                        <div class="m-multi-jp">${renderFuriganaHtml(jp)}</div>
+                        ${w.kanji && w.kanji !== w.kana ? `<div style="font-size:12.5px;color:var(--color-ink-muted);">${escapeHtml(w.kana)}</div>` : ""}
+                        ${showBackRomaji ? `<div class="romaji">${escapeHtml(w.romaji || "")}</div>` : ""}
+                        <div class="m-multi-arti">${escapeHtml(w.arti || "")}</div>
+                      `
+                  }
+                  <div class="m-multi-hint">${flipped ? "Ketuk untuk tutup" : "Ketuk kartu untuk flip"}</div>
+                </div>
+                <div class="m-multi-actions ${kChars.length ? "has-write" : ""}">
+                  <button type="button" class="m-multi-act is-known ${isM ? "is-active" : ""}" data-mkm-toggle="${escapeHtml(w.id)}">✅ Hafal</button>
+                  <button type="button" class="m-multi-act is-review ${isR ? "is-active" : ""}" data-mkr-toggle="${escapeHtml(w.id)}">🔁 Belum</button>
+                  ${kChars.length ? `<button type="button" class="m-multi-act is-write" data-mwrite-word="${escapeHtml(kChars.join(""))}" data-mwrite-bab="${state.bab}">✍️</button>` : ""}
+                </div>
+              </article>
+            `;
+          }).join("")}
+        </div>`;
+
+    const waveNav = totalPages > 1
+      ? `
+        <div class="m-wave-nav">
+          <button type="button" class="m-btn-soft" id="btnMobPrevWave" ${page <= 0 ? "disabled" : ""}>← Sebelumnya</button>
+          <span style="font-size:12.5px;font-weight:700;">Gel. ${page + 1}/${totalPages} (${list.length})</span>
+          <button type="button" class="m-btn-primary" id="btnMobNextWave" ${page + 1 >= totalPages ? "disabled" : ""}>Berikutnya →</button>
+        </div>
+      `
+      : "";
+
+    return `${headerHtml}${gridControls}${waveBanner}${multiCards}${waveNav}`;
+  }
+
+  const hideMeaning = Boolean(state.kotobaTableHideMeaning);
   const cards = list.map((w) => {
     const jp = w.kanji || w.kana;
     const isM = masteredSet.has(w.id);
     const isR = reviewSet.has(w.id);
     const kChars = extractKanjiChars(w.kanji || "");
+    const masked = hideMeaning && !state.kotobaTableRevealed?.[w.id];
     return `
-      <article class="m-item-card">
+      <article class="m-item-card ${isM ? "is-mastered" : ""}" data-mktable-reveal="${escapeHtml(w.id)}">
         <div class="m-row-between">
           <div>
             <div class="m-jp">${mobEmojiHtml(w)}${renderFuriganaHtml(jp)}</div>
-            <div class="romaji">${escapeHtml(w.romaji || "")}</div>
+            ${state.kotobaRomajiMode !== "off" ? `<div class="romaji">${escapeHtml(w.romaji || "")}</div>` : ""}
           </div>
           <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(jp)}">🔊</button>
         </div>
-        <div style="font-size:13.5px;color:var(--color-ink-muted);">${escapeHtml(w.arti || "")}</div>
+        <div class="m-item-arti ${masked ? "is-masked" : ""}">${masked ? `<span class="m-arti-masked">👁️ Ketuk baris untuk intip arti...</span>` : escapeHtml(w.arti || "")}</div>
         <div class="m-row-between" style="margin-top:4px;">
           ${editionBadgeHtml(w, "m-ed-pill")}
           <div class="m-chip-row">
@@ -739,13 +925,13 @@ function renderKotobaTab() {
   }).join("");
 
   return `
-    <article class="m-card">
-      ${modeSwitch}
-      <div class="m-row-between" style="margin-bottom:10px;">
-        <select id="mSelectBab" class="m-select">${babOptionsHtml(state.bab)}</select>
-        <input type="search" id="mSearchKotoba" class="m-select" placeholder="Cari kata..." value="${escapeHtml(state.kotobaSearch)}">
+    ${headerHtml}
+    <article class="m-card" style="display:flex;flex-direction:column;gap:8px;">
+      <div class="m-row-between">
+        <input type="search" id="mSearchKotoba" class="m-search" style="flex:1 1 160px;" placeholder="🔍 Cari kata..." value="${escapeHtml(state.kotobaSearch)}">
+        <button type="button" class="m-btn-soft ${hideMeaning ? "is-active" : ""}" id="btnMobHideMeaning">${hideMeaning ? "👀 Buka Arti" : "🙈 Tutup Arti"}</button>
       </div>
-      ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;margin-bottom:8px;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
+      ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
       <p style="font-size:12px;">Menampilkan ${list.length} kotoba Bab ${state.bab} (${poolStats.counts.unmastered} belum hafal).</p>
     </article>
     <div class="m-item-list">${cards || `<article class="m-card"><p>Tidak ada kotoba cocok.</p></article>`}</div>
@@ -1663,6 +1849,10 @@ function bindEvents() {
       state.kaiwaQuiz = null;
       state.kotobaShowLegacy = false;
       state.kotobaSearch = "";
+      state.kotobaGridPage = 0;
+      state.kotobaFlippedMap = {};
+      state.kotobaShuffledOrder = null;
+      state.kotobaTableRevealed = {};
       renderTab();
     } else if (e.target.id === "mSelectQuizLimit") {
       state.mquizLimit = Number(e.target.value) || 10;
@@ -1693,6 +1883,7 @@ function bindEvents() {
   $("mApp")?.addEventListener("input", (e) => {
     if (e.target.id === "mSearchKotoba") {
       state.kotobaSearch = e.target.value;
+      state.kotobaGridPage = 0;
       renderTab();
       const inp = $("mSearchKotoba");
       if (inp) {
@@ -1756,7 +1947,50 @@ function bindEvents() {
     const mkpoolBtn = e.target.closest("[data-mkpool]");
     if (mkpoolBtn) {
       state.kotobaPoolFilter = sanitizeKotobaPoolFilter(mkpoolBtn.getAttribute("data-mkpool"));
+      state.kotobaGridPage = 0;
+      state.kotobaFlippedMap = {};
       state.flashSession = null;
+      renderTab();
+      return;
+    }
+    const mkBatchBtn = e.target.closest("[data-mkbatch]");
+    if (mkBatchBtn) {
+      const b = mkBatchBtn.getAttribute("data-mkbatch");
+      state.kotobaBatchSize = ["5", "10", "15", "all"].includes(b) ? b : "10";
+      state.kotobaGridPage = 0;
+      state.kotobaFlippedMap = {};
+      renderTab();
+      return;
+    }
+    const mkDirBtn = e.target.closest("[data-mkflip-dir]");
+    if (mkDirBtn) {
+      state.kotobaFlipDir = mkDirBtn.getAttribute("data-mkflip-dir") === "id2jp" ? "id2jp" : "jp2id";
+      state.kotobaFlippedMap = {};
+      renderTab();
+      return;
+    }
+    const mkRomBtn = e.target.closest("[data-mkromaji]");
+    if (mkRomBtn) {
+      const m = mkRomBtn.getAttribute("data-mkromaji");
+      state.kotobaRomajiMode = m === "off" || m === "back" ? m : "on";
+      renderTab();
+      return;
+    }
+    const mkFlipCard = e.target.closest("[data-mkcard-flip]");
+    if (mkFlipCard) {
+      const wid = mkFlipCard.getAttribute("data-mkcard-flip");
+      state.kotobaFlippedMap[wid] = !state.kotobaFlippedMap[wid];
+      if (state.kotobaAutoAudio && state.kotobaFlippedMap[wid]) {
+        const found = getKotobaRaw(state.bab).find((w) => w.id === wid);
+        if (found) speakJa(found.kanji || found.kana);
+      }
+      renderTab();
+      return;
+    }
+    const mktRow = e.target.closest("[data-mktable-reveal]");
+    if (mktRow && state.kotobaTableHideMeaning && !e.target.closest("button, a, input, select")) {
+      const wid = mktRow.getAttribute("data-mktable-reveal");
+      state.kotobaTableRevealed[wid] = !state.kotobaTableRevealed[wid];
       renderTab();
       return;
     }
@@ -2011,7 +2245,52 @@ function bindEvents() {
     }
 
     const id = e.target.closest("button")?.id || e.target.id;
-    if (id === "btnMobToggleLegacy") {
+    if (id === "btnMobKotobaSettings") {
+      state.kotobaSettingsOpen = !state.kotobaSettingsOpen;
+      renderTab();
+    } else if (id === "btnMobShuffleKotoba") {
+      const ids = getKotobaRaw(state.bab).map((w) => w.id);
+      for (let i = ids.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [ids[i], ids[j]] = [ids[j], ids[i]];
+      }
+      state.kotobaShuffledOrder = ids;
+      state.kotobaGridPage = 0;
+      state.kotobaFlippedMap = {};
+      renderTab();
+    } else if (id === "btnMobAutoAudio") {
+      state.kotobaAutoAudio = !state.kotobaAutoAudio;
+      renderTab();
+    } else if (id === "btnMobFlipAllOpen") {
+      const { visible } = getMobFilteredGridPool();
+      const allOpen = visible.length > 0 && visible.every((w) => !!state.kotobaFlippedMap[w.id]);
+      visible.forEach((w) => {
+        state.kotobaFlippedMap[w.id] = !allOpen;
+      });
+      renderTab();
+    } else if (id === "btnMobFlipAllClose") {
+      state.kotobaFlippedMap = {};
+      renderTab();
+    } else if (id === "btnMobPrevWave") {
+      state.kotobaGridPage = Math.max(0, (state.kotobaGridPage || 0) - 1);
+      state.kotobaFlippedMap = {};
+      renderTab();
+    } else if (id === "btnMobNextWave" || id === "btnMobNextWaveBanner") {
+      state.kotobaGridPage = (state.kotobaGridPage || 0) + 1;
+      state.kotobaFlippedMap = {};
+      renderTab();
+    } else if (id === "btnMobDoneGoQuiz") {
+      switchTab("kquiz");
+    } else if (id === "btnMobResetKotobaFilter") {
+      state.kotobaPoolFilter = "all";
+      state.kotobaSearch = "";
+      state.kotobaGridPage = 0;
+      renderTab();
+    } else if (id === "btnMobHideMeaning") {
+      state.kotobaTableHideMeaning = !state.kotobaTableHideMeaning;
+      state.kotobaTableRevealed = {};
+      renderTab();
+    } else if (id === "btnMobToggleLegacy") {
       state.kotobaShowLegacy = !state.kotobaShowLegacy;
       renderTab();
     } else if (id === "btnStartMobileFlash") {
@@ -2320,12 +2599,43 @@ function initMobilePwa() {
       swReloading = true;
       window.location.reload();
     });
-    window.addEventListener("load", () => {
+    let lastUpdateCheck = 0;
+    const activateWaiting = (reg) => {
+      if (!reg || !reg.waiting) return;
+      try {
+        reg.waiting.postMessage({ type: "SKIP_WAITING" });
+      } catch {
+        // ignore
+      }
+    };
+    const checkForUpdate = (reg) => {
+      if (!reg?.update) return;
+      const now = Date.now();
+      if (now - lastUpdateCheck < 30000) return;
+      lastUpdateCheck = now;
+      reg.update().then(() => activateWaiting(reg)).catch(() => {});
+    };
+    const registerSw = () => {
       navigator.serviceWorker
         .register(`../sw.js?v=${ASSET_VERSION}`, { scope: "../", updateViaCache: "none" })
-        .then((reg) => reg?.update?.().catch(() => {}))
+        .then((reg) => {
+          lastUpdateCheck = Date.now();
+          activateWaiting(reg);
+          reg.addEventListener?.("updatefound", () => {
+            const installing = reg.installing;
+            installing?.addEventListener?.("statechange", () => {
+              if (installing.state === "installed") activateWaiting(reg);
+            });
+          });
+          document.addEventListener("visibilitychange", () => {
+            if (document.visibilityState === "visible") checkForUpdate(reg);
+          });
+          window.addEventListener("focus", () => checkForUpdate(reg));
+        })
         .catch(() => {});
-    });
+    };
+    if (document.readyState === "complete") registerSw();
+    else window.addEventListener("load", registerSw, { once: true });
   }
   window.addEventListener("pageshow", (ev) => {
     if (!ev?.persisted) return;
@@ -2373,6 +2683,9 @@ function init() {
     storage: window.localStorage,
     onPersistError: showQuotaBanner
   });
+
+  // Sinyal ke core/boot-watchdog.js bahwa aplikasi berhasil boot.
+  window.__N4_BOOTED__ = true;
 }
 
 if (document.readyState === "loading") {

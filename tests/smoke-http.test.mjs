@@ -66,12 +66,21 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       "/core/emot-visual.js",
       "/core/final-exam.js",
       "/core/furigana.js",
+      "/core/kanji-writer.js",
+      "/core/drill-engine.js",
+      "/core/question-explain.js",
       "/core/navigation-lab.js",
       "/core/prereq-gate.js",
       "/core/route-guard.js",
       "/core/study-engines.js",
       "/core/theme-boot.js",
       "/core/voice-router.js",
+      "/vendor/hanzi-writer.min.js",
+      "/data/kanji-strokes-n4.js",
+      "/data/fondasi-n4.js",
+      "/data/mensetsu-n4.js",
+      "/data/kaiwa-quiz-26-50.js",
+      "/data/kaiwa-situasi-n4.js",
       "/data/kaiwa-casual-26-50.js",
       "/data/kotoba-tambahan-42-46.js",
       "/data/kotoba-tambahan-47-50.js",
@@ -89,6 +98,10 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(mobJs, /data-memoji/);
         assert.match(mobJs, /data-mkstyle/);
         assert.match(mobJs, /controllerchange/);
+        assert.match(mobJs, /renderMobileExplainBox/);
+        assert.match(mobJs, /mountMobileKanjiWriter/);
+        assert.match(mobJs, /MNN_N4_MENSETSU/);
+        assert.match(mobJs, /MNN_N4_KAIWA_SITUASI/);
         assert.equal(/Uji Cepat Referensi|data-mref-q/.test(mobJs), false, "Referensi Mobile wajib tanpa kuis");
         assert.equal(/\[10,\s*20,\s*50,\s*100\]/.test(mobJs), false, "Mobile Kuis Modul tidak boleh menyertakan 50 atau 100");
       }
@@ -105,6 +118,11 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(appJs, /controllerchange/);
         assert.match(appJs, /btnRenameProfile/);
         assert.match(appJs, /selProfVoiceMale/);
+        assert.match(appJs, /renderQuestionExplainBox/);
+        assert.match(appJs, /mountActiveKanjiWriter/);
+        assert.match(appJs, /MNN_N4_FONDASI/);
+        assert.match(appJs, /MNN_N4_MENSETSU/);
+        assert.match(appJs, /MNN_N4_KAIWA_SITUASI/);
         assert.equal(/Uji Cepat Referensi|data-ref-q/.test(appJs), false, "Referensi Desktop wajib tanpa kuis");
         assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(appJs), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
       }
@@ -143,6 +161,12 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
     assert.match(swText, /kaiwa-casual-26-50\.js/);
     assert.match(swText, /dokkai-26-30\.js/);
     assert.match(swText, /kotoba-tambahan-47-50\.js/);
+    assert.match(swText, /hanzi-writer\.min\.js/);
+    assert.match(swText, /kanji-strokes-n4\.js/);
+    assert.match(swText, /fondasi-n4\.js/);
+    assert.match(swText, /mensetsu-n4\.js/);
+    assert.match(swText, /kaiwa-quiz-26-50\.js/);
+    assert.match(swText, /kaiwa-situasi-n4\.js/);
   } finally {
     proc.kill("SIGTERM");
     await new Promise((resolve) => {

@@ -646,3 +646,101 @@ rt {
 .m-emoji-md { font-size: 18px; }
 .m-emoji-lg { font-size: 24px; }
 .m-emoji-flash { font-size: 46px; margin-right: 0; }
+
+/* N4 Upgrade Mobile: Jawaban Cepat + Auto-Expand A/B/C/D Breakdown, Kanji Write Stage & Mensetsu */
+.m-explain.is-wrong-state {
+  border-color: var(--zone-red-border);
+}
+.m-quick-answer {
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+.m-explain-breakdown summary {
+  cursor: pointer;
+  margin-top: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+.m-opt-exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+.m-opt-exp-item {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-elevated);
+  font-size: 12.5px;
+}
+.m-opt-exp-item.is-correct {
+  border-color: var(--zone-green-border);
+  background: var(--zone-green-bg);
+}
+.m-opt-exp-item.is-picked-wrong {
+  border-color: var(--zone-red-border);
+  background: var(--zone-red-bg);
+}
+.m-opt-exp-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-weight: 700;
+}
+.m-opt-exp-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--color-paper-muted);
+  border: 1px solid var(--color-border-strong);
+  font-size: 11px;
+}
+.m-opt-exp-jp {
+  font-family: var(--font-jp);
+  font-size: 14px;
+}
+.m-opt-exp-romaji {
+  font-size: 11.5px;
+  color: var(--color-ink-muted);
+  font-weight: 500;
+}
+.m-opt-exp-badge {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+}
+.m-opt-exp-badge.is-correct { color: var(--zone-green-fg); }
+.m-opt-exp-badge.is-picked-wrong, .m-opt-exp-badge.is-wrong { color: var(--zone-red-fg); }
+.m-opt-exp-text {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.m-kanji-stage {
+  width: 224px;
+  height: 224px;
+  border-radius: 12px;
+  border: 2px solid var(--color-accent-border);
+  background:
+    linear-gradient(to right, transparent calc(50% - 0.5px), var(--color-border) 50%, transparent calc(50% + 0.5px)),
+    linear-gradient(to bottom, transparent calc(50% - 0.5px), var(--color-border) 50%, transparent calc(50% + 0.5px)),
+    var(--color-paper-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  user-select: none;
+}
+.m-card.is-redflag {
+  border-color: var(--zone-red-border);
+}

@@ -17,7 +17,7 @@
 
     if (isHardPhone) {
       localStorage.setItem(uiKey, "mobile");
-      window.location.replace("./mobile/");
+      window.location.replace("./mobile/" + (window.location.hash || ""));
       return;
     }
 
@@ -35,7 +35,7 @@
     var pref = localStorage.getItem(uiKey);
     if (pref === "desktop") return;
     if (pref === "mobile" || isTablet) {
-      window.location.replace("./mobile/");
+      window.location.replace("./mobile/" + (window.location.hash || ""));
     }
 
     // Jika halaman PC dipulihkan dari bfcache saat preferensi sudah pindah ke mobile, sinkronkan otomatis
@@ -43,7 +43,7 @@
       if (!ev || !ev.persisted) return;
       try {
         if (localStorage.getItem(uiKey) === "mobile") {
-          window.location.replace("./mobile/");
+          window.location.replace("./mobile/" + (window.location.hash || ""));
         }
       } catch (err) {
         // ignore

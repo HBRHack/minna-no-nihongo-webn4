@@ -1531,3 +1531,13 @@ rt {
 .mensetsu-redflag-card {
   border-color: var(--zone-red-border);
 }
+.kanji-write-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.kw-char-chip:disabled,
+.filter-chip:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

@@ -734,7 +734,7 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
   const fs = await import("node:fs");
   const { fileURLToPath } = await import("node:url");
 
-  // 1. Kanji strokes covers all 250 Dek Kanji + >= 600 unique total
+  // 1. Kanji strokes covers all 250 Dek Kanji + >= 669 unique total (including archive Kotoba Kanji)
   const strokeSandbox = { window: {} };
   for (const kFile of ["26-30", "31-35", "36-40", "41-45", "46-50"]) {
     const p = fileURLToPath(new URL(`../web/data/kanji-${kFile}.js`, import.meta.url));
@@ -745,10 +745,15 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
   const strokes = strokeSandbox.window.MNN_N4_KANJI_STROKES;
   const deckKanji = strokeSandbox.window.MNN_N4_KANJI || [];
   assert.equal(deckKanji.length, 250);
-  assert.ok(Object.keys(strokes).length >= 600, `Expected >= 600 strokes, got ${Object.keys(strokes).length}`);
+  assert.ok(Object.keys(strokes).length >= 669, `Expected >= 669 strokes, got ${Object.keys(strokes).length}`);
   for (const dk of deckKanji) {
     assert.ok(strokes[dk.kanji] && Array.isArray(strokes[dk.kanji].strokes) && strokes[dk.kanji].strokes.length > 0, `Missing stroke for ${dk.kanji}`);
   }
+  for (const archChar of ["辺", "販", "加", "篤", "閣", "寺"]) {
+    assert.ok(strokes[archChar]?.strokes?.length > 0, `Missing kotoba archive Kanji stroke for ${archChar}`);
+  }
+  const vendorWriterPath = fileURLToPath(new URL("../web/vendor/hanzi-writer.min.js", import.meta.url));
+  assert.ok(fs.existsSync(vendorWriterPath) && fs.statSync(vendorWriterPath).size > 10000);
 
   // 2. Fondasi, Mensetsu, Situasi Nyata 10, Kaiwa Quiz 26-50
   const sb = { window: {} };

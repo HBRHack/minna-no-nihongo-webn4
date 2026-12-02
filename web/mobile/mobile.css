@@ -744,3 +744,39 @@ rt {
 .m-card.is-redflag {
   border-color: var(--zone-red-border);
 }
+.m-search {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-paper-muted);
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: 13px;
+}
+.m-btn-primary:disabled,
+.m-chip:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.m-kw-chars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.m-kw-chip {
+  min-width: 34px;
+  height: 32px;
+  padding: 0 6px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-paper-muted);
+  color: var(--color-ink);
+  font-family: var(--font-jp);
+  font-size: 15px;
+  font-weight: 700;
+}
+.m-kw-chip.is-active {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}

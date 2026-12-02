@@ -62,10 +62,10 @@ for (let bab = 26; bab <= 50; bab++) {
   const list = sb.window.MNN_N4_KOTOBA[String(bab)] || [];
   const words = [];
   for (const w of list) {
-    if (w.legacyOnly || (Array.isArray(w.ed) && !w.ed.includes(2))) continue;
     const chars = extractKanjiChars(w.kanji || "");
     if (!chars.length) continue;
     chars.forEach((c) => neededChars.add(c));
+    if (w.legacyOnly || (Array.isArray(w.ed) && !w.ed.includes(2))) continue;
     words.push({
       id: w.id,
       bab,

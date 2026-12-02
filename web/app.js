@@ -610,13 +610,15 @@ function extractKanjiChars(text) {
 }
 
 function getKanjiWritePool(dataset = state.kanjiWriteDataset, selectedBabs = state.kanjiWriteBabs) {
-  const wantedBabs = new Set((Array.isArray(selectedBabs) ? selectedBabs : []).map(Number));
+  if (!Array.isArray(selectedBabs) || selectedBabs.length === 0) return [];
+  const wantedBabs = new Set(selectedBabs.map(Number));
   const strokes = window.MNN_N4_KANJI_STROKES || {};
+  const strokesLoaded = Object.keys(strokes).length > 0;
   if (dataset === "kotoba") {
     const out = [];
     const seen = new Set();
     for (let b = BAB_RANGE.MIN; b <= BAB_RANGE.MAX; b++) {
-      if (wantedBabs.size > 0 && !wantedBabs.has(b)) continue;
+      if (!wantedBabs.has(b)) continue;
       for (const w of getKotobaRawByBab(b)) {
         const chars = extractKanjiChars(w.kanji || "");
         for (const ch of chars) {
@@ -630,15 +632,15 @@ function getKanjiWritePool(dataset = state.kanjiWriteDataset, selectedBabs = sta
             on: "",
             kun: w.kana || "",
             examples: [{ jp: w.kanji || w.kana, romaji: w.romaji || "", arti: w.arti || "" }],
-            hasStroke: Boolean(strokes[ch])
+            hasStroke: strokesLoaded ? Boolean(strokes[ch]) : true
           });
         }
       }
     }
     return out;
   }
-  const dek = (window.MNN_N4_KANJI || []).filter((k) => wantedBabs.size === 0 || wantedBabs.has(Number(k.bab)));
-  return dek.map((k) => ({ ...k, hasStroke: Boolean(strokes[k.kanji]) }));
+  const dek = (window.MNN_N4_KANJI || []).filter((k) => wantedBabs.has(Number(k.bab)));
+  return dek.map((k) => ({ ...k, hasStroke: strokesLoaded ? Boolean(strokes[k.kanji]) : true }));
 }
 
 function advanceKanjiWriteCard(nextIdxOffset = 1) {
@@ -707,11 +709,13 @@ async function mountActiveKanjiWriter(autoAnimate = false) {
     if (autoAnimate) {
       writer.animateCharacter({
         onComplete: () => {
-          writer.quiz(buildQuizHandlers(cur, ses));
+          if ((state.kanjiWriteRenderToken || 0) === renderToken) {
+            writer.quiz(buildQuizHandlers(cur, ses, charData));
+          }
         }
       });
     } else {
-      writer.quiz(buildQuizHandlers(cur, ses));
+      writer.quiz(buildQuizHandlers(cur, ses, charData));
     }
   } catch (err) {
     if ($("kanjiWriteStage")) {
@@ -720,7 +724,7 @@ async function mountActiveKanjiWriter(autoAnimate = false) {
   }
 }
 
-function buildQuizHandlers(cur, ses) {
+function buildQuizHandlers(cur, ses, charData) {
   return {
     onMistake: () => {
       ses.mistakes = (ses.mistakes || 0) + 1;
@@ -736,11 +740,13 @@ function buildQuizHandlers(cur, ses) {
       ses.passedCount = (ses.passedCount || 0) + 1;
       const prof = getActiveProfile();
       recordKanjiWriteProgress(prof, cur.kanji, ses.mistakes || 0);
+      const strokeLen = charData?.strokes?.length || 0;
+      const strokeNote = strokeLen ? `${strokeLen} goresan · ` : "";
       if (ses.practiceMode === "hafalan" && (ses.mistakes || 0) >= 3) {
         queueRequeueItem(ses.deck, ses.idx, cur, 2);
         state.kanjiWriteStatus = `✅ ${cur.kanji} selesai (salah ${ses.mistakes}×, dijadwalkan ulang +2 langkah).`;
       } else {
-        state.kanjiWriteStatus = `🎉 Mantap! ${cur.kanji} benar (${cur.strokesCount || ""} goresan · salah ${ses.mistakes || 0}×).`;
+        state.kanjiWriteStatus = `🎉 Mantap! ${cur.kanji} benar (${strokeNote}salah ${ses.mistakes || 0}×).`;
       }
       showQuotaBanner(persistProfileStore(window.localStorage, state.store));
       const msgEl = $("kanjiWriteLiveStatus");
@@ -1307,19 +1313,25 @@ function renderStatsView() {
   const kanjiWrite = prof.kanjiWrite || {};
   const history = prof.history || [];
 
+  const fmt = (obj) => (obj ? `${obj.bestPct}% (${obj.correct}/${obj.total})` : "—");
   const rowsHtml = Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i).map((b) => {
     const ch = chapters[String(b)];
     const kt = kotobaScores[`bab_${b}`];
     const dk = dokkai[String(b)];
-    const kw = kaiwaQuiz[String(b)];
-    const fmt = (obj) => (obj ? `${obj.bestPct}% (${obj.correct}/${obj.total})` : "—");
+    const kwFormal = kaiwaQuiz[String(b)];
+    const kwCasual = kaiwaQuiz[`bab_${b}_casual`];
+    const kwDisplay = kwFormal && kwCasual
+      ? `${kwFormal.bestPct}% · 😎${kwCasual.bestPct}%`
+      : kwCasual
+      ? `😎 ${fmt(kwCasual)}`
+      : fmt(kwFormal);
     return `
       <tr>
         <td><button type="button" class="pill-btn" data-open-bab="${b}">Bab ${b}</button></td>
         <td><strong>${fmt(ch)}</strong></td>
         <td>${fmt(kt)}</td>
         <td>${fmt(dk)}</td>
-        <td>${fmt(kw)}</td>
+        <td>${kwDisplay}</td>
         <td>${(prof.wrongBank?.[String(b)] || []).length} salah</td>
       </tr>
     `;
@@ -1337,6 +1349,7 @@ function renderStatsView() {
 
   const masteredWrite = Object.values(kanjiWrite).filter((v) => v.attempts > 0).length;
   const perfectWrite = Object.values(kanjiWrite).filter((v) => v.bestMistakes === 0).length;
+  const situasiDone = Object.keys(kaiwaQuiz).filter((k) => k.startsWith("situasi_")).length;
 
   return `
     <section class="hero-card">
@@ -1348,6 +1361,7 @@ function renderStatsView() {
         <div class="stat-mini-box"><span class="stat-mini-val">${(prof.kotoba?.masteredIds || []).length}</span><span class="stat-mini-lbl">Kotoba Hafal</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${(prof.kotoba?.reviewIds || []).length}</span><span class="stat-mini-lbl">Kotoba Ditandai Ulang</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${masteredWrite} (${perfectWrite} bersih)</span><span class="stat-mini-lbl">Kanji Pernah Ditulis</span></div>
+        <div class="stat-mini-box"><span class="stat-mini-val">${situasiDone}/10</span><span class="stat-mini-lbl">Situasi Nyata Kaiwa</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${(prof.mensetsu?.practicedIds || []).length}/20</span><span class="stat-mini-lbl">Mensetsu Terlatih</span></div>
       </div>
     </section>
@@ -2310,6 +2324,7 @@ function renderKanjiWriteSubView(profile) {
           <button type="button" class="pill-btn pill-btn-accent" id="btnStartKanjiWrite" ${targetItems.length === 0 ? "disabled" : ""}>✍️ Mulai Tulis (${targetItems.length} Kanji)</button>
         </div>
       </div>
+      ${state.kanjiWriteStatus && !ses ? `<div class="trap-box">${escapeHtml(state.kanjiWriteStatus)}</div>` : ""}
     </section>
   `;
 
@@ -2323,7 +2338,7 @@ function renderKanjiWriteSubView(profile) {
         <h2 class="page-title">🎉 ${ses.passedCount || 0} / ${ses.deck.length} Kanji Ditulis dengan Benar!</h2>
         <p class="page-lead">Progres tulisan &amp; riwayat sesi sudah tersimpan ke profil N4.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
-          <button type="button" class="pill-btn pill-btn-accent" id="btnStartKanjiWrite">Ulangi Sesi Tulis</button>
+          <button type="button" class="pill-btn pill-btn-accent" id="btnRestartKanjiWrite">Ulangi Sesi Tulis</button>
           <button type="button" class="pill-btn" id="btnCloseKanjiWrite">Tutup Canvas</button>
         </div>
       </section>
@@ -2348,7 +2363,7 @@ function renderKanjiWriteSubView(profile) {
       <div class="kanji-write-grid">
         <div class="kanji-write-canvas-col">
           <div id="kanjiWriteStage" class="kanji-write-stage"></div>
-          <div class="stat-lbl" id="kanjiWriteLiveStatus">${escapeHtml(state.kanjiWriteStatus || "Tulis goresan di atas kotak kotak. Salah 3× memunculkan petunjuk otomatis.")}</div>
+          <div class="stat-lbl" id="kanjiWriteLiveStatus">${escapeHtml(state.kanjiWriteStatus || "Tulis goresan di dalam kotak. Salah 3× memunculkan petunjuk otomatis.")}</div>
           <div class="filter-chips" style="justify-content:center;">
             <button type="button" class="pill-btn" id="btnKwDemo">👁️ Contoh Goresan</button>
             <button type="button" class="pill-btn" id="btnKwClear">🧽 Ulangi Huruf Ini</button>
@@ -2386,7 +2401,7 @@ function renderKanjiWriteSubView(profile) {
 function renderKanjiDrillSubView() {
   const all = window.MNN_N4_KANJI || [];
   const wantedBabs = new Set((state.kanjiDrillBabs || []).map(Number));
-  const pool = all.filter((k) => wantedBabs.size === 0 || wantedBabs.has(Number(k.bab)));
+  const pool = wantedBabs.size === 0 ? [] : all.filter((k) => wantedBabs.has(Number(k.bab)));
   const ses = state.kanjiDrillSession;
 
   const picker = `
@@ -3723,27 +3738,25 @@ function bindEvents() {
       const chars = extractKanjiChars(writeWordBtn.getAttribute("data-write-word-chars") || "");
       const babNum = Number(writeWordBtn.getAttribute("data-write-bab")) || state.activeBab;
       if (chars.length > 0) {
-        ensureKanjiWriterAssets({ basePath: "." }).then(() => {
-          const allK = [...(window.MNN_N4_KANJI || []), ...getKanjiWritePool("kotoba", [babNum])];
-          const items = chars.map((ch) => allK.find((k) => k.kanji === ch) || { id: `direct_${ch}`, kanji: ch, bab: babNum, arti: "Latihan Kanji", on: "", kun: "" });
-          state.kanjiViewMode = "write";
-          state.kanjiWriteSelected = chars;
-          if (!state.kanjiWriteBabs.includes(babNum)) state.kanjiWriteBabs = [babNum];
-          state.kanjiWriteStatus = "";
-          state.kanjiWriteSession = {
-            baseItems: items,
-            deck: buildLoopedDeck(items, 1),
-            idx: 0,
-            round: 1,
-            loopTarget: 1,
-            practiceMode: state.kanjiWritePracticeMode,
-            mistakes: 0,
-            charCompleted: false,
-            passedCount: 0,
-            finished: false
-          };
-          openView("kanji");
-        }).catch(() => {});
+        const allK = [...(window.MNN_N4_KANJI || []), ...getKanjiWritePool("kotoba", [babNum])];
+        const items = chars.map((ch) => allK.find((k) => k.kanji === ch) || { id: `direct_${ch}`, kanji: ch, bab: babNum, arti: "Latihan Kanji", on: "", kun: "" });
+        state.kanjiViewMode = "write";
+        state.kanjiWriteSelected = chars;
+        if (!state.kanjiWriteBabs.includes(babNum)) state.kanjiWriteBabs = [babNum];
+        state.kanjiWriteStatus = "";
+        state.kanjiWriteSession = {
+          baseItems: items,
+          deck: buildLoopedDeck(items, 1),
+          idx: 0,
+          round: 1,
+          loopTarget: 1,
+          practiceMode: state.kanjiWritePracticeMode,
+          mistakes: 0,
+          charCompleted: false,
+          passedCount: 0,
+          finished: false
+        };
+        openView("kanji");
       }
       return;
     }
@@ -3795,7 +3808,19 @@ function bindEvents() {
     if (kvModeBtn) {
       const m = kvModeBtn.getAttribute("data-kanji-view-mode");
       state.kanjiViewMode = m === "write" || m === "drill" ? m : "deck";
-      if (state.kanjiViewMode === "write") ensureKanjiWriterAssets({ basePath: "." }).catch(() => {});
+      if (state.kanjiViewMode === "write") {
+        state.kanjiWriteStatus = "";
+        ensureKanjiWriterAssets({ basePath: "." })
+          .then(() => {
+            if (state.view === "kanji" && state.kanjiViewMode === "write" && !state.kanjiWriteSession) {
+              renderWorkspace();
+            }
+          })
+          .catch((err) => {
+            state.kanjiWriteStatus = `Gagal memuat aset tulis offline: ${err?.message || "Cek koneksi/refresh"}`;
+            if (state.view === "kanji" && state.kanjiViewMode === "write") renderWorkspace();
+          });
+      }
       renderWorkspace();
       return;
     }
@@ -3804,7 +3829,16 @@ function bindEvents() {
       state.kanjiWriteDataset = kwDsBtn.getAttribute("data-kw-dataset") === "kotoba" ? "kotoba" : "dek";
       state.kanjiWriteSelected = [];
       state.kanjiWriteSession = null;
-      ensureKanjiWriterAssets({ basePath: "." }).then(() => renderWorkspace()).catch(() => renderWorkspace());
+      state.kanjiWriteStatus = "";
+      ensureKanjiWriterAssets({ basePath: "." })
+        .then(() => {
+          if (state.view === "kanji" && state.kanjiViewMode === "write") renderWorkspace();
+        })
+        .catch((err) => {
+          state.kanjiWriteStatus = `Gagal memuat aset tulis: ${err?.message || "Unknown"}`;
+          if (state.view === "kanji" && state.kanjiViewMode === "write") renderWorkspace();
+        });
+      renderWorkspace();
       return;
     }
     const kwPreset = e.target.closest("[data-kw-bab-preset]");
@@ -4080,7 +4114,7 @@ function bindEvents() {
       return;
     }
 
-    const tId = e.target.id;
+    const tId = e.target.closest("button")?.id || e.target.id;
     if (tId === "btnStartDesktopFlash") {
       const prof = getActiveProfile();
       const rawBab = getKotobaRawByBab(state.activeBab);
@@ -4266,7 +4300,9 @@ function bindEvents() {
       state.labDrillLabs = [];
       renderWorkspace();
     } else if (tId === "btnApplyLabCustomLoop") {
-      state.labDrillLoop = sanitizeLoopTarget(state.labDrillCustomLoop);
+      const raw = $("inputLabCustomLoop")?.value ?? state.labDrillCustomLoop;
+      state.labDrillCustomLoop = sanitizeLoopTarget(raw) || 1;
+      state.labDrillLoop = state.labDrillCustomLoop;
       renderWorkspace();
     } else if (tId === "btnStartLabDrill") {
       const baseItems = buildConjugationDrillPool(state.labDrillLabs);
@@ -4322,31 +4358,34 @@ function bindEvents() {
       state.kanjiWriteSelected = [];
       renderWorkspace();
     } else if (tId === "btnApplyKwCustomLoop") {
-      state.kanjiWriteLoop = sanitizeLoopTarget(state.kanjiWriteCustomLoop);
+      const raw = $("inputKwCustomLoop")?.value ?? state.kanjiWriteCustomLoop;
+      state.kanjiWriteCustomLoop = sanitizeLoopTarget(raw) || 1;
+      state.kanjiWriteLoop = state.kanjiWriteCustomLoop;
       renderWorkspace();
-    } else if (tId === "btnStartKanjiWrite") {
-      ensureKanjiWriterAssets({ basePath: "." }).then(() => {
-        const pool = getKanjiWritePool(state.kanjiWriteDataset, state.kanjiWriteBabs).filter((k) => k.hasStroke !== false);
-        const sel = new Set(state.kanjiWriteSelected || []);
-        const baseItems = sel.size > 0 ? pool.filter((k) => sel.has(k.kanji)) : pool;
-        const deck = buildLoopedDeck(baseItems, state.kanjiWriteLoop);
-        if (deck.length > 0) {
-          state.kanjiWriteStatus = "";
-          state.kanjiWriteSession = {
-            baseItems,
-            deck,
-            idx: 0,
-            round: 1,
-            loopTarget: state.kanjiWriteLoop,
-            practiceMode: state.kanjiWritePracticeMode,
-            mistakes: 0,
-            charCompleted: false,
-            passedCount: 0,
-            finished: false
-          };
-          renderWorkspace();
-        }
-      }).catch(() => {});
+    } else if (tId === "btnStartKanjiWrite" || tId === "btnRestartKanjiWrite") {
+      const pool = getKanjiWritePool(state.kanjiWriteDataset, state.kanjiWriteBabs).filter((k) => k.hasStroke !== false);
+      const sel = new Set(state.kanjiWriteSelected || []);
+      const baseItems = sel.size > 0 ? pool.filter((k) => sel.has(k.kanji)) : pool;
+      const deck = buildLoopedDeck(baseItems, state.kanjiWriteLoop);
+      if (deck.length > 0) {
+        state.kanjiWriteStatus = "";
+        state.kanjiWriteSession = {
+          baseItems,
+          deck,
+          idx: 0,
+          round: 1,
+          loopTarget: state.kanjiWriteLoop,
+          practiceMode: state.kanjiWritePracticeMode,
+          mistakes: 0,
+          charCompleted: false,
+          passedCount: 0,
+          finished: false
+        };
+        renderWorkspace();
+      } else {
+        state.kanjiWriteStatus = "Pilih minimal 1 Bab/Kanji sebelum mulai menulis.";
+        renderWorkspace();
+      }
     } else if (tId === "btnCloseKanjiWrite") {
       state.kanjiWriteSession = null;
       activeWriterInstance = null;
@@ -4363,7 +4402,9 @@ function bindEvents() {
     } else if ((tId === "btnKanjiWriteSkip" || tId === "btnKanjiWriteNext") && state.kanjiWriteSession) {
       advanceKanjiWriteCard(1);
     } else if (tId === "btnApplyKdCustomLoop") {
-      state.kanjiDrillLoop = sanitizeLoopTarget(state.kanjiDrillCustomLoop);
+      const raw = $("inputKdCustomLoop")?.value ?? state.kanjiDrillCustomLoop;
+      state.kanjiDrillCustomLoop = sanitizeLoopTarget(raw) || 1;
+      state.kanjiDrillLoop = state.kanjiDrillCustomLoop;
       renderWorkspace();
     } else if (tId === "btnKdToggleClue") {
       state.kanjiDrillHideClue = !state.kanjiDrillHideClue;
@@ -4371,7 +4412,7 @@ function bindEvents() {
     } else if (tId === "btnStartKanjiDrill") {
       const allK = window.MNN_N4_KANJI || [];
       const wantedBabs = new Set((state.kanjiDrillBabs || []).map(Number));
-      const baseItems = allK.filter((k) => wantedBabs.size === 0 || wantedBabs.has(Number(k.bab)));
+      const baseItems = wantedBabs.size === 0 ? [] : allK.filter((k) => wantedBabs.has(Number(k.bab)));
       const deck = buildLoopedDeck(baseItems, state.kanjiDrillLoop);
       if (deck.length > 0) {
         state.kanjiDrillSession = {
@@ -4554,7 +4595,7 @@ function bindEvents() {
   });
 
   $("profileModalBackdrop")?.addEventListener("click", (e) => {
-    const tId = e.target.id;
+    const tId = e.target.closest("button")?.id || e.target.id;
     if (tId === "profileModalBackdrop" || tId === "btnCloseProfileModal" || tId === "btnCloseProfileModalFooter") {
       closeProfileModal();
       return;
@@ -4874,6 +4915,19 @@ function bindEvents() {
       state.kotobaWaveSize = e.target.value;
     } else if (e.target.id === "selectKQuizScope") {
       state.kquizScope = e.target.value;
+      renderWorkspace();
+    } else if (e.target.id === "inputLabCustomLoop") {
+      state.labDrillCustomLoop = sanitizeLoopTarget(e.target.value) || 1;
+      state.labDrillLoop = state.labDrillCustomLoop;
+      renderWorkspace();
+    } else if (e.target.id === "inputKwCustomLoop") {
+      state.kanjiWriteCustomLoop = sanitizeLoopTarget(e.target.value) || 1;
+      state.kanjiWriteLoop = state.kanjiWriteCustomLoop;
+      renderWorkspace();
+    } else if (e.target.id === "inputKdCustomLoop") {
+      state.kanjiDrillCustomLoop = sanitizeLoopTarget(e.target.value) || 1;
+      state.kanjiDrillLoop = state.kanjiDrillCustomLoop;
+      renderWorkspace();
     } else if (e.target.id === "selectKQuizMode") {
       state.kquizMode = e.target.value;
     } else if (e.target.id === "inputKQuizCount") {

@@ -42,6 +42,7 @@ export function loadScriptOnce(src, globalName) {
       else reject(new Error(`Global ${globalName} tidak ditemukan setelah memuat ${src}`));
     };
     s.onerror = () => {
+      s.remove();
       loadedScripts.delete(src);
       reject(new Error(`Gagal memuat aset offline: ${src}`));
     };

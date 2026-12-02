@@ -100,6 +100,7 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(mobJs, /controllerchange/);
         assert.match(mobJs, /renderMobileExplainBox/);
         assert.match(mobJs, /mountMobileKanjiWriter/);
+        assert.match(mobJs, /strokesLoaded/);
         assert.match(mobJs, /MNN_N4_MENSETSU/);
         assert.match(mobJs, /MNN_N4_KAIWA_SITUASI/);
         assert.equal(/Uji Cepat Referensi|data-mref-q/.test(mobJs), false, "Referensi Mobile wajib tanpa kuis");
@@ -120,6 +121,7 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(appJs, /selProfVoiceMale/);
         assert.match(appJs, /renderQuestionExplainBox/);
         assert.match(appJs, /mountActiveKanjiWriter/);
+        assert.match(appJs, /strokesLoaded/);
         assert.match(appJs, /MNN_N4_FONDASI/);
         assert.match(appJs, /MNN_N4_MENSETSU/);
         assert.match(appJs, /MNN_N4_KAIWA_SITUASI/);

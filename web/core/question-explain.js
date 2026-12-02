@@ -33,12 +33,12 @@ export function renderOptionBreakdownHtml(q, pickedIdx, opts = {}) {
   const letters = ["A", "B", "C", "D"];
   const hasManual = Array.isArray(q.optionExplains) && q.optionExplains.length === q.options.length;
   const correctRaw = q.options[q.answer];
-  const correctJp = typeof correctRaw === "string" ? correctRaw : correctRaw?.jp || "";
+  const correctJp = typeof correctRaw === "string" ? correctRaw : correctRaw?.jp || correctRaw?.text || "";
   const correctClean = stripFuriganaForTts(correctJp);
 
   const items = q.options
     .map((opt, idx) => {
-      const jp = typeof opt === "string" ? opt : opt?.jp || "";
+      const jp = typeof opt === "string" ? opt : opt?.jp || opt?.text || "";
       const romaji = typeof opt === "string" ? "" : opt?.romaji || "";
       const isCorrect = idx === q.answer;
       const isPickedWrong = pickedIdx === idx && !isCorrect;

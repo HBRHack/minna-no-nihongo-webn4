@@ -58,6 +58,13 @@ import {
   sanitizeLoopTarget
 } from "../web/core/drill-engine.js";
 import { getQuestionQuickAnswer, renderOptionBreakdownHtml } from "../web/core/question-explain.js";
+import { assessAudioSupport, isFatalSpeechError } from "../web/core/voice-router.js";
+import {
+  computeN4SkillPillars,
+  computeN4Trend,
+  detectN4Weaknesses,
+  evaluateN4Achievements
+} from "../web/core/analytics-engine.js";
 
 function createMemoryStorage() {
   const map = new Map();
@@ -796,4 +803,73 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
   }
   assert.equal(formalQ, 75);
   assert.equal(casualQ, 50);
+
+  // 3. Choukai 25 bab (100 soal)
+  for (const cFile of ["26-30", "31-35", "36-40", "41-45", "46-50"]) {
+    const p = fileURLToPath(new URL(`../web/data/choukai-${cFile}.js`, import.meta.url));
+    vm.runInNewContext(fs.readFileSync(p, "utf8"), sb);
+  }
+  const chData = sb.window.MNN_N4_CHOUKAI || {};
+  let chTotal = 0;
+  for (let b = 26; b <= 50; b++) {
+    const qs = chData[String(b)]?.questions || [];
+    assert.equal(qs.length, 4, `Bab ${b} harus punya 4 soal Choukai`);
+    chTotal += qs.length;
+  }
+  assert.equal(chTotal, 100);
+});
+
+test("N4 Audio Support Guard & Analitik Kelemahan + Achievement Engine", () => {
+  const sUnsupported = assessAudioSupport({});
+  assert.equal(sUnsupported.supported, false);
+  assert.equal(sUnsupported.canPlay, false);
+  assert.equal(sUnsupported.status, "unsupported");
+
+  const sNoVoice = assessAudioSupport({
+    speechSynthesis: { speak() {}, getVoices: () => [] },
+    SpeechSynthesisUtterance: function () {}
+  });
+  assert.equal(sNoVoice.supported, true);
+  assert.equal(sNoVoice.canPlay, false);
+  assert.equal(sNoVoice.status, "no_voices");
+
+  const sReady = assessAudioSupport({
+    speechSynthesis: { speak() {}, getVoices: () => [{ name: "Google 日本語", lang: "ja-JP" }] },
+    SpeechSynthesisUtterance: function () {}
+  });
+  assert.equal(sReady.canPlay, true);
+  assert.equal(sReady.status, "ready");
+  assert.equal(isFatalSpeechError("canceled"), false);
+  assert.equal(isFatalSpeechError("synthesis-failed"), true);
+
+  const prof = createEmptyProfile("u_ana", "Tester N4");
+  prof.chapters["26"] = { bestPct: 60, correct: 6, total: 10, attempts: 1 };
+  prof.chapters["49"] = { bestPct: 90, correct: 9, total: 10, attempts: 1 };
+  prof.chapters["50"] = { bestPct: 85, correct: 17, total: 20, attempts: 1 };
+  prof.choukai["26"] = { bestPct: 50, correct: 2, total: 4, attempts: 1 };
+  prof.wrongBank["26"] = ["q1", "q2", "q3", "q4"];
+  prof.kotoba.masteredIds = Array.from({ length: 105 }, (_, i) => `k_${i}`);
+  prof.kotoba.bestStreak = 22;
+  prof.history = [
+    { pct: 90 }, { pct: 85 }, { pct: 80 }, { pct: 85 }, { pct: 90 },
+    { pct: 60 }, { pct: 65 }, { pct: 55 }, { pct: 60 }, { pct: 65 }
+  ];
+
+  const pillars = computeN4SkillPillars(prof, { totalKotoba: 950, totalKanji: 250 });
+  assert.equal(pillars.length, 6);
+  assert.ok(pillars.some((x) => x.id === "choukai" && x.pct > 0));
+
+  const weaknesses = detectN4Weaknesses(prof);
+  assert.ok(weaknesses.length >= 2);
+  assert.equal(weaknesses[0].bab, 26);
+
+  const trend = computeN4Trend(prof.history);
+  assert.equal(trend.direction, "up");
+  assert.ok(trend.delta >= 20);
+
+  const ach = evaluateN4Achievements(prof);
+  assert.ok(ach.length >= 12);
+  assert.equal(ach.find((a) => a.id === "keigo_master")?.unlocked, true);
+  assert.equal(ach.find((a) => a.id === "kotoba_100")?.unlocked, true);
+  assert.equal(ach.find((a) => a.id === "streak_20")?.unlocked, true);
 });

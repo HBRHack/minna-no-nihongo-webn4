@@ -154,6 +154,7 @@ export function createEmptyProfile(id, name, userMode = "teman") {
     refs: {},
     dokkai: {},
     kaiwaQuiz: {},
+    choukai: {},
     mensetsu: {
       practicedIds: [],
       quizBest: null
@@ -181,6 +182,7 @@ function normalizeProfile(raw, fallbackId) {
   base.refs = isPlainObject(raw.refs) ? { ...raw.refs } : {};
   base.dokkai = isPlainObject(raw.dokkai) ? { ...raw.dokkai } : {};
   base.kaiwaQuiz = isPlainObject(raw.kaiwaQuiz) ? { ...raw.kaiwaQuiz } : {};
+  base.choukai = isPlainObject(raw.choukai) ? { ...raw.choukai } : {};
   if (isPlainObject(raw.mensetsu)) {
     base.mensetsu = {
       practicedIds: Array.isArray(raw.mensetsu.practicedIds) ? [...raw.mensetsu.practicedIds] : [],

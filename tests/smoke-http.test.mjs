@@ -78,6 +78,7 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       "/core/study-engines.js",
       "/core/theme-boot.js",
       "/core/voice-router.js",
+      "/core/analytics-engine.js",
       "/vendor/hanzi-writer.min.js",
       "/data/kanji-strokes-n4.js",
       "/data/fondasi-n4.js",
@@ -85,6 +86,11 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       "/data/kaiwa-quiz-26-50.js",
       "/data/kaiwa-situasi-n4.js",
       "/data/kaiwa-casual-26-50.js",
+      "/data/choukai-26-30.js",
+      "/data/choukai-31-35.js",
+      "/data/choukai-36-40.js",
+      "/data/choukai-41-45.js",
+      "/data/choukai-46-50.js",
       "/data/kotoba-tambahan-42-46.js",
       "/data/kotoba-tambahan-47-50.js",
       "/data/dokkai-26-30.js",
@@ -94,13 +100,18 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       const res = await fetch(`${BASE_URL}${jsPath}`, { headers: { connection: "close" } });
       assert.equal(res.status, 200, `${jsPath} harus 200`);
       assert.match(res.headers.get("content-type") || "", /text\/javascript/, `${jsPath} MIME harus JS`);
+      if (jsPath === "/core/boot-watchdog.js") {
+        const wd = await res.text();
+        assert.match(wd, /n4RecoveryBtn/, "Watchdog wajib menyediakan tombol pemulihan manual");
+        assert.match(wd, /Tidak ada reload otomatis/, "Watchdog tidak boleh reload otomatis");
+      }
       if (jsPath === "/mobile/mobile.js") {
         const mobJs = await res.text();
         assert.match(mobJs, /meta\.subtitle/);
         assert.match(mobJs, /btnMobToggleIntro/);
         assert.match(mobJs, /data-memoji/);
         assert.match(mobJs, /data-mkstyle/);
-        assert.match(mobJs, /controllerchange/);
+        assert.equal(/controllerchange|location\.reload\(/.test(mobJs), false, "Mobile tidak boleh auto-reload");
         assert.match(mobJs, /renderMobileExplainBox/);
         assert.match(mobJs, /mountMobileKanjiWriter/);
         assert.match(mobJs, /strokesLoaded/);
@@ -109,8 +120,11 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(mobJs, /m-multi-grid/);
         assert.match(mobJs, /data-mkcard-flip/);
         assert.match(mobJs, /data-mkbatch/);
+        assert.match(mobJs, /assessAudioSupport/);
+        assert.match(mobJs, /btnMobPlayChoukai/);
+        assert.match(mobJs, /evaluateN4Achievements/);
         assert.match(mobJs, /__N4_BOOTED__/);
-        assert.match(mobJs, /SKIP_WAITING/);
+        assert.equal(/SKIP_WAITING|skipWaiting/.test(mobJs), false, "Mobile tidak boleh memaksa SW langsung aktif");
         assert.equal(/Uji Cepat Referensi|data-mref-q/.test(mobJs), false, "Referensi Mobile wajib tanpa kuis");
         assert.equal(/\[10,\s*20,\s*50,\s*100\]/.test(mobJs), false, "Mobile Kuis Modul tidak boleh menyertakan 50 atau 100");
       }
@@ -124,7 +138,7 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(appJs, /data-kstyle/);
         assert.match(appJs, /linkGoN5/);
         assert.match(appJs, /btnN3N2ComingSoon/);
-        assert.match(appJs, /controllerchange/);
+        assert.equal(/controllerchange|location\.reload\(/.test(appJs), false, "Desktop tidak boleh auto-reload");
         assert.match(appJs, /btnRenameProfile/);
         assert.match(appJs, /selProfVoiceMale/);
         assert.match(appJs, /renderQuestionExplainBox/);
@@ -139,8 +153,11 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(appJs, /data-dk-peek-line/);
         assert.match(appJs, /data-dk-peek-q/);
         assert.match(appJs, /optionsId/);
+        assert.match(appJs, /assessAudioSupport/);
+        assert.match(appJs, /btnPlayChoukaiQ/);
+        assert.match(appJs, /evaluateN4Achievements/);
         assert.match(appJs, /__N4_BOOTED__/);
-        assert.match(appJs, /SKIP_WAITING/);
+        assert.equal(/SKIP_WAITING|skipWaiting/.test(appJs), false, "Desktop tidak boleh memaksa SW langsung aktif");
         assert.equal(/Uji Cepat Referensi|data-ref-q/.test(appJs), false, "Referensi Desktop wajib tanpa kuis");
         assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(appJs), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
       }
@@ -152,12 +169,15 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
     const cssText = await cssRes.text();
     assert.match(cssText, /\.kotoba-multi-grid/);
     assert.match(cssText, /\.dokkai-id-text/);
+    assert.match(cssText, /\.audio-support-banner/);
+    assert.match(cssText, /\.achievement-card/);
 
     const mobCssRes = await fetch(`${BASE_URL}/mobile/mobile.css`, { headers: { connection: "close" } });
     assert.equal(mobCssRes.status, 200);
     assert.match(mobCssRes.headers.get("content-type") || "", /text\/css/);
     const mobCssText = await mobCssRes.text();
     assert.match(mobCssText, /\.m-multi-grid/);
+    assert.match(mobCssText, /\.m-audio-banner/);
 
     const mobMfRes = await fetch(`${BASE_URL}/mobile/manifest.webmanifest`, { headers: { connection: "close" } });
     assert.equal(mobMfRes.status, 200);
@@ -211,7 +231,7 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
     assert.match(swText, /kaiwa-situasi-n4\.js/);
     assert.match(swText, /boot-watchdog\.js/);
     assert.match(swText, /Promise\.allSettled/, "precache SW harus toleran agar update tidak batal karena 1 aset hilang");
-    assert.match(swText, /SKIP_WAITING/);
+    assert.equal(/skipWaiting|SKIP_WAITING/.test(swText), false, "SW tidak boleh skipWaiting agar tidak memicu pergantian di tengah sesi");
     assert.match(swText, /isShellAsset/);
   } finally {
     proc.kill("SIGTERM");

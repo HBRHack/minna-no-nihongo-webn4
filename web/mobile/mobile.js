@@ -52,11 +52,19 @@ import {
 } from "../core/study-engines.js";
 import {
   KAIWA_TIMING,
+  assessAudioSupport,
   computeSafetyTimeoutMs,
   describeVoiceRouterStatus,
   extractKaiwaTtsText,
+  isFatalSpeechError,
   resolveJapaneseVoice
 } from "../core/voice-router.js";
+import {
+  computeN4SkillPillars,
+  computeN4Trend,
+  detectN4Weaknesses,
+  evaluateN4Achievements
+} from "../core/analytics-engine.js";
 
 const ACTIVE_MAX_BAB = 50;
 const AID_SHORT = { furigana: "あ", kanji_only: "漢", romaji: "Ab" };
@@ -115,9 +123,10 @@ const state = {
   refSubView: "list", // "list" | "fondasi" | "stats"
   mensetsuCategory: "all",
   refSearch: "",
-  kaiwaStyle: "formal", // "formal" | "casual" | "situasi"
+  kaiwaStyle: "formal", // "formal" | "casual" | "situasi" | "choukai"
   kaiwaSituasiIdx: 0,
   kaiwaQuiz: null,
+  choukaiSession: null,
   kaiwaListenRepeat: false,
   kaiwaMuteGender: "off",
   kaiwaHideId: false,
@@ -179,6 +188,7 @@ function setBabRoute(value) {
   state.kquiz = null;
   state.mquiz = null;
   state.kaiwaQuiz = null;
+  state.choukaiSession = null;
   state.kotobaShowLegacy = false;
   state.kotobaSearch = "";
   state.kotobaGridPage = 0;
@@ -453,8 +463,30 @@ function stopSpeech() {
   }
 }
 
+function renderMobAudioSupportBannerHtml(support, { showChoukaiHint = false } = {}) {
+  const s = support || assessAudioSupport(window);
+  const cls = s.tone === "danger" ? "is-danger" : s.tone === "warn" ? "is-warn" : "is-ok";
+  const extra =
+    !s.canPlay && showChoukaiHint
+      ? `<div style="margin-top:4px;font-weight:700;">💡 Ketuk <strong>👀 Transkrip</strong> supaya Choukai tetap bisa dikerjakan tanpa audio.</div>`
+      : "";
+  return `
+    <div class="m-audio-banner ${cls}" role="status">
+      <div style="font-weight:700;font-size:12.5px;">${escapeHtml(s.title)}</div>
+      <div style="font-size:11.5px;margin-top:2px;">${escapeHtml(s.message)}</div>
+      ${extra}
+    </div>
+  `;
+}
+
 function speakJa(text, { gender = "neutral", slot = 0, tempo = "normal" } = {}) {
-  if (!("speechSynthesis" in window)) return;
+  const support = assessAudioSupport(window);
+  if (!support.canPlay) {
+    stopSpeech();
+    state.kaiwaStatus = `${support.title} — ${support.message}`;
+    if (state.tab === "kaiwa") renderTab();
+    return;
+  }
   stopSpeech();
   const clean = extractKaiwaTtsText(text);
   if (!clean) return;
@@ -466,39 +498,67 @@ function speakJa(text, { gender = "neutral", slot = 0, tempo = "normal" } = {}) 
   utter.rate = resolved.rate;
   utter.pitch = resolved.pitch;
   if (resolved.voice) utter.voice = resolved.voice;
-  const done = () => {
-    if (state.kaiwaToken !== token) return;
+  let settled = false;
+  let started = false;
+  let startWatchdog = null;
+  const cleanupTimers = () => {
     if (state.kaiwaTimer) {
       clearTimeout(state.kaiwaTimer);
       state.kaiwaTimer = null;
     }
+    if (startWatchdog) {
+      clearTimeout(startWatchdog);
+      startWatchdog = null;
+    }
   };
-  state.kaiwaTimer = setTimeout(done, computeSafetyTimeoutMs(clean, resolved.rate));
-  utter.onend = done;
-  utter.onerror = done;
-  window.speechSynthesis.speak(utter);
+  const done = (isError = false, errCode = "") => {
+    if (settled || state.kaiwaToken !== token) return;
+    settled = true;
+    cleanupTimers();
+    if (isError) {
+      state.kaiwaStatus = `⚠️ Gagal memutar audio (${errCode || "TTS error"}). Pastikan suara ja-JP aktif.`;
+      if (state.tab === "kaiwa") renderTab();
+    }
+  };
+  utter.onstart = () => {
+    started = true;
+    if (startWatchdog) {
+      clearTimeout(startWatchdog);
+      startWatchdog = null;
+    }
+  };
+  startWatchdog = setTimeout(() => {
+    if (!started && !window.speechSynthesis?.speaking && state.kaiwaToken === token) {
+      stopSpeech();
+      state.kaiwaStatus = "⚠️ Mesin audio browser tidak merespons. Pemutaran dihentikan agar tidak macet.";
+      if (state.tab === "kaiwa") renderTab();
+    }
+  }, KAIWA_TIMING.STARTUP_WATCHDOG_MS);
+  state.kaiwaTimer = setTimeout(() => done(false), computeSafetyTimeoutMs(clean, resolved.rate));
+  utter.onend = () => done(false);
+  utter.onerror = (ev) => {
+    if (isFatalSpeechError(ev?.error)) done(true, ev?.error || "error");
+    else cleanupTimers();
+  };
+  try {
+    window.speechSynthesis.speak(utter);
+  } catch (err) {
+    done(true, err?.message || "speak_exception");
+  }
 }
 
-function playMobileKaiwa(kaiwa) {
-  if (!kaiwa) return;
+function playMobileSpeechQueue(queue, { listenRepeat = false } = {}) {
+  const support = assessAudioSupport(window);
+  if (!support.canPlay) {
+    stopSpeech();
+    state.kaiwaStatus = `${support.title} — ${support.message}`;
+    renderTab();
+    return false;
+  }
   stopSpeech();
   const token = state.kaiwaToken;
-  const roleMap = new Map();
-  const slots = { male: 0, female: 0, neutral: 0 };
-  (kaiwa.roles || []).forEach((r) => {
-    const g = r.gender === "male" || r.gender === "female" ? r.gender : "neutral";
-    roleMap.set(r.id, { ...r, slot: slots[g]++ });
-  });
-  const withIntro = state.prefs?.kaiwaWithIntro !== false;
-  const queue = [];
-  if (withIntro && kaiwa.intro) queue.push({ id: "intro", isDialog: false, entry: kaiwa.intro, gender: "female", slot: 0, tempo: "tenang" });
-  (kaiwa.lines || []).forEach((l, i) => {
-    const r = roleMap.get(l.speakerId);
-    queue.push({ id: `line-${i}`, isDialog: true, entry: l, gender: l.gender || r?.gender || "neutral", slot: r?.slot || 0, tempo: r?.tempo || "normal" });
-  });
-  if (withIntro && kaiwa.outro) queue.push({ id: "outro", isDialog: false, entry: kaiwa.outro, gender: "female", slot: 0, tempo: "tenang" });
-
   let cursor = 0;
+
   const step = () => {
     if (state.kaiwaToken !== token) return;
     if (cursor >= queue.length) {
@@ -508,12 +568,12 @@ function playMobileKaiwa(kaiwa) {
     }
     const item = queue[cursor++];
     state.kaiwaActiveId = item.id;
-    const isMuted = item.isDialog && state.kaiwaMuteGender !== "off" && item.gender === state.kaiwaMuteGender;
+    const isMuted = Boolean(item.muted);
     const clean = extractKaiwaTtsText(item.entry);
 
     const next = () => {
       if (state.kaiwaToken !== token) return;
-      if (item.isDialog && state.kaiwaListenRepeat) {
+      if (item.isDialog && listenRepeat) {
         state.kaiwaStatus = "🔁 Tirukan (4 detik)...";
         renderTab();
         state.kaiwaTimer = setTimeout(step, KAIWA_TIMING.LISTEN_REPEAT_PAUSE_MS);
@@ -522,16 +582,21 @@ function playMobileKaiwa(kaiwa) {
       }
     };
 
-    if (isMuted || !("speechSynthesis" in window) || !clean) {
-      state.kaiwaStatus = isMuted ? "🎭 Giliran Anda membaca (hening 2,6 dtk)..." : "";
+    if (isMuted) {
+      state.kaiwaStatus = "🎭 Giliran Anda membaca (hening 2,6 dtk)...";
       renderTab();
-      state.kaiwaTimer = setTimeout(step, isMuted ? KAIWA_TIMING.MUTED_GENDER_SILENCE_MS : KAIWA_TIMING.NORMAL_GAP_MS);
+      state.kaiwaTimer = setTimeout(step, KAIWA_TIMING.MUTED_GENDER_SILENCE_MS);
+      return;
+    }
+
+    if (!clean) {
+      state.kaiwaTimer = setTimeout(step, 50);
       return;
     }
 
     const voices = window.speechSynthesis.getVoices?.() || [];
-    const resolved = resolveJapaneseVoice(voices, { gender: item.gender, slot: item.slot, tempo: item.tempo });
-    state.kaiwaStatus = `🔊 ${resolved.label}`;
+    const resolved = resolveJapaneseVoice(voices, { gender: item.gender, slot: item.slot, tempo: item.tempo || "normal" });
+    state.kaiwaStatus = `🔊 ${item.label || item.id} · ${resolved.label}`;
     renderTab();
     const utter = new SpeechSynthesisUtterance(clean);
     utter.lang = "ja-JP";
@@ -539,21 +604,108 @@ function playMobileKaiwa(kaiwa) {
     utter.pitch = resolved.pitch;
     if (resolved.voice) utter.voice = resolved.voice;
     let settled = false;
-    const done = () => {
-      if (settled || state.kaiwaToken !== token) return;
-      settled = true;
+    let started = false;
+    let startWatchdog = null;
+    const cleanupTimers = () => {
       if (state.kaiwaTimer) {
         clearTimeout(state.kaiwaTimer);
         state.kaiwaTimer = null;
       }
+      if (startWatchdog) {
+        clearTimeout(startWatchdog);
+        startWatchdog = null;
+      }
+    };
+    const finishLine = () => {
+      if (settled || state.kaiwaToken !== token) return;
+      settled = true;
+      cleanupTimers();
       next();
     };
-    state.kaiwaTimer = setTimeout(done, computeSafetyTimeoutMs(clean, resolved.rate));
-    utter.onend = done;
-    utter.onerror = done;
-    window.speechSynthesis.speak(utter);
+    const abortPlayback = (reason) => {
+      if (settled || state.kaiwaToken !== token) return;
+      settled = true;
+      stopSpeech();
+      state.kaiwaStatus = reason;
+      renderTab();
+    };
+    utter.onstart = () => {
+      started = true;
+      if (startWatchdog) {
+        clearTimeout(startWatchdog);
+        startWatchdog = null;
+      }
+    };
+    startWatchdog = setTimeout(() => {
+      if (!started && !window.speechSynthesis?.speaking && state.kaiwaToken === token) {
+        abortPlayback("⚠️ Audio tidak keluar / tidak didukung di perangkat ini. Pemutaran dihentikan otomatis agar dialog tidak bergerak paksa.");
+      }
+    }, KAIWA_TIMING.STARTUP_WATCHDOG_MS);
+    state.kaiwaTimer = setTimeout(finishLine, computeSafetyTimeoutMs(clean, resolved.rate));
+    utter.onend = finishLine;
+    utter.onerror = (ev) => {
+      if (isFatalSpeechError(ev?.error)) {
+        abortPlayback(`⚠️ Pemutaran gagal (${ev?.error || "TTS error"}). Pemutaran dihentikan.`);
+      } else {
+        cleanupTimers();
+      }
+    };
+    try {
+      window.speechSynthesis.speak(utter);
+    } catch (err) {
+      abortPlayback(`⚠️ Gagal memanggil TTS browser: ${err?.message || "TTS error"}.`);
+    }
   };
   step();
+  return true;
+}
+
+function playMobileKaiwa(kaiwa) {
+  if (!kaiwa) return;
+  const roleMap = new Map();
+  const slots = { male: 0, female: 0, neutral: 0 };
+  (kaiwa.roles || []).forEach((r) => {
+    const g = r.gender === "male" || r.gender === "female" ? r.gender : "neutral";
+    roleMap.set(r.id, { ...r, slot: slots[g]++ });
+  });
+  const withIntro = state.prefs?.kaiwaWithIntro !== false;
+  const queue = [];
+  if (withIntro && kaiwa.intro) {
+    queue.push({ id: "intro", label: "Intro CD", isDialog: false, entry: kaiwa.intro, gender: "female", slot: 0, tempo: "tenang" });
+  }
+  (kaiwa.lines || []).forEach((l, i) => {
+    const r = roleMap.get(l.speakerId);
+    const gender = l.gender || r?.gender || "neutral";
+    queue.push({
+      id: `line-${i}`,
+      label: `Baris ${i + 1}`,
+      isDialog: true,
+      muted: state.kaiwaMuteGender !== "off" && gender === state.kaiwaMuteGender,
+      entry: l,
+      gender,
+      slot: r?.slot || 0,
+      tempo: r?.tempo || "normal"
+    });
+  });
+  if (withIntro && kaiwa.outro) {
+    queue.push({ id: "outro", label: "Penutup CD", isDialog: false, entry: kaiwa.outro, gender: "female", slot: 0, tempo: "tenang" });
+  }
+  playMobileSpeechQueue(queue, { listenRepeat: state.kaiwaListenRepeat });
+}
+
+function playMobileChoukaiQuestion(q) {
+  if (!q || !Array.isArray(q.audioLines)) return;
+  const queue = q.audioLines.map((l, idx) => ({
+    id: `m-choukai-${idx}`,
+    label: `Dialog ${idx + 1}/${q.audioLines.length}`,
+    isDialog: true,
+    muted: false,
+    entry: l,
+    gender: l.gender || "neutral",
+    slot: Number(l.slot) || 0,
+    tempo: "normal"
+  }));
+  playMobileSpeechQueue(queue, { listenRepeat: false });
 }
 
 function shuffleCopy(list) {
@@ -1189,7 +1341,130 @@ function getMobileKaiwa(bab) {
   return formal;
 }
 
+function renderMobChoukaiSubView(support) {
+  const bab = state.bab;
+  const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(bab)];
+  const styleChips = `
+    <div class="m-chip-row" style="margin-top:8px;">
+      <button type="button" class="m-chip" data-mkstyle="formal">👔 Sopan</button>
+      <button type="button" class="m-chip" data-mkstyle="casual">😎 Kasual</button>
+      <button type="button" class="m-chip" data-mkstyle="situasi">🌍 10 Situasi</button>
+      <button type="button" class="m-chip is-active" data-mkstyle="choukai">🎧 Choukai (4)</button>
+    </div>
+  `;
+  if (!chData || !Array.isArray(chData.questions) || chData.questions.length === 0) {
+    return `<article class="m-card"><select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>${styleChips}<p style="margin-top:10px;">Soal Choukai Bab ${bab} belum tersedia.</p></article>`;
+  }
+
+  const saved = getActiveProfile().choukai?.[String(bab)];
+  if (!state.choukaiSession || state.choukaiSession.bab !== bab) {
+    state.choukaiSession = {
+      bab,
+      questions: chData.questions,
+      idx: 0,
+      answers: {},
+      peekTranscript: !support.canPlay,
+      finished: false
+    };
+  }
+  const ses = state.choukaiSession;
+  const isPlaying = Boolean(state.kaiwaActiveId && state.kaiwaActiveId.startsWith("m-choukai-"));
+
+  if (ses.finished) {
+    const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
+    const pct = ses.questions.length ? Math.round((ok / ses.questions.length) * 100) : 0;
+    return `
+      <article class="m-card">
+        <div class="m-row-between" style="margin-bottom:6px;">
+          <select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>
+          ${saved ? `<span class="m-ed-pill is-ed2">Terbaik: ${saved.bestPct}%</span>` : ""}
+        </div>
+        ${styleChips}
+      </article>
+      ${renderMobAudioSupportBannerHtml(support, { showChoukaiHint: true })}
+      <article class="m-card">
+        <h2>🎧 Skor Choukai Bab ${bab}: ${pct}% (${ok}/${ses.questions.length})</h2>
+        <p style="font-size:12.5px;">Tersimpan ke Riwayat &amp; Achievement profil aktif.</p>
+        <button type="button" class="m-btn-primary" id="btnMobRestartChoukai" style="margin-top:10px;width:100%;">🔁 Ulangi Choukai</button>
+      </article>
+    `;
+  }
+
+  const q = ses.questions[ses.idx];
+  const picked = ses.answers[ses.idx];
+  const answered = picked !== undefined;
+  const showTranscript = Boolean(answered || ses.peekTranscript || !support.canPlay);
+  const letters = ["A", "B", "C", "D"];
+
+  const transcriptHtml = showTranscript
+    ? `
+      <div class="m-item-list" style="margin-top:8px;">
+        ${(q.audioLines || []).map((l, li) => `
+          <div class="m-item-card">
+            <div class="m-row-between">
+              <strong style="font-size:12px;color:var(--color-accent);">${renderFuriganaHtml(l.speaker || "")}</strong>
+              <button type="button" class="m-top-pill" data-mchoukai-speak="${li}" ${!support.canPlay ? "disabled" : ""}>🔊</button>
+            </div>
+            <div class="m-jp" style="font-size:15px;">${renderFuriganaHtml(l.jp || "")}</div>
+            <div style="font-size:12px;color:var(--color-ink-muted);">🇮🇩 ${escapeHtml(l.id || "")}</div>
+          </div>
+        `).join("")}
+      </div>
+    `
+    : `<p style="font-size:11.5px;color:var(--color-ink-muted);margin-top:6px;">🙈 Transkrip disembunyikan selama menjawab. Ketuk Putar Audio atau Intip Transkrip.</p>`;
+
+  return `
+    <article class="m-card">
+      <div class="m-row-between" style="margin-bottom:6px;">
+        <select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>
+        <span class="m-ed-pill is-ed2">${ses.idx + 1}/${ses.questions.length} · ${escapeHtml(q.mondaiType)}</span>
+      </div>
+      <h2>${renderFuriganaHtml(chData.title || `聴解 Bab ${bab}`)}</h2>
+      ${styleChips}
+      <div style="margin-top:8px;">${renderMobAudioSupportBannerHtml(support, { showChoukaiHint: true })}</div>
+      <p style="font-size:12px;margin-top:6px;"><strong>Situasi:</strong> ${escapeHtml(q.situation || "")}</p>
+      <div class="m-chip-row" style="margin-top:8px;">
+        ${
+          isPlaying
+            ? `<button type="button" class="m-btn-soft" id="btnMobStopKaiwa">⏹ Hentikan Audio</button>`
+            : `<button type="button" class="m-btn-primary" id="btnMobPlayChoukai" ${!support.canPlay ? "disabled" : ""}>▶ Putar Audio (${(q.audioLines || []).length})</button>`
+        }
+        ${!answered ? `<button type="button" class="m-btn-soft" id="btnMobChoukaiTranscript">${ses.peekTranscript ? "🙈 Tutup Transkrip" : "👀 Transkrip"}</button>` : ""}
+      </div>
+      ${state.kaiwaStatus ? `<p style="font-size:11.5px;margin-top:6px;color:var(--zone-amber-fg);">${escapeHtml(state.kaiwaStatus)}</p>` : ""}
+      ${transcriptHtml}
+    </article>
+
+    <article class="m-card">
+      <div class="m-jp" style="font-size:16.5px;">${renderFuriganaHtml(q.prompt || "")}</div>
+      ${answered && q.promptId ? `<div style="font-size:12.5px;color:var(--color-accent);margin-top:4px;">🇮🇩 ${escapeHtml(q.promptId)}</div>` : ""}
+      <div class="m-opt-list">
+        ${(q.options || []).map((opt, idx) => {
+          let cls = "m-opt-btn";
+          if (answered) {
+            if (idx === q.answer) cls += " is-correct";
+            else if (idx === picked) cls += " is-wrong";
+          }
+          const optId = answered && Array.isArray(q.optionsId) && q.optionsId[idx] ? q.optionsId[idx] : "";
+          return `
+            <button type="button" class="${cls}" data-mch-opt="${idx}" ${answered ? "disabled" : ""}>
+              <div><strong>${letters[idx] || idx + 1}.</strong> ${renderFuriganaHtml(opt)}</div>
+              ${optId ? `<div style="font-size:12px;color:var(--color-ink-muted);margin-top:2px;">🇮🇩 ${escapeHtml(optId)}</div>` : ""}
+            </button>
+          `;
+        }).join("")}
+      </div>
+      ${answered ? renderMobileExplainBox(q, picked, { showRomaji: false }) : ""}
+      ${answered ? `<button type="button" class="m-btn-primary" id="btnMobNextChoukai" style="margin-top:10px;width:100%;">${ses.idx + 1 < ses.questions.length ? "Soal Berikutnya →" : "Simpan Skor Choukai"}</button>` : ""}
+    </article>
+  `;
+}
+
 function renderKaiwaTab() {
+  const audioSupport = assessAudioSupport(window);
+  if (state.kaiwaStyle === "choukai") {
+    return renderMobChoukaiSubView(audioSupport);
+  }
   const kaiwa = getMobileKaiwa(state.bab);
   if (!kaiwa) return `<article class="m-card"><p>Kaiwa Bab ${state.bab} belum ada.</p></article>`;
 
@@ -1290,16 +1565,18 @@ function renderKaiwaTab() {
       <div class="m-row-between" style="margin-bottom:8px;">
         <select id="mSelectBab" class="m-select">${babOptionsHtml(state.bab)}</select>
         <div style="display:flex;gap:6px;">
-          <button type="button" class="m-btn-primary" id="btnMobPlayAllKaiwa">▶ Putar</button>
+          <button type="button" class="m-btn-primary" id="btnMobPlayAllKaiwa" ${!audioSupport.canPlay ? "disabled" : ""}>▶ Putar</button>
           <button type="button" class="m-btn-soft" id="btnMobStopKaiwa">⏹</button>
         </div>
       </div>
-      <h2>${renderFuriganaHtml(kaiwa.title || "")}</h2>
+      ${renderMobAudioSupportBannerHtml(audioSupport)}
+      <h2 style="margin-top:8px;">${renderFuriganaHtml(kaiwa.title || "")}</h2>
       <p>${escapeHtml(kaiwa.scene || "")}</p>
       <div class="m-chip-row" style="margin-top:8px;">
         <button type="button" class="m-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-mkstyle="formal">👔 Sopan</button>
         <button type="button" class="m-chip ${isCasual ? "is-active" : ""}" data-mkstyle="casual">😎 Kasual</button>
         <button type="button" class="m-chip ${isSituasi ? "is-active" : ""}" data-mkstyle="situasi">🌍 10 Situasi</button>
+        <button type="button" class="m-chip" data-mkstyle="choukai">🎧 Choukai (4)</button>
         <button type="button" class="m-chip ${withIntro ? "is-active" : ""}" id="btnMobToggleIntro">🎙️ Intro CD: ${withIntro ? "ON" : "OFF"}</button>
         <button type="button" class="m-chip ${state.kaiwaListenRepeat ? "is-active" : ""}" id="btnMobToggleLR">🔁 Jeda 4 dtk</button>
         <button type="button" class="m-chip ${state.kaiwaHideId ? "is-active" : ""}" id="btnMobToggleHideId">🙈 Arti ID</button>
@@ -1365,6 +1642,19 @@ function renderRefsTab() {
 
   if (state.refSubView === "stats") {
     const prof = getActiveProfile();
+    const kotobaByBab = {};
+    for (let b = BAB_RANGE.MIN; b <= ACTIVE_MAX_BAB; b++) {
+      kotobaByBab[String(b)] = getKotoba(b);
+    }
+    const pillars = computeN4SkillPillars(prof, {
+      totalKotoba: getAllKotobaRaw().length,
+      totalKanji: (window.MNN_N4_KANJI || []).length || 250
+    });
+    const weaknesses = detectN4Weaknesses(prof, { kotobaByBab });
+    const trend = computeN4Trend(prof.history || []);
+    const achievements = evaluateN4Achievements(prof);
+    const unlockedCount = achievements.filter((a) => a.unlocked).length;
+
     const masteredBabs = Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i)
       .filter((b) => (prof.chapters?.[String(b)]?.bestPct || 0) >= 80).length;
     const kwDone = Object.keys(prof.kanjiWrite || {}).length;
@@ -1373,6 +1663,7 @@ function renderRefsTab() {
       const m = prof.chapters?.[String(b)];
       const k = prof.kotoba?.chapterScores?.[`bab_${b}`];
       const d = prof.dokkai?.[String(b)];
+      const chk = prof.choukai?.[String(b)];
       const kwF = prof.kaiwaQuiz?.[String(b)];
       const kwC = prof.kaiwaQuiz?.[`bab_${b}_casual`];
       const kwText = kwF && kwC ? `${kwF.bestPct}% · 😎${kwC.bestPct}%` : kwC ? `😎${kwC.bestPct}%` : kwF ? `${kwF.bestPct}%` : "—";
@@ -1382,15 +1673,55 @@ function renderRefsTab() {
             <strong>Bab ${b}</strong>
             <span class="m-ed-pill is-ed2">Modul: ${m ? `${m.bestPct}%` : "—"}</span>
           </div>
-          <div style="font-size:12px;color:var(--color-ink-muted);">Kotoba: ${k ? `${k.bestPct}%` : "—"} · Dokkai: ${d ? `${d.bestPct}%` : "—"} · Kaiwa: ${kwText}</div>
+          <div style="font-size:12px;color:var(--color-ink-muted);">Kotoba: ${k ? `${k.bestPct}%` : "—"} · Dokkai: ${d ? `${d.bestPct}%` : "—"} · Kaiwa: ${kwText} · Choukai: ${chk ? `${chk.bestPct}%` : "—"}</div>
         </div>
       `;
     }).join("");
     const sitDone = Object.keys(prof.kaiwaQuiz || {}).filter((k) => k.startsWith("situasi_")).length;
     return subBar + `
       <article class="m-card">
-        <h2>📊 Statistik Profil: ${escapeHtml(prof.name)}</h2>
-        <p style="font-size:12.5px;">Bab Tuntas: ${masteredBabs}/25 · Kotoba Hafal: ${(prof.kotoba?.masteredIds || []).length} · Kanji Tulis: ${kwDone} · Situasi Kaiwa: ${sitDone}/10 · Mensetsu: ${(prof.mensetsu?.practicedIds || []).length}/20</p>
+        <h2>📊 Analitik &amp; Achievement: ${escapeHtml(prof.name)}</h2>
+        <p style="font-size:12.5px;margin-top:4px;">${escapeHtml(trend.summary)}</p>
+        <p style="font-size:12px;margin-top:4px;color:var(--color-ink-muted);">Bab Tuntas: ${masteredBabs}/25 · Kotoba Hafal: ${(prof.kotoba?.masteredIds || []).length} · Kanji Tulis: ${kwDone} · Choukai: ${Object.keys(prof.choukai || {}).length}/25 · Situasi: ${sitDone}/10 · Mensetsu: ${(prof.mensetsu?.practicedIds || []).length}/20</p>
+      </article>
+      <article class="m-card">
+        <h2>🧭 6 Pilar Kompetensi N4</h2>
+        <div class="m-pillar-grid" style="margin-top:8px;">
+          ${pillars.map((pl) => `
+            <div class="m-item-card">
+              <div class="m-row-between"><strong>${pl.icon} ${escapeHtml(pl.label)}</strong><span class="m-ed-pill is-ed2">${pl.pct}%</span></div>
+              <div class="m-progress-track"><div class="m-progress-fill" style="width:${pl.pct}%"></div></div>
+              <span style="font-size:11px;color:var(--color-ink-muted);">${escapeHtml(pl.detail)}</span>
+            </div>
+          `).join("")}
+        </div>
+      </article>
+      <article class="m-card">
+        <h2>🎯 Analitik Kelemahan (Top ${weaknesses.length})</h2>
+        <div class="m-item-list" style="margin-top:8px;">
+          ${weaknesses.map((w) => `
+            <div class="m-item-card">
+              <strong style="font-size:13px;">${escapeHtml(w.title)}</strong>
+              <span style="font-size:12px;color:var(--color-ink-muted);">${escapeHtml(w.reason)}</span>
+              <button type="button" class="m-btn-primary" style="margin-top:4px;" data-mweak-bab="${w.bab}" data-mweak-tab="${escapeHtml(w.mobileTab || "mquiz")}" data-mweak-kind="${escapeHtml(w.kind || "")}">${escapeHtml(w.actionLabel)}</button>
+            </div>
+          `).join("") || `<p style="font-size:12px;">Belum ada kelemahan menonjol. Pertahankan!</p>`}
+        </div>
+      </article>
+      <article class="m-card">
+        <h2>🏆 Achievement N4 (${unlockedCount}/${achievements.length})</h2>
+        <div class="m-ach-grid" style="margin-top:8px;">
+          ${achievements.map((a) => `
+            <div class="m-item-card ${a.unlocked ? "is-unlocked" : ""}">
+              <div class="m-row-between"><span>${a.icon} <strong>${escapeHtml(a.title)}</strong></span><span class="m-ed-pill ${a.unlocked ? "is-ed2" : ""}">${a.unlocked ? "✓" : `${a.current}/${a.target}`}</span></div>
+              <span style="font-size:11.5px;color:var(--color-ink-muted);">${escapeHtml(a.desc)}</span>
+              <div class="m-progress-track"><div class="m-progress-fill" style="width:${a.pct}%"></div></div>
+            </div>
+          `).join("")}
+        </div>
+      </article>
+      <article class="m-card">
+        <h2>🕒 Riwayat Terbaru</h2>
         <div class="m-item-list" style="margin-top:8px;">
           ${hist.slice(0, 10).map((h) => `
             <div class="m-item-card">
@@ -1847,6 +2178,7 @@ function bindEvents() {
       state.kquiz = null;
       state.mquiz = null;
       state.kaiwaQuiz = null;
+      state.choukaiSession = null;
       state.kotobaShowLegacy = false;
       state.kotobaSearch = "";
       state.kotobaGridPage = 0;
@@ -1920,9 +2252,37 @@ function bindEvents() {
     if (mkStyleBtn) {
       stopSpeech();
       const v = mkStyleBtn.getAttribute("data-mkstyle");
-      state.kaiwaStyle = v === "casual" || v === "situasi" ? v : "formal";
+      state.kaiwaStyle = v === "casual" || v === "situasi" || v === "choukai" ? v : "formal";
       state.kaiwaQuiz = null;
       renderTab();
+      return;
+    }
+    const mWeakBtn = e.target.closest("[data-mweak-bab]");
+    if (mWeakBtn) {
+      const wb = Number(mWeakBtn.getAttribute("data-mweak-bab")) || BAB_RANGE.MIN;
+      const wt = mWeakBtn.getAttribute("data-mweak-tab") || "mquiz";
+      const wk = mWeakBtn.getAttribute("data-mweak-kind") || "";
+      setBabRoute(wb);
+      if (wk === "choukai") state.kaiwaStyle = "choukai";
+      switchTab(isMobileTabAllowed(wt) ? wt : "kotoba");
+      return;
+    }
+    const mchSpeak = e.target.closest("[data-mchoukai-speak]");
+    if (mchSpeak && state.choukaiSession) {
+      const li = Number(mchSpeak.getAttribute("data-mchoukai-speak"));
+      const q = state.choukaiSession.questions?.[state.choukaiSession.idx];
+      const line = q?.audioLines?.[li];
+      if (line) speakJa(line, { gender: line.gender || "neutral", slot: Number(line.slot) || 0 });
+      return;
+    }
+    const mchOpt = e.target.closest("[data-mch-opt]");
+    if (mchOpt && state.choukaiSession && !state.choukaiSession.finished) {
+      const ses = state.choukaiSession;
+      if (ses.answers[ses.idx] === undefined) {
+        ses.answers[ses.idx] = Number(mchOpt.getAttribute("data-mch-opt"));
+        stopSpeech();
+        renderTab();
+      }
       return;
     }
     const mrefSubBtn = e.target.closest("[data-mref-sub]");
@@ -2522,6 +2882,38 @@ function bindEvents() {
       renderTab();
     } else if (id === "btnMobPlayAllKaiwa") {
       playMobileKaiwa(getMobileKaiwa(state.bab));
+    } else if (id === "btnMobPlayChoukai" && state.choukaiSession && !state.choukaiSession.finished) {
+      const q = state.choukaiSession.questions?.[state.choukaiSession.idx];
+      if (q) playMobileChoukaiQuestion(q);
+    } else if (id === "btnMobChoukaiTranscript" && state.choukaiSession) {
+      state.choukaiSession.peekTranscript = !state.choukaiSession.peekTranscript;
+      renderTab();
+    } else if (id === "btnMobNextChoukai" && state.choukaiSession) {
+      stopSpeech();
+      const ses = state.choukaiSession;
+      if (ses.idx + 1 < ses.questions.length) {
+        ses.idx += 1;
+        ses.peekTranscript = !assessAudioSupport(window).canPlay;
+      } else {
+        ses.finished = true;
+        const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
+        const prof = getActiveProfile();
+        prof.choukai = prof.choukai || {};
+        prof.choukai[String(ses.bab)] = upsertBestScore(prof.choukai[String(ses.bab)], ok, ses.questions.length);
+        recordProfileHistory(prof, {
+          kind: "choukai",
+          scope: String(ses.bab),
+          label: `Choukai Bab ${ses.bab} Mobile`,
+          correct: ok,
+          total: ses.questions.length
+        });
+        showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+      }
+      renderTab();
+    } else if (id === "btnMobRestartChoukai") {
+      stopSpeech();
+      state.choukaiSession = null;
+      renderTab();
     } else if (id === "btnMobStopKaiwa") {
       stopSpeech();
       renderTab();
@@ -2585,53 +2977,11 @@ function initMobilePwa() {
   });
 
   if ("serviceWorker" in navigator) {
-    let swReloading = false;
-    navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (swReloading) return;
-      try {
-        const now = Date.now();
-        const prev = Number(window.sessionStorage.getItem("mnn_n4_sw_reloaded_at") || 0);
-        if (now - prev < 3000) return;
-        window.sessionStorage.setItem("mnn_n4_sw_reloaded_at", String(now));
-      } catch {
-        // ignore
-      }
-      swReloading = true;
-      window.location.reload();
-    });
-    let lastUpdateCheck = 0;
-    const activateWaiting = (reg) => {
-      if (!reg || !reg.waiting) return;
-      try {
-        reg.waiting.postMessage({ type: "SKIP_WAITING" });
-      } catch {
-        // ignore
-      }
-    };
-    const checkForUpdate = (reg) => {
-      if (!reg?.update) return;
-      const now = Date.now();
-      if (now - lastUpdateCheck < 30000) return;
-      lastUpdateCheck = now;
-      reg.update().then(() => activateWaiting(reg)).catch(() => {});
-    };
+    // Sengaja TANPA auto-reload, paksa-aktif SW, atau update berkala agar tidak
+    // menarik request berat ke hosting gratis dan tidak reload tiba-tiba.
     const registerSw = () => {
       navigator.serviceWorker
         .register(`../sw.js?v=${ASSET_VERSION}`, { scope: "../", updateViaCache: "none" })
-        .then((reg) => {
-          lastUpdateCheck = Date.now();
-          activateWaiting(reg);
-          reg.addEventListener?.("updatefound", () => {
-            const installing = reg.installing;
-            installing?.addEventListener?.("statechange", () => {
-              if (installing.state === "installed") activateWaiting(reg);
-            });
-          });
-          document.addEventListener("visibilitychange", () => {
-            if (document.visibilityState === "visible") checkForUpdate(reg);
-          });
-          window.addEventListener("focus", () => checkForUpdate(reg));
-        })
         .catch(() => {});
     };
     if (document.readyState === "complete") registerSw();
@@ -2673,6 +3023,11 @@ function init() {
   syncChrome();
   bindEvents();
   initMobilePwa();
+  if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
+    window.speechSynthesis.addEventListener("voiceschanged", () => {
+      if (state.tab === "kaiwa") renderTab();
+    });
+  }
 
   // URL routing: baca hash lebih dulu, baru render tab yang diminta.
   initRoute("#/kotoba");

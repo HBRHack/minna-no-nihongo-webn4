@@ -985,3 +985,42 @@ rt {
   background: var(--color-accent-soft);
   color: var(--color-accent);
 }
+
+/* Mobile Audio Banner, Pillars & Achievements N4 */
+.m-audio-banner {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  line-height: 1.4;
+}
+.m-audio-banner.is-ok {
+  background: var(--zone-green-bg);
+  border-color: var(--zone-green-border);
+  color: var(--zone-green-fg);
+}
+.m-audio-banner.is-warn {
+  background: var(--zone-amber-bg);
+  border-color: var(--zone-amber-border);
+  color: var(--zone-amber-fg);
+}
+.m-audio-banner.is-danger {
+  background: var(--zone-red-bg);
+  border-color: var(--zone-red-border);
+  color: var(--zone-red-fg);
+}
+.m-pillar-grid,
+.m-ach-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+@media (min-width: 480px) {
+  .m-pillar-grid,
+  .m-ach-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.m-item-card.is-unlocked {
+  border-color: var(--zone-green-border);
+  background: var(--zone-green-bg);
+}

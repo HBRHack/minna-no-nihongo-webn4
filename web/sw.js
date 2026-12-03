@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261202-n4-v12";
+const CACHE_VERSION = "20261203-n4-v14";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */
@@ -67,6 +67,11 @@ const PRECACHE_URLS = [
   `./data/kaiwa-casual-26-50.js?v=${CACHE_VERSION}`,
   `./data/kaiwa-quiz-26-50.js?v=${CACHE_VERSION}`,
   `./data/kaiwa-situasi-n4.js?v=${CACHE_VERSION}`,
+  `./data/choukai-26-30.js?v=${CACHE_VERSION}`,
+  `./data/choukai-31-35.js?v=${CACHE_VERSION}`,
+  `./data/choukai-36-40.js?v=${CACHE_VERSION}`,
+  `./data/choukai-41-45.js?v=${CACHE_VERSION}`,
+  `./data/choukai-46-50.js?v=${CACHE_VERSION}`,
   `./data/dokkai-26-30.js?v=${CACHE_VERSION}`,
   `./data/dokkai-31-35.js?v=${CACHE_VERSION}`,
   `./data/dokkai-36-40.js?v=${CACHE_VERSION}`,
@@ -82,6 +87,7 @@ const PRECACHE_URLS = [
   `./data/mensetsu-n4.js?v=${CACHE_VERSION}`,
   `./data/referensi-n4.js?v=${CACHE_VERSION}`,
   `./vendor/hanzi-writer.min.js?v=${CACHE_VERSION}`,
+  `./core/analytics-engine.js?v=${CACHE_VERSION}`,
   `./core/config.js?v=${CACHE_VERSION}`,
   `./core/device.js?v=${CACHE_VERSION}`,
   `./core/drill-engine.js?v=${CACHE_VERSION}`,
@@ -113,12 +119,9 @@ async function precacheShell() {
 }
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(precacheShell().then(() => self.skipWaiting()));
-});
-
-/* Izinkan halaman meminta SW yang menunggu untuk langsung aktif. */
-self.addEventListener("message", (event) => {
-  if (event?.data?.type === "SKIP_WAITING") self.skipWaiting();
+  // Tanpa paksa-aktif: SW baru menunggu sampai semua tab lama ditutup,
+  // sehingga tidak ada pergantian aset di tengah sesi dan tidak memicu reload.
+  event.waitUntil(precacheShell());
 });
 
 self.addEventListener("activate", (event) => {

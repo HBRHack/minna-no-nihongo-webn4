@@ -1829,3 +1829,99 @@ rt {
   font-weight: 500;
   color: var(--color-ink-muted);
 }
+
+/* Audio Support Banner, Choukai Stage, Analitik Kelemahan, & Achievement N4 */
+.audio-support-banner {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.audio-support-banner.is-ok {
+  background: var(--zone-green-bg);
+  border-color: var(--zone-green-border);
+  color: var(--zone-green-fg);
+}
+.audio-support-banner.is-warn {
+  background: var(--zone-amber-bg);
+  border-color: var(--zone-amber-border);
+  color: var(--zone-amber-fg);
+}
+.audio-support-banner.is-danger {
+  background: var(--zone-red-bg);
+  border-color: var(--zone-red-border);
+  color: var(--zone-red-fg);
+}
+.choukai-stage {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-paper-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.choukai-transcript {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+.pillar-card {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-paper-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pillar-card.is-strong {
+  border-color: var(--zone-green-border);
+}
+.pillar-card.is-weak {
+  border-color: var(--zone-red-border);
+}
+.weakness-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.weakness-card {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--zone-amber-border);
+  background: var(--zone-amber-bg);
+  color: var(--zone-amber-fg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.achievement-card {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-paper-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.achievement-card.is-unlocked {
+  border-color: var(--zone-green-border);
+  background: var(--zone-green-bg);
+}
+.achievement-card.is-locked {
+  opacity: 0.78;
+}

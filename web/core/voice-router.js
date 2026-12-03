@@ -8,8 +8,84 @@ import { stripFuriganaForTts } from "./furigana.js";
 export const KAIWA_TIMING = Object.freeze({
   LISTEN_REPEAT_PAUSE_MS: 4000,
   MUTED_GENDER_SILENCE_MS: 2600,
-  NORMAL_GAP_MS: 450
+  NORMAL_GAP_MS: 450,
+  STARTUP_WATCHDOG_MS: 3800
 });
+
+export function isFatalSpeechError(errorCode) {
+  const code = String(errorCode || "").toLowerCase();
+  return code !== "canceled" && code !== "interrupted";
+}
+
+/**
+ * Menilai kesiapan Web Speech API (TTS) dan ketersediaan suara Bahasa Jepang (ja-JP).
+ * Dipakai untuk menampilkan peringatan dukungan audio dan mencegah pemutaran paksa saat tidak didukung.
+ * @param {any} [win]
+ */
+export function assessAudioSupport(win = globalThis) {
+  const hasSynth = Boolean(
+    win &&
+      "speechSynthesis" in win &&
+      win.speechSynthesis &&
+      typeof win.speechSynthesis.speak === "function" &&
+      typeof win.SpeechSynthesisUtterance === "function"
+  );
+  if (!hasSynth) {
+    return {
+      supported: false,
+      canPlay: false,
+      status: "unsupported",
+      totalVoices: 0,
+      jpVoiceCount: 0,
+      tone: "danger",
+      title: "❌ Audio TTS Tidak Didukung di Browser Ini",
+      message:
+        "Browser/perangkat ini tidak mendukung Web Speech API (speechSynthesis). Pemutaran otomatis dinonaktifkan agar dialog tidak bergerak paksa tanpa suara — gunakan Chrome/Edge/Safari atau baca transkrip langsung."
+    };
+  }
+  let voices = [];
+  try {
+    voices = win.speechSynthesis.getVoices?.() || [];
+  } catch {
+    voices = [];
+  }
+  const jpVoices = filterJapaneseVoices(voices);
+  if (jpVoices.length > 0) {
+    return {
+      supported: true,
+      canPlay: true,
+      status: "ready",
+      totalVoices: voices.length,
+      jpVoiceCount: jpVoices.length,
+      tone: "ok",
+      title: `✅ Audio Jepang Siap (${jpVoices.length} suara ja-JP)`,
+      message: "Browser siap memutar dialog Kaiwa & soal Choukai Bahasa Jepang."
+    };
+  }
+  if (voices.length === 0) {
+    return {
+      supported: true,
+      canPlay: false,
+      status: "no_voices",
+      totalVoices: 0,
+      jpVoiceCount: 0,
+      tone: "warn",
+      title: "⚠️ Mesin Suara (TTS) Tidak Terdeteksi (0 Suara)",
+      message:
+        "Web Speech API terdeteksi, tetapi perangkat tidak memiliki paket suara aktif (0 voice, umum di Linux tanpa speech-dispatcher / WebView). Pemutaran paksa dihentikan agar dialog tidak jalan sendiri tanpa suara. Buka di Chrome/Edge/Safari atau gunakan mode baca transkrip."
+    };
+  }
+  return {
+    supported: true,
+    canPlay: true,
+    status: "no_jp_voice",
+    totalVoices: voices.length,
+    jpVoiceCount: 0,
+    tone: "warn",
+    title: "⚠️ Paket Suara Bahasa Jepang (ja-JP) Belum Terpasang",
+    message: `Terdeteksi ${voices.length} suara sistem, tapi belum ada suara ja-JP. Audio bisa hening atau kurang alami; jika browser gagal memutar, pemutaran otomatis berhenti. Disarankan pasang paket suara Jepang di OS/browser atau pakai tombol Intip Transkrip.`
+  };
+}
 
 const MALE_VOICE_RE = /\b(ichiro|keita|otoya|takumi|hattori|naoki|daichi|kenji|male|man)\b|男/i;
 const FEMALE_VOICE_RE = /\b(haruka|ayumi|kyoko|sayaka|nanami|mizuki|o-?ren|female|woman)\b|女/i;

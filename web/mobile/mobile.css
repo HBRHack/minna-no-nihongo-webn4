@@ -244,6 +244,34 @@ rt {
   text-decoration: none;
 }
 
+/* Saweria support strip */
+.m-support-strip {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 0 12px 6px;
+  background: var(--color-paper);
+}
+.m-support-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 11px;
+  border: 1px dashed var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.m-support-link:focus-visible {
+  outline: 2px solid var(--color-focus, var(--color-accent));
+  outline-offset: 2px;
+}
+
 .m-level-link.is-soon {
   border-style: dashed;
   border-color: var(--zone-amber-border);

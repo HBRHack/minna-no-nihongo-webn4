@@ -1,5 +1,5 @@
 /* Dedicated Mobile App CSS — Minna no Nihongo II (N4, Washi Light & Sumi Night OKLCH)
- * Touch-first 1-hand UX dengan aksen Ai-iro Indigo dan limitasi 6 tab ringan.
+ * Touch-first 1-hand UX dengan aksen Ai-iro Indigo dan 7 tab fokus ringan.
  */
 
 :root {
@@ -293,9 +293,9 @@ rt {
   max-width: 560px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 4px;
-  padding: 6px 8px 8px;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  padding: 6px 6px 8px;
 }
 
 .m-tab-btn {
@@ -303,7 +303,8 @@ rt {
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  padding: 6px 2px;
+  min-width: 0;
+  padding: 5px 1px;
   border-radius: 10px;
   color: var(--color-ink-muted);
   border: 1px solid transparent;
@@ -315,8 +316,30 @@ rt {
   color: var(--color-accent);
 }
 
-.m-tab-icon { font-size: 15px; line-height: 1.1; }
-.m-tab-lbl { font-size: 10.5px; font-weight: 700; white-space: nowrap; }
+.m-tab-icon { font-size: 14px; line-height: 1.1; }
+.m-tab-lbl {
+  font-size: 9.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  letter-spacing: -0.02em;
+}
+@media (min-width: 440px) {
+  .m-tabbar {
+    gap: 4px;
+    padding: 6px 8px 8px;
+  }
+  .m-tab-btn {
+    padding: 6px 2px;
+  }
+  .m-tab-icon { font-size: 15px; }
+  .m-tab-lbl {
+    font-size: 10.5px;
+    letter-spacing: 0;
+  }
+}
 
 .m-quota-banner {
   max-width: 560px;
@@ -1051,4 +1074,365 @@ rt {
 .m-item-card.is-unlocked {
   border-color: var(--zone-green-border);
   background: var(--zone-green-bg);
+}
+
+/* Choukai Pre-Flight Audio Gate & Mode Dengar Murni */
+.m-choukai-gate {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: linear-gradient(160deg, var(--color-surface-elevated), var(--color-surface));
+  border-color: var(--color-accent-border);
+}
+.m-choukai-gate-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.m-choukai-gate-head h2 {
+  margin: 0 0 3px;
+  font-size: 16.5px;
+  line-height: 1.3;
+}
+.m-choukai-gate-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  flex-shrink: 0;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  color: var(--color-accent);
+}
+.m-choukai-gate-status {
+  padding: 10px 12px;
+  border-radius: 11px;
+  border: 1px solid var(--color-border);
+  background: var(--color-paper-muted);
+  font-size: 12.5px;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.m-choukai-gate-status.is-ok {
+  background: var(--zone-green-bg);
+  border-color: var(--zone-green-border);
+  color: var(--zone-green-fg);
+}
+.m-choukai-gate-status.is-warn {
+  background: var(--zone-amber-bg);
+  border-color: var(--zone-amber-border);
+  color: var(--zone-amber-fg);
+}
+.m-choukai-gate-status.is-danger {
+  background: var(--zone-red-bg);
+  border-color: var(--zone-red-border);
+  color: var(--zone-red-fg);
+}
+.m-choukai-gate-warn {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--zone-red-border);
+  background: var(--zone-red-bg);
+  color: var(--zone-red-fg);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.m-choukai-gate-warn strong {
+  display: block;
+  font-size: 13.5px;
+  margin-bottom: 4px;
+}
+.m-choukai-gate-warn p {
+  color: inherit;
+}
+.m-choukai-gate-warn ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.m-choukai-gate-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.m-choukai-gate-actions .m-btn-ok {
+  width: 100%;
+  background: var(--zone-green-fg);
+  color: var(--color-surface);
+  border: 1px solid var(--zone-green-border);
+}
+.m-choukai-gate-actions .m-btn-danger {
+  width: 100%;
+  background: var(--zone-red-bg);
+  color: var(--zone-red-fg);
+  border: 1px solid var(--zone-red-border);
+}
+.m-choukai-gate-fallback {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--color-border-strong);
+}
+.m-choukai-gate-fallback .m-btn-soft {
+  flex: 1 1 140px;
+  font-size: 12px;
+  padding: 9px 10px;
+}
+.m-choukai-listen-card {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px dashed var(--color-accent-border);
+  background: var(--color-accent-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.m-choukai-listen-card p {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.45;
+}
+.m-choukai-situation-box {
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: var(--color-paper-muted);
+  font-size: 12.5px;
+  color: var(--color-ink-muted);
+  line-height: 1.45;
+}
+
+/* Paket B: Kotoba Visual Quick Toggle, Kuis 2-Arah, Petunjuk, Blok Kana & Copy-Lock */
+.m-quick-emoji-btn,
+.m-kquiz-preset,
+.m-kquiz-toggle,
+.m-kquiz-aid-btn,
+.m-kquiz-input,
+.m-kquiz-submit,
+.m-kquiz-setup .m-select {
+  min-height: 44px;
+}
+
+.m-kquiz-preset {
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.m-kquiz-count-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.m-kquiz-count-input {
+  flex: 0 0 78px;
+  text-align: center;
+}
+
+.m-kquiz-prefs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-paper-muted);
+}
+
+.m-kquiz-toggle {
+  text-align: left;
+  line-height: 1.25;
+}
+
+.m-kquiz-exam-note {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--zone-amber-border);
+  background: var(--zone-amber-bg);
+  color: var(--zone-amber-fg);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.m-kquiz-warn {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--zone-red-border);
+  background: var(--zone-red-bg);
+  color: var(--zone-red-fg);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.m-kquiz-hint-lbl {
+  font-size: 12px;
+  color: var(--color-ink-muted);
+  margin: 0 0 4px;
+}
+
+.m-kquiz-prompt-id {
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.35;
+  margin: 4px 0 6px;
+  color: var(--color-ink);
+}
+
+.m-kquiz-prompt-jp {
+  font-size: 24px;
+  line-height: 1.7;
+  margin-top: 2px;
+}
+
+.m-kquiz-kanasub {
+  font-size: 12.5px;
+  color: var(--color-ink-muted);
+  margin-top: 2px;
+}
+
+.m-opt-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--color-ink-muted);
+  margin-top: 2px;
+}
+
+.m-kquiz-aid-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.m-kquiz-hint-box {
+  margin-top: 8px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--color-accent-border);
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+  font-size: 13px;
+}
+
+.m-kquiz-hint-masked {
+  font-family: var(--font-jp);
+  letter-spacing: 0.06em;
+  color: var(--color-accent);
+}
+
+.m-kblocks-panel {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-paper-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.m-kblocks-head {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-ink-muted);
+}
+
+.m-kblocks-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.m-kblock-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1.5px solid var(--color-border-strong);
+  background: var(--color-surface-elevated);
+  color: var(--color-ink);
+  font-family: var(--font-jp);
+  font-size: 17px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.m-kblock-btn.is-picked {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  opacity: 0.65;
+}
+
+.m-kblocks-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.m-explain.is-correct-state {
+  border-color: var(--zone-green-border);
+  background: var(--zone-green-bg);
+}
+
+.m-kquiz-retry-note {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--zone-amber-fg);
+}
+
+.m-copylock-box {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid var(--zone-amber-border);
+  background: var(--zone-amber-bg);
+  color: var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.m-copylock-title {
+  font-size: 12.5px;
+  color: var(--zone-amber-fg);
+  line-height: 1.4;
+}
+
+.m-copylock-target {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.m-copylock-err {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--zone-red-fg);
 }

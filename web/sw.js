@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261203-n4-v15";
+const CACHE_VERSION = "20261206-n4-v18";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */

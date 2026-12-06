@@ -9,7 +9,7 @@ import {
   resolveDesktopEntryRedirect
 } from "../web/core/device.js";
 import { filterTestablePool, isEdition2Item, isLegacyOnlyItem, isTestableItem } from "../web/core/edition.js";
-import { editionBadgeHtml, renderFuriganaHtml, stripFuriganaForTts } from "../web/core/furigana.js";
+import { editionBadgeHtml, jpFuriganaToRomaji, renderFuriganaHtml, stripFuriganaForTts } from "../web/core/furigana.js";
 import {
   CHAPTER_FILTER_MODES,
   N4_CONJUGATION_LABS,
@@ -21,12 +21,20 @@ import {
 import {
   MAX_FLASHCARD_REQUEUE,
   buildKanjiQuizQuestions,
+  buildKotobaHintState,
+  buildKotobaKanaBlocks,
   buildKotobaQuizQuestions,
   clampKotobaQuizCount,
+  convertLiveRomajiInput,
   createFlashcardSession,
+  createKotobaRetryRecord,
+  evaluateKotobaAttempt,
   gradeFlashcard,
+  insertKotobaRetryOffset,
+  isKotobaMeaningMatch,
   isRecallAnswerCorrect,
-  norm
+  norm,
+  shouldShowKotobaPromptEmoji
 } from "../web/core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -183,6 +191,14 @@ test("Furigana & TTS: dukung sintaks N5 v30 漢字[かな] + {漢字|かな}, XS
 
   const cleanTts = stripFuriganaForTts("学校[がっこう]へ {行|い}きます。<ruby>先生<rt>せんせい</rt></ruby>");
   assert.equal(cleanTts, "学校へ 行きます。先生");
+
+  const multiline = renderFuriganaHtml("A：おはよう\nB：おはようございます");
+  assert.equal(multiline, "A：おはよう<br>B：おはようございます");
+  const multilineXss = renderFuriganaHtml("A：漢字[かんじ]\n<script>alert(1)</script>");
+  assert.equal(multilineXss, "A：<ruby>漢字<rt>かんじ</rt></ruby><br>&lt;script&gt;alert(1)&lt;/script&gt;");
+
+  const rom = jpFuriganaToRomaji("あの 建物[たてもの]の 横[よこ]に 出[だ]して ください。");
+  assert.match(rom, /tatemono no yoko ni dashite kudasai/i);
 });
 
 test("Device Routing & Strict /mobile/ Policy: Hard-Phone wajib /mobile/, Tablet/PC 2 mode, & limitasi 6 tab", () => {
@@ -359,6 +375,33 @@ test("Kotoba Flashcard & Kuis Engine: norm(), batas auto-requeue maks 2x, kuota 
 
   const legacyQuiz = buildKotobaQuizQuestions(cards, { count: 10, mode: "mcq", includeLegacyEdition: true });
   assert.equal(legacyQuiz.length, 5);
+
+  const jp2idRecallQuiz = buildKotobaQuizQuestions(cards, { count: 5, mode: "recall", dir: "jp2id" });
+  assert.equal(jp2idRecallQuiz.every((q) => q.dir === "jp2id" && q.romaji === "" && q.kanaSub !== undefined), true);
+
+  const id2jpMcqQuiz = buildKotobaQuizQuestions(cards, { count: 5, mode: "mcq", dir: "id2jp" });
+  assert.equal(id2jpMcqQuiz.every((q) => q.dir === "id2jp" && q.romaji === "" && q.options.length === 4), true);
+
+  assert.equal(isRecallAnswerCorrect(cards[0], "melihat", "jp2id"), true);
+  assert.equal(isKotobaMeaningMatch(cards[1], "mencoba tantangan baru"), true);
+  assert.equal(convertLiveRomajiInput("mimasu"), "みます");
+
+  const hint3 = buildKotobaHintState(cards[0], 5, "id2jp");
+  assert.equal(hint3.revealedCount <= 3, true);
+  const blocks = buildKotobaKanaBlocks(cards[0], cards);
+  assert.ok(blocks.units.length >= 3 && blocks.blocks.length >= blocks.units.length);
+
+  let rec = createKotobaRetryRecord();
+  const r1 = evaluateKotobaAttempt(rec, { isCorrect: false });
+  const r2 = evaluateKotobaAttempt(r1.record, { isCorrect: false });
+  assert.equal(r1.shouldQueueRetry, true);
+  assert.equal(r2.shouldAutoOpenBlocks, true);
+  const retried = insertKotobaRetryOffset([{ id: "1" }, { id: "2" }, { id: "3" }, { id: "4" }, { id: "5" }], 0, { id: "1" }, 3);
+  assert.equal(retried[4]._isRetry, true);
+
+  assert.equal(shouldShowKotobaPromptEmoji({ scope: "all", mode: "mcq", dir: "id2jp", emojiSize: "large", quizEmojiOnId2Jp: true }), false);
+  assert.equal(shouldShowKotobaPromptEmoji({ scope: "bab", mode: "mcq", dir: "jp2id", emojiSize: "large", quizEmojiOnId2Jp: true }), false);
+  assert.equal(shouldShowKotobaPromptEmoji({ scope: "bab", mode: "mcq", dir: "id2jp", emojiSize: "large", quizEmojiOnId2Jp: true }), true);
 
   const kanjiQs = buildKanjiQuizQuestions(
     [
@@ -790,6 +833,12 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
     vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8"), sb);
   }
   assert.equal(sb.window.MNN_N4_FONDASI.cards.length, 4);
+  for (const card of sb.window.MNN_N4_FONDASI.cards) {
+    assert.ok(typeof card.why === "string" && card.why.trim().length > 0, `Fondasi card ${card.id} wajib punya why`);
+    assert.ok(typeof card.analogy === "string" && card.analogy.trim().length > 0, `Fondasi card ${card.id} wajib punya analogy`);
+    assert.ok(Array.isArray(card.nonExamples) && card.nonExamples.length >= 2, `Fondasi card ${card.id} wajib punya >= 2 nonExamples`);
+    assert.ok(Array.isArray(card.miniCheck) && card.miniCheck.length >= 1, `Fondasi card ${card.id} wajib punya >= 1 miniCheck`);
+  }
   assert.equal(sb.window.MNN_N4_MENSETSU.questions.length, 20);
   assert.equal(sb.window.MNN_N4_KAIWA_SITUASI.length, 10);
   const sitQuizCount = sb.window.MNN_N4_KAIWA_SITUASI.reduce((s, it) => s + (it.quiz?.length || 0), 0);

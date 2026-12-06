@@ -9,7 +9,7 @@ import { canSwitchToDesktop, detectDeviceProfile, isMobileTabAllowed } from "../
 import { filterTestablePool, isLegacyOnlyItem } from "../core/edition.js";
 import { inferKotobaEmoji, KOTOBA_EMOJI_SIZES } from "../core/emot-visual.js";
 import { clampChapterQuizCount, sampleChapterQuizQuestions } from "../core/final-exam.js";
-import { editionBadgeHtml, escapeHtml, renderFuriganaHtml, stripFuriganaForTts } from "../core/furigana.js";
+import { editionBadgeHtml, escapeHtml, jpFuriganaToRomaji, renderFuriganaHtml, stripFuriganaForTts } from "../core/furigana.js";
 import { mountN5PrereqGate } from "../core/prereq-gate.js";
 import {
   build as buildRoute,
@@ -43,12 +43,19 @@ import { getQuestionQuickAnswer, renderOptionBreakdownHtml } from "../core/quest
 import {
   MAX_FLASHCARD_REQUEUE,
   buildKanjiQuizQuestions,
+  buildKotobaHintState,
+  buildKotobaKanaBlocks,
   buildKotobaQuizQuestions,
   clampKotobaQuizCount,
+  convertLiveRomajiInput,
   createFlashcardSession,
+  createKotobaRetryRecord,
+  evaluateKotobaAttempt,
   gradeFlashcard,
+  insertKotobaRetryOffset,
   isRecallAnswerCorrect,
-  orderKotobaEd2First
+  orderKotobaEd2First,
+  shouldShowKotobaPromptEmoji
 } from "../core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -90,10 +97,13 @@ const state = {
   kotobaShuffledOrder: null,
   kotobaTableHideMeaning: false,
   kotobaTableRevealed: {},
+  prevKotobaEmojiSize: "large",
   flashSession: null,
-  kquizScope: "chapter", // "chapter" | "unmastered" | "review" | "all"
+  kquizScope: "chapter", // "chapter" | "unmastered" | "review" | "wrong" | "all"
   kquizCount: 10,
   kquizMode: "mcq", // "mcq" | "recall" | "mixed"
+  kquizDir: "jp2id", // "jp2id" | "id2jp" | "mix"
+  kquizError: "",
   kquiz: null,
   mquiz: null,
   mquizModeTag: "flash", // "flash" (10-15) | "rapid" (20-25)
@@ -123,10 +133,15 @@ const state = {
   refSubView: "list", // "list" | "fondasi" | "stats"
   mensetsuCategory: "all",
   refSearch: "",
-  kaiwaStyle: "formal", // "formal" | "casual" | "situasi" | "choukai"
+  kaiwaStyle: "formal", // "formal" | "casual" | "situasi"
   kaiwaSituasiIdx: 0,
   kaiwaQuiz: null,
   choukaiSession: null,
+  choukaiAudioVerified: false,
+  choukaiAudioTested: false,
+  choukaiAudioWarned: false,
+  choukaiForceTranscript: false,
+  choukaiTestStatusText: "",
   kaiwaListenRepeat: false,
   kaiwaMuteGender: "off",
   kaiwaHideId: false,
@@ -141,7 +156,7 @@ const $ = (id) => document.getElementById(id);
 
 // ===== URL ROUTING (hash) =====
 // Rute Mobile:
-//   #/kotoba/26 · #/kquiz/26 · #/modul/26 · #/kaiwa/26
+//   #/kotoba/26 · #/kquiz/26 · #/modul/26 · #/kaiwa/26 · #/choukai/26
 //   #/refs[/<kategori>] · #/kanji[/26]
 // Rute PC (#/bab/26/quiz, #/lab, #/tes-akhir) tetap diterima dan dipetakan ke
 // tab terdekat, supaya deep link yang dibuka di HP tidak nyasar.
@@ -157,6 +172,7 @@ function clampRouteBab(value) {
 function buildRouteFromState() {
   if (state.tab === "mquiz") return buildRoute(["modul", state.bab]);
   if (state.tab === "kaiwa") return buildRoute(["kaiwa", state.bab]);
+  if (state.tab === "choukai") return buildRoute(["choukai", state.bab]);
   if (state.tab === "refs") {
     return buildRoute(state.refCategory && state.refCategory !== "all" ? ["refs", state.refCategory] : ["refs"]);
   }
@@ -217,6 +233,9 @@ function applyRoute(parts) {
     } else if (head === "kaiwa") {
       setBabRoute(p[1]);
       goTab("kaiwa");
+    } else if (head === "choukai") {
+      setBabRoute(p[1]);
+      goTab("choukai");
     } else if (head === "kotoba") {
       setBabRoute(p[1]);
       goTab("kotoba");
@@ -227,6 +246,7 @@ function applyRoute(parts) {
       // Padanan rute PC: materi/lab/dokkai tidak ada di Mobile -> tab Kotoba.
       setBabRoute(p[1]);
       if (p[2] === "kaiwa") goTab("kaiwa");
+      else if (p[2] === "choukai") goTab("choukai");
       else if (p[2] === "quiz") goTab("mquiz");
       else goTab("kotoba");
     } else if (head === "refs") {
@@ -479,17 +499,21 @@ function renderMobAudioSupportBannerHtml(support, { showChoukaiHint = false } = 
   `;
 }
 
-function speakJa(text, { gender = "neutral", slot = 0, tempo = "normal" } = {}) {
+function speakJa(text, { gender = "neutral", slot = 0, tempo = "normal", onStart, onEnd, onError } = {}) {
   const support = assessAudioSupport(window);
   if (!support.canPlay) {
     stopSpeech();
     state.kaiwaStatus = `${support.title} — ${support.message}`;
-    if (state.tab === "kaiwa") renderTab();
+    if (state.tab === "kaiwa" || state.tab === "choukai") renderTab();
+    onError?.("unsupported");
     return;
   }
   stopSpeech();
   const clean = extractKaiwaTtsText(text);
-  if (!clean) return;
+  if (!clean) {
+    onEnd?.();
+    return;
+  }
   const token = state.kaiwaToken;
   const voices = window.speechSynthesis.getVoices?.() || [];
   const resolved = resolveJapaneseVoice(voices, { gender, slot, tempo });
@@ -517,7 +541,10 @@ function speakJa(text, { gender = "neutral", slot = 0, tempo = "normal" } = {}) 
     cleanupTimers();
     if (isError) {
       state.kaiwaStatus = `⚠️ Gagal memutar audio (${errCode || "TTS error"}). Pastikan suara ja-JP aktif.`;
-      if (state.tab === "kaiwa") renderTab();
+      if (state.tab === "kaiwa" || state.tab === "choukai") renderTab();
+      onError?.(errCode || "error");
+    } else {
+      onEnd?.();
     }
   };
   utter.onstart = () => {
@@ -526,12 +553,15 @@ function speakJa(text, { gender = "neutral", slot = 0, tempo = "normal" } = {}) 
       clearTimeout(startWatchdog);
       startWatchdog = null;
     }
+    onStart?.();
   };
   startWatchdog = setTimeout(() => {
     if (!started && !window.speechSynthesis?.speaking && state.kaiwaToken === token) {
+      settled = true;
       stopSpeech();
       state.kaiwaStatus = "⚠️ Mesin audio browser tidak merespons. Pemutaran dihentikan agar tidak macet.";
-      if (state.tab === "kaiwa") renderTab();
+      if (state.tab === "kaiwa" || state.tab === "choukai") renderTab();
+      onError?.("watchdog");
     }
   }, KAIWA_TIMING.STARTUP_WATCHDOG_MS);
   state.kaiwaTimer = setTimeout(() => done(false), computeSafetyTimeoutMs(clean, resolved.rate));
@@ -578,7 +608,8 @@ function playMobileSpeechQueue(queue, { listenRepeat = false } = {}) {
         renderTab();
         state.kaiwaTimer = setTimeout(step, KAIWA_TIMING.LISTEN_REPEAT_PAUSE_MS);
       } else {
-        state.kaiwaTimer = setTimeout(step, KAIWA_TIMING.NORMAL_GAP_MS);
+        const gap = Number(item.gapAfterMs) || KAIWA_TIMING.NORMAL_GAP_MS;
+        state.kaiwaTimer = setTimeout(step, gap);
       }
     };
 
@@ -703,8 +734,21 @@ function playMobileChoukaiQuestion(q) {
     entry: l,
     gender: l.gender || "neutral",
     slot: Number(l.slot) || 0,
-    tempo: "normal"
+    tempo: "normal",
+    gapAfterMs: idx === q.audioLines.length - 1 ? 1000 : undefined
   }));
+  if (q.prompt) {
+    queue.push({
+      id: "m-choukai-prompt",
+      label: "Pertanyaan",
+      isDialog: false,
+      muted: false,
+      entry: q.prompt,
+      gender: "female",
+      slot: 0,
+      tempo: "normal"
+    });
+  }
   playMobileSpeechQueue(queue, { listenRepeat: false });
 }
 
@@ -727,6 +771,57 @@ function showQuotaBanner(res) {
   }
   banner.hidden = false;
   banner.textContent = res.message || "Gagal menyimpan progres lokal.";
+}
+
+function savePrefs() {
+  showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
+}
+
+function saveProfile() {
+  showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+}
+
+function getWrongIdsMap(prof) {
+  if (!prof) return {};
+  prof.kotoba = prof.kotoba || {
+    masteredIds: [],
+    reviewIds: [],
+    bestStreak: 0,
+    totalPlayed: 0,
+    chapterScores: {},
+    wrongIdsByScope: {}
+  };
+  if (
+    !prof.kotoba.wrongIdsByScope ||
+    typeof prof.kotoba.wrongIdsByScope !== "object" ||
+    Array.isArray(prof.kotoba.wrongIdsByScope)
+  ) {
+    prof.kotoba.wrongIdsByScope = {};
+  }
+  return prof.kotoba.wrongIdsByScope;
+}
+
+function getWrongKotobaIds(prof, scopeKey) {
+  const map = getWrongIdsMap(prof);
+  const list = map[scopeKey];
+  return Array.isArray(list) ? [...new Set(list)] : [];
+}
+
+function addWrongKotobaId(prof, scopeKey, cardId) {
+  if (!prof || !scopeKey || !cardId) return;
+  const map = getWrongIdsMap(prof);
+  const set = new Set(Array.isArray(map[scopeKey]) ? map[scopeKey] : []);
+  set.add(cardId);
+  map[scopeKey] = [...set];
+}
+
+function removeWrongKotobaId(prof, scopeKey, cardId) {
+  if (!prof || !scopeKey || !cardId) return;
+  const map = getWrongIdsMap(prof);
+  if (!Array.isArray(map[scopeKey])) return;
+  const next = map[scopeKey].filter((id) => id !== cardId);
+  if (next.length > 0) map[scopeKey] = next;
+  else delete map[scopeKey];
 }
 
 function babOptionsHtml(selectedBab) {
@@ -753,7 +848,9 @@ function syncChrome() {
   }
   const meta = MOBILE_TAB_META[state.tab];
   const sub = $("mHeaderSub");
-  if (sub && meta) sub.textContent = meta.subtitle || "";
+  if (sub) {
+    sub.textContent = meta ? meta.subtitle || "" : state.tab === "choukai" ? "Choukai · Mode Dengar Murni & Transkrip" : "";
+  }
 
   const hardPhone = detectDeviceProfile().isHardPhone;
   const btnPc = $("btnMobPcMode");
@@ -959,6 +1056,7 @@ function renderKotobaTab() {
     const waveMastered = visible.length > 0 && visible.every((w) => masteredSet.has(w.id));
     const nextWaveCount = Math.min(perPage, Math.max(0, list.length - (page + 1) * perPage));
 
+    const emojiOff = mobEmojiSize() === "off";
     const gridControls = `
       <article class="m-card" style="display:flex;flex-direction:column;gap:8px;">
         <div class="m-chip-row" aria-label="Pilih Jumlah Kartu">
@@ -971,6 +1069,7 @@ function renderKotobaTab() {
           <button type="button" class="m-chip ${!frontIsJp ? "is-active" : ""}" data-mkflip-dir="id2jp">🇮🇩→🇯🇵</button>
           <button type="button" class="m-chip" id="btnMobFlipAllOpen">${allOpen ? "🙈 Tutup Semua" : "👀 Buka Semua"}</button>
           <button type="button" class="m-chip" id="btnMobFlipAllClose">↺ Balik</button>
+          <button type="button" class="m-chip m-quick-emoji-btn ${emojiOff ? "" : "is-active"}" id="btnMobQuickToggleEmoji" aria-pressed="${!emojiOff}">${emojiOff ? "🖼️ Tampilkan Gambar" : "🙈 Sembunyikan Gambar"}</button>
         </div>
         <input type="search" id="mSearchKotoba" class="m-search" placeholder="🔍 Cari kana / kanji / romaji / arti..." value="${escapeHtml(state.kotobaSearch)}">
         ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
@@ -1076,12 +1175,16 @@ function renderKotobaTab() {
     `;
   }).join("");
 
+  const emojiOff = mobEmojiSize() === "off";
   return `
     ${headerHtml}
     <article class="m-card" style="display:flex;flex-direction:column;gap:8px;">
       <div class="m-row-between">
         <input type="search" id="mSearchKotoba" class="m-search" style="flex:1 1 160px;" placeholder="🔍 Cari kata..." value="${escapeHtml(state.kotobaSearch)}">
         <button type="button" class="m-btn-soft ${hideMeaning ? "is-active" : ""}" id="btnMobHideMeaning">${hideMeaning ? "👀 Buka Arti" : "🙈 Tutup Arti"}</button>
+      </div>
+      <div class="m-chip-row">
+        <button type="button" class="m-chip m-quick-emoji-btn ${emojiOff ? "" : "is-active"}" id="btnMobQuickToggleEmoji" aria-pressed="${!emojiOff}">${emojiOff ? "🖼️ Tampilkan Gambar" : "🙈 Sembunyikan Gambar"}</button>
       </div>
       ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
       <p style="font-size:12px;">Menampilkan ${list.length} kotoba Bab ${state.bab} (${poolStats.counts.unmastered} belum hafal).</p>
@@ -1090,10 +1193,179 @@ function renderKotobaTab() {
   `;
 }
 
+function toggleQuickKotobaEmoji() {
+  const curSize = mobEmojiSize();
+  if (curSize === "off") {
+    state.prefs.kotobaEmojiSize =
+      state.prevKotobaEmojiSize && state.prevKotobaEmojiSize !== "off"
+        ? state.prevKotobaEmojiSize
+        : "large";
+  } else {
+    state.prevKotobaEmojiSize = curSize;
+    state.prefs.kotobaEmojiSize = "off";
+  }
+  savePrefs();
+  renderTab();
+}
+
+function prepareCurrentKQuizQuestion() {
+  const qz = state.kquiz;
+  if (!qz || qz.finished) return;
+  const cur = qz.qs[qz.idx];
+  qz.recallDraft = "";
+  qz.hintClicks = 0;
+  qz.copyLockDraft = "";
+  qz.copyLockError = "";
+  qz.kanaBlocksState = null;
+  if (
+    !qz.isExam &&
+    cur &&
+    cur.kind === "recall" &&
+    cur.dir === "id2jp" &&
+    qz.autoOpenBlocksCardIds?.has(cur.card?.id)
+  ) {
+    const built = buildKotobaKanaBlocks(cur.card, getAllKotobaRaw());
+    qz.kanaBlocksState = {
+      open: true,
+      autoOpened: true,
+      units: built.units,
+      blocks: built.blocks,
+      pickedIds: []
+    };
+  }
+}
+
+function syncDraftFromKanaBlocks(qz) {
+  const st = qz?.kanaBlocksState;
+  if (!st) return;
+  const map = new Map(st.blocks.map((b) => [b.id, b.text]));
+  qz.recallDraft = st.pickedIds.map((bid) => map.get(bid) || "").join("");
+}
+
+function toggleMobileKanaBlocks() {
+  const qz = state.kquiz;
+  if (!qz || qz.isExam || qz.finished) return;
+  const cur = qz.qs[qz.idx];
+  if (!cur || cur.kind !== "recall" || cur.dir !== "id2jp" || qz.results[qz.idx]) return;
+  if (!qz.kanaBlocksState) {
+    const built = buildKotobaKanaBlocks(cur.card, getAllKotobaRaw());
+    qz.kanaBlocksState = {
+      open: true,
+      autoOpened: false,
+      units: built.units,
+      blocks: built.blocks,
+      pickedIds: []
+    };
+  } else {
+    qz.kanaBlocksState.open = !qz.kanaBlocksState.open;
+  }
+  renderTab();
+}
+
+function recordKotobaQuizAttempt(cur, ok, pickedValue, usedHint = false) {
+  const qz = state.kquiz;
+  if (!qz || !cur) return;
+  const cardId = cur.card?.id;
+  const prof = getActiveProfile();
+  prof.kotoba = prof.kotoba || {
+    masteredIds: [],
+    reviewIds: [],
+    bestStreak: 0,
+    totalPlayed: 0,
+    chapterScores: {},
+    wrongIdsByScope: {}
+  };
+  prof.kotoba.totalPlayed = (prof.kotoba.totalPlayed || 0) + 1;
+  qz.streak = ok ? qz.streak + 1 : 0;
+  prof.kotoba.bestStreak = Math.max(prof.kotoba.bestStreak || 0, qz.streak);
+
+  let retryQueued = false;
+  let retryOffset = 0;
+  let shouldAutoOpenBlocks = false;
+  let copyLocked = false;
+
+  if (!qz.isExam && cardId) {
+    const prevRec = qz.retryByCardId[cardId] || createKotobaRetryRecord();
+    const evalRes = evaluateKotobaAttempt(prevRec, { isCorrect: ok, usedHint, maxRetry: 3 });
+    qz.retryByCardId[cardId] = evalRes.record;
+    shouldAutoOpenBlocks = Boolean(evalRes.shouldAutoOpenBlocks);
+
+    if (evalRes.shouldAutoOpenBlocks) {
+      qz.autoOpenBlocksCardIds.add(cardId);
+    } else if (ok && !usedHint) {
+      qz.autoOpenBlocksCardIds.delete(cardId);
+    }
+
+    if (evalRes.shouldQueueRetry) {
+      qz.qs = insertKotobaRetryOffset(qz.qs, qz.idx, cur, evalRes.offset);
+      retryQueued = true;
+      retryOffset = evalRes.offset;
+    }
+
+    const wrongScopeKey = `bab_${cur.card?.bab || qz.bab}`;
+    if (!ok || usedHint) {
+      qz.sessionMissedIds.add(cardId);
+      addWrongKotobaId(prof, wrongScopeKey, cardId);
+    } else if (!qz.sessionMissedIds.has(cardId)) {
+      removeWrongKotobaId(prof, wrongScopeKey, cardId);
+    }
+
+    if (!ok && cur.kind === "recall" && Boolean(state.prefs?.kotobaRecallCopyLock)) {
+      copyLocked = true;
+    }
+  } else if (qz.isExam && cardId && !ok) {
+    const wrongScopeKey = `bab_${cur.card?.bab || qz.bab}`;
+    addWrongKotobaId(prof, wrongScopeKey, cardId);
+  }
+
+  qz.results[qz.idx] = {
+    picked: pickedValue,
+    correct: ok,
+    usedHint: Boolean(usedHint),
+    retryQueued,
+    retryOffset,
+    shouldAutoOpenBlocks,
+    copyLocked,
+    copyPassed: false
+  };
+  saveProfile();
+}
+
+function submitMobileKotobaRecall() {
+  const qz = state.kquiz;
+  if (!qz || qz.finished || qz.results[qz.idx]) return;
+  const cur = qz.qs[qz.idx];
+  if (!cur || cur.kind !== "recall") return;
+  const rawInput = qz.recallDraft || "";
+  const ok = isRecallAnswerCorrect(cur.card, rawInput, cur.dir);
+  const usedHint = !qz.isExam && (qz.hintClicks || 0) > 0;
+  recordKotobaQuizAttempt(cur, ok, rawInput, usedHint);
+  renderTab();
+}
+
+function verifyMobileKotobaCopyLock() {
+  const qz = state.kquiz;
+  if (!qz || qz.isExam || qz.finished) return;
+  const cur = qz.qs[qz.idx];
+  const res = qz.results[qz.idx];
+  if (!cur || !res || !res.copyLocked) return;
+  const ok = isRecallAnswerCorrect(cur.card, qz.copyLockDraft || "", cur.dir);
+  if (ok) {
+    res.copyLocked = false;
+    res.copyPassed = true;
+    qz.copyLockError = "";
+  } else {
+    qz.copyLockError = "Belum cocok — ketik persis sesuai jawaban benar di atas.";
+  }
+  renderTab();
+}
+
 function buildKotobaQuiz(bab) {
+  state.kquizError = "";
   const prof = getActiveProfile();
   const mSet = new Set(prof.kotoba?.masteredIds || []);
   const rSet = new Set(prof.kotoba?.reviewIds || []);
+  const wSet = new Set(getWrongKotobaIds(prof, `bab_${bab}`));
   let pool = state.kquizScope === "all" ? getAllKotobaRaw() : getKotobaRaw(bab);
   if (state.kquizScope === "unmastered") {
     const sub = pool.filter((w) => !mSet.has(w.id));
@@ -1101,14 +1373,46 @@ function buildKotobaQuiz(bab) {
   } else if (state.kquizScope === "review") {
     const sub = pool.filter((w) => rSet.has(w.id));
     if (sub.length) pool = sub;
+  } else if (state.kquizScope === "wrong") {
+    pool = pool.filter((w) => wSet.has(w.id));
+    if (pool.length === 0) {
+      state.kquiz = null;
+      state.kquizError = `Belum ada kotoba salah tercatat di Bab ${bab}.`;
+      return;
+    }
   }
   const qs = buildKotobaQuizQuestions(pool, {
     count: state.kquizCount,
     mode: state.kquizMode,
+    dir: state.kquizDir,
     includeLegacyEdition: state.prefs.includeLegacyEdition,
     distractorPool: getAllKotobaRaw()
   });
-  state.kquiz = { bab, scope: state.kquizScope, qs, idx: 0, results: {}, streak: 0, recallDraft: "", finished: false };
+  if (qs.length === 0) {
+    state.kquiz = null;
+    state.kquizError = "Tidak ada soal yang tersedia untuk pilihan ini.";
+    return;
+  }
+  state.kquiz = {
+    bab,
+    scope: state.kquizScope,
+    dir: state.kquizDir,
+    isExam: state.kquizScope === "all",
+    qs,
+    idx: 0,
+    results: {},
+    streak: 0,
+    recallDraft: "",
+    hintClicks: 0,
+    kanaBlocksState: null,
+    retryByCardId: {},
+    sessionMissedIds: new Set(),
+    autoOpenBlocksCardIds: new Set(),
+    copyLockDraft: "",
+    copyLockError: "",
+    finished: false
+  };
+  prepareCurrentKQuizQuestion();
 }
 
 function renderKotobaQuizTab() {
@@ -1116,33 +1420,69 @@ function renderKotobaQuizTab() {
   const kStats = prof.kotoba || {};
   const scopeKey = state.kquizScope === "all" ? "all" : `bab_${state.bab}`;
   const best = kStats.chapterScores?.[scopeKey];
+  const wrongSet = new Set(getWrongKotobaIds(prof, `bab_${state.bab}`));
+  const wrongCount = getKotoba(state.bab).filter((w) => wrongSet.has(w.id)).length;
 
   if (!state.kquiz || (state.kquiz.scope !== "all" && state.kquiz.bab !== state.bab)) {
+    const isExamScope = state.kquizScope === "all";
+    const quizEmojiOn = Boolean(state.prefs?.kotobaQuizEmojiOnId2Jp);
+    const copyLockOn = state.prefs?.kotobaRecallCopyLock !== false;
+    const autoImeOn = Boolean(state.prefs?.kotobaRecallAutoIme);
+    const countPresets = [5, 10, 20, 30, 50];
+    const wrongEmpty = state.kquizScope === "wrong" && wrongCount === 0;
     return `
-      <article class="m-card">
+      <article class="m-card m-kquiz-setup">
         <div class="m-ed-row">
           <span class="m-ed-pill is-ed2">Streak: ${kStats.bestStreak || 0}</span>
           ${best ? `<span class="m-ed-pill is-ed2">Terbaik: ${best.bestPct}%</span>` : ""}
+          ${wrongCount > 0 ? `<span class="m-ed-pill is-ed1">Salah Bab ${state.bab}: ${wrongCount}</span>` : ""}
         </div>
         <div class="m-row-between" style="margin-bottom:8px;">
-          <select id="mSelectKQuizScope" class="m-select">
+          <select id="mSelectKQuizScope" class="m-select" aria-label="Pilih cakupan soal kuis">
             <option value="chapter" ${state.kquizScope === "chapter" ? "selected" : ""}>Bab ${state.bab}</option>
             <option value="unmastered" ${state.kquizScope === "unmastered" ? "selected" : ""}>🎯 Belum Hafal Bab ${state.bab}</option>
             <option value="review" ${state.kquizScope === "review" ? "selected" : ""}>🔁 Ditandai Bab ${state.bab}</option>
-            <option value="all" ${state.kquizScope === "all" ? "selected" : ""}>Semua Bab (26–50)</option>
+            <option value="wrong" ${state.kquizScope === "wrong" ? "selected" : ""}>🔄 Ulangi Kotoba Salah (${wrongCount})</option>
+            <option value="all" ${state.kquizScope === "all" ? "selected" : ""}>Kuis Akhir Kotoba 26–50 (Ujian)</option>
           </select>
-          <select id="mSelectBab" class="m-select" ${state.kquizScope === "all" ? "disabled" : ""}>${babOptionsHtml(state.bab)}</select>
+          <select id="mSelectBab" class="m-select" aria-label="Pilih Bab" ${isExamScope ? "disabled" : ""}>${babOptionsHtml(state.bab)}</select>
         </div>
-        <div class="m-row-between" style="margin-bottom:10px;">
-          <select id="mSelectKQuizMode" class="m-select">
+        <div class="m-row-between" style="margin-bottom:8px;">
+          <select id="mSelectKQuizMode" class="m-select" aria-label="Pilih mode kuis">
             <option value="mcq" ${state.kquizMode === "mcq" ? "selected" : ""}>Pilihan Ganda</option>
             <option value="recall" ${state.kquizMode === "recall" ? "selected" : ""}>Recall Ketik</option>
             <option value="mixed" ${state.kquizMode === "mixed" ? "selected" : ""}>Campuran</option>
           </select>
-          <input type="number" id="mInputKQuizCount" class="m-select" min="1" max="50" value="${state.kquizCount}" title="Jumlah soal 1..50">
+          <select id="mSelectKQuizDir" class="m-select" aria-label="Pilih arah soal">
+            <option value="jp2id" ${state.kquizDir === "jp2id" ? "selected" : ""}>🇯🇵→🇮🇩 Arti Indonesia</option>
+            <option value="id2jp" ${state.kquizDir === "id2jp" ? "selected" : ""}>🇮🇩→🇯🇵 Ketik / Pilih Jepang</option>
+            <option value="mix" ${state.kquizDir === "mix" ? "selected" : ""}>🔀 Campur 2 Arah</option>
+          </select>
         </div>
-        <h2>⚡ Kuis Kotoba (${state.kquizScope === "all" ? "Gabungan 26–50" : `Bab ${state.bab}`})</h2>
-        <button type="button" class="m-btn-primary" id="btnStartMobileKQuiz" style="margin-top:12px;width:100%;">Mulai ${state.kquizCount} Soal</button>
+        <div class="m-kquiz-count-row">
+          <div class="m-chip-row" aria-label="Preset jumlah soal">
+            ${countPresets.map((n) => `<button type="button" class="m-chip m-kquiz-preset ${Number(state.kquizCount) === n ? "is-active" : ""}" data-mkquiz-count="${n}">${n}</button>`).join("")}
+          </div>
+          <input type="number" id="mInputKQuizCount" class="m-select m-kquiz-count-input" min="1" max="50" value="${state.kquizCount}" aria-label="Jumlah soal 1 sampai 50" title="Jumlah soal 1..50">
+        </div>
+        ${
+          !isExamScope
+            ? `
+          <div class="m-kquiz-prefs">
+            <div class="m-setting-label">Opsi Bantu Latihan</div>
+            <div class="m-chip-row">
+              <button type="button" class="m-chip m-kquiz-toggle ${quizEmojiOn ? "is-active" : ""}" id="btnMobToggleQuizEmoji" aria-pressed="${quizEmojiOn}">🖼️ Emoji Petunjuk (🇮🇩→🇯🇵)</button>
+              <button type="button" class="m-chip m-kquiz-toggle ${copyLockOn ? "is-active" : ""}" id="btnMobToggleCopyLock" aria-pressed="${copyLockOn}">🔒 Tulis Ulang Saat Salah</button>
+              <button type="button" class="m-chip m-kquiz-toggle ${autoImeOn ? "is-active" : ""}" id="btnMobToggleAutoIme" aria-pressed="${autoImeOn}">⌨️ Auto-IME Romaji→Kana</button>
+            </div>
+          </div>
+        `
+            : `<div class="m-kquiz-exam-note">📝 Mode Ujian Murni (Bab 26–50): tanpa emoji prompt, tanpa petunjuk, tanpa blok kana, tanpa Copy-Lock, dan tanpa auto-retry.</div>`
+        }
+        ${state.kquizError ? `<div class="m-kquiz-warn" role="alert">${escapeHtml(state.kquizError)}</div>` : ""}
+        ${wrongEmpty ? `<div class="m-kquiz-warn" role="status">Belum ada kotoba salah tercatat di Bab ${state.bab}. Jawab kuis latihan dulu untuk mengisi daftar ulangi salah.</div>` : ""}
+        <h2>⚡ Kuis Kotoba (${isExamScope ? "Kuis Akhir 26–50" : `Bab ${state.bab}`})</h2>
+        <button type="button" class="m-btn-primary" id="btnStartMobileKQuiz" style="margin-top:12px;width:100%;" ${wrongEmpty ? "disabled" : ""}>Mulai ${state.kquizCount} Soal</button>
       </article>
     `;
   }
@@ -1151,11 +1491,15 @@ function renderKotobaQuizTab() {
   if (qz.finished) {
     const ok = qz.qs.filter((_, i) => qz.results[i]?.correct).length;
     const pct = qz.qs.length ? Math.round((ok / qz.qs.length) * 100) : 0;
+    const retryCount = qz.qs.filter((q) => q?._isRetry).length;
+    const wrongAfterSet = new Set(getWrongKotobaIds(prof, `bab_${qz.bab}`));
+    const wrongAfterCount = getKotoba(qz.bab).filter((w) => wrongAfterSet.has(w.id)).length;
     return `
       <article class="m-card">
         <h2>Skor Kotoba: ${pct}% (${ok} / ${qz.qs.length})</h2>
-        <p>Streak sesi: ${qz.streak} · Tersimpan ke profil aktif.</p>
+        <p>Streak sesi: ${qz.streak}${retryCount > 0 ? ` · ${retryCount} ulang otomatis` : ""} · Tersimpan ke profil aktif.</p>
         <button type="button" class="m-btn-primary" id="btnStartMobileKQuiz" style="margin-top:12px;width:100%;">Ulangi Lagi</button>
+        ${!qz.isExam && wrongAfterCount > 0 ? `<button type="button" class="m-btn-soft" id="btnMobRetryWrongKQuiz" style="margin-top:8px;width:100%;">🔄 Ulangi ${wrongAfterCount} Kotoba Salah</button>` : ""}
         <button type="button" class="m-btn-soft" id="btnResetMobileKQuiz" style="margin-top:8px;width:100%;">Pengaturan</button>
       </article>
     `;
@@ -1164,38 +1508,149 @@ function renderKotobaQuizTab() {
   const cur = qz.qs[qz.idx];
   const res = qz.results[qz.idx];
   const jpSpeak = cur.card.kanji || cur.card.kana;
+  const showPromptEmoji = shouldShowKotobaPromptEmoji({
+    scope: qz.scope,
+    mode: cur.kind,
+    dir: cur.dir,
+    emojiSize: mobEmojiSize(),
+    quizEmojiOnId2Jp: Boolean(state.prefs?.kotobaQuizEmojiOnId2Jp)
+  });
+  const canSpeakNow = cur.dir !== "id2jp" || Boolean(res);
+  const hintState =
+    !qz.isExam && cur.kind === "recall"
+      ? buildKotobaHintState(cur.card, qz.hintClicks || 0, cur.dir)
+      : null;
+  const blocksOpen = Boolean(!qz.isExam && cur.kind === "recall" && cur.dir === "id2jp" && qz.kanaBlocksState?.open);
+  const pickedBlockSet = new Set(qz.kanaBlocksState?.pickedIds || []);
+  const autoImeOn = Boolean(!qz.isExam && state.prefs?.kotobaRecallAutoIme);
+  const dirLabel = cur.dir === "id2jp" ? "🇮🇩→🇯🇵" : "🇯🇵→🇮🇩";
+
   return `
     <article class="m-card">
       <div class="m-row-between" style="margin-bottom:8px;">
-        <span class="m-ed-pill is-ed2">${qz.idx + 1}/${qz.qs.length} · ${cur.kind === "recall" ? "Recall" : "MCQ"}</span>
-        <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(jpSpeak)}">🔊</button>
+        <div class="m-chip-row" style="align-items:center;">
+          <span class="m-ed-pill is-ed2">${qz.idx + 1}/${qz.qs.length} · ${cur.kind === "recall" ? "Recall" : "MCQ"} · ${dirLabel}</span>
+          ${cur._isRetry ? `<span class="m-ed-pill is-ed1">🔁 Ulang</span>` : ""}
+          ${qz.isExam ? `<span class="m-ed-pill is-ed1">Ujian</span>` : ""}
+        </div>
+        <div class="m-chip-row" style="align-items:center;">
+          ${canSpeakNow ? `<button type="button" class="m-top-pill" data-mspeak="${escapeHtml(jpSpeak)}" aria-label="Putar audio">🔊</button>` : ""}
+          <button type="button" class="m-top-pill" id="btnResetMobileKQuiz">Tutup</button>
+        </div>
       </div>
       ${
         cur.kind === "mcq"
-          ? `<div class="m-jp">${mobEmojiHtml(cur.card)}${renderFuriganaHtml(cur.prompt)}</div>
-             <div class="romaji">${escapeHtml(cur.romaji)}</div>
-             <div class="m-opt-list">
-               ${cur.options.map((opt, idx) => {
-                 let cls = "m-opt-btn";
-                 if (res) {
-                   if (idx === cur.answer) cls += " is-correct";
-                   else if (idx === res.picked) cls += " is-wrong";
+          ? cur.dir === "id2jp"
+            ? `<div class="m-kquiz-prompt-id">${showPromptEmoji ? mobEmojiHtml(cur.card) : ""}${escapeHtml(cur.prompt)}</div>
+               <div class="m-opt-list">
+                 ${cur.options.map((opt, idx) => {
+                   let cls = "m-opt-btn";
+                   if (res) {
+                     if (idx === cur.answer) cls += " is-correct";
+                     else if (idx === res.picked) cls += " is-wrong";
+                   }
+                   return `<button type="button" class="${cls}" data-mkquiz-opt="${idx}" ${res ? "disabled" : ""}>
+                     <span class="m-jp">${renderFuriganaHtml(opt.text)}</span>
+                     ${opt.sub ? `<span class="m-opt-sub">${escapeHtml(opt.sub)}</span>` : ""}
+                   </button>`;
+                 }).join("")}
+               </div>`
+            : `<div class="m-jp">${showPromptEmoji ? mobEmojiHtml(cur.card) : ""}${renderFuriganaHtml(cur.prompt)}</div>
+               ${cur.romaji ? `<div class="romaji">${escapeHtml(cur.romaji)}</div>` : ""}
+               <div class="m-opt-list">
+                 ${cur.options.map((opt, idx) => {
+                   let cls = "m-opt-btn";
+                   if (res) {
+                     if (idx === cur.answer) cls += " is-correct";
+                     else if (idx === res.picked) cls += " is-wrong";
+                   }
+                   return `<button type="button" class="${cls}" data-mkquiz-opt="${idx}" ${res ? "disabled" : ""}>${escapeHtml(opt.text)}</button>`;
+                 }).join("")}
+               </div>`
+          : `<p class="m-kquiz-hint-lbl">${escapeHtml(cur.hint || "")}</p>
+             ${
+               cur.dir === "jp2id"
+                 ? `<div class="m-jp m-kquiz-prompt-jp">${renderFuriganaHtml(cur.prompt)}</div>
+                    ${cur.kanaSub ? `<div class="m-kquiz-kanasub">${escapeHtml(cur.kanaSub)}</div>` : ""}`
+                 : `<h2 class="m-kquiz-prompt-id">${showPromptEmoji ? mobEmojiHtml(cur.card) : ""}"${escapeHtml(cur.prompt)}"</h2>`
+             }
+             ${
+               !qz.isExam && !res
+                 ? `
+               <div class="m-kquiz-aid-row">
+                 <button type="button" class="m-chip m-kquiz-aid-btn" id="btnMobKQuizHint" ${!hintState || !hintState.hasMore || hintState.maxReveal === 0 ? "disabled" : ""}>${
+                   hintState && hintState.maxReveal === 0
+                     ? "💡 Kata Pendek"
+                     : `💡 Petunjuk (${hintState?.revealedCount || 0}/${hintState?.maxReveal || 0})`
+                 }</button>
+                 ${
+                   cur.dir === "id2jp"
+                     ? `<button type="button" class="m-chip m-kquiz-aid-btn ${blocksOpen ? "is-active" : ""}" id="btnMobToggleKanaBlocks" aria-pressed="${blocksOpen}">🧩 Susun Blok Kana</button>
+                        <button type="button" class="m-chip m-kquiz-aid-btn ${autoImeOn ? "is-active" : ""}" id="btnMobToggleAutoImeInline" aria-pressed="${autoImeOn}">⌨️ IME: ${autoImeOn ? "ON" : "OFF"}</button>`
+                     : ""
                  }
-                 return `<button type="button" class="${cls}" data-mkquiz-opt="${idx}" ${res ? "disabled" : ""}>${escapeHtml(opt.text)}</button>`;
-               }).join("")}
-             </div>`
-          : `<p style="font-size:12px;">${escapeHtml(cur.hint)}</p>
-             <h2 style="margin-top:4px;">${mobEmojiHtml(cur.card)}"${escapeHtml(cur.prompt)}"</h2>
-             <input type="text" id="mInputRecallAnswer" class="m-select" style="width:100%;margin-top:8px;" placeholder="Ketik hiragana/kanji/romaji..." value="${escapeHtml(qz.recallDraft || "")}" ${res ? "disabled" : ""}>
-             <button type="button" class="m-btn-primary" id="btnCheckMobileRecall" style="margin-top:8px;width:100%;" ${res ? "disabled" : ""}>Cek Jawaban</button>`
+               </div>
+               ${
+                 hintState && hintState.revealedCount > 0
+                   ? `<div class="m-kquiz-hint-box">💡 Petunjuk (${hintState.revealedCount}/${hintState.maxReveal}): <strong class="m-kquiz-hint-masked">${escapeHtml(hintState.masked)}</strong></div>`
+                   : ""
+               }
+               ${
+                 blocksOpen && qz.kanaBlocksState
+                   ? `
+                 <div class="m-kblocks-panel">
+                   <div class="m-kblocks-head">
+                     <span>${qz.kanaBlocksState.autoOpened ? "🧩 Terbuka otomatis (2× salah beruntun) — susun kana:" : "🧩 Ketuk blok kana secara berurutan:"}</span>
+                   </div>
+                   <div class="m-kblocks-grid">
+                     ${(qz.kanaBlocksState.blocks || []).map((b) => `
+                       <button type="button" class="m-kblock-btn ${pickedBlockSet.has(b.id) ? "is-picked" : ""}" data-mkblock-id="${escapeHtml(b.id)}">${escapeHtml(b.text)}</button>
+                     `).join("")}
+                   </div>
+                   <div class="m-kblocks-actions">
+                     <button type="button" class="m-chip m-kquiz-aid-btn" id="btnMobKanaBlockBack" ${(qz.kanaBlocksState.pickedIds || []).length === 0 ? "disabled" : ""}>⌫ Hapus 1</button>
+                     <button type="button" class="m-chip m-kquiz-aid-btn" id="btnMobKanaBlockClear" ${(qz.kanaBlocksState.pickedIds || []).length === 0 ? "disabled" : ""}>🗑️ Reset Blok</button>
+                   </div>
+                 </div>
+               `
+                   : ""
+               }
+             `
+                 : ""
+             }
+             <input type="text" id="mInputRecallAnswer" class="m-select m-kquiz-input" style="width:100%;margin-top:8px;" placeholder="${escapeHtml(cur.placeholder || (cur.dir === "jp2id" ? "Ketik arti Bahasa Indonesia..." : "Ketik hiragana/kanji/romaji..."))}" value="${escapeHtml(qz.recallDraft || "")}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${res ? "disabled" : ""}>
+             <button type="button" class="m-btn-primary m-kquiz-submit" id="btnCheckMobileRecall" style="margin-top:8px;width:100%;" ${res ? "disabled" : ""}>Cek Jawaban</button>`
       }
       ${
         res
-          ? `<div class="m-explain">
+          ? `<div class="m-explain ${res.correct ? "is-correct-state" : "is-wrong-state"}">
                <strong>${res.correct ? "✅ Benar!" : "❌ Belum tepat."}</strong> ${mobEmojiHtml(cur.card)}${renderFuriganaHtml(jpSpeak)} (${escapeHtml(cur.card.romaji || "")}) = ${escapeHtml(cur.card.arti)}
+               ${res.retryQueued ? `<div class="m-kquiz-retry-note">🔁 Dijadwalkan ulang +${res.retryOffset} soal lagi${res.usedHint ? " (pakai petunjuk)" : ""}.</div>` : ""}
+               ${res.shouldAutoOpenBlocks && cur.dir === "id2jp" ? `<div class="m-kquiz-retry-note">🧩 Susun Blok Kana akan otomatis terbuka saat kata ini muncul lagi!</div>` : ""}
              </div>
-             <button type="button" class="m-btn-primary" id="btnNextMobileKQuiz" style="margin-top:10px;width:100%;">${
-               qz.idx + 1 < qz.qs.length ? "Soal Berikutnya →" : "Simpan & Lihat Hasil"
+             ${
+               !qz.isExam && cur.kind === "recall" && !res.correct && res.copyLocked
+                 ? `
+               <div class="m-copylock-box">
+                 <div class="m-copylock-title">🔒 <strong>Copy-Lock Aktif:</strong> Ketik ulang jawaban yang benar 1× untuk membuka tombol Lanjut.</div>
+                 ${
+                   cur.dir === "id2jp"
+                     ? `<div class="m-copylock-target m-jp">${renderFuriganaHtml(jpSpeak)} <span class="m-kquiz-kanasub">(${escapeHtml(cur.card.kana || "")}${cur.card.romaji ? ` · ${escapeHtml(cur.card.romaji)}` : ""})</span></div>`
+                     : `<div class="m-copylock-target">${escapeHtml(cur.card.arti || "")}</div>`
+                 }
+                 <input type="text" id="mInputCopyLock" class="m-select m-kquiz-input" style="width:100%;margin-top:6px;" placeholder="${cur.dir === "jp2id" ? "Ketik ulang arti yang benar..." : "Ketik ulang kana/kanji/romaji..."}" value="${escapeHtml(qz.copyLockDraft || "")}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+                 ${qz.copyLockError ? `<div class="m-copylock-err" role="alert">${escapeHtml(qz.copyLockError)}</div>` : ""}
+                 <button type="button" class="m-btn-primary m-kquiz-submit" id="btnMobVerifyCopyLock" style="margin-top:8px;width:100%;">🔓 Cek &amp; Buka Tombol Lanjut</button>
+               </div>
+             `
+                 : ""
+             }
+             <button type="button" class="m-btn-primary m-kquiz-submit" id="btnNextMobileKQuiz" style="margin-top:10px;width:100%;" ${res.copyLocked ? "disabled" : ""}>${
+               res.copyLocked
+                 ? "🔒 Selesaikan Copy-Lock Dulu"
+                 : qz.idx + 1 < qz.qs.length
+                 ? "Soal Berikutnya →"
+                 : "Simpan & Lihat Hasil"
              }</button>`
           : ""
       }
@@ -1341,19 +1796,71 @@ function getMobileKaiwa(bab) {
   return formal;
 }
 
-function renderMobChoukaiSubView(support) {
+function renderMobChoukaiAudioGateHtml(bab, chData, support) {
+  const s = support || assessAudioSupport(window);
+  const hardWarn = Boolean(state.choukaiAudioWarned) || !s.canPlay;
+  const statusCls = s.tone === "danger" ? "is-danger" : s.tone === "warn" ? "is-warn" : "is-ok";
+  const statusText = state.choukaiTestStatusText || "Memutar contoh: 「こんにちは。テストです。」";
+
+  return `
+    <article class="m-card m-choukai-gate">
+      <div class="m-row-between">
+        <select id="mSelectBab" class="m-select" aria-label="Pilih Bab Choukai">${babOptionsHtml(bab)}</select>
+        <span class="m-ed-pill is-ed2">${(chData?.questions || []).length} Soal</span>
+      </div>
+      <div class="m-choukai-gate-head">
+        <span class="m-choukai-gate-icon" aria-hidden="true">🎧</span>
+        <div>
+          <h2>Pastikan Suara Jepang Terdengar Dulu</h2>
+          <p>${renderFuriganaHtml(chData?.title || `聴解 Bab ${bab}`)}</p>
+        </div>
+      </div>
+      <div class="m-choukai-gate-status ${statusCls}" role="status">
+        <strong>${escapeHtml(s.title)}</strong>
+        <div>${escapeHtml(s.message)}</div>
+      </div>
+      ${
+        hardWarn
+          ? `
+        <div class="m-choukai-gate-warn" role="alert">
+          <strong>⚠️ Audio Tidak Terdeteksi — Choukai Tidak Disarankan</strong>
+          <p>Choukai dirancang untuk melatih pendengaran tanpa bantuan teks sebelum menjawab.</p>
+          <ul>
+            <li>Periksa volume media perangkat dan pastikan tidak sedang mode senyap.</li>
+            <li>Aktifkan paket suara TTS Bahasa Jepang (<code>ja-JP</code>) di setelan perangkat.</li>
+            <li>Gunakan Chrome, Edge, atau Safari terbaru untuk dukungan suara Jepang yang stabil.</li>
+          </ul>
+        </div>
+      `
+          : ""
+      }
+      <button type="button" class="m-btn-primary" id="btnMobChoukaiTestAudio" style="width:100%;">🔊 Tes Bunyi Audio Sekarang</button>
+      <p id="mChoukaiTestStatus" style="font-size:12px;color:var(--color-ink-muted);">${escapeHtml(statusText)}</p>
+      ${
+        state.choukaiAudioTested
+          ? `
+        <div class="m-choukai-gate-actions">
+          <button type="button" class="m-btn-primary m-btn-ok" id="btnMobChoukaiAudioOk">✓ Suara Terdengar Jelas → Masuk Choukai</button>
+          <button type="button" class="m-btn-soft m-btn-danger" id="btnMobChoukaiAudioFail">✕ Tidak Bunyi / Patah-Patah</button>
+        </div>
+      `
+          : ""
+      }
+      <div class="m-choukai-gate-fallback">
+        <button type="button" class="m-btn-soft" id="btnMobChoukaiGoKaiwa">💬 Buka Kaiwa Teks</button>
+        <button type="button" class="m-btn-soft" id="btnMobChoukaiForceTranscript">📜 Tetap Lanjut Mode Transkrip</button>
+        ${hardWarn ? `<button type="button" class="m-btn-soft" id="btnMobChoukaiRetryAudio">🔄 Tes Ulang Deteksi Audio</button>` : ""}
+      </div>
+    </article>
+  `;
+}
+
+function renderMobChoukaiTab() {
+  const support = assessAudioSupport(window);
   const bab = state.bab;
   const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(bab)];
-  const styleChips = `
-    <div class="m-chip-row" style="margin-top:8px;">
-      <button type="button" class="m-chip" data-mkstyle="formal">👔 Sopan</button>
-      <button type="button" class="m-chip" data-mkstyle="casual">😎 Kasual</button>
-      <button type="button" class="m-chip" data-mkstyle="situasi">🌍 10 Situasi</button>
-      <button type="button" class="m-chip is-active" data-mkstyle="choukai">🎧 Choukai (4)</button>
-    </div>
-  `;
   if (!chData || !Array.isArray(chData.questions) || chData.questions.length === 0) {
-    return `<article class="m-card"><select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>${styleChips}<p style="margin-top:10px;">Soal Choukai Bab ${bab} belum tersedia.</p></article>`;
+    return `<article class="m-card"><select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select><p style="margin-top:10px;">Soal Choukai Bab ${bab} belum tersedia.</p></article>`;
   }
 
   const saved = getActiveProfile().choukai?.[String(bab)];
@@ -1363,11 +1870,14 @@ function renderMobChoukaiSubView(support) {
       questions: chData.questions,
       idx: 0,
       answers: {},
-      peekTranscript: !support.canPlay,
+      peekTranscript: Boolean(state.choukaiForceTranscript),
       finished: false
     };
   }
   const ses = state.choukaiSession;
+  if (!ses.finished && !state.choukaiAudioVerified) {
+    return renderMobChoukaiAudioGateHtml(bab, chData, support);
+  }
   const isPlaying = Boolean(state.kaiwaActiveId && state.kaiwaActiveId.startsWith("m-choukai-"));
 
   if (ses.finished) {
@@ -1375,13 +1885,12 @@ function renderMobChoukaiSubView(support) {
     const pct = ses.questions.length ? Math.round((ok / ses.questions.length) * 100) : 0;
     return `
       <article class="m-card">
-        <div class="m-row-between" style="margin-bottom:6px;">
+        <div class="m-row-between">
           <select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>
           ${saved ? `<span class="m-ed-pill is-ed2">Terbaik: ${saved.bestPct}%</span>` : ""}
         </div>
-        ${styleChips}
       </article>
-      ${renderMobAudioSupportBannerHtml(support, { showChoukaiHint: true })}
+      ${renderMobAudioSupportBannerHtml(support, { showChoukaiHint: false })}
       <article class="m-card">
         <h2>🎧 Skor Choukai Bab ${bab}: ${pct}% (${ok}/${ses.questions.length})</h2>
         <p style="font-size:12.5px;">Tersimpan ke Riwayat &amp; Achievement profil aktif.</p>
@@ -1393,25 +1902,30 @@ function renderMobChoukaiSubView(support) {
   const q = ses.questions[ses.idx];
   const picked = ses.answers[ses.idx];
   const answered = picked !== undefined;
-  const showTranscript = Boolean(answered || ses.peekTranscript || !support.canPlay);
+  const revealQuestion = Boolean(answered || state.choukaiForceTranscript);
+  const showTranscript = Boolean(answered || ses.peekTranscript || state.choukaiForceTranscript);
   const letters = ["A", "B", "C", "D"];
 
   const transcriptHtml = showTranscript
     ? `
       <div class="m-item-list" style="margin-top:8px;">
-        ${(q.audioLines || []).map((l, li) => `
+        ${(q.audioLines || []).map((l, li) => {
+          const lineRomaji = l.romaji || jpFuriganaToRomaji(l.jp || "");
+          return `
           <div class="m-item-card">
             <div class="m-row-between">
               <strong style="font-size:12px;color:var(--color-accent);">${renderFuriganaHtml(l.speaker || "")}</strong>
               <button type="button" class="m-top-pill" data-mchoukai-speak="${li}" ${!support.canPlay ? "disabled" : ""}>🔊</button>
             </div>
             <div class="m-jp" style="font-size:15px;">${renderFuriganaHtml(l.jp || "")}</div>
+            ${lineRomaji ? `<div class="romaji" style="font-size:12px;">${escapeHtml(lineRomaji)}</div>` : ""}
             <div style="font-size:12px;color:var(--color-ink-muted);">🇮🇩 ${escapeHtml(l.id || "")}</div>
           </div>
-        `).join("")}
+        `;
+        }).join("")}
       </div>
     `
-    : `<p style="font-size:11.5px;color:var(--color-ink-muted);margin-top:6px;">🙈 Transkrip disembunyikan selama menjawab. Ketuk Putar Audio atau Intip Transkrip.</p>`;
+    : `<p style="font-size:11.5px;color:var(--color-ink-muted);margin-top:6px;">🙈 Transkrip disembunyikan selama menjawab. Dengarkan dialog &amp; pertanyaan di bawah.</p>`;
 
   return `
     <article class="m-card">
@@ -1420,24 +1934,45 @@ function renderMobChoukaiSubView(support) {
         <span class="m-ed-pill is-ed2">${ses.idx + 1}/${ses.questions.length} · ${escapeHtml(q.mondaiType)}</span>
       </div>
       <h2>${renderFuriganaHtml(chData.title || `聴解 Bab ${bab}`)}</h2>
-      ${styleChips}
-      <div style="margin-top:8px;">${renderMobAudioSupportBannerHtml(support, { showChoukaiHint: true })}</div>
-      <p style="font-size:12px;margin-top:6px;"><strong>Situasi:</strong> ${escapeHtml(q.situation || "")}</p>
+      ${
+        !revealQuestion
+          ? `<p style="font-size:12.5px;margin-top:6px;color:var(--color-ink-muted);">🎧 Mode Uji Dengar Murni — Situasi &amp; pertanyaan dibacakan lewat audio, teks terbuka setelah kamu menjawab.</p>`
+          : ""
+      }
       <div class="m-chip-row" style="margin-top:8px;">
         ${
           isPlaying
             ? `<button type="button" class="m-btn-soft" id="btnMobStopKaiwa">⏹ Hentikan Audio</button>`
-            : `<button type="button" class="m-btn-primary" id="btnMobPlayChoukai" ${!support.canPlay ? "disabled" : ""}>▶ Putar Audio (${(q.audioLines || []).length})</button>`
+            : `<button type="button" class="m-btn-primary" id="btnMobPlayChoukai" ${!support.canPlay ? "disabled" : ""}>▶ Putar Audio (${(q.audioLines || []).length}${q.prompt ? "+1" : ""})</button>`
         }
-        ${!answered ? `<button type="button" class="m-btn-soft" id="btnMobChoukaiTranscript">${ses.peekTranscript ? "🙈 Tutup Transkrip" : "👀 Transkrip"}</button>` : ""}
+        ${!answered ? `<button type="button" class="m-btn-soft" id="btnMobChoukaiTranscript">${ses.peekTranscript ? "🙈 Tutup Transkrip" : "👀 Mode Transkrip"}</button>` : ""}
+        <button type="button" class="m-btn-soft" id="btnMobChoukaiOpenGate">${state.choukaiForceTranscript ? "🎧 Mode Dengar" : "🎧 Tes Audio"}</button>
       </div>
       ${state.kaiwaStatus ? `<p style="font-size:11.5px;margin-top:6px;color:var(--zone-amber-fg);">${escapeHtml(state.kaiwaStatus)}</p>` : ""}
       ${transcriptHtml}
     </article>
 
     <article class="m-card">
-      <div class="m-jp" style="font-size:16.5px;">${renderFuriganaHtml(q.prompt || "")}</div>
-      ${answered && q.promptId ? `<div style="font-size:12.5px;color:var(--color-accent);margin-top:4px;">🇮🇩 ${escapeHtml(q.promptId)}</div>` : ""}
+      ${
+        !revealQuestion
+          ? `
+        <div class="m-choukai-listen-card">
+          <p>Pertanyaan dibacakan melalui audio — dengarkan dialog &amp; pertanyaan sebelum memilih A/B/C/D.</p>
+          <button type="button" class="m-btn-soft" id="btnMobPlayChoukaiPrompt" ${!support.canPlay ? "disabled" : ""}>🔊 Putar Ulang Pertanyaan</button>
+        </div>
+      `
+          : `
+        ${q.situation ? `<div class="m-choukai-situation-box"><strong>Situasi:</strong> ${escapeHtml(q.situation)}</div>` : ""}
+        <div class="m-row-between" style="align-items:flex-start;gap:8px;">
+          <div style="flex:1;min-width:0;">
+            <div class="m-jp" style="font-size:16.5px;">${renderFuriganaHtml(q.prompt || "")}</div>
+            <div class="romaji" style="font-size:12.5px;margin-top:2px;">${escapeHtml(q.promptRomaji || jpFuriganaToRomaji(q.prompt || ""))}</div>
+          </div>
+          <button type="button" class="m-top-pill" id="btnMobPlayChoukaiPrompt" title="Putar ulang pertanyaan" ${!support.canPlay ? "disabled" : ""}>🔊</button>
+        </div>
+        ${answered && q.promptId ? `<div style="font-size:12.5px;color:var(--color-accent);margin-top:4px;">🇮🇩 ${escapeHtml(q.promptId)}</div>` : ""}
+      `
+      }
       <div class="m-opt-list">
         ${(q.options || []).map((opt, idx) => {
           let cls = "m-opt-btn";
@@ -1446,15 +1981,17 @@ function renderMobChoukaiSubView(support) {
             else if (idx === picked) cls += " is-wrong";
           }
           const optId = answered && Array.isArray(q.optionsId) && q.optionsId[idx] ? q.optionsId[idx] : "";
+          const optRomaji = (Array.isArray(q.optionsRomaji) && q.optionsRomaji[idx]) || jpFuriganaToRomaji(opt);
           return `
             <button type="button" class="${cls}" data-mch-opt="${idx}" ${answered ? "disabled" : ""}>
               <div><strong>${letters[idx] || idx + 1}.</strong> ${renderFuriganaHtml(opt)}</div>
+              ${optRomaji ? `<div class="romaji" style="font-size:12.5px;margin-top:2px;">${escapeHtml(optRomaji)}</div>` : ""}
               ${optId ? `<div style="font-size:12px;color:var(--color-ink-muted);margin-top:2px;">🇮🇩 ${escapeHtml(optId)}</div>` : ""}
             </button>
           `;
         }).join("")}
       </div>
-      ${answered ? renderMobileExplainBox(q, picked, { showRomaji: false }) : ""}
+      ${answered ? renderMobileExplainBox(q, picked, { showRomaji: state.prefs?.readingAid === "romaji" }) : ""}
       ${answered ? `<button type="button" class="m-btn-primary" id="btnMobNextChoukai" style="margin-top:10px;width:100%;">${ses.idx + 1 < ses.questions.length ? "Soal Berikutnya →" : "Simpan Skor Choukai"}</button>` : ""}
     </article>
   `;
@@ -1462,9 +1999,6 @@ function renderMobChoukaiSubView(support) {
 
 function renderKaiwaTab() {
   const audioSupport = assessAudioSupport(window);
-  if (state.kaiwaStyle === "choukai") {
-    return renderMobChoukaiSubView(audioSupport);
-  }
   const kaiwa = getMobileKaiwa(state.bab);
   if (!kaiwa) return `<article class="m-card"><p>Kaiwa Bab ${state.bab} belum ada.</p></article>`;
 
@@ -1576,7 +2110,6 @@ function renderKaiwaTab() {
         <button type="button" class="m-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-mkstyle="formal">👔 Sopan</button>
         <button type="button" class="m-chip ${isCasual ? "is-active" : ""}" data-mkstyle="casual">😎 Kasual</button>
         <button type="button" class="m-chip ${isSituasi ? "is-active" : ""}" data-mkstyle="situasi">🌍 10 Situasi</button>
-        <button type="button" class="m-chip" data-mkstyle="choukai">🎧 Choukai (4)</button>
         <button type="button" class="m-chip ${withIntro ? "is-active" : ""}" id="btnMobToggleIntro">🎙️ Intro CD: ${withIntro ? "ON" : "OFF"}</button>
         <button type="button" class="m-chip ${state.kaiwaListenRepeat ? "is-active" : ""}" id="btnMobToggleLR">🔁 Jeda 4 dtk</button>
         <button type="button" class="m-chip ${state.kaiwaHideId ? "is-active" : ""}" id="btnMobToggleHideId">🙈 Arti ID</button>
@@ -2095,6 +2628,7 @@ function renderTab() {
   else if (state.tab === "kquiz") main.innerHTML = renderKotobaQuizTab();
   else if (state.tab === "mquiz") main.innerHTML = renderModuleQuizTab();
   else if (state.tab === "kaiwa") main.innerHTML = renderKaiwaTab();
+  else if (state.tab === "choukai") main.innerHTML = renderMobChoukaiTab();
   else if (state.tab === "refs") main.innerHTML = renderRefsTab();
   else if (state.tab === "kanji") main.innerHTML = renderKanjiTab();
   if (state.tab === "kanji" && state.kanjiSubMode === "write" && state.kanjiWriteSession && !state.kanjiWriteSession.finished) {
@@ -2103,7 +2637,7 @@ function renderTab() {
 }
 
 function switchTab(nextTab) {
-  if (!isMobileTabAllowed(nextTab)) return;
+  if (!isMobileTabAllowed(nextTab) && nextTab !== "choukai") return;
   stopSpeech();
   state.tab = nextTab;
   syncChrome();
@@ -2145,6 +2679,7 @@ function bindEvents() {
     state.prefs.readingAid = READING_AID_MODES[(idx + 1) % READING_AID_MODES.length];
     syncChrome();
     showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
+    renderTab();
   });
 
   $("btnMobLegacyEdition")?.addEventListener("click", () => {
@@ -2196,12 +2731,19 @@ function bindEvents() {
       state.kotobaWave = e.target.value;
     } else if (e.target.id === "mSelectKQuizScope") {
       state.kquizScope = e.target.value;
+      state.kquizError = "";
       renderTab();
     } else if (e.target.id === "mSelectKQuizMode") {
       state.kquizMode = e.target.value;
+      state.kquizError = "";
+    } else if (e.target.id === "mSelectKQuizDir") {
+      state.kquizDir = e.target.value;
+      state.kquizError = "";
     } else if (e.target.id === "mInputKQuizCount") {
       state.kquizCount = clampKotobaQuizCount(e.target.value);
+      state.kquizError = "";
       e.target.value = String(state.kquizCount);
+      renderTab();
     } else if (e.target.id === "mSelectKaiwaMute") {
       state.kaiwaMuteGender = e.target.value;
     } else if (e.target.id === "mSelectKaiwaSituasi") {
@@ -2231,7 +2773,54 @@ function bindEvents() {
         inp.setSelectionRange(inp.value.length, inp.value.length);
       }
     } else if (e.target.id === "mInputRecallAnswer" && state.kquiz) {
-      state.kquiz.recallDraft = e.target.value;
+      const cur = state.kquiz.qs?.[state.kquiz.idx];
+      let val = e.target.value;
+      if (
+        !state.kquiz.isExam &&
+        state.prefs?.kotobaRecallAutoIme &&
+        cur?.dir === "id2jp" &&
+        !e.isComposing
+      ) {
+        const converted = convertLiveRomajiInput(val);
+        if (converted !== val) {
+          val = converted;
+          e.target.value = val;
+        }
+      }
+      state.kquiz.recallDraft = val;
+    } else if (e.target.id === "mInputCopyLock" && state.kquiz) {
+      const cur = state.kquiz.qs?.[state.kquiz.idx];
+      let val = e.target.value;
+      if (
+        !state.kquiz.isExam &&
+        state.prefs?.kotobaRecallAutoIme &&
+        cur?.dir === "id2jp" &&
+        !e.isComposing
+      ) {
+        const converted = convertLiveRomajiInput(val);
+        if (converted !== val) {
+          val = converted;
+          e.target.value = val;
+        }
+      }
+      state.kquiz.copyLockDraft = val;
+      state.kquiz.copyLockError = "";
+    }
+  });
+
+  $("mApp")?.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || e.isComposing) return;
+    if (
+      e.target.id === "mInputRecallAnswer" &&
+      state.kquiz &&
+      !state.kquiz.finished &&
+      !state.kquiz.results[state.kquiz.idx]
+    ) {
+      e.preventDefault();
+      submitMobileKotobaRecall();
+    } else if (e.target.id === "mInputCopyLock" && state.kquiz && !state.kquiz.finished) {
+      e.preventDefault();
+      verifyMobileKotobaCopyLock();
     }
   });
 
@@ -2252,7 +2841,7 @@ function bindEvents() {
     if (mkStyleBtn) {
       stopSpeech();
       const v = mkStyleBtn.getAttribute("data-mkstyle");
-      state.kaiwaStyle = v === "casual" || v === "situasi" || v === "choukai" ? v : "formal";
+      state.kaiwaStyle = v === "casual" || v === "situasi" ? v : "formal";
       state.kaiwaQuiz = null;
       renderTab();
       return;
@@ -2263,8 +2852,8 @@ function bindEvents() {
       const wt = mWeakBtn.getAttribute("data-mweak-tab") || "mquiz";
       const wk = mWeakBtn.getAttribute("data-mweak-kind") || "";
       setBabRoute(wb);
-      if (wk === "choukai") state.kaiwaStyle = "choukai";
-      switchTab(isMobileTabAllowed(wt) ? wt : "kotoba");
+      if (wk === "choukai") switchTab("choukai");
+      else switchTab(isMobileTabAllowed(wt) || wt === "choukai" ? wt : "kotoba");
       return;
     }
     const mchSpeak = e.target.closest("[data-mchoukai-speak]");
@@ -2544,8 +3133,35 @@ function bindEvents() {
     if (emojiBtn) {
       const sz = emojiBtn.getAttribute("data-memoji");
       if (KOTOBA_EMOJI_SIZES.includes(sz)) {
+        if (sz !== "off") state.prevKotobaEmojiSize = sz;
         state.prefs.kotobaEmojiSize = sz;
-        showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
+        savePrefs();
+        renderTab();
+      }
+      return;
+    }
+    const kqCountBtn = e.target.closest("[data-mkquiz-count]");
+    if (kqCountBtn) {
+      state.kquizCount = clampKotobaQuizCount(kqCountBtn.getAttribute("data-mkquiz-count"));
+      state.kquizError = "";
+      renderTab();
+      return;
+    }
+    const kBlockBtn = e.target.closest("[data-mkblock-id]");
+    if (
+      kBlockBtn &&
+      state.kquiz &&
+      !state.kquiz.isExam &&
+      !state.kquiz.finished &&
+      !state.kquiz.results[state.kquiz.idx]
+    ) {
+      const st = state.kquiz.kanaBlocksState;
+      if (st) {
+        const bid = kBlockBtn.getAttribute("data-mkblock-id");
+        const existingIdx = st.pickedIds.indexOf(bid);
+        if (existingIdx >= 0) st.pickedIds.splice(existingIdx, 1);
+        else st.pickedIds.push(bid);
+        syncDraftFromKanaBlocks(state.kquiz);
         renderTab();
       }
       return;
@@ -2555,12 +3171,7 @@ function bindEvents() {
       const picked = Number(kqBtn.getAttribute("data-mkquiz-opt"));
       const cur = state.kquiz.qs[state.kquiz.idx];
       const ok = picked === cur.answer;
-      state.kquiz.results[state.kquiz.idx] = { picked, correct: ok };
-      state.kquiz.streak = ok ? state.kquiz.streak + 1 : 0;
-      const prof = getActiveProfile();
-      prof.kotoba.totalPlayed = (prof.kotoba.totalPlayed || 0) + 1;
-      prof.kotoba.bestStreak = Math.max(prof.kotoba.bestStreak || 0, state.kquiz.streak);
-      showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+      recordKotobaQuizAttempt(cur, ok, picked, false);
       renderTab();
       return;
     }
@@ -2684,23 +3295,66 @@ function bindEvents() {
     } else if (id === "btnResetMobileFlash") {
       state.flashSession = null;
       renderTab();
+    } else if (id === "btnMobQuickToggleEmoji") {
+      toggleQuickKotobaEmoji();
+    } else if (id === "btnMobToggleQuizEmoji") {
+      state.prefs.kotobaQuizEmojiOnId2Jp = !state.prefs.kotobaQuizEmojiOnId2Jp;
+      savePrefs();
+      renderTab();
+    } else if (id === "btnMobToggleCopyLock") {
+      state.prefs.kotobaRecallCopyLock = !(state.prefs.kotobaRecallCopyLock !== false);
+      savePrefs();
+      renderTab();
+    } else if (id === "btnMobToggleAutoIme" || id === "btnMobToggleAutoImeInline") {
+      state.prefs.kotobaRecallAutoIme = !state.prefs.kotobaRecallAutoIme;
+      savePrefs();
+      renderTab();
     } else if (id === "btnStartMobileKQuiz") {
       buildKotobaQuiz(state.bab);
       renderTab();
-    } else if (id === "btnCheckMobileRecall" && state.kquiz) {
-      const cur = state.kquiz.qs[state.kquiz.idx];
-      const ok = isRecallAnswerCorrect(cur.card, state.kquiz.recallDraft || "");
-      state.kquiz.results[state.kquiz.idx] = { picked: state.kquiz.recallDraft || "", correct: ok };
-      state.kquiz.streak = ok ? state.kquiz.streak + 1 : 0;
-      const prof = getActiveProfile();
-      prof.kotoba.totalPlayed = (prof.kotoba.totalPlayed || 0) + 1;
-      prof.kotoba.bestStreak = Math.max(prof.kotoba.bestStreak || 0, state.kquiz.streak);
-      showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+    } else if (id === "btnMobRetryWrongKQuiz") {
+      state.kquizScope = "wrong";
+      buildKotobaQuiz(state.bab);
       renderTab();
+    } else if (
+      id === "btnMobKQuizHint" &&
+      state.kquiz &&
+      !state.kquiz.isExam &&
+      !state.kquiz.finished &&
+      !state.kquiz.results[state.kquiz.idx]
+    ) {
+      const cur = state.kquiz.qs[state.kquiz.idx];
+      const nextClicks = (state.kquiz.hintClicks || 0) + 1;
+      const h = buildKotobaHintState(cur.card, nextClicks, cur.dir);
+      state.kquiz.hintClicks = h.clicks;
+      renderTab();
+    } else if (id === "btnMobToggleKanaBlocks") {
+      toggleMobileKanaBlocks();
+    } else if (
+      id === "btnMobKanaBlockBack" &&
+      state.kquiz?.kanaBlocksState &&
+      !state.kquiz.results[state.kquiz.idx]
+    ) {
+      state.kquiz.kanaBlocksState.pickedIds.pop();
+      syncDraftFromKanaBlocks(state.kquiz);
+      renderTab();
+    } else if (
+      id === "btnMobKanaBlockClear" &&
+      state.kquiz?.kanaBlocksState &&
+      !state.kquiz.results[state.kquiz.idx]
+    ) {
+      state.kquiz.kanaBlocksState.pickedIds = [];
+      state.kquiz.recallDraft = "";
+      renderTab();
+    } else if (id === "btnCheckMobileRecall" && state.kquiz) {
+      submitMobileKotobaRecall();
+    } else if (id === "btnMobVerifyCopyLock" && state.kquiz) {
+      verifyMobileKotobaCopyLock();
     } else if (id === "btnNextMobileKQuiz" && state.kquiz) {
+      if (state.kquiz.results[state.kquiz.idx]?.copyLocked) return;
       if (state.kquiz.idx + 1 < state.kquiz.qs.length) {
         state.kquiz.idx += 1;
-        state.kquiz.recallDraft = "";
+        prepareCurrentKQuizQuestion();
       } else {
         state.kquiz.finished = true;
         const ok = state.kquiz.qs.filter((_, i) => state.kquiz.results[i]?.correct).length;
@@ -2715,11 +3369,12 @@ function bindEvents() {
           correct: ok,
           total: state.kquiz.qs.length
         });
-        showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+        saveProfile();
       }
       renderTab();
     } else if (id === "btnResetMobileKQuiz") {
       state.kquiz = null;
+      state.kquizError = "";
       renderTab();
     } else if (id === "btnStartMobileKanjiQuiz") {
       const allFull = window.MNN_N4_KANJI || [];
@@ -2882,6 +3537,74 @@ function bindEvents() {
       renderTab();
     } else if (id === "btnMobPlayAllKaiwa") {
       playMobileKaiwa(getMobileKaiwa(state.bab));
+    } else if (id === "btnMobChoukaiTestAudio") {
+      state.choukaiAudioTested = true;
+      state.choukaiTestStatusText = "🔊 Memutar contoh: 「こんにちは。テストです。」...";
+      renderTab();
+      speakJa("こんにちは。テストです。", {
+        gender: "female",
+        slot: 0,
+        tempo: "normal",
+        onStart: () => {
+          state.choukaiTestStatusText = "🔊 Sedang memutar 「こんにちは。テストです。」 — dengarkan apakah suara terdengar jelas.";
+          const el = $("mChoukaiTestStatus");
+          if (el) el.textContent = state.choukaiTestStatusText;
+        },
+        onEnd: () => {
+          state.choukaiTestStatusText = "✅ Pemutaran tes selesai. Konfirmasi di bawah apakah suaranya terdengar jelas.";
+          const el = $("mChoukaiTestStatus");
+          if (el) el.textContent = state.choukaiTestStatusText;
+        },
+        onError: (errCode) => {
+          state.choukaiAudioWarned = true;
+          state.choukaiAudioTested = true;
+          state.choukaiTestStatusText =
+            errCode === "unsupported"
+              ? "❌ Browser/perangkat belum memiliki suara TTS Jepang aktif."
+              : `⚠️ Tes audio gagal (${errCode || "error"}). Pastikan suara ja-JP aktif.`;
+          renderTab();
+        }
+      });
+    } else if (id === "btnMobChoukaiAudioOk") {
+      stopSpeech();
+      state.choukaiAudioVerified = true;
+      state.choukaiAudioWarned = false;
+      state.choukaiForceTranscript = false;
+      if (state.choukaiSession) state.choukaiSession.peekTranscript = false;
+      renderTab();
+    } else if (id === "btnMobChoukaiAudioFail") {
+      stopSpeech();
+      state.choukaiAudioVerified = false;
+      state.choukaiAudioWarned = true;
+      state.choukaiTestStatusText = "⚠️ Suara tidak terdengar atau patah-patah. Choukai tidak disarankan tanpa audio.";
+      renderTab();
+    } else if (id === "btnMobChoukaiGoKaiwa") {
+      stopSpeech();
+      switchTab("kaiwa");
+    } else if (id === "btnMobChoukaiForceTranscript") {
+      stopSpeech();
+      state.choukaiForceTranscript = true;
+      state.choukaiAudioVerified = true;
+      if (state.choukaiSession) state.choukaiSession.peekTranscript = true;
+      renderTab();
+    } else if (id === "btnMobChoukaiRetryAudio") {
+      stopSpeech();
+      state.choukaiAudioWarned = false;
+      state.choukaiAudioTested = false;
+      state.choukaiTestStatusText = "";
+      renderTab();
+    } else if (id === "btnMobChoukaiOpenGate") {
+      stopSpeech();
+      state.choukaiAudioVerified = false;
+      state.choukaiAudioWarned = false;
+      state.choukaiAudioTested = false;
+      state.choukaiForceTranscript = false;
+      state.choukaiTestStatusText = "";
+      if (state.choukaiSession) state.choukaiSession.peekTranscript = false;
+      renderTab();
+    } else if (id === "btnMobPlayChoukaiPrompt" && state.choukaiSession && !state.choukaiSession.finished) {
+      const q = state.choukaiSession.questions?.[state.choukaiSession.idx];
+      if (q?.prompt) speakJa(q.prompt, { gender: "female", slot: 0, tempo: "normal" });
     } else if (id === "btnMobPlayChoukai" && state.choukaiSession && !state.choukaiSession.finished) {
       const q = state.choukaiSession.questions?.[state.choukaiSession.idx];
       if (q) playMobileChoukaiQuestion(q);
@@ -2893,7 +3616,7 @@ function bindEvents() {
       const ses = state.choukaiSession;
       if (ses.idx + 1 < ses.questions.length) {
         ses.idx += 1;
-        ses.peekTranscript = !assessAudioSupport(window).canPlay;
+        ses.peekTranscript = Boolean(state.choukaiForceTranscript);
       } else {
         ses.finished = true;
         const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
@@ -3018,6 +3741,9 @@ function init() {
   }
   state.theme = loadTheme(window.localStorage);
   state.prefs = loadPrefs(window.localStorage);
+  if (state.prefs.kotobaEmojiSize && state.prefs.kotobaEmojiSize !== "off") {
+    state.prevKotobaEmojiSize = state.prefs.kotobaEmojiSize;
+  }
   state.store = loadProfileStore(window.localStorage);
 
   syncChrome();
@@ -3025,7 +3751,7 @@ function init() {
   initMobilePwa();
   if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
     window.speechSynthesis.addEventListener("voiceschanged", () => {
-      if (state.tab === "kaiwa") renderTab();
+      if (state.tab === "kaiwa" || state.tab === "choukai") renderTab();
     });
   }
 

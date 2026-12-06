@@ -4,7 +4,7 @@
  * dan limitasi fitur /mobile/ (paritas N5 v30).
  */
 
-export const ASSET_VERSION = "20261203-n4-v15";
+export const ASSET_VERSION = "20261206-n4-v18";
 export const N5_PREREQ_URL = "https://minna-no-nihongo-n5.netlify.app";
 
 export const STORAGE_KEYS = Object.freeze({
@@ -39,6 +39,7 @@ export const MOBILE_ALLOWED_TABS = Object.freeze([
   "kquiz",
   "mquiz",
   "kaiwa",
+  "choukai",
   "refs",
   "kanji"
 ]);
@@ -68,9 +69,14 @@ export const MOBILE_TAB_META = Object.freeze({
     subtitle: "Kuis Modul Flash/Rapid · Bab 26–50 (10–25 Soal Acak)"
   },
   kaiwa: {
-    icon: "🎧",
+    icon: "💬",
     label: "Kaiwa",
     subtitle: "Kaiwa · Audio Dialog, Mode Tirukan, & Voice Router"
+  },
+  choukai: {
+    icon: "🎧",
+    label: "Choukai",
+    subtitle: "Choukai (聴解) · Mode Dengar Murni Bab 26–50"
   },
   refs: {
     icon: "🇯🇵",

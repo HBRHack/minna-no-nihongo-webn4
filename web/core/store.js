@@ -111,6 +111,9 @@ export function defaultPrefs() {
     voiceFemaleURI: "",
     kaiwaWithIntro: true,
     kotobaEmojiSize: "large",
+    kotobaQuizEmojiOnId2Jp: false,
+    kotobaRecallCopyLock: true,
+    kotobaRecallAutoIme: false,
     finalSetup: defaultFinalSetup()
   };
 }
@@ -133,6 +136,9 @@ export function sanitizePrefs(raw) {
     voiceFemaleURI: typeof raw.voiceFemaleURI === "string" ? raw.voiceFemaleURI : "",
     kaiwaWithIntro: typeof raw.kaiwaWithIntro === "boolean" ? raw.kaiwaWithIntro : true,
     kotobaEmojiSize: ["large", "normal", "off"].includes(raw.kotobaEmojiSize) ? raw.kotobaEmojiSize : "large",
+    kotobaQuizEmojiOnId2Jp: typeof raw.kotobaQuizEmojiOnId2Jp === "boolean" ? raw.kotobaQuizEmojiOnId2Jp : def.kotobaQuizEmojiOnId2Jp,
+    kotobaRecallCopyLock: typeof raw.kotobaRecallCopyLock === "boolean" ? raw.kotobaRecallCopyLock : def.kotobaRecallCopyLock,
+    kotobaRecallAutoIme: typeof raw.kotobaRecallAutoIme === "boolean" ? raw.kotobaRecallAutoIme : def.kotobaRecallAutoIme,
     finalSetup: sanitizeFinalSetup(raw.finalSetup)
   };
 }

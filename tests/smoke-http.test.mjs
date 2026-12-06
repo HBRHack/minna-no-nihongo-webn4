@@ -51,7 +51,7 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
     assert.match(mobHtml, /boot-watchdog\.js/);
     assert.match(mobHtml, /id="btnMobN3N2Soon"/);
     assert.equal(/modul-|navigation-lab\.js/.test(mobHtml), false, "Mobile dilarang memuat modul materi atau lab konjugasi");
-    for (const tab of ["kotoba", "kquiz", "mquiz", "kaiwa", "refs", "kanji"]) {
+    for (const tab of ["kotoba", "kquiz", "mquiz", "kaiwa", "choukai", "refs", "kanji"]) {
       assert.match(mobHtml, new RegExp(`data-mtab="${tab}"`));
     }
     assert.equal(

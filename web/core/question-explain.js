@@ -3,7 +3,7 @@
  * untuk seluruh kuis N4 (Kuis Bab, Tes Akhir, Dokkai, Kuis Kaiwa, & Drill).
  */
 
-import { escapeHtml, renderFuriganaHtml, stripFuriganaForTts } from "./furigana.js";
+import { escapeHtml, jpFuriganaToRomaji, renderFuriganaHtml, stripFuriganaForTts } from "./furigana.js";
 
 /**
  * Mengambil ringkasan Jawaban Cepat 1 baris (memakai `q.quickAnswer` bila ada, fallback kalimat pertama `q.explain`).
@@ -40,7 +40,7 @@ export function renderOptionBreakdownHtml(q, pickedIdx, opts = {}) {
   const items = q.options
     .map((opt, idx) => {
       const jp = typeof opt === "string" ? opt : opt?.jp || opt?.text || "";
-      const romaji = typeof opt === "string" ? "" : opt?.romaji || "";
+      const romaji = (typeof opt === "string" ? "" : opt?.romaji || "") || jpFuriganaToRomaji(jp);
       const isCorrect = idx === q.answer;
       const isPickedWrong = pickedIdx === idx && !isCorrect;
       const stateCls = isCorrect ? "is-correct" : isPickedWrong ? "is-picked-wrong" : "is-wrong";

@@ -1436,3 +1436,11 @@ rt {
   font-weight: 700;
   color: var(--zone-red-fg);
 }
+
+.m-kquiz-emoji-prompt {
+  font-size: 56px;
+  line-height: 1.15;
+  text-align: center;
+  padding: 12px 6px;
+  margin: 4px 0 10px;
+}

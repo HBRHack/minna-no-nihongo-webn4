@@ -73,6 +73,9 @@ for (let b = 26; b <= 50; b++) {
     } else if (new Set(q.options).size !== 4) {
       problems.push(`${q.id}: opsi duplikat`);
     }
+    if (!Array.isArray(q.optionsRomaji) || q.optionsRomaji.length !== 4 || q.optionsRomaji.some((o) => typeof o !== "string" || !o.trim())) {
+      problems.push(`${q.id}: optionsRomaji harus 4 string romaji`);
+    }
     if (!Array.isArray(q.optionsId) || q.optionsId.length !== 4 || q.optionsId.some((o) => typeof o !== "string" || !o.trim())) {
       problems.push(`${q.id}: optionsId harus 4 string terjemahan Indonesia`);
     }

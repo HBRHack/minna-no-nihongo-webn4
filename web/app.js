@@ -40,12 +40,14 @@ import {
 import {
   createEmptyProfile,
   generateProfileId,
+  incrementSeenCount,
   loadPrefs,
   loadProfileStore,
   loadTheme,
   persistPrefs,
   persistProfileStore,
   persistTheme,
+  recordKanjiReadProgress,
   recordKanjiWriteProgress,
   recordProfileHistory,
   sanitizeFinalSetup,
@@ -66,10 +68,13 @@ import {
 import { getQuestionQuickAnswer, renderOptionBreakdownHtml } from "./core/question-explain.js";
 import {
   MAX_FLASHCARD_REQUEUE,
+  buildCombinedN4KanjiCatalog,
   buildKanjiQuizQuestions,
   buildKotobaHintState,
   buildKotobaKanaBlocks,
   buildKotobaQuizQuestions,
+  buildN4KanjiQuizDeck,
+  buildRepeatNotice,
   clampKotobaQuizCount,
   convertLiveRomajiInput,
   createFlashcardSession,
@@ -79,7 +84,10 @@ import {
   insertKotobaRetryOffset,
   isRecallAnswerCorrect,
   orderKotobaEd2First,
-  shouldShowKotobaPromptEmoji
+  sanitizeKotobaRecallCount,
+  shouldShowKotobaPromptEmoji,
+  summarizeKotobaRecallAchievements,
+  summarizeSeenCounts
 } from "./core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -321,9 +329,11 @@ const state = {
   kquizMode: "mcq", // "mcq" | "recall" | "mixed"
   kquizSession: null,
   kanjiFilterBab: "all",
+  kanjiDataset: "dek", // "dek" | "kotoba"
   kanjiViewMode: "deck", // "deck" | "write" | "drill"
   kanjiSearch: "",
-  kanjiQuizCount: 15,
+  kanjiQuizMode: "mix", // "mix" | "read" | "meaning" | "jukugo"
+  kanjiQuizCount: 15, // 10 | 15 | 20 | "all"
   kanjiQuizSession: null,
   kanjiWriteDataset: "dek", // "dek" | "kotoba"
   kanjiWriteBabs: [26],
@@ -507,7 +517,19 @@ function getKotobaByBab(bab) {
 function ensureKotobaProfile(prof) {
   if (!prof) return null;
   if (!prof.kotoba || typeof prof.kotoba !== "object") {
-    prof.kotoba = { masteredIds: [], reviewIds: [], bestStreak: 0, totalPlayed: 0, chapterScores: {}, wrongIdsByScope: {} };
+    prof.kotoba = {
+      masteredIds: [],
+      reviewIds: [],
+      bestStreak: 0,
+      totalPlayed: 0,
+      chapterScores: {},
+      wrongIdsByScope: {},
+      seenCounts: { quiz: {}, recall: {}, final: {} },
+      recallMasteredIds: [],
+      recallChapterScores: {},
+      recallBestStreak: 0,
+      recallTotalClean: 0
+    };
   }
   if (!Array.isArray(prof.kotoba.masteredIds)) prof.kotoba.masteredIds = [];
   if (!Array.isArray(prof.kotoba.reviewIds)) prof.kotoba.reviewIds = [];
@@ -515,7 +537,51 @@ function ensureKotobaProfile(prof) {
   if (!prof.kotoba.wrongIdsByScope || typeof prof.kotoba.wrongIdsByScope !== "object" || Array.isArray(prof.kotoba.wrongIdsByScope)) {
     prof.kotoba.wrongIdsByScope = {};
   }
+  if (!prof.kotoba.seenCounts || typeof prof.kotoba.seenCounts !== "object") {
+    prof.kotoba.seenCounts = { quiz: {}, recall: {}, final: {} };
+  }
+  for (const bucket of ["quiz", "recall", "final"]) {
+    if (!prof.kotoba.seenCounts[bucket] || typeof prof.kotoba.seenCounts[bucket] !== "object") {
+      prof.kotoba.seenCounts[bucket] = {};
+    }
+  }
+  if (!Array.isArray(prof.kotoba.recallMasteredIds)) prof.kotoba.recallMasteredIds = [];
+  if (!prof.kotoba.recallChapterScores || typeof prof.kotoba.recallChapterScores !== "object") prof.kotoba.recallChapterScores = {};
+  if (typeof prof.kotoba.recallBestStreak !== "number") prof.kotoba.recallBestStreak = 0;
+  if (typeof prof.kotoba.recallTotalClean !== "number") prof.kotoba.recallTotalClean = 0;
   return prof.kotoba;
+}
+
+function getActiveKotobaSeenBucket(scope = state.kquizScope, mode = state.kquizMode) {
+  if (scope === "all") return "final";
+  return mode === "recall" ? "recall" : "quiz";
+}
+
+function resolveScopedKotobaQuizPool(prof, scope, bab) {
+  const kStats = ensureKotobaProfile(prof);
+  const mSet = new Set(kStats?.masteredIds || []);
+  const rSet = new Set(kStats?.reviewIds || []);
+  const basePool = scope === "all" ? getAllKotobaRaw() : getKotobaRawByBab(bab);
+  let pool = basePool;
+  if (scope === "unmastered") {
+    const sub = basePool.filter((w) => !mSet.has(w.id));
+    if (sub.length) pool = sub;
+  } else if (scope === "review") {
+    const sub = basePool.filter((w) => rSet.has(w.id));
+    if (sub.length) pool = sub;
+  } else if (scope === "wrong") {
+    const wrongInfo = getKotobaWrongPool(prof, bab);
+    pool = wrongInfo.pool;
+  }
+  return { pool, sameBabPool: getKotobaRawByBab(bab) };
+}
+
+function getAllKotobaByBabMap() {
+  const out = {};
+  for (let b = BAB_RANGE.MIN; b <= BAB_RANGE.MAX; b++) {
+    out[b] = getKotobaByBab(b);
+  }
+  return out;
 }
 
 function getKotobaWrongPool(prof, bab) {
@@ -624,34 +690,34 @@ function startDesktopKotobaQuiz(scopeOverride = null, countOverride = null) {
   const scope = scopeOverride || state.kquizScope || "chapter";
   state.kquizScope = scope;
   if (countOverride !== null && countOverride !== undefined) {
-    state.kquizCount = clampKotobaQuizCount(countOverride);
+    state.kquizCount = state.kquizMode === "recall"
+      ? sanitizeKotobaRecallCount(countOverride, 10)
+      : clampKotobaQuizCount(countOverride);
   }
   const prof = getActiveProfile();
   const kStats = ensureKotobaProfile(prof);
-  const mSet = new Set(kStats.masteredIds || []);
-  const rSet = new Set(kStats.reviewIds || []);
-  let pool = scope === "all" ? getAllKotobaRaw() : getKotobaRawByBab(state.activeBab);
-  if (scope === "unmastered") {
-    const sub = pool.filter((w) => !mSet.has(w.id));
-    if (sub.length) pool = sub;
-  } else if (scope === "review") {
-    const sub = pool.filter((w) => rSet.has(w.id));
-    if (sub.length) pool = sub;
-  } else if (scope === "wrong") {
-    const wrongInfo = getKotobaWrongPool(prof, state.activeBab);
-    if (wrongInfo.pool.length === 0) return false;
-    pool = wrongInfo.pool;
-  }
-  const effectiveCount =
-    scopeOverride === "unmastered" && countOverride === null
-      ? Math.min(state.kquizCount, Math.max(1, pool.length))
-      : state.kquizCount;
+  const { pool, sameBabPool } = resolveScopedKotobaQuizPool(prof, scope, state.activeBab);
+  if (!pool || pool.length === 0) return false;
+
+  const isRecallAll = state.kquizMode === "recall" && String(state.kquizCount) === "all";
+  const effectiveCount = isRecallAll
+    ? "all"
+    : scopeOverride === "unmastered" && countOverride === null
+    ? Math.min(clampKotobaQuizCount(state.kquizCount), Math.max(1, pool.length))
+    : clampKotobaQuizCount(state.kquizCount);
+  const seenBucket = getActiveKotobaSeenBucket(scope, state.kquizMode);
+  const activeSeenMap = kStats.seenCounts?.[seenBucket] || {};
+  const preferRare = state.prefs?.kotobaPreferRare !== false;
+
   const questions = buildKotobaQuizQuestions(pool, {
     count: effectiveCount,
     mode: state.kquizMode,
     dir: state.kquizDir,
     includeLegacyEdition: state.prefs.includeLegacyEdition,
-    distractorPool: getAllKotobaRaw()
+    distractorPool: getAllKotobaRaw(),
+    sameBabPool,
+    seenMap: activeSeenMap,
+    preferRare
   });
   if (!questions.length) return false;
   state.kquizSession = {
@@ -659,6 +725,8 @@ function startDesktopKotobaQuiz(scopeOverride = null, countOverride = null) {
     bab: state.activeBab,
     dir: state.kquizDir,
     mode: state.kquizMode,
+    seenBucket,
+    autoRequeue: scope !== "all" && state.prefs?.kotobaAutoRequeue !== false,
     questions,
     idx: 0,
     results: {},
@@ -681,9 +749,10 @@ function startDesktopKotobaQuiz(scopeOverride = null, countOverride = null) {
 function handleKQuizAnswerResult(kq, curQ, ok, pickedValue) {
   const isPractice = kq.scope !== "all";
   const usedHint = isPractice && curQ.kind === "recall" ? Boolean(kq.usedHintsByIdx?.[kq.idx]) : false;
+  const allowRequeue = isPractice && kq.autoRequeue !== false;
   let retryInfo = null;
 
-  if (isPractice) {
+  if (allowRequeue) {
     if (!kq.retryRecords) kq.retryRecords = {};
     const cardId = curQ.card.id;
     const prevRec = kq.retryRecords[cardId] || createKotobaRetryRecord();
@@ -715,7 +784,24 @@ function handleKQuizAnswerResult(kq, curQ, ok, pickedValue) {
   const prof = getActiveProfile();
   const kStats = ensureKotobaProfile(prof);
   kStats.totalPlayed = (kStats.totalPlayed || 0) + 1;
-  kStats.bestStreak = Math.max(kStats.bestStreak || 0, kq.sessionStreak);
+
+  if (!curQ._isRetry && curQ.card?.id) {
+    const bucket = kq.seenBucket || getActiveKotobaSeenBucket(kq.scope, kq.mode);
+    incrementSeenCount(kStats.seenCounts[bucket], curQ.card.id);
+  }
+
+  if (kq.mode === "recall") {
+    kStats.recallBestStreak = Math.max(kStats.recallBestStreak || 0, kq.sessionStreak);
+    if (ok && !usedHint && curQ.card?.id) {
+      if (!kStats.recallMasteredIds.includes(curQ.card.id)) {
+        kStats.recallMasteredIds.push(curQ.card.id);
+      }
+      kStats.recallTotalClean = (kStats.recallTotalClean || 0) + 1;
+    }
+  } else {
+    kStats.bestStreak = Math.max(kStats.bestStreak || 0, kq.sessionStreak);
+  }
+
   syncKotobaWrongBucket(prof, kq.scope, curQ.card, ok, usedHint);
   showQuotaBanner(persistProfileStore(window.localStorage, state.store));
 }
@@ -746,12 +832,33 @@ function stopSpeech() {
   }
   state.speakingId = null;
   state.kaiwaStatusText = "";
+  let wasBusy = false;
   if ("speechSynthesis" in window) {
     try {
+      wasBusy = Boolean(window.speechSynthesis.speaking || window.speechSynthesis.pending);
       window.speechSynthesis.cancel();
     } catch {
       // ignore
     }
+  }
+  return wasBusy;
+}
+
+function speakUtteranceSafely(utter, token, needsDelay, onErrorCb) {
+  const synth = window.speechSynthesis;
+  const invoke = () => {
+    if (state.kaiwaToken !== token) return;
+    try {
+      if (typeof synth.resume === "function") synth.resume();
+      synth.speak(utter);
+    } catch (err) {
+      onErrorCb?.(err);
+    }
+  };
+  if (needsDelay) {
+    setTimeout(invoke, 50);
+  } else {
+    invoke();
   }
 }
 
@@ -780,7 +887,7 @@ function speakJapanese(text, { gender = "neutral", slot = 0, tempo = "normal", o
     onError?.("unsupported");
     return;
   }
-  stopSpeech();
+  const wasBusy = stopSpeech();
   const clean = extractKaiwaTtsText(text);
   if (!clean) return;
   const token = state.kaiwaToken;
@@ -847,11 +954,9 @@ function speakJapanese(text, { gender = "neutral", slot = 0, tempo = "normal", o
     if (isFatalSpeechError(ev?.error)) done(true, ev?.error || "error");
     else cleanupTimers();
   };
-  try {
-    window.speechSynthesis.speak(utter);
-  } catch (err) {
+  speakUtteranceSafely(utter, token, wasBusy, (err) => {
     done(true, err?.message || "speak_exception");
-  }
+  });
 }
 
 function playSpeechQueue(queue, { listenRepeat = false, onUpdate = renderWorkspace } = {}) {
@@ -862,11 +967,12 @@ function playSpeechQueue(queue, { listenRepeat = false, onUpdate = renderWorkspa
     onUpdate();
     return false;
   }
-  stopSpeech();
+  const initialWasBusy = stopSpeech();
   const token = state.kaiwaToken;
   let cursor = 0;
 
   const step = () => {
+    const isFirstStep = cursor === 0;
     if (state.kaiwaToken !== token) return;
     if (cursor >= queue.length) {
       stopSpeech();
@@ -972,11 +1078,9 @@ function playSpeechQueue(queue, { listenRepeat = false, onUpdate = renderWorkspa
         cleanupTimers();
       }
     };
-    try {
-      window.speechSynthesis.speak(utter);
-    } catch (err) {
+    speakUtteranceSafely(utter, token, isFirstStep && initialWasBusy, (err) => {
       abortPlayback(`⚠️ Gagal memanggil mesin suara browser: ${err?.message || "TTS error"}.`);
-    }
+    });
   };
 
   step();
@@ -2093,10 +2197,30 @@ function renderStatsView() {
     </div>
   `).join("");
 
+  const masteredRead = Object.values(prof.kanjiRead || {}).filter((v) => v?.mastered).length;
   const masteredWrite = Object.values(kanjiWrite).filter((v) => v.attempts > 0).length;
   const perfectWrite = Object.values(kanjiWrite).filter((v) => v.bestMistakes === 0).length;
   const situasiDone = Object.keys(kaiwaQuiz).filter((k) => k.startsWith("situasi_")).length;
   const choukaiDoneCount = Object.keys(choukai).length;
+  const recallAchSummary = summarizeKotobaRecallAchievements(
+    ensureKotobaProfile(prof),
+    getAllKotobaRaw(),
+    getAllKotobaByBabMap()
+  );
+  const recallAchHtml = recallAchSummary.achievements
+    .map(
+      (a) => `
+      <div class="achievement-card ${a.unlocked ? "is-unlocked" : "is-locked"}">
+        <div class="toolbar-row">
+          <span style="font-size:20px;" aria-hidden="true">${a.icon}</span>
+          <span class="edition-pill ${a.unlocked ? "mastery-pill" : ""}">${a.unlocked ? "✓ Terbuka" : escapeHtml(a.progressText)}</span>
+        </div>
+        <strong style="font-size:13.5px;">${escapeHtml(a.title)}</strong>
+        <div class="stat-lbl">${escapeHtml(a.desc)}</div>
+      </div>
+    `
+    )
+    .join("");
 
   return `
     <section class="hero-card">
@@ -2108,8 +2232,8 @@ function renderStatsView() {
       <p class="page-lead">${escapeHtml(trend.summary)}</p>
       <div class="stat-mini-grid" style="margin-top:12px;">
         <div class="stat-mini-box"><span class="stat-mini-val">${(prof.kotoba?.masteredIds || []).length}</span><span class="stat-mini-lbl">Kotoba Hafal</span></div>
-        <div class="stat-mini-box"><span class="stat-mini-val">${(prof.kotoba?.reviewIds || []).length}</span><span class="stat-mini-lbl">Kotoba Ulang</span></div>
-        <div class="stat-mini-box"><span class="stat-mini-val">${masteredWrite} (${perfectWrite} bersih)</span><span class="stat-mini-lbl">Kanji Ditulis</span></div>
+        <div class="stat-mini-box"><span class="stat-mini-val">${recallAchSummary.totalMastered}</span><span class="stat-mini-lbl">Kotoba Isian Hafal</span></div>
+        <div class="stat-mini-box"><span class="stat-mini-val">${masteredRead} baca · ${masteredWrite} tulis (${perfectWrite} bersih)</span><span class="stat-mini-lbl">Kanji Baca &amp; Tulis</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${choukaiDoneCount}/25</span><span class="stat-mini-lbl">Choukai Bab 26–50</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${situasiDone}/10 · ${(prof.mensetsu?.practicedIds || []).length}/20</span><span class="stat-mini-lbl">Situasi &amp; Mensetsu</span></div>
       </div>
@@ -2135,6 +2259,14 @@ function renderStatsView() {
         <h2>🏆 Achievement Performa N4 (${unlockedCount} / ${achievements.length} Terbuka)</h2>
       </div>
       <div class="achievement-grid">${achievementsHtml}</div>
+    </section>
+
+    <section class="block-card" style="display:flex;flex-direction:column;gap:10px;">
+      <div class="toolbar-row">
+        <h2>✍️ Achievement Kotoba Isian / Recall N4 (${recallAchSummary.unlockedCount} / ${recallAchSummary.totalCount} Terbuka)</h2>
+        <span class="stat-lbl">Progres terpisah dari Pilihan Ganda · Streak terbaik Isian: ${recallAchSummary.bestStreak} · Lulus bersih: ${recallAchSummary.totalClean}×</span>
+      </div>
+      <div class="achievement-grid">${recallAchHtml}</div>
     </section>
 
     <section class="block-card">
@@ -2463,9 +2595,11 @@ function renderKotobaTab(bab) {
   if (subMode === "kquiz") {
     const kq = state.kquizSession;
     const wrongInfo = getKotobaWrongPool(profile, bab);
+    const kStatsFull = ensureKotobaProfile(profile);
     let bodyHtml = "";
     if (!kq) {
       const isExamScope = state.kquizScope === "all";
+      const isRecallMode = state.kquizMode === "recall";
       const isWrongEmpty = state.kquizScope === "wrong" && wrongInfo.pool.length === 0;
       const wrongScopeLabel = wrongInfo.babCount > 0
         ? `🔄 Ulangi Kotoba Salah (Bab ${bab}: ${wrongInfo.babCount})`
@@ -2473,14 +2607,28 @@ function renderKotobaTab(bab) {
       const emojiQuizOn = Boolean(state.prefs?.kotobaQuizEmojiOnId2Jp);
       const copyLockOn = state.prefs?.kotobaRecallCopyLock !== false;
       const autoImeOn = Boolean(state.prefs?.kotobaRecallAutoIme);
+      const preferRareOn = state.prefs?.kotobaPreferRare !== false;
+      const autoRequeueOn = state.prefs?.kotobaAutoRequeue !== false;
+      const { pool: setupPool } = resolveScopedKotobaQuizPool(profile, state.kquizScope, bab);
+      const seenBucket = getActiveKotobaSeenBucket(state.kquizScope, state.kquizMode);
+      const seenSummary = summarizeSeenCounts(setupPool, kStatsFull.seenCounts?.[seenBucket] || {});
+      const recallBestScore = kStatsFull.recallChapterScores?.[scopeKey];
+      const recallAch = isRecallMode
+        ? summarizeKotobaRecallAchievements(kStatsFull, getAllKotobaRaw(), getAllKotobaByBabMap())
+        : null;
+      const countPresets = isRecallMode ? [5, 10, 20, 30, 50, "all"] : [5, 10, 20, 30, 50];
+      const currentCountVal = isRecallMode ? state.kquizCount : clampKotobaQuizCount(state.kquizCount);
+
       bodyHtml = `
         <div class="toolbar-row" style="margin-bottom:10px;">
           <div class="pill-row" style="margin:0;">
-            <span class="edition-pill">Streak Terbaik: ${kStats.bestStreak || 0}</span>
-            <span class="edition-pill">Total Dijawab: ${kStats.totalPlayed || 0}</span>
-            ${bestScore ? `<span class="edition-pill">Skor Terbaik (${scopeKey}): ${bestScore.bestPct}%</span>` : ""}
+            <span class="edition-pill">Streak ${isRecallMode ? "Isian" : "MCQ"}: ${isRecallMode ? (kStatsFull.recallBestStreak || 0) : (kStatsFull.bestStreak || 0)}</span>
+            <span class="edition-pill">Total Dijawab: ${kStatsFull.totalPlayed || 0}</span>
+            <span class="edition-pill">🔄 Ronde ${seenSummary.currentRound} · Sisa ${seenSummary.remainingInRound}/${seenSummary.total}</span>
+            ${isRecallMode && recallBestScore ? `<span class="edition-pill mastery-pill">Skor Isian (${scopeKey}): ${recallBestScore.bestPct}%</span>` : bestScore ? `<span class="edition-pill">Skor Terbaik (${scopeKey}): ${bestScore.bestPct}%</span>` : ""}
             ${wrongInfo.totalCount > 0 ? `<span class="edition-pill">🔄 Kotoba Salah: ${wrongInfo.babCount > 0 ? `${wrongInfo.babCount} Bab ${bab}` : `${wrongInfo.totalCount} Total`}</span>` : ""}
           </div>
+          ${seenSummary.seenAtLeastOnce > 0 ? `<button type="button" class="pill-btn" id="btnResetDesktopKQuizSeen">🔄 Reset Ronde</button>` : ""}
         </div>
         <div class="kquiz-setup-grid">
           <div class="toolbar-row">
@@ -2495,6 +2643,7 @@ function renderKotobaTab(bab) {
               <option value="jp2id" ${state.kquizDir === "jp2id" ? "selected" : ""}>🇯🇵→🇮🇩 Arti Indonesia</option>
               <option value="id2jp" ${state.kquizDir === "id2jp" ? "selected" : ""}>🇮🇩→🇯🇵 Ketik / Pilih Jepang</option>
               <option value="mix" ${state.kquizDir === "mix" ? "selected" : ""}>🔀 Campur 2 Arah</option>
+              ${!isRecallMode ? `<option value="emoji" ${state.kquizDir === "emoji" ? "selected" : ""}>😀 Tebak Emot (MCQ)</option>` : ""}
             </select>
             <select id="selectKQuizMode" class="search-input" style="flex:0 0 auto;min-width:180px;" aria-label="Pilih mode soal kuis kotoba">
               <option value="mcq" ${state.kquizMode === "mcq" ? "selected" : ""}>Pilihan Ganda (MCQ)</option>
@@ -2505,12 +2654,12 @@ function renderKotobaTab(bab) {
           <div class="toolbar-row kquiz-micro-row">
             <div class="filter-chips" role="group" aria-label="Preset Micro-Batch Jumlah Soal">
               <span class="stat-lbl" style="align-self:center;">Batch:</span>
-              ${[5, 10, 20, 30, 50].map((n) => `
-                <button type="button" class="filter-chip ${Number(state.kquizCount) === n ? "is-active" : ""}" data-kquiz-count="${n}">${n} Soal</button>
+              ${countPresets.map((n) => `
+                <button type="button" class="filter-chip ${String(currentCountVal) === String(n) ? "is-active" : ""}" data-kquiz-count="${n}">${n === "all" ? `🗂️ Semua (${setupPool.length})` : `${n} Soal`}</button>
               `).join("")}
               <label style="display:flex;align-items:center;gap:6px;font-size:13px;margin-left:4px;">
                 <span>Custom (1–50):</span>
-                <input type="number" id="inputKQuizCount" class="search-input" min="1" max="50" value="${state.kquizCount}" style="width:74px;min-width:74px;">
+                <input type="number" id="inputKQuizCount" class="search-input" min="1" max="50" value="${currentCountVal === "all" ? Math.min(50, setupPool.length || 20) : currentCountVal}" style="width:74px;min-width:74px;">
               </label>
             </div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
@@ -2523,6 +2672,8 @@ function renderKotobaTab(bab) {
             !isExamScope
               ? `
                 <div class="kquiz-helper-toggles" role="group" aria-label="Pengaturan Bantu Hafal Latihan">
+                  <button type="button" class="filter-chip ${preferRareOn ? "is-active" : ""}" id="btnToggleKQuizPreferRare" aria-pressed="${preferRareOn}">🎯 Jarang Keluar (0/N): ${preferRareOn ? "ON" : "OFF"}</button>
+                  <button type="button" class="filter-chip ${autoRequeueOn ? "is-active" : ""}" id="btnToggleKQuizAutoRequeue" aria-pressed="${autoRequeueOn}">🔁 Auto-Retry Salah: ${autoRequeueOn ? "ON" : "OFF"}</button>
                   <button type="button" class="filter-chip ${emojiQuizOn ? "is-active" : ""}" id="btnToggleKQuizEmoji" aria-pressed="${emojiQuizOn}">🖼️ Emoji Petunjuk (🇮🇩→🇯🇵): ${emojiQuizOn ? "ON" : "OFF"}</button>
                   <button type="button" class="filter-chip ${copyLockOn ? "is-active" : ""}" id="btnToggleKQuizCopyLock" aria-pressed="${copyLockOn}">🔒 Tulis Ulang Saat Salah: ${copyLockOn ? "ON" : "OFF"}</button>
                   <button type="button" class="filter-chip ${autoImeOn ? "is-active" : ""}" id="btnToggleKQuizAutoIme" aria-pressed="${autoImeOn}">⌨️ Auto-IME Romaji→Kana: ${autoImeOn ? "ON" : "OFF"}</button>
@@ -2532,6 +2683,21 @@ function renderKotobaTab(bab) {
                 <div class="kquiz-exam-notice">🎓 Mode Ujian Akhir Kotoba 26–50 aktif: murni tanpa emoji petunjuk, tanpa 💡 Petunjuk, tanpa 🧩 Blok Kana, tanpa Copy-Lock, dan tanpa Auto-Retry.</div>
               `
           }
+          ${recallAch ? `
+            <div class="example-row" style="margin-top:4px;">
+              <div class="toolbar-row" style="margin-bottom:6px;">
+                <strong>✍️ Achievement Isian Terpisah (${recallAch.unlockedCount}/${recallAch.totalCount})</strong>
+                <span class="stat-lbl">${recallAch.totalMastered} kata hafal ketik · ${recallAch.passedBabs}/25 bab tuntas</span>
+              </div>
+              <div class="recall-ach-grid">
+                ${recallAch.achievements.map((a) => `
+                  <span class="recall-ach-chip ${a.unlocked ? "is-unlocked" : ""}" title="${escapeHtml(a.desc)}">
+                    ${a.icon} ${escapeHtml(a.title)} (${escapeHtml(a.progressText)})
+                  </span>
+                `).join("")}
+              </div>
+            </div>
+          ` : ""}
           ${isWrongEmpty ? `<div class="trap-box">Belum ada kotoba salah yang tersimpan. Kerjakan kuis terlebih dahulu atau pilih cakupan lain.</div>` : ""}
         </div>
       `;
@@ -2582,11 +2748,41 @@ function renderKotobaTab(bab) {
       const copyLockPassed = Boolean(kq.copyLockPassedByIdx?.[kq.idx]);
       const copyLockBlocked = isKQuizCopyLockBlocked(kq);
       const copyTarget = q.dir === "jp2id" ? q.card.arti : (q.card.kana || q.card.kanji || "");
-      const dirBadge = q.dir === "id2jp" ? "🇮🇩→🇯🇵" : "🇯🇵→🇮🇩";
+      const dirBadge = q.dir === "emoji" ? "😀 Tebak Emot" : q.dir === "id2jp" ? "🇮🇩→🇯🇵" : "🇯🇵→🇮🇩";
+      const repeatNotice = buildRepeatNotice({
+        seenBefore: q.seenBefore,
+        roundNumber: (q.seenBefore || 0) + 1,
+        isRetry: Boolean(q._isRetry)
+      });
 
       let questionHtml = "";
       if (q.kind === "mcq") {
-        if (q.dir === "id2jp") {
+        if (q.dir === "emoji") {
+          questionHtml = `
+            <div class="toolbar-row">
+              <div class="stat-lbl">Pilih kata Jepang yang paling sesuai dengan emoji berikut:</div>
+              ${res ? `<button type="button" class="pill-btn" data-speak="${escapeHtml(jpSpeak)}">🔊</button>` : ""}
+            </div>
+            <div class="kquiz-emoji-prompt" aria-label="Emoji petunjuk">${escapeHtml(q.emoji || q.prompt)}</div>
+            <div class="quiz-opt-list">
+              ${q.options.map((opt, i) => {
+                let cls = "quiz-opt-btn";
+                if (res) {
+                  if (i === q.answer) cls += " is-correct";
+                  else if (i === res.picked) cls += " is-wrong";
+                }
+                return `
+                  <button type="button" class="${cls}" data-kquiz-opt="${i}" ${res ? "disabled" : ""}>
+                    <span class="kquiz-opt-main">
+                      <span class="jp-main" style="font-size:17px;line-height:1.5;">${renderFuriganaHtml(opt.text)}</span>
+                      ${opt.sub ? `<span class="kquiz-opt-sub">${escapeHtml(opt.sub)}</span>` : ""}
+                    </span>
+                  </button>
+                `;
+              }).join("")}
+            </div>
+          `;
+        } else if (q.dir === "id2jp") {
           questionHtml = `
             <div class="toolbar-row">
               <div class="kquiz-prompt-id">${promptEmojiHtml}${escapeHtml(q.prompt)}</div>
@@ -2731,7 +2927,7 @@ function renderKotobaTab(bab) {
         <div class="toolbar-row" style="margin-bottom:8px;">
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
             <span class="edition-pill">Soal ${kq.idx + 1} / ${kq.questions.length} · ${q.kind === "recall" ? "Recall Ketik" : "MCQ"} · ${dirBadge}</span>
-            ${q._isRetry ? `<span class="edition-pill kquiz-retry-badge">🔁 Soal Ulang</span>` : ""}
+            ${repeatNotice ? `<span class="edition-pill repeat-notice-pill">${escapeHtml(repeatNotice)}</span>` : ""}
             ${!isPractice ? `<span class="edition-pill">🎓 Ujian Akhir</span>` : ""}
           </div>
           <button type="button" class="pill-btn" id="btnResetDesktopKQuiz">Keluar</button>
@@ -3291,17 +3487,18 @@ function startQuiz(bab, mode = "full") {
   const pool = getBankByBab(bab);
   const profile = getActiveProfile();
   const wrongIds = new Set(profile.wrongBank?.[String(bab)] || []);
-  const seenIds = profile.seenBankIds?.[String(bab)] || [];
+  const seenCountsOrIds = profile.seenBankCounts?.[String(bab)] || profile.seenBankIds?.[String(bab)] || {};
+  const seenSet = new Set(profile.seenBankIds?.[String(bab)] || []);
   const cap = clampChapterQuizCount(state.quizSetupLimit);
   let selected;
   if (mode === "wrong" && wrongIds.size) {
     const wrongPool = pool.filter((q) => wrongIds.has(q.id));
     selected = sampleChapterQuizQuestions(wrongPool, [], Math.min(CHAPTER_QUIZ_MAX, wrongPool.length), { shuffle: state.quizShuffle });
   } else if (mode === "unseen") {
-    const unseenPool = pool.filter((q) => !q?.id || !seenIds.includes(q.id));
-    selected = sampleChapterQuizQuestions(unseenPool.length ? unseenPool : pool, seenIds, cap, { shuffle: state.quizShuffle });
+    const unseenPool = pool.filter((q) => !q?.id || !seenSet.has(q.id));
+    selected = sampleChapterQuizQuestions(unseenPool.length ? unseenPool : pool, seenCountsOrIds, cap, { shuffle: state.quizShuffle });
   } else {
-    selected = sampleChapterQuizQuestions(pool, seenIds, cap, { shuffle: state.quizShuffle });
+    selected = sampleChapterQuizQuestions(pool, seenCountsOrIds, cap, { shuffle: state.quizShuffle });
   }
   state.quiz = {
     bab,
@@ -3320,10 +3517,16 @@ function finishQuizAndSave() {
   quiz.finished = true;
   let correct = 0;
   const profile = getActiveProfile();
-  const newWrong = new Set(profile.wrongBank?.[String(quiz.bab)] || []);
-  const newSeen = new Set(profile.seenBankIds?.[String(quiz.bab)] || []);
+  const babKey = String(quiz.bab);
+  const newWrong = new Set(profile.wrongBank?.[babKey] || []);
+  const newSeen = new Set(profile.seenBankIds?.[babKey] || []);
+  profile.seenBankCounts = profile.seenBankCounts || {};
+  profile.seenBankCounts[babKey] = profile.seenBankCounts[babKey] || {};
   quiz.questions.forEach((q, i) => {
-    if (q?.id) newSeen.add(q.id);
+    if (q?.id) {
+      newSeen.add(q.id);
+      incrementSeenCount(profile.seenBankCounts[babKey], q.id);
+    }
     const picked = quiz.answers[i];
     if (picked === q.answer) {
       correct += 1;
@@ -3333,18 +3536,18 @@ function finishQuizAndSave() {
     }
   });
   profile.chapters = profile.chapters || {};
-  profile.chapters[String(quiz.bab)] = upsertBestScore(
-    profile.chapters[String(quiz.bab)],
+  profile.chapters[babKey] = upsertBestScore(
+    profile.chapters[babKey],
     correct,
     quiz.questions.length
   );
   profile.wrongBank = profile.wrongBank || {};
-  profile.wrongBank[String(quiz.bab)] = [...newWrong];
+  profile.wrongBank[babKey] = [...newWrong];
   profile.seenBankIds = profile.seenBankIds || {};
-  profile.seenBankIds[String(quiz.bab)] = [...newSeen];
+  profile.seenBankIds[babKey] = [...newSeen];
   recordProfileHistory(profile, {
     kind: "modul",
-    scope: String(quiz.bab),
+    scope: babKey,
     label: `Kuis Modul Bab ${quiz.bab} (${quiz.mode})`,
     correct,
     total: quiz.questions.length
@@ -3358,11 +3561,13 @@ function finishQuizAndSave() {
 function renderQuizTab(bab) {
   const pool = getBankByBab(bab);
   const profile = getActiveProfile();
-  const best = profile.chapters?.[String(bab)];
-  const wrongList = profile.wrongBank?.[String(bab)] || [];
-  const seenSet = new Set(profile.seenBankIds?.[String(bab)] || []);
-  const seenCount = pool.filter((q) => q?.id && seenSet.has(q.id)).length;
-  const unseenCount = pool.length - seenCount;
+  const babKey = String(bab);
+  const best = profile.chapters?.[babKey];
+  const wrongList = profile.wrongBank?.[babKey] || [];
+  const seenSum = summarizeSeenCounts(pool, profile.seenBankCounts?.[babKey] || {});
+  const seenSet = new Set(profile.seenBankIds?.[babKey] || []);
+  const seenCount = seenSum.seenAtLeastOnce || pool.filter((q) => q?.id && seenSet.has(q.id)).length;
+  const unseenCount = Math.max(0, pool.length - seenCount);
   state.quizSetupLimit = clampChapterQuizCount(state.quizSetupLimit);
 
   if (!state.quiz || state.quiz.bab !== bab) {
@@ -3370,7 +3575,7 @@ function renderQuizTab(bab) {
       <section class="block-card" style="display:flex;flex-direction:column;gap:14px;">
         <div class="pill-row">
           <span class="edition-pill">${pool.length} / ${EXPECTED_QUESTIONS_PER_BAB} Soal Bank Edisi 2</span>
-          <span class="edition-pill ${unseenCount === 0 ? "mastery-pill" : ""}">${unseenCount === 0 ? `✓ ${seenCount}/${pool.length} Terkuras!` : `Riwayat: ${seenCount}/${pool.length} · Sisa Baru: ${unseenCount}`}</span>
+          <span class="edition-pill ${unseenCount === 0 ? "mastery-pill" : ""}">🔄 Ronde ${seenSum.currentRound} · Sisa ${seenSum.remainingInRound}/${seenSum.total}${unseenCount === 0 ? ` · ✓ ${seenCount}/${pool.length} Terkuras!` : ` · Baru: ${unseenCount}`}</span>
           ${best ? `<span class="edition-pill">Skor Terbaik: ${best.bestPct}% (${best.correct}/${best.total})</span>` : ""}
         </div>
         <h2>Kuis Evaluasi Bab ${bab} (Maks ${CHAPTER_QUIZ_MAX} Soal / Sesi · Unseen-First)</h2>
@@ -3887,11 +4092,22 @@ function renderKanjiDrillSubView() {
   `;
 }
 
+let _cachedCombinedKanji = null;
+function getCombinedN4KanjiCatalogMemo() {
+  if (_cachedCombinedKanji && _cachedCombinedKanji.length > 0) return _cachedCombinedKanji;
+  _cachedCombinedKanji = buildCombinedN4KanjiCatalog(window.MNN_N4_KANJI || [], getAllKotobaByBabMap());
+  return _cachedCombinedKanji;
+}
+
 function renderKanjiView() {
-  const all = window.MNN_N4_KANJI || [];
+  const coreKanji = window.MNN_N4_KANJI || [];
+  const combinedKanji = getCombinedN4KanjiCatalogMemo();
+  const isKotobaDataset = state.kanjiDataset === "kotoba";
+  const all = isKotobaDataset ? combinedKanji : combinedKanji.filter((k) => k.isCore !== false);
   const profile = getActiveProfile();
-  const scopeKey = state.kanjiFilterBab === "all" ? "all" : `bab_${state.kanjiFilterBab}`;
+  const scopeKey = `${state.kanjiDataset === "kotoba" ? "allk_" : ""}${state.kanjiFilterBab === "all" ? "all" : `bab_${state.kanjiFilterBab}`}`;
   const bestKanji = profile.kanji?.[scopeKey];
+  const krMasteredCount = Object.values(profile.kanjiRead || {}).filter((v) => v?.mastered).length;
   const kwCount = Object.keys(profile.kanjiWrite || {}).length;
 
   const modeSwitcher = `
@@ -3946,15 +4162,19 @@ function renderKanjiView() {
     const q = kq.questions[kq.idx];
     const picked = kq.answers[kq.idx];
     const done = picked !== undefined;
+    const modeLabelMap = { meaning: "Arti", read: "Bacaan", jukugo: "Jukugo/Kata", mix: "Campur" };
+    const isSingleKanjiPrompt = Array.from(String(q.prompt || q.kanji || "")).length <= 2;
     return `
       <section class="block-card">
         <div class="toolbar-row" style="margin-bottom:10px;">
-          <span class="edition-pill">Kuis Kanji ${kq.idx + 1} / ${kq.questions.length} · Bab ${q.bab}</span>
+          <span class="edition-pill">Kuis Kanji ${kq.idx + 1} / ${kq.questions.length} · Bab ${q.bab} · ${escapeHtml(modeLabelMap[q.mode] || "Kuis")}</span>
           <button type="button" class="pill-btn" id="btnCloseKanjiQuiz">Keluar</button>
         </div>
         <div style="text-align:center;padding:10px 0;">
-          <span class="kanji-char" style="font-size:64px;">${escapeHtml(q.kanji)}</span>
-          ${q.example ? `<div style="margin-top:6px;" class="jp-main">${renderFuriganaHtml(q.example.jp)} <button type="button" class="pill-btn" data-speak="${escapeHtml(q.example.jp)}">🔊</button></div>` : ""}
+          <span class="kanji-char" style="font-size:${isSingleKanjiPrompt ? "64px" : "36px"};">${escapeHtml(q.prompt || q.kanji)}</span>
+          ${q.sub ? `<div class="stat-lbl" style="margin-top:6px;">${escapeHtml(q.sub)}</div>` : ""}
+          ${(done || q.speakText) && q.mode !== "read" ? `<div style="margin-top:6px;"><button type="button" class="pill-btn" data-speak="${escapeHtml(q.speakText || q.kanji)}">🔊</button></div>` : ""}
+          ${done && q.example ? `<div style="margin-top:6px;" class="jp-main">${renderFuriganaHtml(q.example.jp)} <button type="button" class="pill-btn" data-speak="${escapeHtml(q.example.jp)}">🔊</button></div>` : ""}
         </div>
         <div class="quiz-opt-list">
           ${q.options.map((opt, idx) => {
@@ -3974,27 +4194,30 @@ function renderKanjiView() {
 
   const q = state.kanjiSearch.trim().toLowerCase();
   const scopedPool = all.filter((k) =>
-    state.kanjiFilterBab === "all" ? true : k.bab === Number(state.kanjiFilterBab)
+    state.kanjiFilterBab === "all" ? true : Number(k.bab) === Number(state.kanjiFilterBab) || (Array.isArray(k.babs) && k.babs.includes(Number(state.kanjiFilterBab)))
   );
   const filtered = scopedPool.filter((k) => {
     if (!q) return true;
-    return [k.kanji, k.on, k.kun, k.arti].some((f) => String(f || "").toLowerCase().includes(q));
+    return [k.kanji, k.on, k.kun, k.arti, k.primaryWord, k.primaryReading].some((f) => String(f || "").toLowerCase().includes(q));
   });
 
   const cards = filtered.map((k) => {
     const ex = (k.examples || [])[0];
     const prog = profile.kanjiWrite?.[k.kanji];
+    const readProg = profile.kanjiRead?.[k.kanji];
+    const readBadge = readProg?.mastered ? "📖 Hafal" : readProg?.attempts > 0 ? `📖 ${readProg.correct}/${readProg.attempts}` : "";
     return `
       <article class="kanji-tile">
         <div class="toolbar-row">
           <span class="kanji-char">${escapeHtml(k.kanji)}</span>
-          <div style="display:flex;gap:4px;align-items:center;">
-            <span class="edition-pill">Bab ${k.bab}</span>
+          <div style="display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
+            ${readBadge ? `<span class="edition-pill ${readProg?.mastered ? "mastery-pill" : ""}">${escapeHtml(readBadge)}</span>` : ""}
+            <span class="edition-pill">Bab ${k.bab}${k.isCore === false ? " · Kotoba" : ""}</span>
             <button type="button" class="pill-btn" data-write-word-chars="${escapeHtml(k.kanji)}" data-write-bab="${k.bab}" title="Latih tulis Kanji ini">✍️</button>
           </div>
         </div>
         <div style="font-weight:700;font-size:14px;">${escapeHtml(k.arti || "")}</div>
-        <div class="stat-lbl">On: ${escapeHtml(k.on || "—")} · Kun: ${escapeHtml(k.kun || "—")}${prog ? ` · ✍️ ${prog.attempts}×` : ""}</div>
+        <div class="stat-lbl">${k.on || k.kun ? `On: ${escapeHtml(k.on || "—")} · Kun: ${escapeHtml(k.kun || "—")}` : `Kata utama: ${escapeHtml(k.primaryWord || "")} (${escapeHtml(k.primaryReading || "—")})`}${prog ? ` · ✍️ ${prog.attempts}×` : ""}</div>
         ${
           ex
             ? `<div class="example-row" style="margin-top:auto;">
@@ -4014,22 +4237,37 @@ function renderKanjiView() {
   const babOptions = Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i)
     .map((b) => `<option value="${b}" ${String(state.kanjiFilterBab) === String(b) ? "selected" : ""}>Bab ${b}</option>`)
     .join("");
+  const quizQtyLabel = state.kanjiQuizCount === "all" ? scopedPool.length : Math.min(Number(state.kanjiQuizCount) || 15, scopedPool.length);
 
   return `
     <section class="hero-card">
       <div class="pill-row">
         <span class="edition-pill">${filtered.length} Kanji N4 Ditampilkan</span>
+        <span class="edition-pill">📖 ${krMasteredCount} Kanji Hafal Baca</span>
         ${bestKanji ? `<span class="edition-pill mastery-pill">Skor Kuis Terbaik: ${bestKanji.bestPct}% (${bestKanji.correct}/${bestKanji.total})</span>` : ""}
       </div>
       <h1 class="page-title">Kanji Deck Minna no Nihongo II (Bab 26–50)</h1>
       ${modeSwitcher}
+      <div class="filter-chips" style="margin-top:10px;" role="group" aria-label="Pilih Sumber Kanji">
+        <button type="button" class="filter-chip ${!isKotobaDataset ? "is-active" : ""}" data-kanji-dataset="dek">📘 250 Inti N4 (${coreKanji.length})</button>
+        <button type="button" class="filter-chip ${isKotobaDataset ? "is-active" : ""}" data-kanji-dataset="kotoba">📚 Semua Kanji Kotoba N4 (${combinedKanji.length})</button>
+      </div>
       <div class="toolbar-row" style="margin-top:10px;">
         <select id="selectKanjiBab" class="search-input" style="flex:0 0 auto;min-width:140px;">
-          <option value="all">Semua Bab (26–50)</option>
+          <option value="all" ${state.kanjiFilterBab === "all" ? "selected" : ""}>Semua Bab (26–50)</option>
           ${babOptions}
         </select>
+        <select id="selectKanjiQuizMode" class="search-input" style="flex:0 0 auto;min-width:160px;" aria-label="Mode Kuis Kanji">
+          <option value="mix" ${state.kanjiQuizMode === "mix" ? "selected" : ""}>🔀 Mode: Campur</option>
+          <option value="read" ${state.kanjiQuizMode === "read" ? "selected" : ""}>📖 Mode: Bacaan On/Kun</option>
+          <option value="meaning" ${state.kanjiQuizMode === "meaning" ? "selected" : ""}>🇮🇩 Mode: Arti Kanji</option>
+          <option value="jukugo" ${state.kanjiQuizMode === "jukugo" ? "selected" : ""}>🧩 Mode: Jukugo/Kata</option>
+        </select>
+        <select id="selectKanjiQuizCount" class="search-input" style="flex:0 0 auto;min-width:120px;" aria-label="Jumlah Soal Kuis Kanji">
+          ${[["10", "10 Soal"], ["15", "15 Soal"], ["20", "20 Soal"], ["all", `Semua (${scopedPool.length})`]].map(([v, lbl]) => `<option value="${v}" ${String(state.kanjiQuizCount) === v ? "selected" : ""}>${lbl}</option>`).join("")}
+        </select>
         <input type="search" id="inputKanjiSearch" class="search-input" placeholder="Cari kanji, bacaan, atau arti..." value="${escapeHtml(state.kanjiSearch)}">
-        <button type="button" class="pill-btn pill-btn-accent" id="btnStartKanjiQuiz">📝 Mulai Kuis Kanji (${Math.min(state.kanjiQuizCount, scopedPool.length)})</button>
+        <button type="button" class="pill-btn pill-btn-accent" id="btnStartKanjiQuiz" ${scopedPool.length === 0 ? "disabled" : ""}>📝 Mulai Kuis Kanji (${quizQtyLabel})</button>
       </div>
     </section>
     <section class="kanji-grid">${cards}</section>
@@ -4295,6 +4533,18 @@ function finishFinalExam(reason = "Diselesaikan peserta") {
     if (fe.answers[i] === q.answer) correct += 1;
   });
   const prof = getActiveProfile();
+  prof.seenBankCounts = prof.seenBankCounts || {};
+  prof.seenBankIds = prof.seenBankIds || {};
+  fe.questions.forEach((q) => {
+    if (q?.id && q?.bab) {
+      const bKey = String(q.bab);
+      prof.seenBankCounts[bKey] = prof.seenBankCounts[bKey] || {};
+      incrementSeenCount(prof.seenBankCounts[bKey], q.id);
+      const seenSet = new Set(prof.seenBankIds[bKey] || []);
+      seenSet.add(q.id);
+      prof.seenBankIds[bKey] = [...seenSet];
+    }
+  });
   prof.finalExam = upsertBestScore(prof.finalExam, correct, fe.questions.length);
   prof.finalExam.lastBabCount = fe.selectedBabs.length;
   prof.finalExam.lastReason = reason;
@@ -4348,9 +4598,11 @@ function startFinalExam() {
   showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
 
   const poolsByBab = window.MNN_N4_BANK || {};
+  const prof = getActiveProfile();
   const questions = buildFinalExamQuestions(norm.selectedBabs, norm.totalDesired, poolsByBab, {
     includeLegacyEdition: state.prefs.includeLegacyEdition,
-    shuffleOptions: true
+    shuffleOptions: true,
+    seenBankCountsByBab: prof.seenBankCounts || {}
   });
   if (!questions.length) return;
 
@@ -4908,6 +5160,8 @@ function openView(view, bab = null, tab = null, opts = {}) {
   state.view = view;
   if (nextBab !== null) {
     state.activeBab = nextBab;
+    const savedBatch = state.prefs?.kotobaBatchByScope?.[`bab_${nextBab}`];
+    state.kotobaBatchSize = ["5", "10", "15", "all"].includes(savedBatch) ? savedBatch : state.kotobaBatchSize;
     if (!(opts.fromHistory && sameChapter)) {
       state.quiz = null;
       state.flashSession = null;
@@ -5206,6 +5460,8 @@ function bindEvents() {
     if (kromBtn) {
       const m = kromBtn.getAttribute("data-kromaji");
       state.kotobaRomajiMode = m === "off" || m === "back" ? m : "on";
+      state.prefs.kotobaRomajiMode = state.kotobaRomajiMode;
+      persistPrefs(window.localStorage, state.prefs);
       renderWorkspace();
       return;
     }
@@ -5213,6 +5469,9 @@ function bindEvents() {
     if (kbatchBtn) {
       const b = kbatchBtn.getAttribute("data-kbatch");
       state.kotobaBatchSize = ["5", "10", "15", "all"].includes(b) ? b : "10";
+      state.prefs.kotobaBatchByScope = state.prefs.kotobaBatchByScope || {};
+      state.prefs.kotobaBatchByScope[`bab_${state.activeBab}`] = state.kotobaBatchSize;
+      persistPrefs(window.localStorage, state.prefs);
       state.kotobaGridPage = 0;
       state.kotobaFlippedMap = {};
       renderWorkspace();
@@ -5344,6 +5603,13 @@ function bindEvents() {
         }
         renderWorkspace();
       }
+      return;
+    }
+    const kdSetBtn = e.target.closest("[data-kanji-dataset]");
+    if (kdSetBtn) {
+      state.kanjiDataset = kdSetBtn.getAttribute("data-kanji-dataset") === "kotoba" ? "kotoba" : "dek";
+      state.kanjiQuizSession = null;
+      renderWorkspace();
       return;
     }
     const kvModeBtn = e.target.closest("[data-kanji-view-mode]");
@@ -5637,7 +5903,10 @@ function bindEvents() {
     }
     const kqCountBtn = e.target.closest("[data-kquiz-count]");
     if (kqCountBtn) {
-      state.kquizCount = clampKotobaQuizCount(kqCountBtn.getAttribute("data-kquiz-count"));
+      const rawCnt = kqCountBtn.getAttribute("data-kquiz-count");
+      state.kquizCount = state.kquizMode === "recall"
+        ? sanitizeKotobaRecallCount(rawCnt, 10)
+        : clampKotobaQuizCount(rawCnt);
       renderWorkspace();
       return;
     }
@@ -5669,7 +5938,13 @@ function bindEvents() {
     if (kanjiOpt && state.kanjiQuizSession && !state.kanjiQuizSession.finished) {
       const kq = state.kanjiQuizSession;
       if (kq.answers[kq.idx] === undefined) {
-        kq.answers[kq.idx] = Number(kanjiOpt.getAttribute("data-kanji-opt"));
+        const pickedIdx = Number(kanjiOpt.getAttribute("data-kanji-opt"));
+        kq.answers[kq.idx] = pickedIdx;
+        const curQ = kq.questions[kq.idx];
+        if (curQ?.kanji) {
+          recordKanjiReadProgress(getActiveProfile(), curQ.kanji, pickedIdx === curQ.answer);
+          persistProfileStore(window.localStorage, state.store);
+        }
         renderWorkspace();
       }
       return;
@@ -5760,6 +6035,26 @@ function bindEvents() {
       renderWorkspace();
     } else if (tId === "btnQuickToggleKotobaEmoji") {
       toggleQuickKotobaEmoji();
+    } else if (tId === "btnToggleKQuizPreferRare") {
+      state.prefs.kotobaPreferRare = !(state.prefs.kotobaPreferRare !== false);
+      showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
+      renderWorkspace();
+    } else if (tId === "btnToggleKQuizAutoRequeue") {
+      state.prefs.kotobaAutoRequeue = !(state.prefs.kotobaAutoRequeue !== false);
+      showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
+      renderWorkspace();
+    } else if (tId === "btnResetDesktopKQuizSeen") {
+      const prof = getActiveProfile();
+      const kStats = ensureKotobaProfile(prof);
+      const bucket = getActiveKotobaSeenBucket(state.kquizScope, state.kquizMode);
+      const { pool } = resolveScopedKotobaQuizPool(prof, state.kquizScope, state.activeBab);
+      if (kStats.seenCounts?.[bucket]) {
+        pool.forEach((w) => {
+          if (w?.id) delete kStats.seenCounts[bucket][w.id];
+        });
+      }
+      showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+      renderWorkspace();
     } else if (tId === "btnToggleKQuizEmoji") {
       state.prefs.kotobaQuizEmojiOnId2Jp = !Boolean(state.prefs.kotobaQuizEmojiOnId2Jp);
       showQuotaBanner(persistPrefs(window.localStorage, state.prefs));
@@ -5871,12 +6166,17 @@ function bindEvents() {
         const prof = getActiveProfile();
         const kStats = ensureKotobaProfile(prof);
         if (kq.scope !== "wrong") {
-          kStats.chapterScores[scopeKey] = upsertBestScore(kStats.chapterScores[scopeKey], ok, kq.questions.length);
+          if (kq.mode === "recall") {
+            kStats.recallChapterScores = kStats.recallChapterScores || {};
+            kStats.recallChapterScores[scopeKey] = upsertBestScore(kStats.recallChapterScores[scopeKey], ok, kq.questions.length);
+          } else {
+            kStats.chapterScores[scopeKey] = upsertBestScore(kStats.chapterScores[scopeKey], ok, kq.questions.length);
+          }
         }
         recordProfileHistory(prof, {
-          kind: "kotoba",
+          kind: kq.mode === "recall" ? "kotoba_recall" : "kotoba",
           scope: scopeKey,
-          label: `Kuis Kotoba ${kq.scope === "all" ? "Gabungan 26–50" : kq.scope === "wrong" ? `Ulangi Salah Bab ${kq.bab}` : `Bab ${kq.bab}`}`,
+          label: `Kuis Kotoba${kq.mode === "recall" ? " Isian" : ""} ${kq.scope === "all" ? "Gabungan 26–50" : kq.scope === "wrong" ? `Ulangi Salah Bab ${kq.bab}` : `Bab ${kq.bab}`}`,
           correct: ok,
           total: kq.questions.length
         });
@@ -5887,14 +6187,18 @@ function bindEvents() {
       state.kquizSession = null;
       renderWorkspace();
     } else if (tId === "btnStartKanjiQuiz") {
-      const allK = window.MNN_N4_KANJI || [];
-      const scoped = state.kanjiFilterBab === "all" ? allK : allK.filter((k) => k.bab === Number(state.kanjiFilterBab));
-      const questions = buildKanjiQuizQuestions(scoped, {
-        count: state.kanjiQuizCount,
-        includeLegacyEdition: state.prefs.includeLegacyEdition,
-        distractorPool: allK
-      });
-      state.kanjiQuizSession = { questions, idx: 0, answers: {}, finished: false };
+      const fullCatalog = getCombinedN4KanjiCatalogMemo();
+      const datasetPool = state.kanjiDataset === "kotoba" ? fullCatalog : fullCatalog.filter((k) => k.isCore !== false);
+      const scoped =
+        state.kanjiFilterBab === "all"
+          ? datasetPool
+          : datasetPool.filter(
+              (k) => Number(k.bab) === Number(state.kanjiFilterBab) || (Array.isArray(k.babs) && k.babs.includes(Number(state.kanjiFilterBab)))
+            );
+      const questions = buildN4KanjiQuizDeck(scoped, fullCatalog, state.kanjiQuizMode, state.kanjiQuizCount);
+      if (questions.length > 0) {
+        state.kanjiQuizSession = { questions, idx: 0, answers: {}, finished: false };
+      }
       renderWorkspace();
     } else if (tId === "btnNextKanjiQuiz" && state.kanjiQuizSession) {
       const kq = state.kanjiQuizSession;
@@ -5903,14 +6207,14 @@ function bindEvents() {
       } else {
         kq.finished = true;
         const ok = kq.questions.filter((q, i) => kq.answers[i] === q.answer).length;
-        const scopeKey = state.kanjiFilterBab === "all" ? "all" : `bab_${state.kanjiFilterBab}`;
+        const scopeKey = `${state.kanjiDataset === "kotoba" ? "allk_" : ""}${state.kanjiFilterBab === "all" ? "all" : `bab_${state.kanjiFilterBab}`}`;
         const prof = getActiveProfile();
         prof.kanji = prof.kanji || {};
         prof.kanji[scopeKey] = upsertBestScore(prof.kanji[scopeKey], ok, kq.questions.length);
         recordProfileHistory(prof, {
           kind: "kanji_quiz",
           scope: scopeKey,
-          label: `Kuis Kanji N4 (${scopeKey})`,
+          label: `Kuis Kanji N4 (${scopeKey} · ${state.kanjiQuizMode})`,
           correct: ok,
           total: kq.questions.length
         });
@@ -6272,7 +6576,9 @@ function bindEvents() {
     else if (tId === "btnStartQuizWrong") startQuiz(state.activeBab, "wrong");
     else if (tId === "btnResetSeenBank") {
       const prof = getActiveProfile();
-      if (prof.seenBankIds) delete prof.seenBankIds[String(state.activeBab)];
+      const babKey = String(state.activeBab);
+      if (prof.seenBankIds) delete prof.seenBankIds[babKey];
+      if (prof.seenBankCounts) delete prof.seenBankCounts[babKey];
       showQuotaBanner(persistProfileStore(window.localStorage, state.store));
       renderWorkspace();
     } else if (tId === "btnResetQuiz") {
@@ -6756,6 +7062,12 @@ function bindEvents() {
     else if (e.target.id === "selectKanjiBab") {
       state.kanjiFilterBab = e.target.value;
       renderWorkspace();
+    } else if (e.target.id === "selectKanjiQuizMode") {
+      state.kanjiQuizMode = ["mix", "read", "meaning", "jukugo"].includes(e.target.value) ? e.target.value : "mix";
+      renderWorkspace();
+    } else if (e.target.id === "selectKanjiQuizCount") {
+      state.kanjiQuizCount = e.target.value === "all" ? "all" : Math.max(5, Math.min(50, Number(e.target.value) || 15));
+      renderWorkspace();
     } else if (e.target.id === "selectWaveSize") {
       state.kotobaWaveSize = e.target.value;
     } else if (e.target.id === "selectKQuizScope") {
@@ -6774,9 +7086,21 @@ function bindEvents() {
       state.kanjiDrillLoop = state.kanjiDrillCustomLoop;
       renderWorkspace();
     } else if (e.target.id === "selectKQuizDir") {
-      state.kquizDir = ["jp2id", "id2jp", "mix"].includes(e.target.value) ? e.target.value : "jp2id";
+      state.kquizDir = ["jp2id", "id2jp", "mix", "emoji"].includes(e.target.value) ? e.target.value : "jp2id";
+      if (state.kquizDir !== "emoji") {
+        state.prefs.kotobaRecallDir = state.kquizDir;
+        persistPrefs(window.localStorage, state.prefs);
+      }
+      renderWorkspace();
     } else if (e.target.id === "selectKQuizMode") {
-      state.kquizMode = e.target.value;
+      state.kquizMode = ["mcq", "recall", "mixed"].includes(e.target.value) ? e.target.value : "mcq";
+      if (state.kquizMode === "recall" && state.kquizDir === "emoji") {
+        state.kquizDir = state.prefs.kotobaRecallDir || "id2jp";
+      }
+      if (state.kquizMode !== "recall" && state.kquizCount === "all") {
+        state.kquizCount = 20;
+      }
+      renderWorkspace();
     } else if (e.target.id === "inputKQuizCount") {
       state.kquizCount = clampKotobaQuizCount(e.target.value);
       e.target.value = String(state.kquizCount);
@@ -6857,6 +7181,10 @@ function init() {
   state.kaiwaSwapGender = Boolean(state.prefs.voiceSwapGender);
   state.kaiwaMaleURI = state.prefs.voiceMaleURI || "";
   state.kaiwaFemaleURI = state.prefs.voiceFemaleURI || "";
+  state.kotobaRomajiMode = state.prefs.kotobaRomajiMode || "on";
+  if (state.prefs.kotobaRecallDir) state.kquizDir = state.prefs.kotobaRecallDir;
+  const initBatch = state.prefs.kotobaBatchByScope?.[`bab_${state.activeBab}`];
+  if (initBatch) state.kotobaBatchSize = initBatch;
 
   applyTheme(state.theme);
   applyReadingAid(state.prefs.readingAid);

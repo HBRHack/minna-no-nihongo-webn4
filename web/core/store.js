@@ -97,6 +97,18 @@ export function sanitizeFinalSetup(raw) {
   };
 }
 
+export function sanitizeKotobaBatchByScope(raw) {
+  if (!isPlainObject(raw)) return {};
+  const out = {};
+  for (const [k, v] of Object.entries(raw)) {
+    const val = String(v || "").trim();
+    if (["5", "10", "15", "all"].includes(val) && Object.keys(out).length < 40) {
+      out[String(k).slice(0, 32)] = val;
+    }
+  }
+  return out;
+}
+
 /**
  * Preferensi bawaan N4 (`includeLegacyEdition: false` secara default).
  */
@@ -114,6 +126,11 @@ export function defaultPrefs() {
     kotobaQuizEmojiOnId2Jp: false,
     kotobaRecallCopyLock: true,
     kotobaRecallAutoIme: false,
+    kotobaPreferRare: true,
+    kotobaAutoRequeue: true,
+    kotobaRecallDir: "id2jp",
+    kotobaRomajiMode: "on",
+    kotobaBatchByScope: {},
     finalSetup: defaultFinalSetup()
   };
 }
@@ -139,8 +156,23 @@ export function sanitizePrefs(raw) {
     kotobaQuizEmojiOnId2Jp: typeof raw.kotobaQuizEmojiOnId2Jp === "boolean" ? raw.kotobaQuizEmojiOnId2Jp : def.kotobaQuizEmojiOnId2Jp,
     kotobaRecallCopyLock: typeof raw.kotobaRecallCopyLock === "boolean" ? raw.kotobaRecallCopyLock : def.kotobaRecallCopyLock,
     kotobaRecallAutoIme: typeof raw.kotobaRecallAutoIme === "boolean" ? raw.kotobaRecallAutoIme : def.kotobaRecallAutoIme,
+    kotobaPreferRare: typeof raw.kotobaPreferRare === "boolean" ? raw.kotobaPreferRare : def.kotobaPreferRare,
+    kotobaAutoRequeue: typeof raw.kotobaAutoRequeue === "boolean" ? raw.kotobaAutoRequeue : def.kotobaAutoRequeue,
+    kotobaRecallDir: ["id2jp", "jp2id", "mix"].includes(raw.kotobaRecallDir) ? raw.kotobaRecallDir : def.kotobaRecallDir,
+    kotobaRomajiMode: ["on", "back", "off"].includes(raw.kotobaRomajiMode) ? raw.kotobaRomajiMode : def.kotobaRomajiMode,
+    kotobaBatchByScope: sanitizeKotobaBatchByScope(raw.kotobaBatchByScope),
     finalSetup: sanitizeFinalSetup(raw.finalSetup)
   };
+}
+
+function sanitizeCounterMap(raw) {
+  if (!isPlainObject(raw)) return {};
+  const out = {};
+  for (const [k, v] of Object.entries(raw)) {
+    const n = Math.floor(Number(v));
+    if (k && Number.isFinite(n) && n > 0) out[k] = n;
+  }
+  return out;
 }
 
 /**
@@ -156,6 +188,7 @@ export function createEmptyProfile(id, name, userMode = "teman") {
     userMode: userMode === "perbaikan" ? "perbaikan" : "teman",
     chapters: {},
     kanji: {},
+    kanjiRead: {},
     kanjiWrite: {},
     refs: {},
     dokkai: {},
@@ -172,11 +205,17 @@ export function createEmptyProfile(id, name, userMode = "teman") {
       bestStreak: 0,
       totalPlayed: 0,
       chapterScores: {},
-      wrongIdsByScope: {}
+      wrongIdsByScope: {},
+      seenCounts: { quiz: {}, recall: {}, final: {} },
+      recallMasteredIds: [],
+      recallChapterScores: {},
+      recallBestStreak: 0,
+      recallTotalClean: 0
     },
     finalExam: null,
     wrongBank: {},
-    seenBankIds: {}
+    seenBankIds: {},
+    seenBankCounts: {}
   };
 }
 
@@ -184,6 +223,7 @@ function normalizeProfile(raw, fallbackId) {
   const base = createEmptyProfile(raw.id || fallbackId, raw.name, raw.userMode);
   base.chapters = isPlainObject(raw.chapters) ? { ...raw.chapters } : {};
   base.kanji = isPlainObject(raw.kanji) ? { ...raw.kanji } : {};
+  base.kanjiRead = isPlainObject(raw.kanjiRead) ? { ...raw.kanjiRead } : {};
   base.kanjiWrite = isPlainObject(raw.kanjiWrite) ? { ...raw.kanjiWrite } : {};
   base.refs = isPlainObject(raw.refs) ? { ...raw.refs } : {};
   base.dokkai = isPlainObject(raw.dokkai) ? { ...raw.dokkai } : {};
@@ -198,16 +238,46 @@ function normalizeProfile(raw, fallbackId) {
   base.history = Array.isArray(raw.history) ? raw.history.filter(isPlainObject).slice(0, 200) : [];
   base.wrongBank = isPlainObject(raw.wrongBank) ? { ...raw.wrongBank } : {};
   base.seenBankIds = isPlainObject(raw.seenBankIds) ? { ...raw.seenBankIds } : {};
+
+  const rawCounts = isPlainObject(raw.seenBankCounts) ? raw.seenBankCounts : {};
+  const normalizedBankCounts = {};
+  for (const [babKey, mapObj] of Object.entries(rawCounts)) {
+    normalizedBankCounts[babKey] = sanitizeCounterMap(mapObj);
+  }
+  for (const [babKey, idArr] of Object.entries(base.seenBankIds)) {
+    if (!Array.isArray(idArr) || idArr.length === 0) continue;
+    const existing = normalizedBankCounts[babKey] || {};
+    if (Object.keys(existing).length === 0) {
+      for (const qId of idArr) {
+        if (qId) existing[qId] = 1;
+      }
+      normalizedBankCounts[babKey] = existing;
+    }
+  }
+  base.seenBankCounts = normalizedBankCounts;
+
   base.finalExam = isPlainObject(raw.finalExam) ? { ...raw.finalExam } : null;
 
   if (isPlainObject(raw.kotoba)) {
+    const rawSeen = isPlainObject(raw.kotoba.seenCounts) ? raw.kotoba.seenCounts : {};
     base.kotoba = {
       masteredIds: Array.isArray(raw.kotoba.masteredIds) ? [...raw.kotoba.masteredIds] : [],
       reviewIds: Array.isArray(raw.kotoba.reviewIds) ? [...raw.kotoba.reviewIds] : [],
       bestStreak: typeof raw.kotoba.bestStreak === "number" ? raw.kotoba.bestStreak : 0,
       totalPlayed: typeof raw.kotoba.totalPlayed === "number" ? raw.kotoba.totalPlayed : 0,
       chapterScores: isPlainObject(raw.kotoba.chapterScores) ? { ...raw.kotoba.chapterScores } : {},
-      wrongIdsByScope: isPlainObject(raw.kotoba.wrongIdsByScope) ? { ...raw.kotoba.wrongIdsByScope } : {}
+      wrongIdsByScope: isPlainObject(raw.kotoba.wrongIdsByScope) ? { ...raw.kotoba.wrongIdsByScope } : {},
+      seenCounts: {
+        quiz: sanitizeCounterMap(rawSeen.quiz),
+        recall: sanitizeCounterMap(rawSeen.recall),
+        final: sanitizeCounterMap(rawSeen.final)
+      },
+      recallMasteredIds: Array.isArray(raw.kotoba.recallMasteredIds)
+        ? [...new Set(raw.kotoba.recallMasteredIds.filter((id) => typeof id === "string" && id))]
+        : [],
+      recallChapterScores: isPlainObject(raw.kotoba.recallChapterScores) ? { ...raw.kotoba.recallChapterScores } : {},
+      recallBestStreak: typeof raw.kotoba.recallBestStreak === "number" ? Math.max(0, raw.kotoba.recallBestStreak) : 0,
+      recallTotalClean: typeof raw.kotoba.recallTotalClean === "number" ? Math.max(0, raw.kotoba.recallTotalClean) : 0
     };
   }
   return base;
@@ -367,6 +437,31 @@ export function recordProfileHistory(profile, entry) {
   };
   profile.history = [item, ...profile.history].slice(0, 200);
   return item;
+}
+
+export function incrementSeenCount(map, id) {
+  if (!isPlainObject(map) || !id) return 0;
+  const key = String(id);
+  const next = Math.max(0, Math.floor(Number(map[key]) || 0)) + 1;
+  map[key] = next;
+  return next;
+}
+
+/**
+ * Mencatat progres baca Kanji N4 per karakter (`mastered` jika benar >= 2 kali).
+ */
+export function recordKanjiReadProgress(profile, kanjiChar, isCorrect) {
+  if (!profile || !kanjiChar) return null;
+  if (!isPlainObject(profile.kanjiRead)) profile.kanjiRead = {};
+  const ch = String(kanjiChar).trim();
+  if (!ch) return null;
+  const prev = isPlainObject(profile.kanjiRead[ch]) ? profile.kanjiRead[ch] : { attempts: 0, correct: 0, mastered: false };
+  const attempts = Math.max(0, Math.floor(Number(prev.attempts) || 0)) + 1;
+  const correct = Math.max(0, Math.floor(Number(prev.correct) || 0)) + (isCorrect ? 1 : 0);
+  const mastered = Boolean(prev.mastered) || correct >= 2;
+  const next = { attempts, correct, mastered };
+  profile.kanjiRead[ch] = next;
+  return next;
 }
 
 /**

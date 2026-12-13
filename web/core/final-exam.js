@@ -7,6 +7,7 @@
 
 import { BAB_RANGE, CHAPTER_QUIZ_MAX, FINAL_HARD_CAP, FINAL_MAX_PER_BAB } from "./config.js";
 import { filterTestablePool } from "./edition.js";
+import { orderSeenLeastFirst } from "./study-engines.js";
 
 /**
  * Membatasi jumlah soal kuis per bab paling banyak `CHAPTER_QUIZ_MAX` (25 soal/sesi).
@@ -61,26 +62,47 @@ export function shuffleOptionsAndRemapAnswer(question) {
   return out;
 }
 
+function normalizeSeenBankMap(seenOrCounts) {
+  if (!seenOrCounts) return {};
+  if (seenOrCounts instanceof Set) {
+    const map = {};
+    for (const id of seenOrCounts) if (id) map[String(id)] = 1;
+    return map;
+  }
+  if (Array.isArray(seenOrCounts)) {
+    const map = {};
+    for (const id of seenOrCounts) if (id) map[String(id)] = 1;
+    return map;
+  }
+  if (typeof seenOrCounts === "object") {
+    return seenOrCounts;
+  }
+  return {};
+}
+
 /**
- * Memilih soal kuis bab dengan prioritas Unseen-First:
- * soal yang ID-nya belum ada di `seenIds` dipilih lebih dulu; jika kurang, diisi soal yang sudah pernah dilihat.
+ * Memilih soal kuis bab dengan prioritas Round-Robin (kemunculan paling sedikit duluan):
+ * mendukung baik array/Set `seenBankIds` lama maupun peta frekuensi `seenBankCounts`.
  * @param {Array<Record<string, any>>} pool
- * @param {string[] | Set<string>} seenIds
+ * @param {string[] | Set<string> | Record<string, number>} seenOrCounts
  * @param {number} count
  * @param {{ shuffle?: boolean, shuffleOptions?: boolean }} [opts]
  */
-export function sampleChapterQuizQuestions(pool, seenIds = [], count = 20, opts = {}) {
+export function sampleChapterQuizQuestions(pool, seenOrCounts = [], count = 20, opts = {}) {
   const list = Array.isArray(pool) ? pool : [];
   if (list.length === 0) return [];
   const { shuffle = true, shuffleOptions = true } = opts;
 
-  const seenSet = seenIds instanceof Set ? seenIds : new Set(Array.isArray(seenIds) ? seenIds : []);
-  let unseen = list.filter((q) => !q?.id || !seenSet.has(q.id));
-  let seen = list.filter((q) => q?.id && seenSet.has(q.id));
-
+  const seenMap = normalizeSeenBankMap(seenOrCounts);
+  let ordered;
   if (shuffle) {
-    unseen = shuffleCopy(unseen);
-    seen = shuffleCopy(seen);
+    ordered = orderSeenLeastFirst(list, seenMap, (q) => q?.id);
+  } else {
+    ordered = [...list].sort((a, b) => {
+      const ca = Math.max(0, Math.floor(Number(a?.id ? seenMap[a.id] : 0) || 0));
+      const cb = Math.max(0, Math.floor(Number(b?.id ? seenMap[b.id] : 0) || 0));
+      return ca - cb;
+    });
   }
 
   const parsedCount = Math.floor(Number(count));
@@ -89,7 +111,7 @@ export function sampleChapterQuizQuestions(pool, seenIds = [], count = 20, opts 
     : CHAPTER_QUIZ_MAX;
   const target = Math.min(list.length, clamped);
 
-  const picked = [...unseen, ...seen].slice(0, target);
+  const picked = ordered.slice(0, target);
   return shuffleOptions ? picked.map((q) => shuffleOptionsAndRemapAnswer(q)) : picked;
 }
 
@@ -277,10 +299,11 @@ export function allocateFinalExamCounts(selectedBabs, totalDesired, poolsByBab, 
 }
 
 /**
- * Menyusun soal Tes Akhir Gabungan Bab 26-50 berdasarkan alokasi merata per bab.
+ * Menyusun soal Tes Akhir Gabungan Bab 26-50 berdasarkan alokasi merata per bab
+ * dengan prioritas soal paling jarang muncul (`seenBankCountsByBab`).
  */
 export function buildFinalExamQuestions(selectedBabs, totalDesired, poolsByBab, opts = {}) {
-  const { includeLegacyEdition = false, shuffleOptions = true } = opts;
+  const { includeLegacyEdition = false, shuffleOptions = true, seenBankCountsByBab = null } = opts;
   const alloc = allocateFinalExamCounts(selectedBabs, totalDesired, poolsByBab, { includeLegacyEdition });
   const chosen = [];
 
@@ -288,7 +311,15 @@ export function buildFinalExamQuestions(selectedBabs, totalDesired, poolsByBab, 
     const take = alloc[bab];
     if (!take) continue;
     const rawPool = poolsByBab?.[bab] || poolsByBab?.[String(bab)] || [];
-    const testable = shuffleCopy(filterTestablePool(rawPool, { includeLegacyEdition })).slice(0, take);
+    const testablePool = filterTestablePool(rawPool, { includeLegacyEdition });
+    const babSeenMap =
+      seenBankCountsByBab && typeof seenBankCountsByBab === "object"
+        ? seenBankCountsByBab[String(bab)] || seenBankCountsByBab[bab] || null
+        : null;
+    const ordered = babSeenMap
+      ? orderSeenLeastFirst(testablePool, babSeenMap, (q) => q?.id)
+      : shuffleCopy(testablePool);
+    const testable = ordered.slice(0, take);
     for (const q of testable) {
       const withMeta = { ...q, bab: q.bab || bab };
       chosen.push(shuffleOptions ? shuffleOptionsAndRemapAnswer(withMeta) : withMeta);

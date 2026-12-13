@@ -7,7 +7,9 @@
  * Menggunakan policy Edisi 2 dari ./edition.js secara ketat.
  */
 
+import { BAB_RANGE } from "./config.js";
 import { filterTestablePool, isLegacyOnlyItem } from "./edition.js";
+import { inferKotobaEmoji } from "./emot-visual.js";
 
 export const MAX_FLASHCARD_REQUEUE = 2;
 
@@ -353,6 +355,210 @@ export function clampKotobaQuizCount(val) {
   return Math.max(1, Math.min(50, Math.floor(num)));
 }
 
+export function sanitizeKotobaRecallCount(val, fallback = 10) {
+  if (String(val ?? "").trim().toLowerCase() === "all") return "all";
+  const n = Math.floor(Number(val));
+  if (!Number.isFinite(n) || n < 1) return Math.max(1, Math.min(50, Math.floor(Number(fallback) || 10)));
+  return Math.min(50, n);
+}
+
+/**
+ * Urutkan item berdasarkan counter kemunculan terkecil (round-robin 0/N -> Ronde 2).
+ */
+export function orderSeenLeastFirst(items, seenMap = {}, idSelector = (x) => x?.id) {
+  const arr = Array.isArray(items) ? items : [];
+  const map = seenMap && typeof seenMap === "object" ? seenMap : {};
+  const buckets = new Map();
+  for (const item of arr) {
+    const itemId = idSelector(item);
+    const count = Math.max(0, Math.floor(Number(itemId ? map[itemId] : 0) || 0));
+    if (!buckets.has(count)) buckets.set(count, []);
+    buckets.get(count).push(item);
+  }
+  const sortedCounts = [...buckets.keys()].sort((a, b) => a - b);
+  const out = [];
+  for (const c of sortedCounts) {
+    for (const item of shuffleCopy(buckets.get(c))) out.push(item);
+  }
+  return out;
+}
+
+export function orderKotobaLeastSeen(pool, seenMap = {}) {
+  const arr = Array.isArray(pool) ? pool : [];
+  const ed2 = arr.filter((w) => !isLegacyOnlyItem(w));
+  const ed1 = arr.filter((w) => isLegacyOnlyItem(w));
+  return [...orderSeenLeastFirst(ed2, seenMap), ...orderSeenLeastFirst(ed1, seenMap)];
+}
+
+export function summarizeSeenCounts(pool, seenMap = {}, idSelector = (x) => x?.id) {
+  const arr = Array.isArray(pool) ? pool : [];
+  const map = seenMap && typeof seenMap === "object" ? seenMap : {};
+  if (arr.length === 0) {
+    return {
+      total: 0,
+      minSeen: 0,
+      maxSeen: 0,
+      currentRound: 1,
+      round: 1,
+      seenAtCurrentRound: 0,
+      remainingInRound: 0,
+      seenAtLeastOnce: 0,
+      unseenCount: 0,
+      percentRound: 0
+    };
+  }
+  let minSeen = Infinity;
+  let maxSeen = 0;
+  let seenAtLeastOnce = 0;
+  let unseenCount = 0;
+  const counts = arr.map((item) => {
+    const id = idSelector(item);
+    const c = Math.max(0, Math.floor(Number(id ? map[id] : 0) || 0));
+    if (c === 0) unseenCount += 1;
+    else seenAtLeastOnce += 1;
+    if (c < minSeen) minSeen = c;
+    if (c > maxSeen) maxSeen = c;
+    return c;
+  });
+  const remainingInRound = counts.filter((c) => c === minSeen).length;
+  const seenAtCurrentRound = arr.length - remainingInRound;
+  return {
+    total: arr.length,
+    minSeen,
+    maxSeen,
+    currentRound: minSeen + 1,
+    round: minSeen + 1,
+    seenAtCurrentRound,
+    remainingInRound,
+    seenAtLeastOnce,
+    unseenCount,
+    percentRound: Math.round((seenAtCurrentRound / arr.length) * 100)
+  };
+}
+
+export function buildRepeatNotice({ seenBefore = 0, roundNumber = 1, isRetry = false } = {}) {
+  if (isRetry) {
+    return "🔁 Ulang Otomatis (salah/petunjuk tadi)";
+  }
+  const seen = Math.max(0, Math.floor(Number(seenBefore) || 0));
+  if (seen > 0) {
+    const rnd = Math.max(seen + 1, Math.floor(Number(roundNumber) || 1));
+    return `🔄 Ronde ${rnd} · sudah muncul ${seen}×`;
+  }
+  return "";
+}
+
+/**
+ * Menyembunyikan kanji berangka (mis. １日, ２人, ３つ) saat kuis agar angka Arab
+ * tidak membocorkan bacaan kana murni.
+ */
+export function shouldShowKotobaQuizKanji(card) {
+  const kanji = card && card.kanji ? String(card.kanji).trim() : "";
+  if (!kanji) return false;
+  return !/[0-9０-９]/.test(kanji);
+}
+
+/**
+ * Menyusun tepat 4 opsi ABCD (1 benar + 3 pengecoh) untuk Kotoba,
+ * menyaring duplikat id, arti, dan kana dengan fallback 3-tingkat.
+ */
+export function buildKotobaMcqOptions(card, sameBabPool = [], widerPool = [], opts = {}) {
+  if (!card || !card.id) return { options: [], answer: -1, correctIdx: -1 };
+  const dir = opts?.dir === "id2jp" || opts?.dir === "emoji" ? opts.dir : "jp2id";
+  const includeLegacy = Boolean(opts?.allowEd1 ?? opts?.includeLegacyEdition);
+  const same = Array.isArray(sameBabPool) ? sameBabPool : [];
+  const wider = Array.isArray(widerPool) ? widerPool : [];
+
+  const normArti = (w) => norm(w?.arti || "");
+  const normKanaKey = (w) => normalizeKanaCompare(stripKotobaMeta(w?.kana || "")) || norm(w?.kana || "");
+
+  const seenIds = new Set([card.id]);
+  const seenArti = new Set([normArti(card)]);
+  const seenKana = new Set([normKanaKey(card)]);
+  const distractors = [];
+
+  const tryPick = (cand, { ignoreEd1 = false, relaxKana = false } = {}) => {
+    if (distractors.length >= 3) return;
+    if (!cand || !cand.id || !cand.arti || !(cand.kana || cand.kanji)) return;
+    if (!ignoreEd1 && !includeLegacy && isLegacyOnlyItem(cand)) return;
+    const a = normArti(cand);
+    const k = normKanaKey(cand);
+    if (!a || !k) return;
+    if (seenIds.has(cand.id) || seenArti.has(a)) return;
+    if (!relaxKana && seenKana.has(k)) return;
+    seenIds.add(cand.id);
+    seenArti.add(a);
+    seenKana.add(k);
+    distractors.push(cand);
+  };
+
+  for (const cand of [...shuffleCopy(same), ...shuffleCopy(wider)]) {
+    if (distractors.length >= 3) break;
+    tryPick(cand);
+  }
+  if (distractors.length < 3) {
+    for (const cand of [...shuffleCopy(same), ...shuffleCopy(wider)]) {
+      if (distractors.length >= 3) break;
+      tryPick(cand, { ignoreEd1: true });
+    }
+  }
+  if (distractors.length < 3) {
+    for (const cand of [...shuffleCopy(same), ...shuffleCopy(wider)]) {
+      if (distractors.length >= 3) break;
+      tryPick(cand, { ignoreEd1: true, relaxKana: true });
+    }
+  }
+
+  let picked = shuffleCopy([card, ...distractors.slice(0, 3)]);
+  let answerIdx = picked.findIndex((o) => o && o.id === card.id);
+  if (answerIdx < 0) {
+    picked = [card, ...distractors.slice(0, 3)];
+    answerIdx = 0;
+  }
+
+  const options = picked.map((o) => {
+    if (dir === "id2jp" || dir === "emoji") {
+      const showKanji = shouldShowKotobaQuizKanji(o);
+      const text = showKanji ? o.kanji : o.kana;
+      const sub = showKanji && o.kana && o.kana !== o.kanji ? o.kana : "";
+      return {
+        id: o.id,
+        text,
+        sub,
+        kanaKey: normKanaKey(o),
+        artiKey: normArti(o)
+      };
+    }
+    return {
+      id: o.id,
+      text: o.arti,
+      kanaKey: normKanaKey(o),
+      artiKey: normArti(o)
+    };
+  });
+
+  return { options, answer: answerIdx, correctIdx: answerIdx };
+}
+
+export function isKotobaMcqOptionsValidForCard(options, correctIdx, card) {
+  if (!card || !card.id) return false;
+  if (!Array.isArray(options) || options.length !== 4) return false;
+  if (!Number.isInteger(correctIdx) || correctIdx < 0 || correctIdx >= 4) return false;
+  const correctOpt = options[correctIdx];
+  if (!correctOpt || correctOpt.id !== card.id) return false;
+  const seenIds = new Set();
+  const seenTexts = new Set();
+  for (const opt of options) {
+    if (!opt || !opt.id) return false;
+    const t = norm(opt.text);
+    if (!t) return false;
+    if (seenIds.has(opt.id) || seenTexts.has(t)) return false;
+    seenIds.add(opt.id);
+    seenTexts.add(t);
+  }
+  return true;
+}
+
 export function orderKotobaEd2First(list) {
   const arr = Array.isArray(list) ? list : [];
   return [...arr.filter((item) => !isLegacyOnlyItem(item)), ...arr.filter((item) => isLegacyOnlyItem(item))];
@@ -418,32 +624,77 @@ export function gradeFlashcard(session, knewIt) {
   };
 }
 
-export function buildKotobaQuizQuestions(items, { count = 20, mode = "mcq", dir = null, includeLegacyEdition = false, distractorPool = null } = {}) {
-  const pool = filterTestablePool(items, { includeLegacyEdition }).filter((w) => w && w.arti && (w.kanji || w.kana));
+export function buildKotobaQuizQuestions(
+  items,
+  {
+    count = 20,
+    mode = "mcq",
+    dir = null,
+    includeLegacyEdition = false,
+    distractorPool = null,
+    sameBabPool = null,
+    seenMap = null,
+    preferRare = true
+  } = {}
+) {
+  let pool = filterTestablePool(items, { includeLegacyEdition }).filter((w) => w && w.arti && (w.kanji || w.kana));
   if (pool.length === 0) return [];
 
-  const targetCount = Math.min(pool.length, clampKotobaQuizCount(count));
-  const distBase = Array.isArray(distractorPool) && distractorPool.length >= 4
-    ? filterTestablePool(distractorPool, { includeLegacyEdition }).filter((w) => w && w.arti && (w.kanji || w.kana))
-    : pool;
+  if (dir === "emoji" && mode !== "recall") {
+    const emojiCapable = pool.filter((w) => Boolean(inferKotobaEmoji(w)));
+    if (emojiCapable.length >= 4 || (emojiCapable.length > 0 && count <= emojiCapable.length)) {
+      pool = emojiCapable;
+    }
+  }
 
-  const picked = shuffleCopy(pool).slice(0, targetCount);
+  const resolvedCount =
+    mode === "recall" && String(count ?? "").trim().toLowerCase() === "all"
+      ? pool.length
+      : Math.min(pool.length, clampKotobaQuizCount(count));
+  const targetCount = Math.min(pool.length, Math.max(1, resolvedCount));
+
+  const distBase =
+    Array.isArray(distractorPool) && distractorPool.length >= 4
+      ? filterTestablePool(distractorPool, { includeLegacyEdition }).filter((w) => w && w.arti && (w.kanji || w.kana))
+      : pool;
+  const localSamePool =
+    Array.isArray(sameBabPool) && sameBabPool.length > 0
+      ? filterTestablePool(sameBabPool, { includeLegacyEdition }).filter((w) => w && w.arti && (w.kanji || w.kana))
+      : pool;
+
+  const orderedPool =
+    preferRare && seenMap && typeof seenMap === "object"
+      ? orderKotobaLeastSeen(pool, seenMap)
+      : shuffleCopy(pool);
+  const picked = orderedPool.slice(0, targetCount);
+
   return picked.map((card, idx) => {
     const qType = mode === "mixed" ? (idx % 2 === 0 ? "mcq" : "recall") : mode === "recall" ? "recall" : "mcq";
-    const resolvedDir = dir === "mix"
-      ? (idx % 2 === 0 ? "jp2id" : "id2jp")
-      : (dir === "jp2id" || dir === "id2jp" ? dir : (qType === "recall" ? "id2jp" : "jp2id"));
+    let resolvedDir;
+    if (dir === "emoji") {
+      resolvedDir = qType === "recall" ? "id2jp" : "emoji";
+    } else if (dir === "mix") {
+      resolvedDir = idx % 2 === 0 ? "jp2id" : "id2jp";
+    } else if (dir === "jp2id" || dir === "id2jp") {
+      resolvedDir = dir;
+    } else {
+      resolvedDir = qType === "recall" ? "id2jp" : "jp2id";
+    }
+
+    const showKanji = shouldShowKotobaQuizKanji(card);
+    const seenBefore = Math.max(0, Math.floor(Number(seenMap?.[card.id]) || 0));
 
     if (qType === "recall") {
       if (resolvedDir === "jp2id") {
-        const promptWord = card.kanji || card.kana;
-        const kanaSub = card.kanji && card.kana && card.kanji !== card.kana ? card.kana : "";
+        const promptWord = showKanji ? card.kanji : card.kana;
+        const kanaSub = showKanji && card.kana && card.kanji !== card.kana ? card.kana : "";
         return {
           id: `kq-${card.id}`,
           kind: "recall",
           dir: "jp2id",
           bab: card.bab,
           card,
+          seenBefore,
           prompt: promptWord,
           kanaSub,
           hint: `Bab ${card.bab} · Ketik arti Bahasa Indonesia`,
@@ -458,19 +709,38 @@ export function buildKotobaQuizQuestions(items, { count = 20, mode = "mcq", dir 
         dir: "id2jp",
         bab: card.bab,
         card,
+        seenBefore,
         prompt: card.arti,
         kanaSub: "",
         hint: `Bab ${card.bab} · Ketik Kana / Kanji / Romaji`,
         placeholder: "Ketik Kana / Kanji / Romaji...",
-        answerText: card.kanji || card.kana,
+        answerText: showKanji ? card.kanji : card.kana,
         romaji: card.romaji || ""
       };
     }
 
-    const distractors = shuffleCopy(
-      distBase.filter((x) => x.id !== card.id && norm(x.arti) !== norm(card.arti))
-    ).slice(0, 3);
-    const opts = shuffleCopy([card, ...distractors]);
+    const built = buildKotobaMcqOptions(card, localSamePool, distBase, {
+      dir: resolvedDir,
+      includeLegacyEdition
+    });
+
+    if (resolvedDir === "emoji") {
+      const emojiChar = inferKotobaEmoji(card) || "🗣️";
+      return {
+        id: `kq-${card.id}`,
+        kind: "mcq",
+        qKind: "emoji",
+        dir: "emoji",
+        bab: card.bab,
+        card,
+        seenBefore,
+        emoji: emojiChar,
+        prompt: emojiChar,
+        romaji: "",
+        options: built.options,
+        answer: built.answer
+      };
+    }
 
     if (resolvedDir === "id2jp") {
       return {
@@ -479,27 +749,26 @@ export function buildKotobaQuizQuestions(items, { count = 20, mode = "mcq", dir 
         dir: "id2jp",
         bab: card.bab,
         card,
+        seenBefore,
         prompt: card.arti,
         romaji: "",
-        options: opts.map((o) => ({
-          id: o.id,
-          text: o.kanji || o.kana,
-          sub: o.kanji && o.kana && o.kanji !== o.kana ? o.kana : ""
-        })),
-        answer: opts.findIndex((o) => o.id === card.id)
+        options: built.options,
+        answer: built.answer
       };
     }
 
+    const promptWord = showKanji ? card.kanji : card.kana;
     return {
       id: `kq-${card.id}`,
       kind: "mcq",
       dir: "jp2id",
       bab: card.bab,
       card,
-      prompt: card.kanji || card.kana,
+      seenBefore,
+      prompt: promptWord,
       romaji: card.romaji || "",
-      options: opts.map((o) => ({ id: o.id, text: o.arti })),
-      answer: opts.findIndex((o) => o.id === card.id)
+      options: built.options,
+      answer: built.answer
     };
   });
 }
@@ -508,14 +777,15 @@ export function shouldShowKotobaPromptEmoji({
   scope = "bab",
   mode = "mcq",
   dir = "jp2id",
+  qKind = "",
   emojiSize = "large",
   quizEmojiOnId2Jp = false
 } = {}) {
+  if (dir === "emoji" || qKind === "emoji") return true;
   if (!emojiSize || emojiSize === "off") return false;
-  if (scope === "all") return false;
+  if (scope === "all" || mode === "final" || mode === "recall") return false;
   if (dir !== "id2jp") return false;
-  if (mode === "mcq" || mode === "recall") return Boolean(quizEmojiOnId2Jp);
-  return false;
+  return Boolean(quizEmojiOnId2Jp);
 }
 
 export function buildKotobaHintState(card, clicks = 0, dir = "id2jp") {
@@ -565,6 +835,12 @@ export function splitKotobaKanaUnits(kanaStr) {
   return units;
 }
 
+function hiraganaToKatakana(str) {
+  return String(str || "").replace(/[\u3041-\u3096]/g, (ch) =>
+    String.fromCharCode(ch.charCodeAt(0) + 0x60)
+  );
+}
+
 const FALLBACK_KANA_DISTRACTORS = ["あ", "い", "う", "え", "お", "か", "き", "く", "け", "こ", "さ", "し", "す", "た", "て", "と", "な", "に", "の", "は", "ま", "み", "ら", "り", "る", "ん", "ー"];
 
 export function buildKotobaKanaBlocks(card, extraPool = []) {
@@ -572,11 +848,20 @@ export function buildKotobaKanaBlocks(card, extraPool = []) {
   const units = splitKotobaKanaUnits(sourceKana);
   if (units.length === 0) return { units: [], blocks: [] };
 
+  const isKatakanaTarget = units.some((u) => /[\u30a1-\u30f6\u30fc]/.test(u) && /[\u30a1-\u30f6]/.test(u));
+  const matchScript = (u) => {
+    if (isKatakanaTarget) {
+      return /^[\u30a0-\u30ff]+$/.test(u);
+    }
+    return /^[\u3040-\u309fー]+$/.test(u);
+  };
+
   const targetSet = new Set(units);
   const extraUnits = [];
   for (const item of Array.isArray(extraPool) ? extraPool : []) {
     if (!item || (card && item.id === card.id)) continue;
     for (const u of splitKotobaKanaUnits(item.kana || item.kanji || "")) {
+      if (!matchScript(u)) continue;
       if (!targetSet.has(u) && !extraUnits.includes(u)) {
         extraUnits.push(u);
       }
@@ -584,7 +869,8 @@ export function buildKotobaKanaBlocks(card, extraPool = []) {
     if (extraUnits.length >= 12) break;
   }
 
-  for (const fb of FALLBACK_KANA_DISTRACTORS) {
+  for (const rawFb of FALLBACK_KANA_DISTRACTORS) {
+    const fb = isKatakanaTarget ? hiraganaToKatakana(rawFb) : rawFb;
     if (!targetSet.has(fb) && !extraUnits.includes(fb)) {
       extraUnits.push(fb);
     }
@@ -635,6 +921,381 @@ export function insertKotobaRetryOffset(queue, currentIndex, item, offset = 3) {
   return next;
 }
 
+/**
+ * Status ketuntasan Kotoba Bab khusus mode Isian / Recall (terpisah dari MCQ & Flip).
+ */
+export function getKotobaRecallBabStatus(babNum, kotobaProf, babEd2Cards) {
+  const bab = Number(babNum) || 0;
+  const prof = kotobaProf && typeof kotobaProf === "object" ? kotobaProf : {};
+  const recallMasteredSet = new Set(Array.isArray(prof.recallMasteredIds) ? prof.recallMasteredIds : []);
+  const scores = prof.recallChapterScores && typeof prof.recallChapterScores === "object" ? prof.recallChapterScores : {};
+  const score = scores[`bab_${bab}`] || scores[String(bab)] || scores[bab] || null;
+  const list = Array.isArray(babEd2Cards) ? babEd2Cards : [];
+  const total = list.length;
+  const masteredCount = list.filter((w) => w && recallMasteredSet.has(w.id)).length;
+  const pct = total > 0 ? Math.round((masteredCount / total) * 100) : 0;
+  const bestPct = Number(score?.bestPct || 0);
+  const passed = bestPct >= 80 || (total > 0 && masteredCount >= Math.ceil(total * 0.8));
+  const isPerfect = bestPct === 100 || (total > 0 && masteredCount === total);
+  return { bab, total, masteredCount, pct, bestPct, score, passed, isPerfect };
+}
+
+/**
+ * 8 Achievement khusus Kotoba Isian / Recall N4 (Bab 26–50).
+ */
+export function summarizeKotobaRecallAchievements(kotobaProf, allEd2Cards = [], byBabMap = {}) {
+  const prof = kotobaProf && typeof kotobaProf === "object" ? kotobaProf : {};
+  const ed2 = Array.isArray(allEd2Cards) ? allEd2Cards : [];
+  const rSet = new Set(Array.isArray(prof.recallMasteredIds) ? prof.recallMasteredIds : []);
+  const totalMastered = ed2.filter((w) => w && rSet.has(w.id)).length;
+  const totalCards = ed2.length;
+
+  let passedBabs = 0;
+  for (let b = BAB_RANGE.MIN; b <= BAB_RANGE.MAX; b++) {
+    const babList = byBabMap?.[b] || byBabMap?.[String(b)] || ed2.filter((w) => Number(w?.bab) === b);
+    const st = getKotobaRecallBabStatus(b, prof, babList);
+    if (st.passed) passedBabs += 1;
+  }
+
+  const bestStreak = Math.max(0, Math.floor(Number(prof.recallBestStreak) || 0));
+  const totalClean = Math.max(0, Math.floor(Number(prof.recallTotalClean) || 0));
+
+  const defs = [
+    {
+      id: "recall_first_10",
+      icon: "✍️",
+      title: "Pemula Isian N4",
+      desc: "Hafal ketik 10 kosakata N4 tanpa hint/bantuan",
+      current: Math.min(totalMastered, 10),
+      target: 10,
+      unlocked: totalMastered >= 10
+    },
+    {
+      id: "recall_50",
+      icon: "🧱",
+      title: "Fondasi Isian N4 (50)",
+      desc: "Hafal ketik 50 kosakata aktif Edisi 2 N4",
+      current: Math.min(totalMastered, 50),
+      target: 50,
+      unlocked: totalMastered >= 50
+    },
+    {
+      id: "recall_150",
+      icon: "⚡",
+      title: "Memori Aktif 150",
+      desc: "Hafal ketik 150 kosakata N4 bersih",
+      current: Math.min(totalMastered, 150),
+      target: 150,
+      unlocked: totalMastered >= 150
+    },
+    {
+      id: "recall_350",
+      icon: "🏆",
+      title: "Master Isian N4 (350)",
+      desc: "Hafal ketik 350 kosakata aktif N4 tanpa hint",
+      current: Math.min(totalMastered, 350),
+      target: 350,
+      unlocked: totalMastered >= 350
+    },
+    {
+      id: "recall_streak_10",
+      icon: "🔥",
+      title: "Streak Isian 10+",
+      desc: "Raih 10 jawaban ketik benar beruntun",
+      current: Math.min(bestStreak, 10),
+      target: 10,
+      unlocked: bestStreak >= 10
+    },
+    {
+      id: "recall_streak_25",
+      icon: "☄️",
+      title: "Streak Isian 25+",
+      desc: "Raih 25 jawaban ketik benar beruntun",
+      current: Math.min(bestStreak, 25),
+      target: 25,
+      unlocked: bestStreak >= 25
+    },
+    {
+      id: "recall_bab_5",
+      icon: "📘",
+      title: "5 Bab Isian Tuntas",
+      desc: "Tuntaskan ≥80% pada mode Isian di 5 bab N4",
+      current: Math.min(passedBabs, 5),
+      target: 5,
+      unlocked: passedBabs >= 5
+    },
+    {
+      id: "recall_bab_25",
+      icon: "👑",
+      title: "25/25 Bab Isian N4",
+      desc: "Tuntaskan mode Isian di seluruh Bab 26–50",
+      current: Math.min(passedBabs, BAB_RANGE.TOTAL),
+      target: BAB_RANGE.TOTAL,
+      unlocked: passedBabs >= BAB_RANGE.TOTAL
+    }
+  ];
+
+  const achievements = defs.map((a) => ({
+    ...a,
+    progressText: a.id.includes("bab_")
+      ? `${a.current}/${a.target} bab`
+      : a.id.includes("streak_")
+      ? `${a.current}/${a.target} streak`
+      : `${a.current}/${a.target} kata`
+  }));
+
+  return {
+    achievements,
+    unlockedCount: achievements.filter((a) => a.unlocked).length,
+    totalCount: achievements.length,
+    totalMastered,
+    totalCards,
+    passedBabs,
+    bestStreak,
+    totalClean
+  };
+}
+
+function stripKanjiBracketMarkup(jpStr) {
+  return String(jpStr || "").replace(/\[[^\]]*\]/g, "").replace(/\{([^{}|]+)\|([^{}|]+)\}/g, "$1").trim();
+}
+
+function extractKanjiBracketReading(jpStr) {
+  return String(jpStr || "")
+    .replace(/\{([^{}|]+)\|([^{}|]+)\}/g, "$2")
+    .replace(/([0-9０-９,]*[\u4e00-\u9faf々ヶ]+)\[([^\]]+)\]/g, "$2")
+    .trim();
+}
+
+function conciseKanjiMeaning(raw) {
+  const cleaned = String(raw || "").replace(/\([^)]*\)|（[^）]*）/g, "").trim();
+  const first = cleaned.split(/[;/]/)[0]?.trim() || cleaned;
+  return first.length > 56 ? `${first.slice(0, 53).trim()}…` : first;
+}
+
+/**
+ * Menggabungkan 250 Dek Kanji Inti N4 + Kanji yang muncul di Kotoba Bab 26–50.
+ */
+export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
+  const coreArr = Array.isArray(coreKanji) ? coreKanji : [];
+  const wordsByChar = {};
+  const babsByChar = {};
+
+  const babKeys = Object.keys(kotobaByBab || {}).sort((a, b) => Number(a) - Number(b));
+  for (const babKey of babKeys) {
+    const babNum = Number(babKey);
+    const list = Array.isArray(kotobaByBab[babKey]) ? kotobaByBab[babKey] : [];
+    for (const w of list) {
+      if (!w || isLegacyOnlyItem(w)) continue;
+      const kanjiStr = String(w.kanji || "");
+      const chars = [...new Set(kanjiStr.match(/[\u4e00-\u9faf]/g) || [])];
+      for (const ch of chars) {
+        if (!wordsByChar[ch]) wordsByChar[ch] = [];
+        if (!wordsByChar[ch].some((x) => x.kanji === w.kanji && x.kana === w.kana)) {
+          wordsByChar[ch].push({
+            bab: babNum,
+            kanji: w.kanji,
+            kana: stripKotobaMeta(w.kana || "").split(/[（(／/]/)[0].trim(),
+            romaji: w.romaji || "",
+            arti: conciseKanjiMeaning(w.arti)
+          });
+        }
+        if (!babsByChar[ch]) babsByChar[ch] = new Set();
+        if (Number.isFinite(babNum) && babNum > 0) babsByChar[ch].add(babNum);
+      }
+    }
+  }
+
+  const seenChar = new Set();
+  const out = [];
+
+  for (const k of coreArr) {
+    if (!k || !k.kanji || seenChar.has(k.kanji)) continue;
+    seenChar.add(k.kanji);
+    const exList = Array.isArray(k.examples) ? k.examples : [];
+    const readingParts = [k.kun, k.on].filter((s) => typeof s === "string" && s.trim());
+    out.push({
+      id: k.id || `kn4_core_${k.kanji}`,
+      kanji: k.kanji,
+      bab: Number(k.bab) || 26,
+      babs: Array.from(new Set([Number(k.bab) || 26, ...(babsByChar[k.kanji] || [])])).sort((a, b) => a - b),
+      on: k.on || "",
+      kun: k.kun || "",
+      arti: k.arti || "",
+      readingSummary: readingParts.join(" · "),
+      primaryWord: exList[0] ? stripKanjiBracketMarkup(exList[0].jp) : k.kanji,
+      primaryReading: exList[0] ? extractKanjiBracketReading(exList[0].jp) : (k.kun || k.on || ""),
+      examples: exList,
+      isCore: true,
+      ed: Array.isArray(k.ed) ? k.ed : [1, 2]
+    });
+  }
+
+  for (const ch of Object.keys(wordsByChar)) {
+    if (!ch || seenChar.has(ch)) continue;
+    seenChar.add(ch);
+    const wList = wordsByChar[ch] || [];
+    const babs = babsByChar[ch] ? Array.from(babsByChar[ch]).sort((a, b) => a - b) : [26];
+    const primary = wList[0] || { bab: babs[0] || 26, kanji: ch, kana: "", romaji: "", arti: "Kosakata N4" };
+    const primaryWord = stripKotobaMeta(primary.kanji || ch).split(/[（(]/)[0].trim() || ch;
+    out.push({
+      id: `kk_${ch}`,
+      kanji: ch,
+      bab: primary.bab || babs[0] || 26,
+      babs,
+      on: "",
+      kun: "",
+      arti: primary.arti || "Kosakata N4",
+      readingSummary: primary.kana || "",
+      primaryWord,
+      primaryReading: primary.kana || "",
+      examples: wList.slice(0, 3).map((w) => ({
+        jp: w.kanji,
+        kana: w.kana,
+        romaji: w.romaji,
+        arti: w.arti
+      })),
+      isCore: false,
+      ed: [1, 2]
+    });
+  }
+
+  return out.sort((a, b) => a.bab - b.bab || (a.isCore === b.isCore ? 0 : a.isCore ? -1 : 1));
+}
+
+function pickDistinctStrings(correctStr, candidates, targetCount = 4) {
+  const cleanCorrect = String(correctStr || "").trim();
+  const out = [cleanCorrect];
+  const seen = new Set([cleanCorrect.toLowerCase()]);
+  for (const cand of shuffleCopy(candidates)) {
+    const s = String(cand || "").trim();
+    if (!s || seen.has(s.toLowerCase())) continue;
+    seen.add(s.toLowerCase());
+    out.push(s);
+    if (out.length >= targetCount) break;
+  }
+  return out;
+}
+
+/**
+ * Membangun dek Kuis Kanji N4 dalam 4 mode (`mix`, `read`, `meaning`, `jukugo`).
+ */
+export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mix", count = 15) {
+  const pool = (Array.isArray(poolItems) ? poolItems : []).filter((k) => k && k.kanji && k.arti);
+  if (pool.length === 0) return [];
+  const catalog = Array.isArray(fullCatalog) && fullCatalog.length > 0 ? fullCatalog : pool;
+
+  const limit =
+    String(count ?? "").trim().toLowerCase() === "all"
+      ? pool.length
+      : Math.min(pool.length, Math.max(1, Math.floor(Number(count) || 15)));
+  const chosen = shuffleCopy(pool).slice(0, limit);
+  const modeCycle = ["meaning", "read", "jukugo"];
+
+  const allMeanings = catalog.map((it) => it.arti).filter(Boolean);
+  const allReadings = catalog
+    .map((it) => it.readingSummary || [it.on, it.kun].filter(Boolean).join(" · ") || it.primaryReading)
+    .filter(Boolean);
+  const allWordReadings = catalog
+    .flatMap((it) => {
+      const arr = [];
+      if (it.primaryReading) arr.push(it.primaryReading);
+      (it.examples || []).forEach((ex) => {
+        const r = ex.kana || extractKanjiBracketReading(ex.jp);
+        if (r) arr.push(r);
+      });
+      return arr;
+    })
+    .filter(Boolean);
+
+  return chosen.map((item, idx) => {
+    let qMode = ["mix", "read", "meaning", "jukugo"].includes(quizMode) ? quizMode : "mix";
+    if (qMode === "mix") qMode = modeCycle[idx % modeCycle.length];
+
+    const exList = Array.isArray(item.examples) ? item.examples : [];
+    const firstEx = exList[0] || null;
+    let prompt = item.kanji;
+    let sub = "";
+    let speakText = item.primaryReading || item.kanji;
+    let correctText = "";
+    let distPool = [];
+    let explain = "";
+
+    if (qMode === "jukugo") {
+      if (firstEx) {
+        const bareWord = stripKanjiBracketMarkup(firstEx.jp) || item.primaryWord || item.kanji;
+        const exRead = firstEx.kana || extractKanjiBracketReading(firstEx.jp) || item.primaryReading;
+        if (bareWord && exRead) {
+          prompt = bareWord;
+          sub = `Bab ${item.bab} · Apa cara baca kata/jukugo ini? (${firstEx.arti || item.arti})`;
+          speakText = exRead;
+          correctText = exRead;
+          distPool = allWordReadings;
+          explain = `${bareWord} dibaca 「${exRead}」 (${firstEx.arti || item.arti}).`;
+        } else {
+          qMode = "meaning";
+        }
+      } else {
+        qMode = "meaning";
+      }
+    }
+
+    if (qMode === "read") {
+      const coreRead = item.readingSummary || [item.on, item.kun].filter(Boolean).join(" · ");
+      if (item.isCore !== false && coreRead) {
+        prompt = item.kanji;
+        sub = `Inti N4 Bab ${item.bab} · Pilih bacaan On / Kun kanji ini`;
+        speakText = item.primaryReading || item.kanji;
+        correctText = coreRead;
+        distPool = allReadings;
+        explain = `Kanji ${item.kanji} (${item.arti}): On [${item.on || "—"}] · Kun [${item.kun || "—"}].`;
+      } else if (item.primaryWord && item.primaryReading) {
+        prompt = item.primaryWord;
+        sub = `Kanji Kotoba Bab ${item.bab} (${item.kanji}) · Pilih cara baca kata ini`;
+        speakText = item.primaryReading;
+        correctText = item.primaryReading;
+        distPool = allWordReadings;
+        explain = `${item.primaryWord} (kanji ${item.kanji}) dibaca 「${item.primaryReading}」 = ${item.arti}.`;
+      } else {
+        qMode = "meaning";
+      }
+    }
+
+    if (qMode === "meaning") {
+      prompt = item.isCore === false && item.primaryWord && item.primaryWord !== item.kanji
+        ? `${item.kanji} (${item.primaryWord})`
+        : item.kanji;
+      sub = `Bab ${item.bab} · Pilih arti Kanji${item.isCore === false ? " (Kotoba N4)" : " (Inti N4)"}`;
+      speakText = item.primaryReading || item.kanji;
+      correctText = item.arti;
+      distPool = allMeanings;
+      explain = `${item.kanji} = ${item.arti}${firstEx ? ` · Contoh: ${firstEx.jp} (${firstEx.arti})` : ""}`;
+    }
+
+    const rawOpts = pickDistinctStrings(correctText, distPool, 4);
+    const mixedOpts = shuffleCopy(rawOpts);
+    const answerIdx = mixedOpts.indexOf(correctText);
+
+    return {
+      id: `knq-${item.id}-${idx}`,
+      bab: item.bab,
+      kanjiObj: item,
+      kanji: item.kanji,
+      isCore: item.isCore !== false,
+      mode: qMode,
+      prompt,
+      sub,
+      speakText,
+      on: item.on || "",
+      kun: item.kun || "",
+      example: firstEx,
+      options: mixedOpts.map((text, oi) => ({ id: `${item.id}_opt_${oi}`, text })),
+      answer: Math.max(0, answerIdx),
+      explain
+    };
+  });
+}
+
 export function buildKanjiQuizQuestions(kanjiItems, { count = 15, includeLegacyEdition = false, distractorPool = null } = {}) {
   const pool = filterTestablePool(kanjiItems, { includeLegacyEdition }).filter((k) => k && k.kanji && k.arti);
   if (pool.length === 0) return [];
@@ -654,6 +1315,9 @@ export function buildKanjiQuizQuestions(kanjiItems, { count = 15, includeLegacyE
       bab: k.bab,
       kanjiObj: k,
       kanji: k.kanji,
+      mode: "meaning",
+      prompt: k.kanji,
+      sub: `Bab ${k.bab} · Arti & Bacaan`,
       on: k.on || "",
       kun: k.kun || "",
       example: ex || null,

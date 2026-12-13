@@ -42,21 +42,30 @@ export function computeN4SkillPillars(profile, totals = {}) {
     ? Math.round(kScoreAvg * 0.6 + kCoveragePct * 0.4)
     : kCoveragePct;
 
-  // 2. Kanji: kombinasi kuis baca + tulis bersih
+  // 2. Kanji: kombinasi kuis baca + kanjiRead per huruf + tulis bersih
   const kanjiScores = Object.values(p.kanji || {})
     .map((v) => Number(v?.bestPct))
     .filter((n) => Number.isFinite(n));
+  const krEntries = Object.values(p.kanjiRead || {}).filter((v) => (v?.attempts || 0) > 0);
+  const krMastered = krEntries.filter((v) => v?.mastered).length;
   const kwEntries = Object.values(p.kanjiWrite || {}).filter((v) => (v?.attempts || 0) > 0);
   const kwMastered = kwEntries.filter((v) => v?.mastered).length;
+  const krCoveragePct = Math.min(100, Math.round((krMastered / totalKanji) * 100));
   const kwCoveragePct = Math.min(100, Math.round((kwMastered / totalKanji) * 100));
-  const kanjiAttempted = kanjiScores.length > 0 || kwEntries.length > 0;
+  const readCombinedPct =
+    kanjiScores.length > 0 && krEntries.length > 0
+      ? Math.round(avg(kanjiScores) * 0.65 + krCoveragePct * 0.35)
+      : kanjiScores.length > 0
+      ? avg(kanjiScores)
+      : krCoveragePct;
+  const kanjiAttempted = kanjiScores.length > 0 || krEntries.length > 0 || kwEntries.length > 0;
   const kanjiPct = !kanjiAttempted
     ? 0
-    : kanjiScores.length > 0 && kwEntries.length > 0
-    ? Math.round(avg(kanjiScores) * 0.6 + kwCoveragePct * 0.4)
-    : kanjiScores.length > 0
-    ? avg(kanjiScores)
-    : kwCoveragePct;
+    : (kanjiScores.length > 0 || krEntries.length > 0) && kwEntries.length > 0
+    ? Math.round(readCombinedPct * 0.6 + kwCoveragePct * 0.4)
+    : kwEntries.length > 0
+    ? kwCoveragePct
+    : readCombinedPct;
 
   // 3. Tata Bahasa & Konjugasi (Kuis Modul Bab 26-50)
   const modEntries = Object.values(p.chapters || {})
@@ -104,7 +113,7 @@ export function computeN4SkillPillars(profile, totals = {}) {
       label: "Kanji Baca & Tulis",
       pct: kanjiPct,
       status: pillarStatus(kanjiPct, kanjiAttempted),
-      detail: `${kwMastered} tulis lulus · ${kanjiScores.length} kuis baca`
+      detail: `Baca: ${krMastered} hafal · Tulis: ${kwMastered} lulus (${kanjiScores.length} kuis)`
     },
     {
       id: "grammar",
@@ -319,6 +328,7 @@ export function evaluateN4Achievements(profile) {
   const babsMastered = Object.values(p.chapters || {}).filter((c) => (c?.bestPct || 0) >= 80).length;
   const kotobaMastered = Array.isArray(p.kotoba?.masteredIds) ? p.kotoba.masteredIds.length : 0;
   const bestStreak = Number(p.kotoba?.bestStreak || 0);
+  const kanjiReadMastered = Object.values(p.kanjiRead || {}).filter((v) => v?.mastered).length;
   const kanjiWriteClean = Object.values(p.kanjiWrite || {}).filter((v) => (v?.attempts || 0) > 0 && v?.bestMistakes === 0).length;
   const kanjiWriteDone = Object.values(p.kanjiWrite || {}).filter((v) => (v?.attempts || 0) > 0).length;
   const dokkaiDone = Object.values(p.dokkai || {}).filter((d) => (d?.bestPct || 0) >= 75).length;
@@ -392,6 +402,15 @@ export function evaluateN4Achievements(profile) {
       desc: "Raih 20 jawaban benar beruntun di Kuis Kotoba.",
       current: bestStreak,
       target: 20
+    },
+    {
+      id: "kanji_read_50",
+      icon: "📖",
+      category: "Kanji",
+      title: "Pembaca 50 Kanji N4",
+      desc: "Kuasai bacaan/arti 50 karakter Kanji N4 di Kuis Kanji (≥2× benar).",
+      current: kanjiReadMastered,
+      target: 50
     },
     {
       id: "kanji_write_50",

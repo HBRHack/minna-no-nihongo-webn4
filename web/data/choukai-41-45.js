@@ -29,6 +29,12 @@
           "ええ、いいですよ。どうぞ。",
           "いいえ、わたしに やりますよ。"
         ],
+        optionsRomaji: [
+          "Ee, iidesuyo. ima, kiite itadakimashita.",
+          "Ee, zehi kiite kudasai.",
+          "Ee, iidesuyo. douzo.",
+          "Iie, watashini yarimasuyo."
+        ],
         optionsId: [
           "Ya, boleh. Tadi saya sudah didengarkan.",
           "Ya, silakan dengarkan ya.",
@@ -87,6 +93,12 @@
           "駅[えき]まで 車[くるま]で 先生[せんせい]を 迎[むか]えに 行[い]きます。",
           "お 孫[まご]さんの 絵本[えほん]を 買[か]いに 行[い]きます。",
           "かばんに 絵本[えほん]を 入[い]れます。"
+        ],
+        optionsRomaji: [
+          "Niwa no hana ni mizu o yarimasu.",
+          "Eki made kuruma de sensei o mukaeni ikimasu.",
+          "O mago-sanno ehon o kaini ikimasu.",
+          "Kabanni ehon o iremasu."
         ],
         optionsId: [
           "Menyiram bunga di halaman.",
@@ -147,6 +159,12 @@
           "かわいい 手袋[てぶくろ]",
           "きれいな ハンカチ"
         ],
+        optionsRomaji: [
+          "Mezurashii ocha",
+          "Kireina kutsushita",
+          "Kawaii tebukuro",
+          "Kireina hankachi"
+        ],
         optionsId: [
           "Teh yang langka",
           "Kaus kaki yang cantik",
@@ -199,6 +217,12 @@
           "男[おとこ]の 人[ひと]",
           "電気屋[でんきや]の 人[ひと]"
         ],
+        optionsRomaji: [
+          "Onna no hito",
+          "Apaato no kanrinin-san",
+          "Otoko no hito",
+          "Denkiya no hito"
+        ],
         optionsId: [
           "Wanita itu sendiri",
           "Pengurus apartemen",
@@ -244,6 +268,12 @@
           "お 弁当[べんとう]や プレゼントを 包[つつ]む のに 使[つか]いますよ。",
           "包[つつ]む のに 三千円[さんぜんえん] かかりますよ。",
           "お 弁当[べんとう]を 包[つつ]んだ のに、使[つか]いませんでした。"
+        ],
+        optionsRomaji: [
+          "Mono o tsutsumu tameni katta sou desu.",
+          "O bentou ya purezento o tsutsumu noni tsukaimasuyo.",
+          "Tsutsumu noni sanzen'en kakarimasuyo.",
+          "O bentou o tsutsunda noni, tsukaimasen deshita."
         ],
         optionsId: [
           "Katanya dibeli demi membungkus barang.",
@@ -304,6 +334,12 @@
           "コンサートが 終[お]わってから パンを 買[か]います。",
           "駅[えき]の パン屋[や]で パンを 買[か]います。"
         ],
+        optionsRomaji: [
+          "Rokuji ni kaijou o demasu.",
+          "Gojihan ni densha ni norimasu.",
+          "Konsaato ga owattekara pan o kaimasu.",
+          "Eki no pan'ya de pan o kaimasu."
+        ],
         optionsId: [
           "Keluar dari tempat acara pada pukul enam.",
           "Naik kereta pada pukul setengah enam.",
@@ -362,6 +398,12 @@
           "外国[がいこく]へ 留学[りゅうがく]する ため",
           "音楽家[おんがくか]に なる ため",
           "新[あたら]しい 会社[かいしゃ]を 作[つく]る ため"
+        ],
+        optionsRomaji: [
+          "Bengoshi ni naru tame",
+          "Gaikoku e ryuugakusuru tame",
+          "Ongakuka ni naru tame",
+          "Atarashii kaisha o tsukuru tame"
         ],
         optionsId: [
           "Demi menjadi pengacara",
@@ -422,6 +464,12 @@
           "便利[べんり]だが、値段[ねだん]が 高[たか]すぎると 思[おも]って いる。",
           "丈夫[じょうぶ]では ないから 買[か]いたくないと 思[おも]って いる。"
         ],
+        optionsRomaji: [
+          "Yasukute totemo kaiyasuito omotte iru.",
+          "Oyu o wakasu noni fubendato omotte iru.",
+          "Benridaga, nedan ga takasugiruto omotte iru.",
+          "Joubu dewa naikara kaitakunaito omotte iru."
+        ],
         optionsId: [
           "Mengira harganya murah dan sangat mudah dibeli.",
           "Menganggapnya tidak praktis untuk merebus air.",
@@ -467,6 +515,12 @@
           "いって きます。",
           "おかえりなさい。",
           "はい、いって らっしゃい。待[ま]って いますね。"
+        ],
+        optionsRomaji: [
+          "O tsukaresama deshita. mata ashita.",
+          "Itte kimasu.",
+          "Okaerinasai.",
+          "Hai, itte rasshai. matte imasune."
         ],
         optionsId: [
           "Terima kasih atas kerja kerasnya. Sampai besok.",
@@ -527,6 +581,12 @@
           "男[おとこ]の 人[ひと]の 傘[かさ]を 借[か]ります。",
           "教室[きょうしつ]で 男[おとこ]の 人[ひと]を 待[ま]ちます。"
         ],
+        optionsRomaji: [
+          "Mise e kasa o kaini ikimasu.",
+          "Kyoushitsu e kasa o torini ikimasu.",
+          "Otoko no hito no kasa o karimasu.",
+          "Kyoushitsu de otoko no hito o machimasu."
+        ],
         optionsId: [
           "Pergi ke toko untuk membeli payung.",
           "Pergi ke ruang kelas untuk mengambil payung.",
@@ -585,6 +645,12 @@
           "タイヤが もう パンクして しまった。",
           "ガソリンが もう すぐ なくなりそう。",
           "もう 海[うみ]に 着[つ]いて いる。"
+        ],
+        optionsRomaji: [
+          "Enjin kara henna oto ga shite iru.",
+          "Taiya ga mou pankushite shimatta.",
+          "Gasorin ga mou sugu nakunarisou.",
+          "Mou umi ni tsuite iru."
         ],
         optionsId: [
           "Ada suara aneh keluar dari mesin.",
@@ -645,6 +711,12 @@
           "ランチの 値段[ねだん]が 高[たか]すぎて 行[い]きたくない。",
           "店[みせ]の 雰囲気[ふんいき]が あまり よさそうでは ない。"
         ],
+        optionsRomaji: [
+          "Mada haitteinaiga, fun'iki ga yosasoude ryouri mo oishisouda.",
+          "Kinou tabeni itte, totemo oishikatta.",
+          "Ranchi no nedan ga takasugite ikitakunai.",
+          "Mise no fun'iki ga amari yosasoude wa nai."
+        ],
         optionsId: [
           "Belum pernah masuk, tetapi suasananya tampak bagus dan masakannya tampak enak.",
           "Kemarin pergi makan ke sana dan rasanya sangat enak.",
@@ -690,6 +762,12 @@
           "和食[わしょく]が すぎます。",
           "和食[わしょく]に なりました。",
           "和食[わしょく]は 作[つく]りにくいです。"
+        ],
+        optionsRomaji: [
+          "Washoku ni shimasu.",
+          "Washoku ga sugimasu.",
+          "Washoku ni narimashita.",
+          "Washoku wa tsukurinikui desu."
         ],
         optionsId: [
           "Saya pilih masakan Jepang.",
@@ -750,6 +828,12 @@
           "後[うし]ろを 3センチくらい 切[き]って、全体[ぜんたい]を 短[みじか]く します。",
           "前[まえ]の 髪[かみ]だけ 切[き]って、後[うし]ろは 切[き]りません。"
         ],
+        optionsRomaji: [
+          "Mae yori nagaku shimasu.",
+          "Iro o koku shimasu.",
+          "Ushiro o 3senchikurai kitte, zentai o mijikaku shimasu.",
+          "Mae no kamidake kitte, ushiro wa kirimasen."
+        ],
         optionsId: [
           "Membuatnya lebih panjang dari sebelumnya.",
           "Membuat warnanya lebih pekat.",
@@ -808,6 +892,12 @@
           "きのう お酒[さけ]を 飲[の]みすぎた から",
           "パーティーの 料理[りょうり]を 食[た]べすぎた から",
           "きのう 遅[おそ]くまで 働[はたら]きすぎた から"
+        ],
+        optionsRomaji: [
+          "Okazuno aji ga kosugiru kara",
+          "Kinou osake o nomisugita kara",
+          "Paatii no ryouri o tabesugita kara",
+          "Kinou osokumade hatarakisugita kara"
         ],
         optionsId: [
           "Karena rasa lauknya terlalu kuat/asin",
@@ -868,6 +958,12 @@
           "雨[あめ]の 日[ひ]に 乾[かわ]きにくい から",
           "重[おも]くて 歩[ある]きにくい から"
         ],
+        optionsRomaji: [
+          "Dezain ga amari yokunai kara",
+          "Nedan ga takasugiru kara",
+          "Ame no hi ni kawakinikui kara",
+          "Omokute arukinikui kara"
+        ],
         optionsId: [
           "Karena desainnya kurang bagus",
           "Karena harganya terlalu mahal",
@@ -913,6 +1009,12 @@
           "はい、キャンセルは とても 簡単[かんたん]な 場合[ばあい]です。",
           "三日[みっか] 前[まえ]までに、電話[でんわ]で 連絡[れんらく]して ください。",
           "予約[よやく]を した 場合[ばあい]は、謝[あやま]って ください。"
+        ],
+        optionsRomaji: [
+          "Kyanserushita noni, kimasen deshita.",
+          "Hai, kyanseru wa totemo kantanna baai desu.",
+          "Mikka maemadeni, denwa de renrakushite kudasai.",
+          "Yoyaku o shita baai wa, ayamatte kudasai."
         ],
         optionsId: [
           "Padahal sudah dibatalkan, tetapi tidak datang.",
@@ -973,6 +1075,12 @@
           "領収書[りょうしゅうしょ]だけ 持[も]って 一階[いっかい]へ 行[い]きます。",
           "保証書[ほしょうしょ]を 持[も]って 二階[にかい]の 係[かかり]へ 行[い]きます。"
         ],
+        optionsRomaji: [
+          "Atarashii kamera o kawanakereba narimasen.",
+          "Shuuri no okane o haratte naoshimasu.",
+          "Ryoushuushodake motte ikkai e ikimasu.",
+          "Hoshousho o motte nikai no kakari e ikimasu."
+        ],
         optionsId: [
           "Harus membeli kamera baru.",
           "Membayar biaya perbaikan untuk memperbaikinya.",
@@ -1032,6 +1140,12 @@
           "友達[ともだち]が 急[きゅう]に 病気[びょうき]に なった から",
           "女[おんな]の 人[ひと]が 寝坊[ねぼう]した から"
         ],
+        optionsRomaji: [
+          "Kyanpu no dougu o youidekinakatta kara",
+          "Taifuu ga kita kara",
+          "Tomodachi ga kyuu ni byouki ni natta kara",
+          "Onna no hito ga neboushita kara"
+        ],
         optionsId: [
           "Karena tidak bisa menyiapkan peralatan berkemah",
           "Karena angin topan datang",
@@ -1090,6 +1204,12 @@
           "日曜日[にちようび]に 仕事[しごと]が できて、うれしく 思[おも]って いる。",
           "動物園[どうぶつえん]へ 行[い]ける ので、楽[たの]しみに して いる。",
           "子[こ]どもが 約束[やくそく]を 忘[わす]れた ので、怒[おこ]って いる。"
+        ],
+        optionsRomaji: [
+          "Yasumino hi ni shigoto ga haitte, zannen ni omotte iru.",
+          "Nichiyoubi ni shigoto ga dekite, ureshiku omotte iru.",
+          "Doubutsuen e ikeru node, tanoshimini shite iru.",
+          "Kodomoga yakusoku o wasureta node, okotte iru."
         ],
         optionsId: [
           "Merasa kecewa/menyesal karena ada pekerjaan masuk di hari libur.",

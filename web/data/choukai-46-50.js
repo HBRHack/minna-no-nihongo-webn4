@@ -29,6 +29,12 @@
           "ええ、先週[せんしゅう] 買[か]った ばかりです。",
           "いいえ、昨日[きのう] 始[はじ]まる はずでした。"
         ],
+        optionsRomaji: [
+          "Hai, korekara yasumu tokoro desu.",
+          "Sumimasen, ima choudo kopiishite iru tokoro desu. sugu motte ikimasu.",
+          "Ee, senshuu katta bakari desu.",
+          "Iie, kinou hajimaru hazu deshita."
+        ],
         optionsId: [
           "Ya, sebentar lagi saya akan beristirahat.",
           "Maaf, sekarang pas sedang saya fotokopi. Akan segera saya bawakan.",
@@ -88,6 +94,12 @@
           "パン屋[や]へ 行[い]って パンを 買[か]う",
           "駅[えき]まで 女[おんな]の 人[ひと]を 迎[むか]えに 行[い]く"
         ],
+        optionsRomaji: [
+          "Takuhaibin no kaisha e denwa o kakeru",
+          "Gogo sanji made zutto ie de matsu",
+          "Pan'ya e itte pan o kau",
+          "Eki made onna no hito o mukaeni iku"
+        ],
         optionsId: [
           "Menelepon perusahaan jasa pengiriman paket",
           "Menunggu terus di rumah sampai pukul 3 sore",
@@ -140,6 +152,12 @@
           "電池[でんち]が 古[ふる]く なって いたから",
           "ガスコンロが 壊[こわ]れて いたから"
         ],
+        optionsRomaji: [
+          "Gasu no motosen ga shimatte itakara",
+          "Senshuu buhin o torikaenakattakara",
+          "Denchi ga furuku natte itakara",
+          "Gasukonro ga kowarete itakara"
+        ],
         optionsId: [
           "Karena keran utama gasnya tertutup",
           "Karena minggu lalu komponennya tidak diganti",
@@ -184,6 +202,12 @@
           "さっき 出発[しゅっぱつ]して しまった",
           "故障[こしょう]して 動[うご]かなく なった",
           "これから ちょうど 出発[しゅっぱつ]する"
+        ],
+        optionsRomaji: [
+          "Mou kuukou ni tsuita",
+          "Sakki shuppatsushite shimatta",
+          "Koshoushite ugokanaku natta",
+          "Korekara choudo shuppatsusuru"
         ],
         optionsId: [
           "Sudah tiba di bandara",
@@ -230,6 +254,12 @@
           "本当[ほんとう]ですね。とても 晴[は]れて いる ようですよ。",
           "本当[ほんとう]ですね。雨[あめ]が 降[ふ]って きた ようですね。",
           "いいえ、天気予報[てんきよほう]の ようです。"
+        ],
+        optionsRomaji: [
+          "Ee, minna kasa o wasureta soudesuyo.",
+          "Hontoudesune. totemo harete iru youdesuyo.",
+          "Hontoudesune. ame ga futte kita youdesune.",
+          "Iie, tenkiyohou no you desu."
         ],
         optionsId: [
           "Ya, katanya semuanya lupa membawa payung lho.",
@@ -290,6 +320,12 @@
           "天気予報[てんきよほう]を もう一度[いちど] テレビで 見[み]る",
           "雨[あめ]の ために 傘[かさ]を 買[か]いに 行[い]く"
         ],
+        optionsRomaji: [
+          "Resutoran o yoyakushite, minnani renrakusuru",
+          "Kouen e itte basho o tashikameru",
+          "Tenkiyohou o mouichido terebi de miru",
+          "Ame no tameni kasa o kaini iku"
+        ],
         optionsId: [
           "Memesan restoran dan menghubungi semua orang",
           "Pergi ke taman untuk memastikan tempatnya",
@@ -342,6 +378,12 @@
           "東京[とうきょう]の 本社[ほんしゃ]で 働[はたら]き 続[つづ]ける",
           "大阪[おおさか]へ 転勤[てんきん]し、婚約[こんやく]も した"
         ],
+        optionsRomaji: [
+          "Raigetsu kaisha o yameru",
+          "Daigakujidai no koibito to wareta",
+          "Toukyou no honsha de hataraki tsuzukeru",
+          "Oosaka e tenkinshi, kon'yaku mo shita"
+        ],
         optionsId: [
           "Bulan depan berhenti dari perusahaan",
           "Berpisah dengan pacar zaman kuliahnya",
@@ -386,6 +428,12 @@
           "電気[でんき]が 消[き]えて いて、中[なか]から 音[おと]も しないから",
           "玄関[げんかん]の かぎが 開[あ]いて いたから",
           "隣[となり]の 人[ひと]に 留守[るす]だと 聞[き]いたから"
+        ],
+        optionsRomaji: [
+          "Tomodachi kara rusudato meeru o morattakara",
+          "Denki ga kiete ite, naka kara oto mo shinaikara",
+          "Genkan no kagiga aite itakara",
+          "Tonari no hito ni rusudato kiitakara"
         ],
         optionsId: [
           "Karena menerima email dari temannya bahwa ia sedang pergi",
@@ -432,6 +480,12 @@
           "いいえ、わたしは 3時[さんじ]に 帰[かえ]らせました。",
           "はい、わたしが 入管[にゅうかん]へ 行[い]かせて いただきます。",
           "ええ、今日[きょう]は とても 厳[きび]しいですね。"
+        ],
+        optionsRomaji: [
+          "Wakarimashita. shigoto ga owattara, kaettemo kamaimasen'yo.",
+          "Iie, watashi wa sanji ni kaerasemashita.",
+          "Hai, watashiga nyuukan e ikasete itadakimasu.",
+          "Ee, kyou wa totemo kibishiidesune."
         ],
         optionsId: [
           "Baik, mengerti. Kalau pekerjaannya sudah selesai, tidak masalah pulang kok.",
@@ -492,6 +546,12 @@
           "山田[やまだ]さん",
           "佐藤[さとう]さん"
         ],
+        optionsRomaji: [
+          "Buchou",
+          "Suzuki-san",
+          "Yamada-san",
+          "Satou-san"
+        ],
         optionsId: [
           "Pak Kabag",
           "Suzuki",
@@ -544,6 +604,12 @@
           "毎日[まいにち] ゲームを する こと",
           "部屋[へや]の 掃除[そうじ]を する こと"
         ],
+        optionsRomaji: [
+          "Juku e kayou koto",
+          "Inu no sewa o suru koto",
+          "Mainichi geemu o suru koto",
+          "Heya no souji o suru koto"
+        ],
         optionsId: [
           "Pergi belajar ke tempat les",
           "Mengurus anjing peliharaan",
@@ -588,6 +654,12 @@
           "来週[らいしゅう]の 発表[はっぴょう]を 休[やす]みたい",
           "自分[じぶん]が 選[えら]んだ テーマで 発表[はっぴょう]する 許可[きょか]が ほしい",
           "先生[せんせい]に 発表[はっぴょう]の テーマを 決[き]めて ほしい"
+        ],
+        optionsRomaji: [
+          "Sensei ni nihon no ongaku ni tsuite hanashite hoshii",
+          "Raishuu no happyou o yasumitai",
+          "Jibun ga eranda teema de happyousuru kyoka ga hoshii",
+          "Sensei ni happyou no teema o kimete hoshii"
         ],
         optionsId: [
           "Meminta dosen agar berbicara tentang musik Jepang",
@@ -634,6 +706,12 @@
           "はい、コーヒーを ご 覧[らん]に なります。",
           "いいえ、わたしは もう いらっしゃいました。",
           "ありがとうございます。では、コーヒーを いただきます。"
+        ],
+        optionsRomaji: [
+          "Arigatougozaimasu. dewa, koohii o meshi agarimasu.",
+          "Hai, koohii o go ran ni narimasu.",
+          "Iie, watashi wa mou irasshaimashita.",
+          "Arigatougozaimasu. dewa, koohii o itadakimasu."
         ],
         optionsId: [
           "Terima kasih. Kalau begitu, saya akan minum kopi (memakai Sonkeigo untuk diri sendiri).",
@@ -687,6 +765,12 @@
           "女[おんな]の 学生[がくせい]に レポートを 渡[わた]す",
           "今日[きょう]は あきらめて 家[いえ]へ 帰[かえ]る"
         ],
+        optionsRomaji: [
+          "Toshokan e sensei o sagashini iku",
+          "Niji made shokudou de hirugohan o taberu",
+          "Onna no gakusei ni repooto o watasu",
+          "Kyou wa akiramete ie e kaeru"
+        ],
         optionsId: [
           "Pergi ke perpustakaan untuk mencari dosen",
           "Makan siang di kantin sambil menunggu sampai pukul 2",
@@ -738,6 +822,12 @@
           "公園[こうえん]で 運動[うんどう]する こと",
           "美術館[びじゅつかん]で 絵[え]を 見[み]る こと",
           "毎日[まいにち] 新[あたら]しい 映画[えいが]を 撮[と]る こと"
+        ],
+        optionsRomaji: [
+          "Tomodachi to gorufu o suru koto",
+          "Kouen de undousuru koto",
+          "Bijutsukan de e o miru koto",
+          "Mainichi atarashii eiga o toru koto"
         ],
         optionsId: [
           "Bermain golf bersama teman",
@@ -791,6 +881,12 @@
           "田中[たなか] 先生[せんせい]は 先月[せんげつ] 会社[かいしゃ]へ 来[き]た",
           "女[おんな]の 人[ひと]は 田中[たなか] 先生[せんせい]の 本[ほん]が 難[むずか]しかったと 言[い]った"
         ],
+        optionsRomaji: [
+          "Onna no hito wa tanaka sensei no hon o mou yonda",
+          "Otoko no hito wa tanaka sensei ga shou o moratta koto o shitte ita",
+          "Tanaka sensei wa sengetsu kaisha e kita",
+          "Onna no hito wa tanaka sensei no hon ga muzukashikattato itta"
+        ],
         optionsId: [
           "Wanita itu sudah membaca buku Pak Dosen Tanaka",
           "Pria itu sudah tahu bahwa Pak Dosen Tanaka menerima penghargaan",
@@ -836,6 +932,12 @@
           "すみません、では お 願[ねが]い します。",
           "いいえ、荷物[にもつ]は 拝見[はいけん] いたしました。",
           "はい、わたしが 参[まい]ります。"
+        ],
+        optionsRomaji: [
+          "Ee, zehi o mochi shimasu.",
+          "Sumimasen, dewa o negai shimasu.",
+          "Iie, nimotsu wa haiken itashimashita.",
+          "Hai, watashiga mairimasu."
         ],
         optionsId: [
           "Ya, saya pasti akan membawakannya.",
@@ -896,6 +998,12 @@
           "女[おんな]の 人[ひと]が 新[あたら]しい カタログを 送[おく]る",
           "2人[ふたり]で 電話[でんわ]で 話[はな]す"
         ],
+        optionsRomaji: [
+          "Otoko no hito ga onna no hito no kaisha e iku",
+          "Onna no hito ga otoko no hito no kaisha e iku",
+          "Onna no hito ga atarashii katarogu o okuru",
+          "Futari de denwa de hanasu"
+        ],
         optionsId: [
           "Pria itu pergi mengunjungi perusahaan wanita itu",
           "Wanita itu pergi mengunjungi perusahaan pria itu",
@@ -948,6 +1056,12 @@
           "お客[きゃく]さんを 会場[かいじょう]へ 案内[あんない]する 道[みち]",
           "木村[きむら]さんが もう 着[つ]いたかどうか"
         ],
+        optionsRomaji: [
+          "Erebeetaa no basho",
+          "Kaigishitsu ga nangai ni aruka",
+          "Okyaku-san o kaijou e annaisuru michi",
+          "Kimura-sanga mou tsuitakadouka"
+        ],
         optionsId: [
           "Lokasi lift",
           "Di lantai berapa ruang rapat berada",
@@ -992,6 +1106,12 @@
           "部長[ぶちょう]に 電話[でんわ]を かけられて",
           "部長[ぶちょう]に 会[あ]えて",
           "部長[ぶちょう]から 仕事[しごと]を もらえて"
+        ],
+        optionsRomaji: [
+          "Buchou no shashin o mirarete",
+          "Buchou ni denwa o kakerarete",
+          "Buchou ni aete",
+          "Buchou kara shigoto o moraete"
         ],
         optionsId: [
           "Dapat melihat foto Pak Kabag",

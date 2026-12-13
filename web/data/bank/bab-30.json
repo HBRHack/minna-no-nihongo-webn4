@@ -2482,8 +2482,8 @@
       2
     ],
     "badge": "Bab 30 · Kontras Bab 29 vs 30",
-    "prompt": "次[つぎ]の うち、文法[ぶんぽう]的[てき]に 正[ただ]しい 文[ぶん]は どれですか。",
-    "promptRomaji": "Tsugi no uchi, bunpouteki ni tadashii bun wa dore desu ka.",
+    "prompt": "「～てあります」の 使[つか]い方[かた]が 正[ただ]しい 文[ぶん]は どれですか。",
+    "promptRomaji": "\"~te arimasu\" no tsukaikata ga tadashii bun wa dore desu ka.",
     "sub": "Periksa pasangan kata kerja intransitif/transitif dengan ています / てあります.",
     "options": [
       {

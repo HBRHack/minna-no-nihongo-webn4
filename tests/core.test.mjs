@@ -20,21 +20,33 @@ import {
 } from "../web/core/navigation-lab.js";
 import {
   MAX_FLASHCARD_REQUEUE,
+  buildCombinedN4KanjiCatalog,
   buildKanjiQuizQuestions,
   buildKotobaHintState,
   buildKotobaKanaBlocks,
+  buildKotobaMcqOptions,
   buildKotobaQuizQuestions,
+  buildN4KanjiQuizDeck,
+  buildRepeatNotice,
   clampKotobaQuizCount,
   convertLiveRomajiInput,
   createFlashcardSession,
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
+  getKotobaRecallBabStatus,
   gradeFlashcard,
   insertKotobaRetryOffset,
+  isKotobaMcqOptionsValidForCard,
   isKotobaMeaningMatch,
   isRecallAnswerCorrect,
   norm,
-  shouldShowKotobaPromptEmoji
+  orderKotobaLeastSeen,
+  orderSeenLeastFirst,
+  sanitizeKotobaRecallCount,
+  shouldShowKotobaPromptEmoji,
+  shouldShowKotobaQuizKanji,
+  summarizeKotobaRecallAchievements,
+  summarizeSeenCounts
 } from "../web/core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -45,17 +57,19 @@ import {
 import {
   createEmptyProfile,
   generateProfileId,
+  incrementSeenCount,
   loadPrefs,
   loadProfileStore,
   persistPrefs,
   persistProfileStore,
+  recordKanjiReadProgress,
   recordKanjiWriteProgress,
   recordProfileHistory,
   sanitizeFinalSetup,
   upsertBestScore,
   validateImportPayload
 } from "../web/core/store.js";
-import { shuffleOptionsAndRemapAnswer } from "../web/core/final-exam.js";
+import { buildFinalExamQuestions, sampleChapterQuizQuestions, shuffleOptionsAndRemapAnswer } from "../web/core/final-exam.js";
 import {
   buildConjugationDrillPool,
   buildConjugationDrillQuestion,
@@ -921,4 +935,181 @@ test("N4 Audio Support Guard & Analitik Kelemahan + Achievement Engine", () => {
   assert.equal(ach.find((a) => a.id === "keigo_master")?.unlocked, true);
   assert.equal(ach.find((a) => a.id === "kotoba_100")?.unlocked, true);
   assert.equal(ach.find((a) => a.id === "streak_20")?.unlocked, true);
+});
+
+test("N5 Parity Invariants: MCQ 4-opsi bebas duplikat kana/arti, anti-leak angka, Katakana blocks, & Tebak Emot", () => {
+  const sameBab = [
+    { id: "c1", bab: 26, kana: "みます", kanji: "見ます", romaji: "mimasu", arti: "melihat", ed: [1, 2] },
+    { id: "c2", bab: 26, kana: "みます", kanji: "診ます", romaji: "mimasu", arti: "memeriksa (pasien)", ed: [1, 2] }, // same kana!
+    { id: "c3", bab: 26, kana: "あいます", kanji: "会います", romaji: "aimasu", arti: "bertemu", ed: [1, 2] }
+  ];
+  const wider = [
+    { id: "c4", bab: 27, kana: "はしります", kanji: "走ります", romaji: "hashirimasu", arti: "berlari", ed: [1, 2] },
+    { id: "c5", bab: 28, kana: "えらびます", kanji: "選びます", romaji: "erabimasu", arti: "memilih", ed: [1, 2] },
+    { id: "c6", bab: 29, kana: "ドア", kanji: "", romaji: "doa", arti: "pintu", ed: [1, 2] },
+    { id: "c7", bab: 30, kana: "かべ", kanji: "壁", romaji: "kabe", arti: "dinding", ed: [1, 2] }
+  ];
+
+  // 4 options strictly unique in id, arti, and kana
+  const optRes = buildKotobaMcqOptions(sameBab[0], sameBab, wider, { dir: "id2jp" });
+  assert.equal(optRes.options.length, 4);
+  assert.equal(isKotobaMcqOptionsValidForCard(optRes.options, optRes.answer, sameBab[0]), true);
+  assert.equal(optRes.options.some((o) => o.id === "c2"), false, "Kana duplikat 'みます' wajib disaring di mode ketat");
+
+  // Numeric kanji anti-leak
+  assert.equal(shouldShowKotobaQuizKanji({ kanji: "２日", kana: "ふつか" }), false);
+  assert.equal(shouldShowKotobaQuizKanji({ kanji: "2回", kana: "にかい" }), false);
+  assert.equal(shouldShowKotobaQuizKanji({ kanji: "見ます", kana: "みます" }), true);
+
+  // Emoji gating: recall & final never leak emoji, emoji dir always shows
+  assert.equal(shouldShowKotobaPromptEmoji({ scope: "bab", mode: "recall", dir: "id2jp", quizEmojiOnId2Jp: true }), false);
+  assert.equal(shouldShowKotobaPromptEmoji({ scope: "all", mode: "mcq", dir: "id2jp", quizEmojiOnId2Jp: true }), false);
+  assert.equal(shouldShowKotobaPromptEmoji({ scope: "bab", mode: "mcq", dir: "emoji", quizEmojiOnId2Jp: false }), true);
+
+  // Katakana blocks never leak Hiragana distractors
+  const kataCard = { id: "k_pass", bab: 28, kana: "パスポート", kanji: "", arti: "paspor", ed: [2] };
+  const kataBlocks = buildKotobaKanaBlocks(kataCard, [...sameBab, ...wider]);
+  const kataDistractors = kataBlocks.blocks.filter((b) => !b.isTarget);
+  assert.ok(kataDistractors.length >= 2);
+  assert.equal(
+    kataDistractors.every((b) => /^[\u30a0-\u30ffー]+$/.test(b.text)),
+    true,
+    "Kata Katakana hanya boleh mendapat blok pengecoh Katakana"
+  );
+
+  // Emoji quiz builder
+  const emojiQs = buildKotobaQuizQuestions([...sameBab, ...wider], { count: 4, mode: "mcq", dir: "emoji", distractorPool: wider });
+  assert.ok(emojiQs.length > 0);
+  assert.equal(emojiQs[0].dir, "emoji");
+  assert.equal(emojiQs[0].qKind, "emoji");
+  assert.equal(emojiQs[0].options.length, 4);
+  assert.equal(sanitizeKotobaRecallCount("all"), "all");
+  assert.equal(sanitizeKotobaRecallCount(99), 50);
+});
+
+test("N5 Parity Invariants: Round-Robin 0/N -> Ronde 2 (Kotoba & Bank), 8 Recall Achievements, & Kanji 4 Mode + kanjiRead", () => {
+  const pool = [
+    { id: "w1", bab: 26, kana: "あ", arti: "a", ed: [2] },
+    { id: "w2", bab: 26, kana: "い", arti: "i", ed: [2] },
+    { id: "w3", bab: 26, kana: "う", arti: "u", ed: [2] },
+    { id: "w4", bab: 26, kana: "え", arti: "e", ed: [2] }
+  ];
+  const seenMap = { w1: 1, w2: 1 };
+  const ordered = orderKotobaLeastSeen(pool, seenMap);
+  assert.deepEqual(new Set(ordered.slice(0, 2).map((x) => x.id)), new Set(["w3", "w4"]));
+  const sum1 = summarizeSeenCounts(pool, seenMap);
+  assert.equal(sum1.currentRound, 1);
+  assert.equal(sum1.remainingInRound, 2);
+
+  // Once w3 and w4 are seen 1x, round advances to 2 and w1/w2 (seen 1x vs 2x) rotate first
+  const seenRound2 = { w1: 1, w2: 1, w3: 2, w4: 2 };
+  const sum2 = summarizeSeenCounts(pool, seenRound2);
+  assert.equal(sum2.currentRound, 2);
+  assert.equal(sum2.remainingInRound, 2);
+  const ord2 = orderSeenLeastFirst(pool, seenRound2);
+  assert.deepEqual(new Set(ord2.slice(0, 2).map((x) => x.id)), new Set(["w1", "w2"]));
+  assert.match(buildRepeatNotice({ seenBefore: 1, roundNumber: 2 }), /Ronde 2/);
+  assert.match(buildRepeatNotice({ isRetry: true }), /Ulang Otomatis/);
+
+  // Bank & Final Exam Round-Robin with seenBankCounts
+  const bankPool = pool.map((w, idx) => ({
+    id: `bq_${idx + 1}`,
+    bab: 26,
+    ed: [2],
+    prompt: `P${idx}`,
+    options: [{ jp: "A" }, { jp: "B" }, { jp: "C" }, { jp: "D" }],
+    answer: 0
+  }));
+  const bankSampled = sampleChapterQuizQuestions(bankPool, { bq_1: 2, bq_2: 2, bq_3: 1, bq_4: 1 }, 2, { shuffle: true });
+  assert.deepEqual(new Set(bankSampled.map((q) => q.id)), new Set(["bq_3", "bq_4"]));
+  const feSampled = buildFinalExamQuestions([26], 2, { 26: bankPool }, { seenBankCountsByBab: { 26: { bq_1: 2, bq_2: 2, bq_3: 0, bq_4: 0 } } });
+  assert.deepEqual(new Set(feSampled.map((q) => q.id)), new Set(["bq_3", "bq_4"]));
+
+  // Store prefs + backfill seenBankIds -> seenBankCounts
+  const mem = createMemoryStorage();
+  const store = loadProfileStore(mem);
+  const prof = store.profiles[store.activeId];
+  assert.equal(typeof prof.kotoba.seenCounts, "object");
+  assert.ok(Array.isArray(prof.kotoba.recallMasteredIds));
+  assert.equal(typeof prof.kanjiRead, "object");
+  const imp = validateImportPayload({
+    app: "Minna no Nihongo II Studio",
+    version: 1,
+    profile: { id: "old", name: "Lama", chapters: {}, seenBankIds: { 26: ["q1", "q2"] } }
+  });
+  assert.equal(imp.ok, true);
+  assert.equal(imp.profile.seenBankCounts["26"].q1, 1);
+  assert.equal(imp.profile.seenBankCounts["26"].q2, 1);
+
+  const prefs = loadPrefs(mem);
+  assert.equal(prefs.kotobaPreferRare, true);
+  assert.equal(prefs.kotobaAutoRequeue, true);
+  assert.equal(prefs.kotobaRecallDir, "id2jp");
+  prefs.kotobaBatchByScope = { bab_26: "5" };
+  persistPrefs(mem, prefs);
+  assert.equal(loadPrefs(mem).kotobaBatchByScope.bab_26, "5");
+  assert.equal(incrementSeenCount(prof.kotoba.seenCounts.recall, "w1"), 1);
+
+  // Separate 8 Recall Achievements
+  const ed2All = Array.from({ length: 25 }, (_, i) => ({
+    id: `r_${26 + i}`,
+    bab: 26 + i,
+    kana: "テスト",
+    arti: "tes",
+    ed: [2]
+  }));
+  const byBabMap = Object.fromEntries(ed2All.map((c) => [c.bab, [c]]));
+  const kotobaProf = {
+    recallMasteredIds: ed2All.slice(0, 12).map((c) => c.id),
+    recallChapterScores: { bab_26: { bestPct: 90 }, bab_27: { bestPct: 85 }, bab_28: { bestPct: 80 }, bab_29: { bestPct: 90 }, bab_30: { bestPct: 100 } },
+    recallBestStreak: 12,
+    recallTotalClean: 14
+  };
+  const babStatus = getKotobaRecallBabStatus(26, kotobaProf, byBabMap[26]);
+  assert.equal(babStatus.passed, true);
+  const recAch = summarizeKotobaRecallAchievements(kotobaProf, ed2All, byBabMap);
+  assert.equal(recAch.totalCount, 8);
+  assert.equal(recAch.achievements.find((a) => a.id === "recall_first_10")?.unlocked, true);
+  assert.equal(recAch.achievements.find((a) => a.id === "recall_streak_10")?.unlocked, true);
+  assert.equal(recAch.achievements.find((a) => a.id === "recall_bab_5")?.unlocked, true);
+
+  // Combined Kanji catalog + 4-mode deck + recordKanjiReadProgress
+  const coreK = [
+    { id: "k1", bab: 26, ed: [2], kanji: "見", on: "ケン", kun: "み(る)", arti: "melihat", examples: [{ jp: "見[み]ます", romaji: "mimasu", arti: "melihat" }] },
+    { id: "k2", bab: 26, ed: [2], kanji: "探", on: "タン", kun: "さが(す)", arti: "mencari", examples: [{ jp: "探[さが]します", romaji: "sagashimasu", arti: "mencari" }] },
+    { id: "k3", bab: 27, ed: [2], kanji: "走", on: "ソウ", kun: "はし(る)", arti: "berlari", examples: [{ jp: "走[はし]ります", romaji: "hashirimasu", arti: "berlari" }] },
+    { id: "k4", bab: 27, ed: [2], kanji: "鳥", on: "チョウ", kun: "とり", arti: "burung", examples: [{ jp: "鳥[とり]", romaji: "tori", arti: "burung" }] }
+  ];
+  const kotobaBabs = {
+    26: [{ id: "w1", bab: 26, kanji: "駐車場", kana: "ちゅうしゃじょう", romaji: "chuushajou", arti: "tempat parkir", ed: [2] }]
+  };
+  const catalog = buildCombinedN4KanjiCatalog(coreK, kotobaBabs);
+  assert.ok(catalog.some((c) => c.kanji === "駐" && c.isCore === false));
+  for (const mode of ["mix", "read", "meaning", "jukugo"]) {
+    const deck = buildN4KanjiQuizDeck(catalog, catalog, mode, 4);
+    assert.equal(deck.length, 4);
+    assert.equal(deck.every((q) => q.options.length === 4 && q.answer >= 0 && q.answer < 4), true);
+  }
+  recordKanjiReadProgress(prof, "見", true);
+  assert.equal(prof.kanjiRead["見"].mastered, false);
+  recordKanjiReadProgress(prof, "見", true);
+  assert.equal(prof.kanjiRead["見"].mastered, true);
+});
+
+test("Choukai Data: semua 100 soal punya optionsRomaji valid (4 string)", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { fileURLToPath } = await import("node:url");
+  const sb = { window: {} };
+  vm.createContext(sb);
+  for (const cFile of ["26-30", "31-35", "36-40", "41-45", "46-50"]) {
+    const p = fileURLToPath(new URL(`../web/data/choukai-${cFile}.js`, import.meta.url));
+    vm.runInNewContext(fs.readFileSync(p, "utf8"), sb);
+  }
+  for (let b = 26; b <= 50; b++) {
+    for (const q of sb.window.MNN_N4_CHOUKAI[String(b)].questions) {
+      assert.ok(Array.isArray(q.optionsRomaji) && q.optionsRomaji.length === 4, `${q.id} wajib punya 4 optionsRomaji`);
+      assert.equal(q.optionsRomaji.every((r) => typeof r === "string" && r.trim().length > 0), true);
+    }
+  }
 });

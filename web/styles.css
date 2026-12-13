@@ -2606,3 +2606,38 @@ rt {
   font-weight: 700;
   color: var(--zone-red-fg);
 }
+
+.kquiz-emoji-prompt {
+  font-size: 64px;
+  line-height: 1.15;
+  text-align: center;
+  padding: 14px 8px;
+  margin: 4px 0 10px;
+}
+.repeat-notice-pill {
+  background: var(--zone-amber-bg);
+  color: var(--zone-amber-fg);
+  border-color: var(--zone-amber-border);
+}
+.recall-ach-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.recall-ach-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink-muted);
+}
+.recall-ach-chip.is-unlocked {
+  border-color: var(--zone-green-border);
+  background: var(--zone-green-bg);
+  color: var(--zone-green-fg);
+  font-weight: 700;
+}

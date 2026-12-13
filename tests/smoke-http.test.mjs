@@ -11,8 +11,9 @@ async function waitForServer(url, timeoutMs = 5000) {
   const start = Date.now();
   while (Date.now() - start < timeoutMs) {
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { headers: { connection: "close" } });
       if (res.ok) return res;
+      await res.body?.cancel?.();
     } catch {
       // Server still booting
     }
@@ -100,66 +101,71 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       const res = await fetch(`${BASE_URL}${jsPath}`, { headers: { connection: "close" } });
       assert.equal(res.status, 200, `${jsPath} harus 200`);
       assert.match(res.headers.get("content-type") || "", /text\/javascript/, `${jsPath} MIME harus JS`);
+      const bodyText = await res.text();
       if (jsPath === "/core/boot-watchdog.js") {
-        const wd = await res.text();
-        assert.match(wd, /n4RecoveryBtn/, "Watchdog wajib menyediakan tombol pemulihan manual");
-        assert.match(wd, /Tidak ada reload otomatis/, "Watchdog tidak boleh reload otomatis");
+        assert.match(bodyText, /n4RecoveryBtn/, "Watchdog wajib menyediakan tombol pemulihan manual");
+        assert.match(bodyText, /Tidak ada reload otomatis/, "Watchdog tidak boleh reload otomatis");
       }
       if (jsPath === "/mobile/mobile.js") {
-        const mobJs = await res.text();
-        assert.match(mobJs, /meta\.subtitle/);
-        assert.match(mobJs, /btnMobToggleIntro/);
-        assert.match(mobJs, /data-memoji/);
-        assert.match(mobJs, /data-mkstyle/);
-        assert.equal(/controllerchange|location\.reload\(/.test(mobJs), false, "Mobile tidak boleh auto-reload");
-        assert.match(mobJs, /renderMobileExplainBox/);
-        assert.match(mobJs, /mountMobileKanjiWriter/);
-        assert.match(mobJs, /strokesLoaded/);
-        assert.match(mobJs, /MNN_N4_MENSETSU/);
-        assert.match(mobJs, /MNN_N4_KAIWA_SITUASI/);
-        assert.match(mobJs, /m-multi-grid/);
-        assert.match(mobJs, /data-mkcard-flip/);
-        assert.match(mobJs, /data-mkbatch/);
-        assert.match(mobJs, /assessAudioSupport/);
-        assert.match(mobJs, /btnMobPlayChoukai/);
-        assert.match(mobJs, /evaluateN4Achievements/);
-        assert.match(mobJs, /__N4_BOOTED__/);
-        assert.equal(/SKIP_WAITING|skipWaiting/.test(mobJs), false, "Mobile tidak boleh memaksa SW langsung aktif");
-        assert.equal(/Uji Cepat Referensi|data-mref-q/.test(mobJs), false, "Referensi Mobile wajib tanpa kuis");
-        assert.equal(/\[10,\s*20,\s*50,\s*100\]/.test(mobJs), false, "Mobile Kuis Modul tidak boleh menyertakan 50 atau 100");
+        assert.match(bodyText, /meta\.subtitle/);
+        assert.match(bodyText, /btnMobToggleIntro/);
+        assert.match(bodyText, /data-memoji/);
+        assert.match(bodyText, /data-mkstyle/);
+        assert.equal(/controllerchange|location\.reload\(/.test(bodyText), false, "Mobile tidak boleh auto-reload");
+        assert.match(bodyText, /renderMobileExplainBox/);
+        assert.match(bodyText, /mountMobileKanjiWriter/);
+        assert.match(bodyText, /strokesLoaded/);
+        assert.match(bodyText, /MNN_N4_MENSETSU/);
+        assert.match(bodyText, /MNN_N4_KAIWA_SITUASI/);
+        assert.match(bodyText, /m-multi-grid/);
+        assert.match(bodyText, /data-mkcard-flip/);
+        assert.match(bodyText, /data-mkbatch/);
+        assert.match(bodyText, /assessAudioSupport/);
+        assert.match(bodyText, /btnMobPlayChoukai/);
+        assert.match(bodyText, /evaluateN4Achievements/);
+        assert.match(bodyText, /buildN4KanjiQuizDeck/);
+        assert.match(bodyText, /summarizeKotobaRecallAchievements/);
+        assert.match(bodyText, /btnMobStartQuizWrong/);
+        assert.match(bodyText, /seenBankCounts/);
+        assert.match(bodyText, /__N4_BOOTED__/);
+        assert.equal(/SKIP_WAITING|skipWaiting/.test(bodyText), false, "Mobile tidak boleh memaksa SW langsung aktif");
+        assert.equal(/Uji Cepat Referensi|data-mref-q/.test(bodyText), false, "Referensi Mobile wajib tanpa kuis");
+        assert.equal(/\[10,\s*20,\s*50,\s*100\]/.test(bodyText), false, "Mobile Kuis Modul tidak boleh menyertakan 50 atau 100");
       }
       if (jsPath === "/app.js") {
-        const appJs = await res.text();
-        assert.match(appJs, /btnKaiwaToggleIntro/);
-        assert.match(appJs, /finalSetupWarnings/);
-        assert.match(appJs, /examBadgeLabel\(q\)/);
-        assert.match(appJs, /data-emoji-size/);
-        assert.match(appJs, /data-kotoba-legacy/);
-        assert.match(appJs, /data-kstyle/);
-        assert.match(appJs, /linkGoN5/);
-        assert.match(appJs, /btnN3N2ComingSoon/);
-        assert.equal(/controllerchange|location\.reload\(/.test(appJs), false, "Desktop tidak boleh auto-reload");
-        assert.match(appJs, /btnRenameProfile/);
-        assert.match(appJs, /selProfVoiceMale/);
-        assert.match(appJs, /renderQuestionExplainBox/);
-        assert.match(appJs, /mountActiveKanjiWriter/);
-        assert.match(appJs, /strokesLoaded/);
-        assert.match(appJs, /MNN_N4_FONDASI/);
-        assert.match(appJs, /MNN_N4_MENSETSU/);
-        assert.match(appJs, /MNN_N4_KAIWA_SITUASI/);
-        assert.match(appJs, /kotoba-multi-grid/);
-        assert.match(appJs, /data-kcard-flip/);
-        assert.match(appJs, /data-kbatch/);
-        assert.match(appJs, /data-dk-peek-line/);
-        assert.match(appJs, /data-dk-peek-q/);
-        assert.match(appJs, /optionsId/);
-        assert.match(appJs, /assessAudioSupport/);
-        assert.match(appJs, /btnPlayChoukaiQ/);
-        assert.match(appJs, /evaluateN4Achievements/);
-        assert.match(appJs, /__N4_BOOTED__/);
-        assert.equal(/SKIP_WAITING|skipWaiting/.test(appJs), false, "Desktop tidak boleh memaksa SW langsung aktif");
-        assert.equal(/Uji Cepat Referensi|data-ref-q/.test(appJs), false, "Referensi Desktop wajib tanpa kuis");
-        assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(appJs), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
+        assert.match(bodyText, /btnKaiwaToggleIntro/);
+        assert.match(bodyText, /finalSetupWarnings/);
+        assert.match(bodyText, /examBadgeLabel\(q\)/);
+        assert.match(bodyText, /data-emoji-size/);
+        assert.match(bodyText, /data-kotoba-legacy/);
+        assert.match(bodyText, /data-kstyle/);
+        assert.match(bodyText, /linkGoN5/);
+        assert.match(bodyText, /btnN3N2ComingSoon/);
+        assert.equal(/controllerchange|location\.reload\(/.test(bodyText), false, "Desktop tidak boleh auto-reload");
+        assert.match(bodyText, /btnRenameProfile/);
+        assert.match(bodyText, /selProfVoiceMale/);
+        assert.match(bodyText, /renderQuestionExplainBox/);
+        assert.match(bodyText, /mountActiveKanjiWriter/);
+        assert.match(bodyText, /strokesLoaded/);
+        assert.match(bodyText, /MNN_N4_FONDASI/);
+        assert.match(bodyText, /MNN_N4_MENSETSU/);
+        assert.match(bodyText, /MNN_N4_KAIWA_SITUASI/);
+        assert.match(bodyText, /kotoba-multi-grid/);
+        assert.match(bodyText, /data-kcard-flip/);
+        assert.match(bodyText, /data-kbatch/);
+        assert.match(bodyText, /data-dk-peek-line/);
+        assert.match(bodyText, /data-dk-peek-q/);
+        assert.match(bodyText, /optionsId/);
+        assert.match(bodyText, /assessAudioSupport/);
+        assert.match(bodyText, /btnPlayChoukaiQ/);
+        assert.match(bodyText, /evaluateN4Achievements/);
+        assert.match(bodyText, /buildN4KanjiQuizDeck/);
+        assert.match(bodyText, /summarizeKotobaRecallAchievements/);
+        assert.match(bodyText, /seenBankCounts/);
+        assert.match(bodyText, /__N4_BOOTED__/);
+        assert.equal(/SKIP_WAITING|skipWaiting/.test(bodyText), false, "Desktop tidak boleh memaksa SW langsung aktif");
+        assert.equal(/Uji Cepat Referensi|data-ref-q/.test(bodyText), false, "Referensi Desktop wajib tanpa kuis");
+        assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(bodyText), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
       }
     }
 

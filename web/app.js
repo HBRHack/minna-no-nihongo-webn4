@@ -80,14 +80,17 @@ import {
   createFlashcardSession,
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
+  getSkillSessions,
   gradeFlashcard,
   insertKotobaRetryOffset,
   isRecallAnswerCorrect,
   orderKotobaEd2First,
+  recordSkillSessionScore,
   sanitizeKotobaRecallCount,
   shouldShowKotobaPromptEmoji,
   summarizeKotobaRecallAchievements,
-  summarizeSeenCounts
+  summarizeSeenCounts,
+  summarizeSkillBabProgress
 } from "./core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -362,11 +365,14 @@ const state = {
   refSearch: "",
   finalReviewFilter: "all",
   dokkaiSession: null,
+  dokkaiSessionNo: 1,
   dokkaiShowId: false,
   speakingId: null,
   kaiwaStyle: "formal", // "formal" | "casual" | "situasi"
   kaiwaSituasiIdx: 0,
+  kaiwaCasualExtraIdx: null,
   choukaiSession: null,
+  choukaiSessionNo: 1,
   choukaiAudioVerified: false,
   choukaiAudioTested: false,
   choukaiAudioWarned: false,
@@ -819,6 +825,10 @@ function getKaiwaByBab(bab) {
     return list[safeIdx] || formal;
   }
   if (state.kaiwaStyle === "casual") {
+    if (Number.isInteger(state.kaiwaCasualExtraIdx)) {
+      const extraList = Array.isArray(window.MNN_N4_KAIWA_CASUAL_EXTRA) ? window.MNN_N4_KAIWA_CASUAL_EXTRA : [];
+      if (extraList[state.kaiwaCasualExtraIdx]) return extraList[state.kaiwaCasualExtraIdx];
+    }
     return (window.MNN_N4_KAIWA_CASUAL && window.MNN_N4_KAIWA_CASUAL[String(bab)]) || formal;
   }
   return formal;
@@ -1473,6 +1483,9 @@ function renderSidebar() {
 
   if (!list) return;
   const finalBest = profile.finalExam?.bestPct != null ? `${profile.finalExam.bestPct}%` : "26–50";
+  const jftBest = Array.isArray(profile.jftHistory) && profile.jftHistory.length > 0
+    ? Math.max(...profile.jftHistory.map((j) => Number(j?.scaledScore) || 0))
+    : null;
   const kwCount = Object.keys(profile.kanjiWrite || {}).length;
   const histCount = (profile.history || []).length;
   const globalItems = [
@@ -1483,6 +1496,7 @@ function renderSidebar() {
     `<button type="button" class="chapter-nav-item ${state.view === "refs" ? "is-active" : ""}" data-nav="refs"><span>🇯🇵 Referensi &amp; Mensetsu</span><span class="stat-lbl">${(window.MNN_N4_REFERENCES || window.MNN_N4_REFERENSI || []).length}+1</span></button>`,
     `<button type="button" class="chapter-nav-item ${state.view === "stats" ? "is-active" : ""}" data-nav="stats"><span>📊 Statistik &amp; Riwayat</span><span class="stat-lbl">${histCount}</span></button>`,
     `<button type="button" class="chapter-nav-item ${state.view === "final_exam" ? "is-active" : ""}" data-nav="final_exam"><span>🏆 Tes Akhir Bab 26–50</span><span class="stat-lbl">${escapeHtml(finalBest)}</span></button>`,
+    `<a class="chapter-nav-item" id="linkOpenJft" href="./jft/" title="Buka Ruang Simulasi Tryout JFT-Basic A2 (Terisolasi · Khusus Desktop)"><span>🎓 Tryout JFT-Basic</span><span class="stat-lbl">${jftBest ? `${jftBest}/250` : "A2 · 51"}</span></a>`,
     `<button type="button" class="chapter-nav-item" data-profile-open="1"><span>👤 Profil &amp; Backup</span><span class="stat-lbl">${escapeHtml(profile.name)}</span></button>`
   ];
 
@@ -2207,6 +2221,11 @@ function renderStatsView() {
     getAllKotobaRaw(),
     getAllKotobaByBabMap()
   );
+  const jftHistory = Array.isArray(prof.jftHistory) ? prof.jftHistory : [];
+  const jftFullBest = jftHistory.filter((j) => j?.scope === "full_a2");
+  const jftN4Best = jftHistory.filter((j) => j?.scope === "n4_only");
+  const bestFullScore = jftFullBest.length ? Math.max(...jftFullBest.map((j) => Number(j.scaledScore) || 0)) : null;
+  const bestN4Score = jftN4Best.length ? Math.max(...jftN4Best.map((j) => Number(j.scaledScore) || 0)) : null;
   const recallAchHtml = recallAchSummary.achievements
     .map(
       (a) => `
@@ -2235,9 +2254,28 @@ function renderStatsView() {
         <div class="stat-mini-box"><span class="stat-mini-val">${recallAchSummary.totalMastered}</span><span class="stat-mini-lbl">Kotoba Isian Hafal</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${masteredRead} baca · ${masteredWrite} tulis (${perfectWrite} bersih)</span><span class="stat-mini-lbl">Kanji Baca &amp; Tulis</span></div>
         <div class="stat-mini-box"><span class="stat-mini-val">${choukaiDoneCount}/25</span><span class="stat-mini-lbl">Choukai Bab 26–50</span></div>
-        <div class="stat-mini-box"><span class="stat-mini-val">${situasiDone}/10 · ${(prof.mensetsu?.practicedIds || []).length}/20</span><span class="stat-mini-lbl">Situasi &amp; Mensetsu</span></div>
+        <div class="stat-mini-box"><span class="stat-mini-val">${situasiDone}/30 · ${(prof.mensetsu?.practicedIds || []).length}/20</span><span class="stat-mini-lbl">Situasi &amp; Mensetsu</span></div>
       </div>
     </section>
+
+    ${
+      jftHistory.length > 0
+        ? `<section class="block-card" style="display:flex;flex-direction:column;gap:10px;">
+            <div class="toolbar-row">
+              <div>
+                <h2>🎓 Rekap Tryout JFT-Basic A2 (${jftHistory.length} Sesi)</h2>
+                <span class="stat-lbl">Ambang lulus resmi JFT-Basic: ≥ 200 / 250 · Full (N5+N4) &amp; Only N4</span>
+              </div>
+              <a class="pill-btn pill-btn-accent" href="./jft/">Buka Tryout JFT →</a>
+            </div>
+            <div class="stat-mini-grid">
+              <div class="stat-mini-box"><span class="stat-mini-val">${bestFullScore != null ? `${bestFullScore}/250` : "—"}</span><span class="stat-mini-lbl">Terbaik Full (JFT A2)</span></div>
+              <div class="stat-mini-box"><span class="stat-mini-val">${bestN4Score != null ? `${bestN4Score}/250` : "—"}</span><span class="stat-mini-lbl">Terbaik Only N4</span></div>
+              <div class="stat-mini-box"><span class="stat-mini-val">${jftHistory[0].scaledScore}/250 (${escapeHtml(jftHistory[0].scopeLabel || (jftHistory[0].scope === "n4_only" ? "Only N4" : "Full"))})</span><span class="stat-mini-lbl">Terakhir: ${escapeHtml(jftHistory[0].packTitle || "")}</span></div>
+            </div>
+          </section>`
+        : ""
+    }
 
     <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
       <h2>🧭 Peta 6 Pilar Kompetensi N4</h2>
@@ -3061,15 +3099,24 @@ function renderChoukaiAudioGateHtml(bab, chData, support) {
 function renderChoukaiTab(bab) {
   const support = assessAudioSupport(window);
   const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(bab)];
-  if (!chData || !Array.isArray(chData.questions) || chData.questions.length === 0) {
+  const sessions = chData ? getSkillSessions(chData) : [];
+  if (!chData || sessions.length === 0 || sessions.every((s) => !s.questions || s.questions.length === 0)) {
     return `<section class="block-card"><p>Soal Choukai Bab ${bab} belum tersedia.</p></section>`;
   }
 
-  const saved = getActiveProfile().choukai?.[String(bab)];
-  if (!state.choukaiSession || state.choukaiSession.bab !== bab) {
+  const activeSes = sessions.find((s) => s.session === (state.choukaiSessionNo || 1)) || sessions[0];
+  state.choukaiSessionNo = activeSes.session;
+  const nextSes = sessions.find((s) => s.session > activeSes.session) || null;
+  const savedEntry = getActiveProfile().choukai?.[String(bab)];
+  const sum = summarizeSkillBabProgress(savedEntry, sessions);
+  const sesProg = sum.bySession[String(activeSes.session)];
+  const qs = activeSes.questions || [];
+
+  if (!state.choukaiSession || state.choukaiSession.bab !== bab || state.choukaiSession.sessionNo !== activeSes.session) {
     state.choukaiSession = {
       bab,
-      questions: chData.questions,
+      sessionNo: activeSes.session,
+      questions: qs,
       idx: 0,
       answers: {},
       peekTranscript: Boolean(state.choukaiForceTranscript),
@@ -3082,20 +3129,34 @@ function renderChoukaiTab(bab) {
   }
   const isPlayingChoukai = Boolean(state.speakingId && state.speakingId.startsWith("choukai-"));
 
+  const sessionPillsHtml = sessions.length > 1
+    ? `<div class="filter-chips" role="tablist" aria-label="Pilih Sesi Choukai">
+        ${sessions.map((s) => {
+          const sp = sum.bySession[String(s.session)];
+          const isAct = s.session === activeSes.session;
+          const badge = sp && sp.done ? `✓ ${sp.bestPct}%` : `${(s.questions || []).length} soal`;
+          return `<button type="button" class="filter-chip ${isAct ? "is-active" : ""}" data-ckses="${s.session}" role="tab" aria-selected="${isAct}">Sesi ${s.session}: ${escapeHtml(s.label)} (${escapeHtml(badge)})</button>`;
+        }).join("")}
+      </div>`
+    : "";
+
   if (ses.finished) {
     const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
     const pct = ses.questions.length ? Math.round((ok / ses.questions.length) * 100) : 0;
     return `
       <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
+        ${sessionPillsHtml}
         <div class="pill-row">
-          <span class="edition-pill">🎧 Choukai Bab ${bab}</span>
-          ${saved ? `<span class="edition-pill mastery-pill">Terbaik: ${saved.bestPct}%</span>` : ""}
+          <span class="edition-pill">🎧 Choukai Bab ${bab} · Sesi ${activeSes.session}</span>
+          <span class="edition-pill ${sum.isTuntas ? "mastery-pill" : ""}">Total Bab ${bab}: ${sum.totalCorrect}/${sum.totalQuestions} (${sum.totalPct}%) · ${sum.doneSessions}/${sum.sessionCount} sesi</span>
+          ${sesProg && sesProg.done ? `<span class="edition-pill mastery-pill">Terbaik Sesi ${activeSes.session}: ${sesProg.bestPct}%</span>` : ""}
         </div>
         <div class="example-row" style="border-color:var(--zone-green-border);">
-          <h2>Skor Choukai Bab ${bab}: ${pct}% (${ok} / ${ses.questions.length} benar)</h2>
+          <h2>Skor Choukai Bab ${bab} (Sesi ${activeSes.session}): ${pct}% (${ok} / ${ses.questions.length} benar)</h2>
           <p class="page-lead">${pct >= 75 ? "Telinga N4 kamu makin tajam! Skor dan lencana sudah diperbarui." : "Putar ulang audio dialog tiap soal dengan transkrip terbuka untuk melatih detail pendengaran."}</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
-            <button type="button" class="pill-btn pill-btn-accent" id="btnRestartChoukai">🔁 Ulangi Choukai Bab ${bab}</button>
+            ${nextSes ? `<button type="button" class="pill-btn pill-btn-accent" id="btnChoukaiNextSes">Lanjut ke Sesi ${nextSes.session} →</button>` : ""}
+            <button type="button" class="pill-btn ${nextSes ? "" : "pill-btn-accent"}" id="btnRestartChoukai">🔁 Ulangi Sesi ${activeSes.session}</button>
           </div>
         </div>
       </section>
@@ -3157,16 +3218,18 @@ function renderChoukaiTab(bab) {
 
   return `
     <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
+      ${sessionPillsHtml}
       <div class="toolbar-row">
         <div>
           <div class="pill-row">
-            <span class="edition-pill">🎧 Choukai (聴解) Bab ${bab}</span>
+            <span class="edition-pill">🎧 Choukai (聴解) Bab ${bab} · Sesi ${activeSes.session}</span>
             <span class="edition-pill">${escapeHtml(q.mondaiLabel || q.mondaiType)}</span>
-            ${saved ? `<span class="edition-pill mastery-pill">Terbaik: ${saved.bestPct}%</span>` : ""}
+            <span class="edition-pill ${sum.isTuntas ? "mastery-pill" : ""}">${sum.doneSessions}/${sum.sessionCount} sesi (${sum.totalPct}%)</span>
+            ${sesProg && sesProg.done ? `<span class="edition-pill mastery-pill">Sesi ${activeSes.session}: ${sesProg.bestPct}%</span>` : ""}
             ${state.choukaiForceTranscript ? `<span class="edition-pill is-ed1">📜 Mode Transkrip</span>` : ""}
           </div>
-          <h2 style="margin-top:6px;">${renderFuriganaHtml(chData.title || `聴解 Bab ${bab}`)}</h2>
-          <div class="stat-lbl">Fokus: ${renderFuriganaHtml(chData.grammarFocus || "")}</div>
+          <h2 style="margin-top:6px;">${renderFuriganaHtml(activeSes.title || chData.title || `聴解 Bab ${bab}`)}</h2>
+          <div class="stat-lbl">Fokus: ${renderFuriganaHtml(activeSes.grammarFocus || chData.grammarFocus || "")}</div>
         </div>
         <span class="edition-pill">Soal ${ses.idx + 1} / ${ses.questions.length}</span>
       </div>
@@ -3307,26 +3370,42 @@ function renderKaiwaTab(bab) {
   const isCasual = state.kaiwaStyle === "casual";
   const isSituasi = state.kaiwaStyle === "situasi";
   const situasiList = Array.isArray(window.MNN_N4_KAIWA_SITUASI) ? window.MNN_N4_KAIWA_SITUASI : [];
+  const casualExtraList = Array.isArray(window.MNN_N4_KAIWA_CASUAL_EXTRA) ? window.MNN_N4_KAIWA_CASUAL_EXTRA : [];
+  const casualExtraObj = isCasual && Number.isInteger(state.kaiwaCasualExtraIdx)
+    ? casualExtraList[state.kaiwaCasualExtraIdx] || null
+    : null;
   const bookQuizQuestions = isCasual
-    ? (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(bab)] || [])
+    ? (casualExtraObj ? (casualExtraObj.quiz || []) : (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(bab)] || []))
     : (window.MNN_N4_KAIWA_QUIZ?.formal?.[String(bab)] || []);
   const situasiObj = situasiList[Math.max(0, Math.min(state.kaiwaSituasiIdx || 0, Math.max(0, situasiList.length - 1)))];
   const activeKaiwaQuizPool = isSituasi ? (situasiObj?.quiz || []) : bookQuizQuestions;
   const kqSes = state.kaiwaQuizSession;
   const kqMatchesContext =
-    kqSes && kqSes.style === state.kaiwaStyle && (isSituasi ? kqSes.situasiIdx === state.kaiwaSituasiIdx : kqSes.bab === bab);
+    kqSes &&
+    kqSes.style === state.kaiwaStyle &&
+    (isSituasi
+      ? kqSes.situasiIdx === state.kaiwaSituasiIdx
+      : isCasual
+      ? kqSes.bab === bab && (kqSes.casualExtraId || "") === (casualExtraObj?.id || "")
+      : kqSes.bab === bab);
 
   let kaiwaQuizHtml = "";
   if (activeKaiwaQuizPool.length > 0) {
     if (!kqMatchesContext) {
-      const kqScope = isSituasi ? `situasi_${situasiObj?.id || 0}` : isCasual ? `bab_${bab}_casual` : String(bab);
+      const kqScope = isSituasi
+        ? `situasi_${situasiObj?.id || 0}`
+        : isCasual
+        ? casualExtraObj
+          ? `casual_extra_${casualExtraObj.id}`
+          : `bab_${bab}_casual`
+        : String(bab);
       const savedKq = getActiveProfile().kaiwaQuiz?.[kqScope];
       kaiwaQuizHtml = `
         <div class="example-row" style="margin-top:8px;border:1px solid var(--color-accent-border);">
           <div class="toolbar-row">
             <div>
               <strong>⚡ Kuis Pemahaman Kaiwa (${activeKaiwaQuizPool.length} Soal)</strong>
-              <div class="stat-lbl">${isSituasi ? `Uji pemahaman Situasi #${situasiObj?.no}: ${situasiObj?.category}` : `Uji pemahaman dialog Buku Bab ${bab} & versi Kasualnya.`}${savedKq ? ` · Terbaik: ${savedKq.bestPct}%` : ""}</div>
+              <div class="stat-lbl">${isSituasi ? `Uji pemahaman Situasi #${situasiObj?.no}: ${situasiObj?.category}` : casualExtraObj ? `Uji pemahaman Kasual Ekstra #${casualExtraObj.no}: ${casualExtraObj.category}` : `Uji pemahaman dialog Buku Bab ${bab} & versi Kasualnya.`}${savedKq ? ` · Terbaik: ${savedKq.bestPct}%` : ""}</div>
             </div>
             <button type="button" class="pill-btn pill-btn-accent" id="btnStartKaiwaQuiz">⚡ Mulai Kuis Kaiwa (${activeKaiwaQuizPool.length})</button>
           </div>
@@ -3417,13 +3496,19 @@ function renderKaiwaTab(bab) {
       <div class="filter-chips">
         <button type="button" class="filter-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-kstyle="formal">👔 Sopan (Buku)</button>
         <button type="button" class="filter-chip ${isCasual ? "is-active" : ""}" data-kstyle="casual">😎 Kasual (Ngobrol Santai)</button>
-        <button type="button" class="filter-chip ${isSituasi ? "is-active" : ""}" data-kstyle="situasi">🌍 10 Situasi Nyata (Luar Buku)</button>
+        <button type="button" class="filter-chip ${isSituasi ? "is-active" : ""}" data-kstyle="situasi">🌍 ${situasiList.length || 30} Situasi Nyata (Luar Buku)</button>
       </div>
       ${
         isSituasi
           ? `<div class="filter-chips">${situasiList.map((s, si) => `<button type="button" class="filter-chip ${state.kaiwaSituasiIdx === si ? "is-active" : ""}" data-ksituasi="${si}">#${s.no} ${escapeHtml(s.category)}</button>`).join("")}</div>`
           : isCasual
-          ? `<div class="stat-lbl">😎 Bentuk biasa (普通形 / タメ口) alami antar teman sesuai pola Bab ${bab}.</div>`
+          ? `<div style="display:flex;flex-direction:column;gap:6px;">
+              <div class="filter-chips">
+                <button type="button" class="filter-chip ${!Number.isInteger(state.kaiwaCasualExtraIdx) ? "is-active" : ""}" data-kcasual-extra="">📖 Kasual Bab ${bab}</button>
+                ${casualExtraList.map((ex, ei) => `<button type="button" class="filter-chip ${state.kaiwaCasualExtraIdx === ei ? "is-active" : ""}" data-kcasual-extra="${ei}">✨ Ekstra #${ex.no}: ${escapeHtml(ex.category)}</button>`).join("")}
+              </div>
+              <div class="stat-lbl">😎 ${casualExtraObj ? `Dialog Kasual Ekstra di luar buku (${escapeHtml(casualExtraObj.category)}).` : `Bentuk biasa (普通形 / タメ口) alami antar teman sesuai pola Bab ${bab}.`}</div>
+            </div>`
           : ""
       }
 
@@ -3674,9 +3759,10 @@ function getDokkai(bab) {
   return (window.MNN_N4_DOKKAI && window.MNN_N4_DOKKAI[String(bab)]) || null;
 }
 
-function getDokkaiSession(bab) {
-  if (!state.dokkaiSession || state.dokkaiSession.bab !== bab) {
-    state.dokkaiSession = { bab, picked: {}, checked: false, peekedLines: {}, peekedPrompts: {} };
+function getDokkaiSession(bab, sessionNo = 1) {
+  const safeNo = Number(sessionNo) || 1;
+  if (!state.dokkaiSession || state.dokkaiSession.bab !== bab || state.dokkaiSession.sessionNo !== safeNo) {
+    state.dokkaiSession = { bab, sessionNo: safeNo, picked: {}, checked: false, peekedLines: {}, peekedPrompts: {} };
   }
   if (!state.dokkaiSession.peekedLines) state.dokkaiSession.peekedLines = {};
   if (!state.dokkaiSession.peekedPrompts) state.dokkaiSession.peekedPrompts = {};
@@ -3685,18 +3771,36 @@ function getDokkaiSession(bab) {
 
 function renderDokkaiTab(bab) {
   const dk = getDokkai(bab);
-  if (!dk) return `<section class="block-card"><p>Bacaan Dokkai Bab ${bab} belum tersedia.</p></section>`;
-  const ses = getDokkaiSession(bab);
-  const questions = dk.questions || [];
-  const best = getActiveProfile().dokkai?.[String(bab)];
+  const sessions = dk ? getSkillSessions(dk) : [];
+  if (!dk || sessions.length === 0) return `<section class="block-card"><p>Bacaan Dokkai Bab ${bab} belum tersedia.</p></section>`;
+  const activeSes = sessions.find((s) => s.session === (state.dokkaiSessionNo || 1)) || sessions[0];
+  state.dokkaiSessionNo = activeSes.session;
+  const nextSes = sessions.find((s) => s.session > activeSes.session) || null;
+  const ses = getDokkaiSession(bab, activeSes.session);
+  const questions = activeSes.questions || [];
+  const passage = activeSes.passage || [];
+  const savedEntry = getActiveProfile().dokkai?.[String(bab)];
+  const sum = summarizeSkillBabProgress(savedEntry, sessions);
+  const sesProg = sum.bySession[String(activeSes.session)];
   const answeredCount = Object.keys(ses.picked).length;
   const correctCount = questions.filter((q, i) => ses.picked[i] === q.answer).length;
-  const fullText = (dk.passage || []).map((p) => stripFuriganaForTts(p.jp || "")).join(" ");
+  const fullText = passage.map((p) => stripFuriganaForTts(p.jp || "")).join(" ");
   // Terjemahan hanya muncul lewat tombol 🇮🇩 per kalimat/soal atau Mode Belajar.
   // Jawaban (opsi A–D) selalu tampil dalam bahasa Jepang agar tidak duplikat.
   const revealAll = Boolean(state.dokkaiShowId);
 
-  const passageHtml = (dk.passage || []).map((p, pi) => {
+  const sessionPillsHtml = sessions.length > 1
+    ? `<div class="filter-chips" role="tablist" aria-label="Pilih Sesi Dokkai">
+        ${sessions.map((s) => {
+          const sp = sum.bySession[String(s.session)];
+          const isAct = s.session === activeSes.session;
+          const badge = sp && sp.done ? `✓ ${sp.bestPct}%` : `${(s.questions || []).length} soal`;
+          return `<button type="button" class="filter-chip ${isAct ? "is-active" : ""}" data-dkses="${s.session}" role="tab" aria-selected="${isAct}">Sesi ${s.session}: ${escapeHtml(s.label)} (${escapeHtml(badge)})</button>`;
+        }).join("")}
+      </div>`
+    : "";
+
+  const passageHtml = passage.map((p, pi) => {
     const lineRevealed = revealAll || Boolean(ses.peekedLines?.[pi]);
     return `
       <div class="example-row dokkai-line-card">
@@ -3766,14 +3870,16 @@ function renderDokkaiTab(bab) {
 
   return `
     <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
+      ${sessionPillsHtml}
       <div class="toolbar-row">
         <div>
           <div class="pill-row">
-            <span class="edition-pill">📖 Dokkai · 読解 Bab ${bab}</span>
-            ${dk.grammarFocus ? `<span class="edition-pill">${renderFuriganaHtml(dk.grammarFocus)}</span>` : ""}
-            ${best ? `<span class="edition-pill mastery-pill">Terbaik: ${best.bestPct}% (${best.correct}/${best.total})</span>` : ""}
+            <span class="edition-pill">📖 Dokkai · 読解 Bab ${bab} · Sesi ${activeSes.session}</span>
+            ${activeSes.grammarFocus ? `<span class="edition-pill">${renderFuriganaHtml(activeSes.grammarFocus)}</span>` : ""}
+            <span class="edition-pill ${sum.isTuntas ? "mastery-pill" : ""}">Total: ${sum.totalCorrect}/${sum.totalQuestions} (${sum.totalPct}%) · ${sum.doneSessions}/${sum.sessionCount} sesi</span>
+            ${sesProg && sesProg.done ? `<span class="edition-pill mastery-pill">Sesi ${activeSes.session}: ${sesProg.bestPct}%</span>` : ""}
           </div>
-          <h2 style="margin-top:6px;">${escapeHtml(dk.title || "")}</h2>
+          <h2 style="margin-top:6px;">${escapeHtml(activeSes.title || dk.title || "")}</h2>
           <p class="page-lead">${
             ses.checked
               ? "🎉 Jawaban diperiksa! Pembahasan tiap soal sudah terbuka. Butuh arti? Ketuk tombol 🇮🇩 pada kalimat atau pada soal — terjemahan tidak ditampilkan otomatis agar tidak duplikat."
@@ -3797,10 +3903,11 @@ function renderDokkaiTab(bab) {
         ${questionsHtml}
       </div>
       <div class="toolbar-row">
-        <span class="stat-lbl">${ses.checked ? `Hasil: ${correctCount} / ${questions.length} benar (${questions.length ? Math.round((correctCount / questions.length) * 100) : 0}%)` : `Terjawab ${answeredCount} / ${questions.length}`}</span>
-        <div style="display:flex;gap:8px;">
+        <span class="stat-lbl">${ses.checked ? `Hasil Sesi ${activeSes.session}: ${correctCount} / ${questions.length} benar (${questions.length ? Math.round((correctCount / questions.length) * 100) : 0}%)` : `Terjawab ${answeredCount} / ${questions.length}`}</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          ${ses.checked && nextSes ? `<button type="button" class="pill-btn pill-btn-accent" id="btnDokkaiNextSes">Lanjut ke Sesi ${nextSes.session} →</button>` : ""}
           ${ses.checked
-            ? `<button type="button" class="pill-btn pill-btn-accent" id="btnDokkaiReset">🔁 Ulangi Soal</button>`
+            ? `<button type="button" class="pill-btn ${nextSes ? "" : "pill-btn-accent"}" id="btnDokkaiReset">🔁 Ulangi Sesi ${activeSes.session}</button>`
             : `<button type="button" class="pill-btn pill-btn-accent" id="btnDokkaiCheck" ${answeredCount < questions.length ? "disabled" : ""}>✓ Periksa Jawaban</button>`}
         </div>
       </div>
@@ -3820,6 +3927,8 @@ function renderChapterView() {
 
   const kotobaCount = getKotobaByBab(bab).length;
   const bankCount = getBankByBab(bab).length;
+  const chTotalQ = choukai ? getSkillSessions(choukai).reduce((acc, s) => acc + (s.questions || []).length, 0) : 0;
+  const dkTotalQ = dokkai ? getSkillSessions(dokkai).reduce((acc, s) => acc + (s.questions || []).length, 0) : 0;
   const prevDis = bab <= BAB_RANGE.MIN ? "disabled" : "";
   const nextDis = bab >= BAB_RANGE.MAX ? "disabled" : "";
 
@@ -3852,8 +3961,8 @@ function renderChapterView() {
         <button type="button" class="tab-btn ${state.chapterTab === "materi" ? "is-active" : ""}" data-ctab="materi">📖 Materi &amp; Bunpou</button>
         <button type="button" class="tab-btn ${state.chapterTab === "kotoba" ? "is-active" : ""}" data-ctab="kotoba">🗂 Kotoba (${kotobaCount})</button>
         <button type="button" class="tab-btn ${state.chapterTab === "kaiwa" ? "is-active" : ""}" data-ctab="kaiwa">💬 Kaiwa</button>
-        ${choukai ? `<button type="button" class="tab-btn ${state.chapterTab === "choukai" ? "is-active" : ""}" data-ctab="choukai">🎧 Choukai (${(choukai.questions || []).length})</button>` : ""}
-        ${dokkai ? `<button type="button" class="tab-btn ${state.chapterTab === "dokkai" ? "is-active" : ""}" data-ctab="dokkai">📖 Dokkai</button>` : ""}
+        ${choukai ? `<button type="button" class="tab-btn ${state.chapterTab === "choukai" ? "is-active" : ""}" data-ctab="choukai">🎧 Choukai (${chTotalQ})</button>` : ""}
+        ${dokkai ? `<button type="button" class="tab-btn ${state.chapterTab === "dokkai" ? "is-active" : ""}" data-ctab="dokkai">📖 Dokkai (${dkTotalQ})</button>` : ""}
         ${lab ? `<button type="button" class="tab-btn ${state.chapterTab === "lab" ? "is-active" : ""}" data-ctab="lab">🧪 Lab Konjugasi</button>` : ""}
         <button type="button" class="tab-btn ${state.chapterTab === "quiz" ? "is-active" : ""}" data-ctab="quiz">📝 Kuis (${bankCount} Soal)</button>
       </div>
@@ -5235,7 +5344,7 @@ function bindEvents() {
   });
 
   $("sidebar")?.addEventListener("click", (e) => {
-    if (e.target.closest("#linkGoN5")) {
+    if (e.target.closest("#linkGoN5") || e.target.closest("#linkOpenJft")) {
       if (!confirmLeaveFinalExam()) e.preventDefault();
       return;
     }
@@ -5416,6 +5525,31 @@ function bindEvents() {
       stopSpeech();
       state.kaiwaSituasiIdx = Math.max(0, Number(ksitBtn.getAttribute("data-ksituasi")) || 0);
       state.kaiwaQuizSession = null;
+      renderWorkspace();
+      return;
+    }
+    const kcasExBtn = e.target.closest("[data-kcasual-extra]");
+    if (kcasExBtn) {
+      stopSpeech();
+      const raw = kcasExBtn.getAttribute("data-kcasual-extra");
+      state.kaiwaCasualExtraIdx = raw === "" ? null : Math.max(0, Number(raw) || 0);
+      state.kaiwaQuizSession = null;
+      renderWorkspace();
+      return;
+    }
+    const ckSesBtn = e.target.closest("[data-ckses]");
+    if (ckSesBtn) {
+      stopSpeech();
+      state.choukaiSessionNo = Number(ckSesBtn.getAttribute("data-ckses")) || 1;
+      state.choukaiSession = null;
+      renderWorkspace();
+      return;
+    }
+    const dkSesBtn = e.target.closest("[data-dkses]");
+    if (dkSesBtn) {
+      stopSpeech();
+      state.dokkaiSessionNo = Number(dkSesBtn.getAttribute("data-dkses")) || 1;
+      state.dokkaiSession = null;
       renderWorkspace();
       return;
     }
@@ -5841,7 +5975,7 @@ function bindEvents() {
     }
     const dkPeekBtn = e.target.closest("[data-dk-peek-line]");
     if (dkPeekBtn) {
-      const ses = getDokkaiSession(state.activeBab);
+      const ses = getDokkaiSession(state.activeBab, state.dokkaiSessionNo || 1);
       const li = Number(dkPeekBtn.getAttribute("data-dk-peek-line"));
       ses.peekedLines[li] = !ses.peekedLines[li];
       renderWorkspace();
@@ -5849,7 +5983,7 @@ function bindEvents() {
     }
     const dkPeekQBtn = e.target.closest("[data-dk-peek-q]");
     if (dkPeekQBtn) {
-      const ses = getDokkaiSession(state.activeBab);
+      const ses = getDokkaiSession(state.activeBab, state.dokkaiSessionNo || 1);
       const qi = Number(dkPeekQBtn.getAttribute("data-dk-peek-q"));
       ses.peekedPrompts[qi] = !ses.peekedPrompts[qi];
       renderWorkspace();
@@ -5857,33 +5991,48 @@ function bindEvents() {
     }
     const dkOpt = e.target.closest("[data-dk-opt]");
     if (dkOpt) {
-      const ses = getDokkaiSession(state.activeBab);
+      const ses = getDokkaiSession(state.activeBab, state.dokkaiSessionNo || 1);
       if (!ses.checked) {
         ses.picked[Number(dkOpt.getAttribute("data-dk-q"))] = Number(dkOpt.getAttribute("data-dk-opt"));
         renderWorkspace();
       }
       return;
     }
-    const dkCtl = e.target.closest("#btnDokkaiCheck, #btnDokkaiReset, #btnDokkaiToggleId");
+    const dkCtl = e.target.closest("#btnDokkaiCheck, #btnDokkaiReset, #btnDokkaiToggleId, #btnDokkaiNextSes");
     if (dkCtl) {
-      const ses = getDokkaiSession(state.activeBab);
       const dk = getDokkai(state.activeBab);
+      const sessions = dk ? getSkillSessions(dk) : [];
+      const activeSes = sessions.find((s) => s.session === (state.dokkaiSessionNo || 1)) || sessions[0];
+      const ses = getDokkaiSession(state.activeBab, activeSes?.session || 1);
+      const qs = activeSes?.questions || [];
       if (dkCtl.id === "btnDokkaiToggleId") {
         state.dokkaiShowId = !state.dokkaiShowId;
+      } else if (dkCtl.id === "btnDokkaiNextSes") {
+        const nextSes = sessions.find((s) => s.session > (activeSes?.session || 1));
+        if (nextSes) {
+          state.dokkaiSessionNo = nextSes.session;
+          state.dokkaiSession = null;
+        }
       } else if (dkCtl.id === "btnDokkaiReset") {
-        state.dokkaiSession = { bab: state.activeBab, picked: {}, checked: false, peekedLines: {}, peekedPrompts: {} };
-      } else if (dk && !ses.checked && Object.keys(ses.picked).length >= (dk.questions || []).length) {
+        state.dokkaiSession = { bab: state.activeBab, sessionNo: activeSes?.session || 1, picked: {}, checked: false, peekedLines: {}, peekedPrompts: {} };
+      } else if (activeSes && !ses.checked && Object.keys(ses.picked).length >= qs.length) {
         ses.checked = true;
-        const ok = dk.questions.filter((q, i) => ses.picked[i] === q.answer).length;
+        const ok = qs.filter((q, i) => ses.picked[i] === q.answer).length;
         const prof = getActiveProfile();
         prof.dokkai = prof.dokkai || {};
-        prof.dokkai[String(state.activeBab)] = upsertBestScore(prof.dokkai[String(state.activeBab)], ok, dk.questions.length);
+        prof.dokkai[String(state.activeBab)] = recordSkillSessionScore(
+          prof.dokkai[String(state.activeBab)],
+          activeSes.session,
+          ok,
+          qs.length,
+          sessions
+        );
         recordProfileHistory(prof, {
           kind: "dokkai",
-          scope: String(state.activeBab),
-          label: `Dokkai Bab ${state.activeBab}`,
+          scope: `${state.activeBab}_s${activeSes.session}`,
+          label: `Dokkai Bab ${state.activeBab} Sesi ${activeSes.session}`,
           correct: ok,
-          total: dk.questions.length
+          total: qs.length
         });
         showQuotaBanner(persistProfileStore(window.localStorage, state.store));
       }
@@ -6225,11 +6374,15 @@ function bindEvents() {
       const isSituasi = state.kaiwaStyle === "situasi";
       const isCasual = state.kaiwaStyle === "casual";
       const situasiList = Array.isArray(window.MNN_N4_KAIWA_SITUASI) ? window.MNN_N4_KAIWA_SITUASI : [];
+      const casualExtraList = Array.isArray(window.MNN_N4_KAIWA_CASUAL_EXTRA) ? window.MNN_N4_KAIWA_CASUAL_EXTRA : [];
+      const casualExtraObj = isCasual && Number.isInteger(state.kaiwaCasualExtraIdx)
+        ? casualExtraList[state.kaiwaCasualExtraIdx] || null
+        : null;
       const sit = situasiList[state.kaiwaSituasiIdx || 0];
       const pool = isSituasi
         ? (sit?.quiz || [])
         : isCasual
-        ? (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(state.activeBab)] || [])
+        ? (casualExtraObj ? (casualExtraObj.quiz || []) : (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(state.activeBab)] || []))
         : (window.MNN_N4_KAIWA_QUIZ?.formal?.[String(state.activeBab)] || []);
       if (pool.length > 0) {
         state.kaiwaQuizSession = {
@@ -6237,6 +6390,8 @@ function bindEvents() {
           bab: state.activeBab,
           situasiIdx: state.kaiwaSituasiIdx || 0,
           situasiId: sit?.id || "",
+          casualExtraId: casualExtraObj?.id || "",
+          casualExtraNo: casualExtraObj?.no || 0,
           questions: pool,
           idx: 0,
           answers: {},
@@ -6253,14 +6408,24 @@ function bindEvents() {
         const ok = kqs.questions.filter((q, i) => kqs.answers[i] === q.answer).length;
         const isSituasi = kqs.style === "situasi";
         const isCasual = kqs.style === "casual";
-        const scope = isSituasi ? `situasi_${kqs.situasiId || kqs.situasiIdx}` : isCasual ? `bab_${kqs.bab}_casual` : String(kqs.bab);
+        const scope = isSituasi
+          ? `situasi_${kqs.situasiId || kqs.situasiIdx}`
+          : isCasual
+          ? kqs.casualExtraId
+            ? `casual_extra_${kqs.casualExtraId}`
+            : `bab_${kqs.bab}_casual`
+          : String(kqs.bab);
         const prof = getActiveProfile();
         prof.kaiwaQuiz = prof.kaiwaQuiz || {};
         prof.kaiwaQuiz[scope] = upsertBestScore(prof.kaiwaQuiz[scope], ok, kqs.questions.length);
         recordProfileHistory(prof, {
           kind: "kaiwa",
           scope,
-          label: isSituasi ? `Kuis Kaiwa Situasi #${(kqs.situasiIdx || 0) + 1}` : `Kuis Kaiwa Bab ${kqs.bab} (${kqs.style})`,
+          label: isSituasi
+            ? `Kuis Kaiwa Situasi #${(kqs.situasiIdx || 0) + 1}`
+            : kqs.casualExtraId
+            ? `Kuis Kaiwa Kasual Ekstra #${kqs.casualExtraNo || 1}`
+            : `Kuis Kaiwa Bab ${kqs.bab} (${kqs.style})`,
           correct: ok,
           total: kqs.questions.length
         });
@@ -6551,19 +6716,39 @@ function bindEvents() {
       } else {
         ses.finished = true;
         const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
+        const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(ses.bab)];
+        const sessions = chData ? getSkillSessions(chData) : [];
+        const sesNo = Number(ses.sessionNo) || 1;
         const prof = getActiveProfile();
         prof.choukai = prof.choukai || {};
-        prof.choukai[String(ses.bab)] = upsertBestScore(prof.choukai[String(ses.bab)], ok, ses.questions.length);
+        prof.choukai[String(ses.bab)] = recordSkillSessionScore(
+          prof.choukai[String(ses.bab)],
+          sesNo,
+          ok,
+          ses.questions.length,
+          sessions
+        );
         recordProfileHistory(prof, {
           kind: "choukai",
-          scope: String(ses.bab),
-          label: `Choukai Bab ${ses.bab}`,
+          scope: `${ses.bab}_s${sesNo}`,
+          label: `Choukai Bab ${ses.bab} Sesi ${sesNo}`,
           correct: ok,
           total: ses.questions.length
         });
         showQuotaBanner(persistProfileStore(window.localStorage, state.store));
       }
       renderWorkspace();
+    } else if (tId === "btnChoukaiNextSes") {
+      stopSpeech();
+      const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(state.activeBab)];
+      const sessions = chData ? getSkillSessions(chData) : [];
+      const curNo = state.choukaiSession?.sessionNo || state.choukaiSessionNo || 1;
+      const nextSes = sessions.find((s) => s.session > curNo);
+      if (nextSes) {
+        state.choukaiSessionNo = nextSes.session;
+        state.choukaiSession = null;
+        renderWorkspace();
+      }
     } else if (tId === "btnRestartChoukai") {
       stopSpeech();
       state.choukaiSession = null;

@@ -51,6 +51,8 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
     assert.match(mobHtml, /id="linkMobGoN5"/);
     assert.match(mobHtml, /boot-watchdog\.js/);
     assert.match(mobHtml, /id="btnMobN3N2Soon"/);
+    assert.match(mobHtml, /id="linkMobUjianAkhir"/);
+    assert.equal(/\/jft|jft-surface|jft-sampler|jft-pdf/.test(mobHtml), false, "Mobile dilarang memuat tautan atau aset JFT");
     assert.equal(/modul-|navigation-lab\.js/.test(mobHtml), false, "Mobile dilarang memuat modul materi atau lab konjugasi");
     for (const tab of ["kotoba", "kquiz", "mquiz", "kaiwa", "choukai", "refs", "kanji"]) {
       assert.match(mobHtml, new RegExp(`data-mtab="${tab}"`));
@@ -96,7 +98,13 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       "/data/kotoba-tambahan-47-50.js",
       "/data/dokkai-26-30.js",
       "/data/dokkai-46-50.js",
-      "/mobile/mobile.js"
+      "/mobile/mobile.js",
+      "/mobile/ujian-akhir/ujian-akhir-sampler.js",
+      "/mobile/ujian-akhir/ujian-akhir.js",
+      "/jft/jft-sampler.js",
+      "/jft/jft-pdf.js",
+      "/jft/jft.js",
+      "/jft/data/n5-jft-pack.js"
     ]) {
       const res = await fetch(`${BASE_URL}${jsPath}`, { headers: { connection: "close" } });
       assert.equal(res.status, 200, `${jsPath} harus 200`);
@@ -140,6 +148,8 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(bodyText, /data-kotoba-legacy/);
         assert.match(bodyText, /data-kstyle/);
         assert.match(bodyText, /linkGoN5/);
+        assert.match(bodyText, /linkOpenJft/);
+        assert.match(bodyText, /jftHistory/);
         assert.match(bodyText, /btnN3N2ComingSoon/);
         assert.equal(/controllerchange|location\.reload\(/.test(bodyText), false, "Desktop tidak boleh auto-reload");
         assert.match(bodyText, /btnRenameProfile/);
@@ -223,6 +233,34 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       .replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, "");
     assert.equal(/\.json\b/i.test(swCodeHeader), false, "sw.js dilarang precache .json");
     assert.match(swText, /isMobilePage/);
+    assert.match(swText, /isMobileFinalPage/);
+    assert.match(swText, /isJftPage/);
+    assert.match(swText, /ujian-akhir\.js/);
+    assert.match(swText, /jft\.js/);
+    assert.match(swText, /jft-sampler\.js/);
+    assert.match(swText, /jft-pdf\.js/);
+    assert.equal(/n5-jft-pack\.js/.test(swCodeHeader), false, "sw.js tidak boleh mem-precache n5-jft-pack.js agar lazy/on-demand saja");
+
+    // Verifikasi shell /mobile/ujian-akhir/ & CAT terisolasi /jft/
+    const uaHtmlRes = await fetch(`${BASE_URL}/mobile/ujian-akhir/`, { headers: { connection: "close" } });
+    assert.equal(uaHtmlRes.status, 200);
+    const uaHtml = await uaHtmlRes.text();
+    assert.match(uaHtml, /Ujian Akhir N4/);
+    assert.equal(/modul-|navigation-lab\.js|\/jft/.test(uaHtml), false, "Mobile Ujian Akhir dilarang memuat modul atau JFT");
+    assert.equal(/<script(?![^>]*\bsrc=)[^>]*>/i.test(uaHtml), false, "mobile/ujian-akhir/index.html tidak boleh punya inline <script>");
+
+    const jftHtmlRes = await fetch(`${BASE_URL}/jft/`, { headers: { connection: "close" } });
+    assert.equal(jftHtmlRes.status, 200);
+    const jftHtml = await jftHtmlRes.text();
+    assert.match(jftHtml, /id="jftRoot"/);
+    assert.equal(/id="chapterList"|modul-|n5-jft-pack\.js/.test(jftHtml), false, "JFT harus terisolasi bebas sidebar/modul & n5-jft-pack wajib lazy-load");
+    assert.equal(/<script(?![^>]*\bsrc=)[^>]*>/i.test(jftHtml), false, "jft/index.html tidak boleh punya inline <script>");
+
+    for (const cssPath of ["/mobile/ujian-akhir/ujian-akhir.css", "/jft/jft.css"]) {
+      const cRes = await fetch(`${BASE_URL}${cssPath}`, { headers: { connection: "close" } });
+      assert.equal(cRes.status, 200, `${cssPath} harus 200`);
+      assert.match(cRes.headers.get("content-type") || "", /text\/css/);
+    }
     assert.match(swText, /isLocalDev/);
     assert.match(swText, /\.\/mobile\/index\.html/);
     assert.match(swText, /emot-visual\.js/);

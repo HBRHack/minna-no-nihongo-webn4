@@ -213,6 +213,9 @@ export function createEmptyProfile(id, name, userMode = "teman") {
       recallTotalClean: 0
     },
     finalExam: null,
+    finalSeenCounts: {},
+    jftHistory: [],
+    jftSeenCounts: {},
     wrongBank: {},
     seenBankIds: {},
     seenBankCounts: {}
@@ -257,6 +260,9 @@ function normalizeProfile(raw, fallbackId) {
   base.seenBankCounts = normalizedBankCounts;
 
   base.finalExam = isPlainObject(raw.finalExam) ? { ...raw.finalExam } : null;
+  base.finalSeenCounts = sanitizeCounterMap(raw.finalSeenCounts);
+  base.jftHistory = Array.isArray(raw.jftHistory) ? raw.jftHistory.filter(isPlainObject).slice(0, 100) : [];
+  base.jftSeenCounts = sanitizeCounterMap(raw.jftSeenCounts);
 
   if (isPlainObject(raw.kotoba)) {
     const rawSeen = isPlainObject(raw.kotoba.seenCounts) ? raw.kotoba.seenCounts : {};
@@ -513,6 +519,15 @@ export function validateImportPayload(raw) {
   }
   if (candidate.kotoba !== undefined && !isPlainObject(candidate.kotoba)) {
     return { ok: false, error: "Struktur backup tidak valid: field kotoba harus berupa objek." };
+  }
+  if (candidate.finalSeenCounts !== undefined && !isPlainObject(candidate.finalSeenCounts)) {
+    return { ok: false, error: "Struktur backup tidak valid: field finalSeenCounts harus berupa objek." };
+  }
+  if (candidate.jftHistory !== undefined && !Array.isArray(candidate.jftHistory)) {
+    return { ok: false, error: "Struktur backup tidak valid: field jftHistory harus berupa array." };
+  }
+  if (candidate.jftSeenCounts !== undefined && !isPlainObject(candidate.jftSeenCounts)) {
+    return { ok: false, error: "Struktur backup tidak valid: field jftSeenCounts harus berupa objek." };
   }
 
   return {

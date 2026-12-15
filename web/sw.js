@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261213-n4-v19";
+const CACHE_VERSION = "20261215-n4-v21";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */
@@ -41,6 +41,17 @@ const PRECACHE_URLS = [
   `./mobile/manifest.webmanifest?v=${CACHE_VERSION}`,
   `./mobile/mobile.css?v=${CACHE_VERSION}`,
   `./mobile/mobile.js?v=${CACHE_VERSION}`,
+  "./mobile/ujian-akhir/",
+  "./mobile/ujian-akhir/index.html",
+  `./mobile/ujian-akhir/ujian-akhir.css?v=${CACHE_VERSION}`,
+  `./mobile/ujian-akhir/ujian-akhir-sampler.js?v=${CACHE_VERSION}`,
+  `./mobile/ujian-akhir/ujian-akhir.js?v=${CACHE_VERSION}`,
+  "./jft/",
+  "./jft/index.html",
+  `./jft/jft.css?v=${CACHE_VERSION}`,
+  `./jft/jft-sampler.js?v=${CACHE_VERSION}`,
+  `./jft/jft-pdf.js?v=${CACHE_VERSION}`,
+  `./jft/jft.js?v=${CACHE_VERSION}`,
   `./manifest.webmanifest?v=${CACHE_VERSION}`,
   `./styles.css?v=${CACHE_VERSION}`,
   `./app.js?v=${CACHE_VERSION}`,
@@ -139,12 +150,21 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  const isMobileFinalPage =
+    url.pathname === "/mobile/ujian-akhir" ||
+    url.pathname === "/mobile/ujian-akhir/" ||
+    url.pathname.endsWith("/mobile/ujian-akhir/index.html");
+  const isJftPage =
+    url.pathname === "/jft" ||
+    url.pathname === "/jft/" ||
+    url.pathname.endsWith("/jft/index.html");
   const isMobilePage =
-    url.pathname === "/mobile" ||
-    url.pathname === "/mobile/" ||
-    url.pathname.endsWith("/mobile/index.html");
+    !isMobileFinalPage &&
+    (url.pathname === "/mobile" ||
+      url.pathname === "/mobile/" ||
+      url.pathname.endsWith("/mobile/index.html"));
   const isRootPage = url.pathname === "/" || url.pathname.endsWith("/index.html");
-  const isNavigation = req.mode === "navigate" || isRootPage || isMobilePage;
+  const isNavigation = req.mode === "navigate" || isRootPage || isMobilePage || isMobileFinalPage || isJftPage;
   /* Shell/app code: selalu utamakan jaringan supaya rilis baru langsung tampil
    * walau CACHE_VERSION lupa dinaikkan. Data materi tetap SWR agar hemat kuota. */
   const isShellAsset =
@@ -152,6 +172,8 @@ self.addEventListener("fetch", (event) => {
     url.pathname.endsWith("/mobile/mobile.js") ||
     url.pathname.endsWith("/styles.css") ||
     url.pathname.endsWith("/mobile/mobile.css") ||
+    url.pathname.includes("/mobile/ujian-akhir/") ||
+    url.pathname.includes("/jft/") ||
     url.pathname.includes("/core/");
   const isLocalDev =
     url.hostname === "localhost" ||
@@ -159,7 +181,20 @@ self.addEventListener("fetch", (event) => {
     url.hostname.endsWith(".local");
 
   if (isNavigation) {
-    const shellKey = isMobilePage ? "./mobile/index.html" : "./index.html";
+    const shellKey = isMobileFinalPage
+      ? "./mobile/ujian-akhir/index.html"
+      : isJftPage
+      ? "./jft/index.html"
+      : isMobilePage
+      ? "./mobile/index.html"
+      : "./index.html";
+    const fallbackDir = isMobileFinalPage
+      ? "./mobile/ujian-akhir/"
+      : isJftPage
+      ? "./jft/"
+      : isMobilePage
+      ? "./mobile/"
+      : "./";
     event.respondWith(
       fetch(req, { cache: "no-store" })
         .then((res) => {
@@ -170,7 +205,7 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(() =>
-          caches.match(shellKey).then((cached) => cached || caches.match(isMobilePage ? "./mobile/" : "./"))
+          caches.match(shellKey).then((cached) => cached || caches.match(fallbackDir))
         )
     );
     return;

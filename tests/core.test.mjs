@@ -34,6 +34,7 @@ import {
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
   getKotobaRecallBabStatus,
+  getSkillSessions,
   gradeFlashcard,
   insertKotobaRetryOffset,
   isKotobaMcqOptionsValidForCard,
@@ -42,11 +43,13 @@ import {
   norm,
   orderKotobaLeastSeen,
   orderSeenLeastFirst,
+  recordSkillSessionScore,
   sanitizeKotobaRecallCount,
   shouldShowKotobaPromptEmoji,
   shouldShowKotobaQuizKanji,
   summarizeKotobaRecallAchievements,
-  summarizeSeenCounts
+  summarizeSeenCounts,
+  summarizeSkillBabProgress
 } from "../web/core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -810,7 +813,7 @@ test("N4 Upgrade Engines: shuffle optionExplains lockstep, drill-engine, questio
   assert.deepEqual(imp.profile.kanjiWrite, {});
 });
 
-test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4, Mensetsu N4, Situasi Nyata 10, & Kaiwa Quiz 125", async () => {
+test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4, Mensetsu N4, Situasi Nyata 30, & Kaiwa Quiz 125", async () => {
   const vm = await import("node:vm");
   const fs = await import("node:fs");
   const { fileURLToPath } = await import("node:url");
@@ -836,12 +839,13 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
   const vendorWriterPath = fileURLToPath(new URL("../web/vendor/hanzi-writer.min.js", import.meta.url));
   assert.ok(fs.existsSync(vendorWriterPath) && fs.statSync(vendorWriterPath).size > 10000);
 
-  // 2. Fondasi, Mensetsu, Situasi Nyata 10, Kaiwa Quiz 26-50
+  // 2. Fondasi, Mensetsu, Situasi Nyata 30, Kasual Ekstra 5, Kaiwa Quiz 26-50
   const sb = { window: {} };
   for (const rel of [
     "../web/data/fondasi-n4.js",
     "../web/data/mensetsu-n4.js",
     "../web/data/kaiwa-situasi-n4.js",
+    "../web/data/kaiwa-casual-26-50.js",
     "../web/data/kaiwa-quiz-26-50.js"
   ]) {
     vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8"), sb);
@@ -854,9 +858,12 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
     assert.ok(Array.isArray(card.miniCheck) && card.miniCheck.length >= 1, `Fondasi card ${card.id} wajib punya >= 1 miniCheck`);
   }
   assert.equal(sb.window.MNN_N4_MENSETSU.questions.length, 20);
-  assert.equal(sb.window.MNN_N4_KAIWA_SITUASI.length, 10);
+  assert.equal(sb.window.MNN_N4_KAIWA_SITUASI.length, 30);
   const sitQuizCount = sb.window.MNN_N4_KAIWA_SITUASI.reduce((s, it) => s + (it.quiz?.length || 0), 0);
-  assert.equal(sitQuizCount, 30);
+  assert.equal(sitQuizCount, 90);
+  assert.equal(sb.window.MNN_N4_KAIWA_CASUAL_EXTRA.length, 5);
+  const casExtraQuizCount = sb.window.MNN_N4_KAIWA_CASUAL_EXTRA.reduce((s, it) => s + (it.quiz?.length || 0), 0);
+  assert.equal(casExtraQuizCount, 15);
 
   let formalQ = 0;
   let casualQ = 0;
@@ -1096,7 +1103,7 @@ test("N5 Parity Invariants: Round-Robin 0/N -> Ronde 2 (Kotoba & Bank), 8 Recall
   assert.equal(prof.kanjiRead["見"].mastered, true);
 });
 
-test("Choukai Data: semua 100 soal punya optionsRomaji valid (4 string)", async () => {
+test("Choukai Data: semua 300 soal (3 sesi x 25 bab) punya optionsRomaji valid (4 string)", async () => {
   const fs = await import("node:fs");
   const vm = await import("node:vm");
   const { fileURLToPath } = await import("node:url");
@@ -1106,10 +1113,56 @@ test("Choukai Data: semua 100 soal punya optionsRomaji valid (4 string)", async 
     const p = fileURLToPath(new URL(`../web/data/choukai-${cFile}.js`, import.meta.url));
     vm.runInNewContext(fs.readFileSync(p, "utf8"), sb);
   }
+  let total = 0;
   for (let b = 26; b <= 50; b++) {
-    for (const q of sb.window.MNN_N4_CHOUKAI[String(b)].questions) {
-      assert.ok(Array.isArray(q.optionsRomaji) && q.optionsRomaji.length === 4, `${q.id} wajib punya 4 optionsRomaji`);
-      assert.equal(q.optionsRomaji.every((r) => typeof r === "string" && r.trim().length > 0), true);
+    const sessions = getSkillSessions(sb.window.MNN_N4_CHOUKAI[String(b)]);
+    assert.equal(sessions.length, 3, `Bab ${b} harus punya 3 sesi Choukai`);
+    for (const ses of sessions) {
+      assert.equal(ses.questions.length, 4, `Bab ${b} Sesi ${ses.session} harus punya 4 soal`);
+      for (const q of ses.questions) {
+        total += 1;
+        assert.ok(Array.isArray(q.optionsRomaji) && q.optionsRomaji.length === 4, `${q.id} wajib punya 4 optionsRomaji`);
+        assert.equal(q.optionsRomaji.every((r) => typeof r === "string" && r.trim().length > 0), true);
+      }
     }
   }
+  assert.equal(total, 300);
+});
+
+test("3-Session Skill Helpers: getSkillSessions, recordSkillSessionScore, & backward compatibility", () => {
+  const sampleEntry = {
+    title: "Judul S1",
+    grammarFocus: "Grammar 1",
+    questions: [{ id: "q1" }, { id: "q2" }, { id: "q3" }, { id: "q4" }],
+    extraSessions: [
+      { session: 2, label: "Situasi Sehari-hari / Kerja", title: "Judul S2", questions: [{ id: "s2_1" }, { id: "s2_2" }, { id: "s2_3" }, { id: "s2_4" }] },
+      { session: 3, label: "Tantangan Gaya Ujian", title: "Judul S3", questions: [{ id: "s3_1" }, { id: "s3_2" }, { id: "s3_3" }, { id: "s3_4" }] }
+    ]
+  };
+  const sessions = getSkillSessions(sampleEntry);
+  assert.equal(sessions.length, 3);
+  assert.deepEqual(sessions.map((s) => s.session), [1, 2, 3]);
+
+  // Backward compat: profil lama tanpa .sessions dipetakan ke Sesi 1
+  const legacySaved = { correct: 3, total: 4, bestPct: 75, attempts: 1 };
+  const sumLegacy = summarizeSkillBabProgress(legacySaved, sessions);
+  assert.equal(sumLegacy.doneSessions, 1);
+  assert.equal(sumLegacy.totalCorrect, 3);
+  assert.equal(sumLegacy.totalQuestions, 12);
+  assert.equal(sumLegacy.bySession["1"].bestPct, 75);
+  assert.equal(sumLegacy.bySession["2"].done, false);
+
+  // Catat Sesi 2 & Sesi 3 secara bebas (non-sequential)
+  const afterS3 = recordSkillSessionScore(legacySaved, 3, 4, 4, sessions);
+  assert.equal(afterS3.doneSessions, 2);
+  assert.equal(afterS3.correct, 7);
+  assert.equal(afterS3.total, 12);
+  assert.equal(afterS3.sessions["3"].bestPct, 100);
+  const afterS2 = recordSkillSessionScore(afterS3, 2, 3, 4, sessions);
+  assert.equal(afterS2.doneSessions, 3);
+  assert.equal(afterS2.correct, 10);
+  assert.equal(afterS2.bestPct, 83);
+  const sumDone = summarizeSkillBabProgress(afterS2, sessions);
+  assert.equal(sumDone.isTuntas, true);
+  assert.equal(sumDone.doneSessions, 3);
 });

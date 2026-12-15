@@ -37,61 +37,72 @@ for (let b = 26; b <= 50; b++) {
   }
   if (ch.bab !== b) problems.push(`Choukai Bab ${b}: field bab (${ch.bab}) tidak cocok`);
   if (!ch.title || !ch.grammarFocus) problems.push(`Choukai Bab ${b}: title/grammarFocus kosong`);
-  const qs = Array.isArray(ch.questions) ? ch.questions : [];
-  if (qs.length !== 4) problems.push(`Choukai Bab ${b}: ${qs.length} soal (harus 4)`);
 
-  const answers = qs.map((q) => q.answer);
-  if (new Set(answers).size < 2) problems.push(`Choukai Bab ${b}: variasi indeks jawaban terlalu sedikit`);
+  const sessions = [{ session: 1, label: "Dasar Buku", ...ch }, ...(Array.isArray(ch.extraSessions) ? ch.extraSessions : [])];
+  if (sessions.length !== 3) {
+    problems.push(`Choukai Bab ${b}: ditemukan ${sessions.length} sesi (harus 3 sesi)`);
+  }
 
-  const typesSeen = new Set();
-  qs.forEach((q, i) => {
-    const expectedId = `ch${b}_${i + 1}`;
-    if (ids.has(q.id)) problems.push(`Choukai id duplikat: ${q.id}`);
-    ids.add(q.id);
-    if (q.id !== expectedId) problems.push(`Choukai Bab ${b} soal ${i + 1}: id ${q.id} ≠ ${expectedId}`);
-    if (!VALID_TYPES.has(q.mondaiType)) problems.push(`${q.id}: mondaiType tidak valid (${q.mondaiType})`);
-    typesSeen.add(q.mondaiType);
+  sessions.forEach((ses, si) => {
+    const sesNo = Number(ses.session) || si + 1;
+    const tag = `Choukai Bab ${b} Sesi ${sesNo}`;
+    if (!ses.title || !ses.grammarFocus) problems.push(`${tag}: title/grammarFocus kosong`);
+    const qs = Array.isArray(ses.questions) ? ses.questions : [];
+    if (qs.length !== 4) problems.push(`${tag}: ${qs.length} soal (harus 4)`);
 
-    const lines = Array.isArray(q.audioLines) ? q.audioLines : [];
-    if (lines.length < 1 || lines.length > 5) {
-      problems.push(`${q.id}: audioLines harus 1–5 baris (ditemukan ${lines.length})`);
-    }
-    lines.forEach((l, li) => {
-      if (!l.speaker || !l.jp || !l.id) problems.push(`${q.id} audioLines[${li}]: speaker/jp/id kosong`);
-      if (!["male", "female", "neutral"].includes(l.gender)) {
-        problems.push(`${q.id} audioLines[${li}]: gender tidak valid (${l.gender})`);
+    const answers = qs.map((q) => q.answer);
+    if (new Set(answers).size < 2) problems.push(`${tag}: variasi indeks jawaban terlalu sedikit`);
+
+    const typesSeen = new Set();
+    qs.forEach((q, i) => {
+      const expectedId = sesNo === 1 ? `ch${b}_${i + 1}` : `ch${b}_s${sesNo}_${i + 1}`;
+      if (ids.has(q.id)) problems.push(`Choukai id duplikat: ${q.id}`);
+      ids.add(q.id);
+      if (q.id !== expectedId) problems.push(`${tag} soal ${i + 1}: id ${q.id} ≠ ${expectedId}`);
+      if (!VALID_TYPES.has(q.mondaiType)) problems.push(`${q.id}: mondaiType tidak valid (${q.mondaiType})`);
+      typesSeen.add(q.mondaiType);
+
+      const lines = Array.isArray(q.audioLines) ? q.audioLines : [];
+      if (lines.length < 1 || lines.length > 5) {
+        problems.push(`${q.id}: audioLines harus 1–5 baris (ditemukan ${lines.length})`);
       }
-      checkFurigana(`${q.id} speaker[${li}]`, l.speaker);
-      checkFurigana(`${q.id} line[${li}]`, l.jp);
+      lines.forEach((l, li) => {
+        if (!l.speaker || !l.jp || !l.id) problems.push(`${q.id} audioLines[${li}]: speaker/jp/id kosong`);
+        if (!["male", "female", "neutral"].includes(l.gender)) {
+          problems.push(`${q.id} audioLines[${li}]: gender tidak valid (${l.gender})`);
+        }
+        checkFurigana(`${q.id} speaker[${li}]`, l.speaker);
+        checkFurigana(`${q.id} line[${li}]`, l.jp);
+      });
+
+      if (!q.prompt || !q.promptId || !q.explain || !q.quickAnswer) {
+        problems.push(`${q.id}: prompt/promptId/explain/quickAnswer kosong`);
+      }
+      if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some((o) => typeof o !== "string" || !o.trim())) {
+        problems.push(`${q.id}: options harus 4 string`);
+      } else if (new Set(q.options).size !== 4) {
+        problems.push(`${q.id}: opsi duplikat`);
+      }
+      if (!Array.isArray(q.optionsRomaji) || q.optionsRomaji.length !== 4 || q.optionsRomaji.some((o) => typeof o !== "string" || !o.trim())) {
+        problems.push(`${q.id}: optionsRomaji harus 4 string romaji`);
+      }
+      if (!Array.isArray(q.optionsId) || q.optionsId.length !== 4 || q.optionsId.some((o) => typeof o !== "string" || !o.trim())) {
+        problems.push(`${q.id}: optionsId harus 4 string terjemahan Indonesia`);
+      }
+      if (!Array.isArray(q.optionExplains) || q.optionExplains.length !== 4 || q.optionExplains.some((o) => typeof o !== "string" || !o.trim())) {
+        problems.push(`${q.id}: optionExplains harus 4 string penjelasan`);
+      }
+      if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) {
+        problems.push(`${q.id}: answer tidak valid (${q.answer})`);
+      }
+      checkFurigana(`${q.id} prompt`, q.prompt);
+      (q.options || []).forEach((o, oi) => checkFurigana(`${q.id} opsi ${oi + 1}`, o));
     });
 
-    if (!q.prompt || !q.promptId || !q.explain || !q.quickAnswer) {
-      problems.push(`${q.id}: prompt/promptId/explain/quickAnswer kosong`);
+    if (typesSeen.size < 4) {
+      problems.push(`${tag}: harus memuat 4 tipe mondai berbeda (quick_response, task, point, nuance)`);
     }
-    if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some((o) => typeof o !== "string" || !o.trim())) {
-      problems.push(`${q.id}: options harus 4 string`);
-    } else if (new Set(q.options).size !== 4) {
-      problems.push(`${q.id}: opsi duplikat`);
-    }
-    if (!Array.isArray(q.optionsRomaji) || q.optionsRomaji.length !== 4 || q.optionsRomaji.some((o) => typeof o !== "string" || !o.trim())) {
-      problems.push(`${q.id}: optionsRomaji harus 4 string romaji`);
-    }
-    if (!Array.isArray(q.optionsId) || q.optionsId.length !== 4 || q.optionsId.some((o) => typeof o !== "string" || !o.trim())) {
-      problems.push(`${q.id}: optionsId harus 4 string terjemahan Indonesia`);
-    }
-    if (!Array.isArray(q.optionExplains) || q.optionExplains.length !== 4 || q.optionExplains.some((o) => typeof o !== "string" || !o.trim())) {
-      problems.push(`${q.id}: optionExplains harus 4 string penjelasan`);
-    }
-    if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) {
-      problems.push(`${q.id}: answer tidak valid (${q.answer})`);
-    }
-    checkFurigana(`${q.id} prompt`, q.prompt);
-    (q.options || []).forEach((o, oi) => checkFurigana(`${q.id} opsi ${oi + 1}`, o));
   });
-
-  if (typesSeen.size < 4) {
-    problems.push(`Choukai Bab ${b}: harus memuat 4 tipe mondai berbeda (quick_response, task, point, nuance)`);
-  }
 }
 
 if (problems.length > 0) {

@@ -56,14 +56,17 @@ import {
   createFlashcardSession,
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
+  getSkillSessions,
   gradeFlashcard,
   insertKotobaRetryOffset,
   isRecallAnswerCorrect,
   orderKotobaEd2First,
+  recordSkillSessionScore,
   sanitizeKotobaRecallCount,
   shouldShowKotobaPromptEmoji,
   summarizeKotobaRecallAchievements,
-  summarizeSeenCounts
+  summarizeSeenCounts,
+  summarizeSkillBabProgress
 } from "../core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -146,8 +149,10 @@ const state = {
   refSearch: "",
   kaiwaStyle: "formal", // "formal" | "casual" | "situasi"
   kaiwaSituasiIdx: 0,
+  kaiwaCasualExtraIdx: null,
   kaiwaQuiz: null,
   choukaiSession: null,
+  choukaiSessionNo: 1,
   choukaiAudioVerified: false,
   choukaiAudioTested: false,
   choukaiAudioWarned: false,
@@ -1989,6 +1994,10 @@ function getMobileKaiwa(bab) {
     return list[Math.max(0, Math.min(state.kaiwaSituasiIdx || 0, Math.max(0, list.length - 1)))] || formal;
   }
   if (state.kaiwaStyle === "casual") {
+    if (Number.isInteger(state.kaiwaCasualExtraIdx)) {
+      const extraList = Array.isArray(window.MNN_N4_KAIWA_CASUAL_EXTRA) ? window.MNN_N4_KAIWA_CASUAL_EXTRA : [];
+      if (extraList[state.kaiwaCasualExtraIdx]) return extraList[state.kaiwaCasualExtraIdx];
+    }
     return window.MNN_N4_KAIWA_CASUAL?.[String(bab)] || formal;
   }
   return formal;
@@ -2057,15 +2066,24 @@ function renderMobChoukaiTab() {
   const support = assessAudioSupport(window);
   const bab = state.bab;
   const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(bab)];
-  if (!chData || !Array.isArray(chData.questions) || chData.questions.length === 0) {
+  const sessions = chData ? getSkillSessions(chData) : [];
+  if (!chData || sessions.length === 0 || sessions.every((s) => !s.questions || s.questions.length === 0)) {
     return `<article class="m-card"><select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select><p style="margin-top:10px;">Soal Choukai Bab ${bab} belum tersedia.</p></article>`;
   }
 
+  const activeSes = sessions.find((s) => s.session === (state.choukaiSessionNo || 1)) || sessions[0];
+  state.choukaiSessionNo = activeSes.session;
+  const nextSes = sessions.find((s) => s.session > activeSes.session) || null;
   const saved = getActiveProfile().choukai?.[String(bab)];
-  if (!state.choukaiSession || state.choukaiSession.bab !== bab) {
+  const sum = summarizeSkillBabProgress(saved, sessions);
+  const sesProg = sum.bySession[String(activeSes.session)];
+  const qs = activeSes.questions || [];
+
+  if (!state.choukaiSession || state.choukaiSession.bab !== bab || state.choukaiSession.sessionNo !== activeSes.session) {
     state.choukaiSession = {
       bab,
-      questions: chData.questions,
+      sessionNo: activeSes.session,
+      questions: qs,
       idx: 0,
       answers: {},
       peekTranscript: Boolean(state.choukaiForceTranscript),
@@ -2077,6 +2095,16 @@ function renderMobChoukaiTab() {
     return renderMobChoukaiAudioGateHtml(bab, chData, support);
   }
   const isPlaying = Boolean(state.kaiwaActiveId && state.kaiwaActiveId.startsWith("m-choukai-"));
+  const sessionChipsHtml = sessions.length > 1
+    ? `<div class="m-chip-row" style="margin-bottom:8px;">
+        ${sessions.map((s) => {
+          const sp = sum.bySession[String(s.session)];
+          const isAct = s.session === activeSes.session;
+          const badge = sp && sp.done ? `✓ ${sp.bestPct}%` : `${(s.questions || []).length}s`;
+          return `<button type="button" class="m-chip ${isAct ? "is-active" : ""}" data-mckses="${s.session}">S${s.session} (${escapeHtml(badge)})</button>`;
+        }).join("")}
+      </div>`
+    : "";
 
   if (ses.finished) {
     const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
@@ -2085,14 +2113,18 @@ function renderMobChoukaiTab() {
       <article class="m-card">
         <div class="m-row-between">
           <select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>
-          ${saved ? `<span class="m-ed-pill is-ed2">Terbaik: ${saved.bestPct}%</span>` : ""}
+          <span class="m-ed-pill is-ed2">${sum.doneSessions}/${sum.sessionCount} sesi (${sum.totalPct}%)</span>
         </div>
+        ${sessionChipsHtml}
       </article>
       ${renderMobAudioSupportBannerHtml(support, { showChoukaiHint: false })}
       <article class="m-card">
-        <h2>🎧 Skor Choukai Bab ${bab}: ${pct}% (${ok}/${ses.questions.length})</h2>
-        <p style="font-size:12.5px;">Tersimpan ke Riwayat &amp; Achievement profil aktif.</p>
-        <button type="button" class="m-btn-primary" id="btnMobRestartChoukai" style="margin-top:10px;width:100%;">🔁 Ulangi Choukai</button>
+        <h2>🎧 Skor Choukai Bab ${bab} (Sesi ${activeSes.session}): ${pct}% (${ok}/${ses.questions.length})</h2>
+        <p style="font-size:12.5px;">Tersimpan ke Riwayat &amp; Achievement profil aktif.${sesProg && sesProg.done ? ` Terbaik S${activeSes.session}: ${sesProg.bestPct}%.` : ""}</p>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:10px;">
+          ${nextSes ? `<button type="button" class="m-btn-primary" id="btnMobChoukaiNextSes" style="width:100%;">Lanjut ke Sesi ${nextSes.session} →</button>` : ""}
+          <button type="button" class="${nextSes ? "m-btn-soft" : "m-btn-primary"}" id="btnMobRestartChoukai" style="width:100%;">🔁 Ulangi Sesi ${activeSes.session}</button>
+        </div>
       </article>
     `;
   }
@@ -2129,9 +2161,10 @@ function renderMobChoukaiTab() {
     <article class="m-card">
       <div class="m-row-between" style="margin-bottom:6px;">
         <select id="mSelectBab" class="m-select">${babOptionsHtml(bab)}</select>
-        <span class="m-ed-pill is-ed2">${ses.idx + 1}/${ses.questions.length} · ${escapeHtml(q.mondaiType)}</span>
+        <span class="m-ed-pill is-ed2">S${activeSes.session} · ${ses.idx + 1}/${ses.questions.length} · ${escapeHtml(q.mondaiType)}</span>
       </div>
-      <h2>${renderFuriganaHtml(chData.title || `聴解 Bab ${bab}`)}</h2>
+      ${sessionChipsHtml}
+      <h2>${renderFuriganaHtml(activeSes.title || chData.title || `聴解 Bab ${bab}`)}</h2>
       ${
         !revealQuestion
           ? `<p style="font-size:12.5px;margin-top:6px;color:var(--color-ink-muted);">🎧 Mode Uji Dengar Murni — Situasi &amp; pertanyaan dibacakan lewat audio, teks terbuka setelah kamu menjawab.</p>`
@@ -2206,13 +2239,24 @@ function renderKaiwaTab() {
   const isCasual = state.kaiwaStyle === "casual";
   const isSituasi = state.kaiwaStyle === "situasi";
   const situasiList = Array.isArray(window.MNN_N4_KAIWA_SITUASI) ? window.MNN_N4_KAIWA_SITUASI : [];
+  const casualExtraList = Array.isArray(window.MNN_N4_KAIWA_CASUAL_EXTRA) ? window.MNN_N4_KAIWA_CASUAL_EXTRA : [];
+  const casualExtraObj = isCasual && Number.isInteger(state.kaiwaCasualExtraIdx)
+    ? casualExtraList[state.kaiwaCasualExtraIdx] || null
+    : null;
   const sitObj = situasiList[Math.max(0, Math.min(state.kaiwaSituasiIdx || 0, Math.max(0, situasiList.length - 1)))];
   const bookQuiz = isCasual
-    ? (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(state.bab)] || [])
+    ? (casualExtraObj ? (casualExtraObj.quiz || []) : (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(state.bab)] || []))
     : (window.MNN_N4_KAIWA_QUIZ?.formal?.[String(state.bab)] || []);
   const quizPool = isSituasi ? (sitObj?.quiz || []) : bookQuiz;
   const kqSes = state.kaiwaQuiz;
-  const kqValid = kqSes && kqSes.style === state.kaiwaStyle && (isSituasi ? kqSes.situasiIdx === state.kaiwaSituasiIdx : kqSes.bab === state.bab);
+  const kqValid =
+    kqSes &&
+    kqSes.style === state.kaiwaStyle &&
+    (isSituasi
+      ? kqSes.situasiIdx === state.kaiwaSituasiIdx
+      : isCasual
+      ? kqSes.bab === state.bab && (kqSes.casualExtraId || "") === (casualExtraObj?.id || "")
+      : kqSes.bab === state.bab);
 
   const activeNar = state.kaiwaActiveId === "outro" && kaiwa.outro ? kaiwa.outro : kaiwa.intro;
 
@@ -2307,7 +2351,7 @@ function renderKaiwaTab() {
       <div class="m-chip-row" style="margin-top:8px;">
         <button type="button" class="m-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-mkstyle="formal">👔 Sopan</button>
         <button type="button" class="m-chip ${isCasual ? "is-active" : ""}" data-mkstyle="casual">😎 Kasual</button>
-        <button type="button" class="m-chip ${isSituasi ? "is-active" : ""}" data-mkstyle="situasi">🌍 10 Situasi</button>
+        <button type="button" class="m-chip ${isSituasi ? "is-active" : ""}" data-mkstyle="situasi">🌍 ${situasiList.length || 30} Situasi</button>
         <button type="button" class="m-chip ${withIntro ? "is-active" : ""}" id="btnMobToggleIntro">🎙️ Intro CD: ${withIntro ? "ON" : "OFF"}</button>
         <button type="button" class="m-chip ${state.kaiwaListenRepeat ? "is-active" : ""}" id="btnMobToggleLR">🔁 Jeda 4 dtk</button>
         <button type="button" class="m-chip ${state.kaiwaHideId ? "is-active" : ""}" id="btnMobToggleHideId">🙈 Arti ID</button>
@@ -2325,7 +2369,13 @@ function renderKaiwaTab() {
                </select>
              </div>`
           : isCasual
-          ? `<p style="font-size:11.5px;color:var(--color-accent);margin-top:4px;">😎 Mode Kasual aktif: タメ口 (bentuk biasa santai antar teman).</p>`
+          ? `<div style="margin-top:8px;">
+               <div class="m-chip-row">
+                 <button type="button" class="m-chip ${!Number.isInteger(state.kaiwaCasualExtraIdx) ? "is-active" : ""}" data-mkcasual-extra="">📖 Bab ${state.bab}</button>
+                 ${casualExtraList.map((ex, ei) => `<button type="button" class="m-chip ${state.kaiwaCasualExtraIdx === ei ? "is-active" : ""}" data-mkcasual-extra="${ei}">✨ Ekstra #${ex.no}: ${escapeHtml(ex.category)}</button>`).join("")}
+               </div>
+               <p style="font-size:11.5px;color:var(--color-accent);margin-top:4px;">😎 ${casualExtraObj ? `Dialog Kasual Ekstra luar buku (${escapeHtml(casualExtraObj.category)}).` : "Mode Kasual aktif: タメ口 (bentuk biasa santai antar teman)."}</p>
+             </div>`
           : ""
       }
       <p style="font-size:11.5px;margin-top:6px;">${escapeHtml(state.kaiwaStatus || routerStatus)}</p>
@@ -3089,6 +3139,23 @@ function bindEvents() {
       renderTab();
       return;
     }
+    const mkCasExBtn = e.target.closest("[data-mkcasual-extra]");
+    if (mkCasExBtn) {
+      stopSpeech();
+      const raw = mkCasExBtn.getAttribute("data-mkcasual-extra");
+      state.kaiwaCasualExtraIdx = raw === "" ? null : Math.max(0, Number(raw) || 0);
+      state.kaiwaQuiz = null;
+      renderTab();
+      return;
+    }
+    const mckSesBtn = e.target.closest("[data-mckses]");
+    if (mckSesBtn) {
+      stopSpeech();
+      state.choukaiSessionNo = Number(mckSesBtn.getAttribute("data-mckses")) || 1;
+      state.choukaiSession = null;
+      renderTab();
+      return;
+    }
     const mWeakBtn = e.target.closest("[data-mweak-bab]");
     if (mWeakBtn) {
       const wb = Number(mWeakBtn.getAttribute("data-mweak-bab")) || BAB_RANGE.MIN;
@@ -3721,14 +3788,29 @@ function bindEvents() {
       const isSit = state.kaiwaStyle === "situasi";
       const isCas = state.kaiwaStyle === "casual";
       const sitList = Array.isArray(window.MNN_N4_KAIWA_SITUASI) ? window.MNN_N4_KAIWA_SITUASI : [];
+      const casExtraList = Array.isArray(window.MNN_N4_KAIWA_CASUAL_EXTRA) ? window.MNN_N4_KAIWA_CASUAL_EXTRA : [];
+      const casExtraObj = isCas && Number.isInteger(state.kaiwaCasualExtraIdx)
+        ? casExtraList[state.kaiwaCasualExtraIdx] || null
+        : null;
       const sitObj = sitList[state.kaiwaSituasiIdx || 0];
       const pool = isSit
         ? (sitObj?.quiz || [])
         : isCas
-        ? (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(state.bab)] || [])
+        ? (casExtraObj ? (casExtraObj.quiz || []) : (window.MNN_N4_KAIWA_QUIZ?.casual?.[String(state.bab)] || []))
         : (window.MNN_N4_KAIWA_QUIZ?.formal?.[String(state.bab)] || []);
       if (pool.length > 0) {
-        state.kaiwaQuiz = { style: state.kaiwaStyle, bab: state.bab, situasiIdx: state.kaiwaSituasiIdx || 0, situasiId: sitObj?.id || "", qs: pool, idx: 0, answers: {}, finished: false };
+        state.kaiwaQuiz = {
+          style: state.kaiwaStyle,
+          bab: state.bab,
+          situasiIdx: state.kaiwaSituasiIdx || 0,
+          situasiId: sitObj?.id || "",
+          casualExtraId: casExtraObj?.id || "",
+          casualExtraNo: casExtraObj?.no || 0,
+          qs: pool,
+          idx: 0,
+          answers: {},
+          finished: false
+        };
         renderTab();
       }
     } else if (id === "btnMobNextKaiwaQuiz" && state.kaiwaQuiz) {
@@ -3737,7 +3819,14 @@ function bindEvents() {
       else {
         kqs.finished = true;
         const ok = kqs.qs.filter((q, i) => kqs.answers[i] === q.answer).length;
-        const scope = kqs.style === "situasi" ? `situasi_${kqs.situasiId}` : kqs.style === "casual" ? `bab_${kqs.bab}_casual` : String(kqs.bab);
+        const scope =
+          kqs.style === "situasi"
+            ? `situasi_${kqs.situasiId}`
+            : kqs.style === "casual"
+            ? kqs.casualExtraId
+              ? `casual_extra_${kqs.casualExtraId}`
+              : `bab_${kqs.bab}_casual`
+            : String(kqs.bab);
         const prof = getActiveProfile();
         prof.kaiwaQuiz = prof.kaiwaQuiz || {};
         prof.kaiwaQuiz[scope] = upsertBestScore(prof.kaiwaQuiz[scope], ok, kqs.qs.length);
@@ -3936,19 +4025,39 @@ function bindEvents() {
       } else {
         ses.finished = true;
         const ok = ses.questions.filter((q, i) => ses.answers[i] === q.answer).length;
+        const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(ses.bab)];
+        const sessions = chData ? getSkillSessions(chData) : [];
+        const sesNo = Number(ses.sessionNo) || 1;
         const prof = getActiveProfile();
         prof.choukai = prof.choukai || {};
-        prof.choukai[String(ses.bab)] = upsertBestScore(prof.choukai[String(ses.bab)], ok, ses.questions.length);
+        prof.choukai[String(ses.bab)] = recordSkillSessionScore(
+          prof.choukai[String(ses.bab)],
+          sesNo,
+          ok,
+          ses.questions.length,
+          sessions
+        );
         recordProfileHistory(prof, {
           kind: "choukai",
-          scope: String(ses.bab),
-          label: `Choukai Bab ${ses.bab} Mobile`,
+          scope: `${ses.bab}_s${sesNo}`,
+          label: `Choukai Bab ${ses.bab} Sesi ${sesNo} Mobile`,
           correct: ok,
           total: ses.questions.length
         });
         showQuotaBanner(persistProfileStore(window.localStorage, state.store));
       }
       renderTab();
+    } else if (id === "btnMobChoukaiNextSes") {
+      stopSpeech();
+      const chData = window.MNN_N4_CHOUKAI && window.MNN_N4_CHOUKAI[String(state.bab)];
+      const sessions = chData ? getSkillSessions(chData) : [];
+      const curNo = state.choukaiSession?.sessionNo || state.choukaiSessionNo || 1;
+      const nextSes = sessions.find((s) => s.session > curNo);
+      if (nextSes) {
+        state.choukaiSessionNo = nextSes.session;
+        state.choukaiSession = null;
+        renderTab();
+      }
     } else if (id === "btnMobRestartChoukai") {
       stopSpeech();
       state.choukaiSession = null;

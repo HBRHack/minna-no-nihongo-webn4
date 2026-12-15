@@ -542,3 +542,552 @@ window.MNN_N4_KAIWA_CASUAL = {
     tips: ["Pasangan wajib kerja: 行く→参る・伺う, 見る→拝見する, 言う→申す, 知る→存じる, する→いたす."]
   }
 };
+
+/* 5 SKENARIO KASUAL EKSTRA DI LUAR BUKU MINNA NO NIHONGO N4 + 15 SOAL KUIS PEMAHAMAN */
+window.MNN_N4_KAIWA_CASUAL_EXTRA = [
+  {
+    id: "cas-ex-01",
+    no: 1,
+    style: "casual",
+    category: "Liburan & Rencana",
+    title: "週末[しゅうまつ]の 旅行[りょこう] 計画[けいかく] — Rencana Liburan Akhir Pekan",
+    scene: "Saat mengobrol sepulang kuliah, Ren dan Miho merencanakan liburan akhir pekan ke pantai dan membahas rencana perjalanan ke Kyoto bulan depan.",
+    grammarFocus: "～つもり · ～よう（意向形）· ～てみる · ～たら",
+    roles: [
+      { id: "ren", name: "レン (Ren)", label: "Ren · Teman Kuliah", gender: "male", avatar: "🧑", tempo: "normal" },
+      { id: "miho", name: "ミホ (Miho)", label: "Miho · Teman Kuliah", gender: "female", avatar: "👩", tempo: "lincah" }
+    ],
+    intro: {
+      speaker: "ナレーター (Kasual Ekstra #1)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "番外編[ばんがいへん]1、週末[しゅうまつ]の 旅行[りょこう] 計画[けいかく]。友達[ともだち] 同士[どうし]で 「～つもり」「～よう」を 使[つか]った 誘[さそ]い方[かた]を 聞[き]こう。",
+      tts: "ばんがいへんいち、しゅうまつの りょこう けいかく。ともだち どうしで、つもり、よう を つかった さそいかたを きこう。",
+      romaji: "Bangai-hen 1, shuumatsu no ryokou keikaku. Tomodachi-doushi de '-tsumori' '-you' o tsukatta sasoikata o kikou.",
+      id: "Ekstra 1: Rencana Liburan Akhir Pekan. Simak cara mengajak teman memakai '~tsumori' dan '~you'."
+    },
+    lines: [
+      { speakerId: "miho", speaker: "ミホ", gender: "female", jp: "ねえ レン、今度[こんど]の 週末[しゅうまつ]、どこか 遊[あそ]びに 行[い]かない？ずっと バイト ばかりで 疲[つか]れちゃった。", tts: "ねえ レン、こんどの しゅうまつ、どこか あそびに いかない？ずっと バイト ばかりで つかれちゃった。", romaji: "Nee Ren, kondo no shuumatsu, dokoka asobi ni ikanai? Zutto baito bakari de tsukarechatta.", id: "Eh Ren, akhir pekan ini jalan-jalan ke mana yuk? Aku capek banget kerja part-time terus.", note: "～ない？ = ajakan santai (bentuk kasual dari ～ませんか). ～ばかり = melulu." },
+      { speakerId: "ren", speaker: "レン", gender: "male", jp: "いいね！俺[おれ]も リフレッシュ したいと 思[おも]ってたんだ。海[うみ]か 京都[きょうと]は どう？", tts: "いいね！おれも リフレッシュ したいと おもってたんだ。うみか きょうとは どう？", romaji: "Ii ne! Ore mo rifuresshu shitai to omotteta n da. Umi ka Kyouto wa dou?", id: "Boleh tuh! Aku juga lagi pengen refreshing. Gimana kalau ke pantai atau Kyoto?", note: "思ってたんだ = bentuk santai dari 思っていたんです." },
+      { speakerId: "miho", speaker: "ミホ", gender: "female", jp: "天気[てんき] 予報[よほう]を 見[み]たら 土曜日[どようび]は 晴[は]れる みたいだよ。せっかく 夏[なつ]だし、海[うみ]に 行[い]こうよ！", tts: "てんき よほうを みたら どようびは はれる みたいだよ。せっかく なつだし、うみに いこうよ！", romaji: "Tenki yohou o mitara doyoubi wa hareru mitai da yo. Sekkaku natsu da shi, umi ni ikou yo!", id: "Kalau lihat prakiraan cuaca, hari Sabtu kayaknya cerah lho. Mumpung musim panas, ayo ke pantai!", note: "行こうよ = bentuk ajakan kasual (意向形) dari 行きます (Bab 31)." },
+      { speakerId: "ren", speaker: "レン", gender: "male", jp: "賛成[さんせい]！じゃあ 朝[あさ] 早[はや]く 電車[でんしゃ]に 乗[の]って、昼[ひる]ごはんは 海[うみ]の 近[ちか]くで 海鮮[かいせん]丼[どん]を 食[た]べる つもり。", tts: "さんせい！じゃあ あさ はやく でんしゃに のって、ひるごはんは うみの ちかくで かいせんどんを たべる つもり。", romaji: "Sansei! Jaa asa hayaku densha ni notte, hirugohan wa umi no chikaku de kaisendon o taberu tsumori.", id: "Setuju! Kalau gitu pagi-pagi naik kereta, terus makan siangnya aku rencana makan kaisendon di dekat pantai.", note: "V-る + つもり = berencana/berniat melakukan sesuatu (tanpa です di gaya kasual)." },
+      { speakerId: "miho", speaker: "ミホ", gender: "female", jp: "わあ、最高[さいこう]！あ、来月[らいげつ]の 連休[れんきゅう]には 京都[きょうと]へも 行[い]く つもりだから、今回[こんかい]は 思[おも]いっきり 海[うみ]を 楽[たの]しもう！", tts: "わあ、さいこう！あ、らいげつの れんきゅうには きょうとへも いく つもりだから、こんかいは おもいっきり うみを たのしもう！", romaji: "Waa, saikou! A, raigetsu no renkyuu ni wa Kyouto e mo iku tsumori dakara, konkai wa omoikkiri umi o tanoshimou!", id: "Wah, mantap! Oh iya, libur panjang bulan depan aku juga niat ke Kyoto, jadi kali ini kita puas-puasin nikmatin pantai yuk!", note: "楽しもう = bentuk ajakan (意向形) dari 楽しむ." },
+      { speakerId: "ren", speaker: "レン", gender: "male", jp: "よし、決[き]まり！駅[えき]の 近[ちか]くに 安[やす]い レンタサイクルも あるか 調[しら]べて みるね。", tts: "よし、きまり！えきの ちかくに やすい レンタサイクルも あるか しらべて みるね。", romaji: "Yoshi, kimari! Eki no chikaku ni yasui rentasaikuru mo aru ka shirabete miru ne.", id: "Sip, deal! Aku coba cek ya ada sewa sepeda murah nggak di dekat stasiun.", note: "～てみる = mencoba melakukan sesuatu (Bab 40) dalam bentuk kasual." },
+      { speakerId: "miho", speaker: "ミホ", gender: "female", jp: "ありがとう！じゃあ 土曜日[どようび]の 朝[あさ] 8時[じ]に 駅[えき]で 待[ま]ち合[あ]わせ しよう！", tts: "ありがとう！じゃあ どようびの あさ はちじに えきで まちあわせ しよう！", romaji: "Arigatou! Jaa doyoubi no asa hachi-ji ni eki de machiawase shiyou!", id: "Makasih! Kalau gitu Sabtu pagi jam 8 kita ketemuan di stasiun ya!", note: "しよう = bentuk ajakan kasual dari します (melakukan)." }
+    ],
+    outro: {
+      speaker: "ナレーター (Kasual Ekstra #1)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "「～よう」で 友達[ともだち]を 誘[さそ]い、「～つもり」で 自分[じぶん]の 予定[よてい]を 伝[つた]えると 会話[かいわ]が 弾[はず]むよ。",
+      tts: "よう で ともだちを さそい、つもり で じぶんの よていを つたえると かいわが はずむよ。",
+      romaji: "'~you' de tomodachi o sasoi, '~tsumori' de jibun no yotei o tsutaeru to kaiwa ga hazumu yo.",
+      id: "Ajak teman pakai '~you' dan sampaikan rencanamu dengan '~tsumori' agar obrolan terasa akrab."
+    },
+    tips: [
+      "Dalam gaya kasual ke teman, ～つもりです cukup diucap ～つもり atau ～つもりだ (jika disambung から → ～つもりだから).",
+      "Bentuk ajakan ～よう (行こう・楽しもう・しよう) lebih natural untuk sesama teman daripada ～ましょう."
+    ],
+    quiz: [
+      {
+        id: "casex01_q1",
+        prompt: "ミホさんと レンさんは 今度[こんど]の 土曜日[どようび]に どこへ 行[い]く ことに しましたか。",
+        promptRomaji: "Miho-san to Ren-san wa kondo no doyoubi ni doko e iku koto ni shimashita ka.",
+        sub: "Ke mana mereka memutuskan pergi pada hari Sabtu ini?",
+        options: [
+          { jp: "海[うみ]", romaji: "Umi" },
+          { jp: "京都[きょうと]", romaji: "Kyouto" },
+          { jp: "アルバイト 先[さき]", romaji: "Arubaito-saki" },
+          { jp: "山[やま]", romaji: "Yama" }
+        ],
+        answer: 0,
+        quickAnswer: "Mereka memutuskan pergi ke pantai (海) pada hari Sabtu ini.",
+        explain: "Miho mengajak 「海に行こうよ！」 karena cuaca Sabtu cerah dan masih musim panas, lalu Ren setuju.",
+        optionExplains: [
+          "Benar: Keduanya sepakat pergi ke pantai (海) hari Sabtu pagi.",
+          "Salah: Kyoto direncanakan Miho untuk libur panjang bulan depan (来月の連休).",
+          "Salah: Miho justru ingin liburan karena lelah bekerja part-time terus.",
+          "Salah: Gunung tidak dibahas dalam percakapan."
+        ]
+      },
+      {
+        id: "casex01_q2",
+        prompt: "レンさんは 海[うみ]の 近[ちか]くで 何[なに]を する つもりですか。",
+        promptRomaji: "Ren-san wa umi no chikaku de nani o suru tsumori desu ka.",
+        sub: "Apa rencana Ren di dekat pantai?",
+        options: [
+          { jp: "海[うみ]の 前[まえ]で アルバイトを する", romaji: "Umi no mae de arubaito o suru" },
+          { jp: "海鮮[かいせん]丼[どん]を 食[た]べる", romaji: "Kaisendon o taberu" },
+          { jp: "京都[きょうと]の お寺[てら]を 見[み]る", romaji: "Kyouto no otera o miru" },
+          { jp: "新[あたら]しい 自転車[じてんしゃ]を 買[か]う", romaji: "Atarashii jitensha o kau" }
+        ],
+        answer: 1,
+        quickAnswer: "Ren berencana makan kaisendon (海鮮丼) di dekat pantai.",
+        explain: "Ren berkata 「昼ごはんは海の近くで海鮮丼を食べるつもり」.",
+        optionExplains: [
+          "Salah: Tidak ada rencana kerja part-time di pantai.",
+          "Benar: Sesuai kalimat 「海鮮丼を食べるつもり」.",
+          "Salah: Kuil di Kyoto tidak disebut untuk rencana Sabtu ini.",
+          "Salah: Ren hanya mau mengecek penyewaan sepeda (レンタサイクル), bukan membeli sepeda."
+        ]
+      },
+      {
+        id: "casex01_q3",
+        prompt: "「海[うみ]を 楽[たの]しもう！」の 「楽[たの]しもう」は どんな 形[かたち]ですか。",
+        promptRomaji: "'Umi o tanoshimou!' no 'tanoshimou' wa donna katachi desu ka.",
+        sub: "Fungsi bentuk kata kerja 意向形 (～よう/～おう) dalam dialog teman.",
+        options: [
+          { jp: "友達[ともだち]を 誘[さそ]う カジュアルな 言[い]い方[かた]", romaji: "Tomodachi o sasou kajuaru na iikata" },
+          { jp: "目上[めうえ]の 人[ひと]に 対[たい]する 敬語[けいご]", romaji: "Meue no hito ni taisuru keigo" },
+          { jp: "過去[かこ]の 失敗[しっぱい]を 後悔[こうかい]する 形[かたち]", romaji: "Kako no shippai o koukai suru katachi" },
+          { jp: "他人[たにん]に 命令[めいれい]する 強[つよ]い 言[い]い方[かた]", romaji: "Tanin ni meirei suru tsuyoi iikata" }
+        ],
+        answer: 0,
+        quickAnswer: "楽しもう adalah bentuk ajakan kasual (意向形) dari 楽しみましょう.",
+        explain: "Bentuk kamus volisional (～おう/～よう) digunakan untuk mengajak teman dekat secara santai.",
+        optionExplains: [
+          "Benar: 意向形 adalah padanan santai dari ～ましょう untuk mengajak teman.",
+          "Salah: Untuk atasan/orang lebih tua dipakai ～ましょう atau keigo, bukan bentuk kasual.",
+          "Salah: Penyesalan memakai ～てしまった / ～ちゃった.",
+          "Salah: Bentuk perintah keras memakai 命令形 (楽しめ), bukan 楽しもう."
+        ]
+      }
+    ]
+  },
+  {
+    id: "cas-ex-02",
+    no: 2,
+    style: "casual",
+    category: "Kerja & Curhat",
+    title: "残業[ざんぎょう]の 愚痴[ぐち]と 励[はげ]まし — Curhat Lembur & Semangat",
+    scene: "Sepulang kerja di kedai dekat stasiun, Takashi curhat tentang lembur dan file rapat yang terhapus, lalu Nao menyemangatinya.",
+    grammarFocus: "～ちゃった（～てしまった）· ～んだ（～んです）· ～なきゃ · ～ないで",
+    roles: [
+      { id: "takashi", name: "タカシ (Takashi)", label: "Takashi · Sahabat", gender: "male", avatar: "👨", tempo: "normal" },
+      { id: "nao", name: "ナオ (Nao)", label: "Nao · Sahabat", gender: "female", avatar: "👩", tempo: "lincah" }
+    ],
+    intro: {
+      speaker: "ナレーター (Kasual Ekstra #2)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "番外編[ばんがいへん]2、残業[ざんぎょう]の 愚痴[ぐち]と 励[はげ]まし。「～ちゃった」と 「～んだ」の 自然[しぜん]な 愚痴[ぐち] トークを 聞[き]こう。",
+      tts: "ばんがいへんに、ざんぎょうの ぐちと はげまし。ちゃった と んだ の しぜんな ぐち トークを きこう。",
+      romaji: "Bangai-hen 2, zangyou no guchi to hagemashi. '-chatta' to '-n da' no shizen na guchi tooku o kikou.",
+      id: "Ekstra 2: Curhat Lembur & Saling Menyemangati. Simak penggunaan '~chatta' dan '~n da' saat curhat."
+    },
+    lines: [
+      { speakerId: "nao", speaker: "ナオ", gender: "female", jp: "おつかれ！タカシ、なんだか 顔色[かおいろ]が 悪[わる]いよ。今日[きょう] 仕事[しごと]で 何[なに]か あったの？", tts: "おつかれ！タカシ、なんだか かおいろが わるいよ。きょう しごとで なにか あったの？", romaji: "Otsukare! Takashi, nandaka kaoiro ga warui yo. Kyou shigoto de nanika atta no?", id: "Capek ya! Takashi, mukamu kok pucet gitu. Hari ini ada masalah di kerjaan?", note: "あったの？ = bentuk tanya kasual dari あったんですか (Bab 26)." },
+      { speakerId: "takashi", speaker: "タカシ", gender: "male", jp: "うん…今週[こんしゅう] 毎日[まいにち] 残業[ざんぎょう]なんだ。さっきも 会議[かいぎ]の 資料[しりょう]を 間違[まちが]えて 消[け]しちゃったんだよ。", tts: "うん、こんしゅう まいにち ざんぎょうなんだ。さっきも かいぎの しりょうを まちがえて けしちゃったんだよ。", romaji: "Un... konshuu mainichi zangyou na n da. Sakki mo kaigi no shiryou o machigaete keshichatta n da yo.", id: "Iya... minggu ini aku lembur tiap hari. Barusan juga aku nggak sengaja ngehapus materi rapat.", note: "消してしまった → 消しちゃった (penyesalan kasual, Bab 29). なんだ = ～んです." },
+      { speakerId: "nao", speaker: "ナオ", gender: "female", jp: "えっ、消[け]しちゃったの？それは 大変[たいへん]だったね。でも、ゴミ箱[ばこ]に 残[のこ]って なかった？", tts: "えっ、けしちゃったの？それは たいへんだったね。でも、ゴミばこに のこって なかった？", romaji: "E, keshichatta no? Sore wa taihen datta ne. Demo, gomibako ni nokotte nakatta?", id: "Hah, kehapus?! Waduh repot banget dong. Tapi nggak nyisa di Recycle Bin?", note: "残ってなかった？ = bertanya memastikan dengan nada akrab." },
+      { speakerId: "takashi", speaker: "タカシ", gender: "male", jp: "それが、急[いそ]いでたから 完全[かんぜん]に 削除[さくじょ] しちゃったんだ。もう 自分[じぶん]が 嫌[いや]に なるよ。", tts: "それが、いそいでたから かんぜんに さくじょ しちゃったんだ。もう じぶんが いやに なるよ。", romaji: "Sore ga, isoideta kara kanzen ni sakujo shichatta n da. Mou jibun ga iya ni naru yo.", id: "Masalahnya karena buru-buru, aku malah hapus permanen. Jadi kesel sama diri sendiri deh.", note: "～ちゃったんだ = gabungan penyesalan (~ちゃった) + penjelasan latar belakang (~んだ)." },
+      { speakerId: "nao", speaker: "ナオ", gender: "female", jp: "そんな 落[お]ち込[こ]まないでよ！誰[だれ]でも 疲[つか]れてる ときは ミス しちゃう ものだよ。", tts: "そんな おちこまないでよ！だれでも つかれてる ときは ミス しちゃう ものだよ。", romaji: "Sonna ochikomanaide yo! Daredemo tsukareteru toki wa misu shichau mono da yo.", id: "Jangan murung gitu dong! Siapa aja kalau lagi capek pasti bisa bikin salah.", note: "V-ないでよ = jangan begitu dong (nada menyemangati teman)." },
+      { speakerId: "takashi", speaker: "タカシ", gender: "male", jp: "ありがとう。明日[あした]の 朝[あさ]までに もう 一回[いっかい] 作[つく]り直[なお]さなきゃ。", tts: "ありがとう。あしたの あさまでに もう いっかい つくりなおさなきゃ。", romaji: "Arigatou. Ashita no asa made ni mou ikkai tsukurinaosanakya.", id: "Makasih ya. Sebelum besok pagi aku harus bikin ulang lagi nih.", note: "～なきゃ = singkatan kasual dari ～なければなりません (harus)." },
+      { speakerId: "nao", speaker: "ナオ", gender: "female", jp: "よし、今夜[こんや]は おいしい もの 食[た]べて 元気[げんき] 出[だ]そう！タカシなら 絶対[ぜったい] できるって！", tts: "よし、こんやは おいしい もの たべて げんき だそう！タカシなら ぜったい できるって！", romaji: "Yoshi, konya wa oishii mono tabete genki dasou! Takashi nara zettai dekiru tte!", id: "Oke, malam ini makan yang enak biar semangat lagi! Kalau kamu pasti bisa kok!", note: "できるって！ = penekanan yakin untuk menyemangati teman." }
+    ],
+    outro: {
+      speaker: "ナレーター (Kasual Ekstra #2)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "「～て しまった」を 「～ちゃった」に、「～んです」を 「～んだ」に 変[か]えると 友達[ともだち]との 距離[きょり]が ぐっと 縮[ちぢ]まるよ。",
+      tts: "て しまった を ちゃった に、んです を んだ に かえると ともだちとの きょりが ぐっと ちぢまるよ。",
+      romaji: "'~te shimatta' o '~chatta' ni, '-n desu' o '-n da' ni kaeru to tomodachi to no kyori ga gutto chijimaru yo.",
+      id: "Mengubah '~te shimatta' menjadi '~chatta' dan '~n desu' menjadi '~n da' bikin obrolan curhat terasa jauh lebih akrab."
+    },
+    tips: [
+      "Kontraksi wajib hapal: ～てしまう → ～ちゃう (lampau: ～ちゃった), ～でしまう → ～じゃう (lampau: ～じゃった).",
+      "Untuk Kata Benda & Kata Sifat-na sebelum ～んだ, wajib sisipkan な: 残業なんだ (bukan 残業んだ)."
+    ],
+    quiz: [
+      {
+        id: "casex02_q1",
+        prompt: "タカシさんは どうして 落[お]ち込[こ]んで いますか。",
+        promptRomaji: "Takashi-san wa doushite ochikonde imasu ka.",
+        sub: "Apa penyebab Takashi merasa murung?",
+        options: [
+          { jp: "会社[かいしゃ]に 遅刻[ちこく] したから", romaji: "Kaisha ni chikoku shita kara" },
+          { jp: "会議[かいぎ]の 資料[しりょう]を 間違[まちが]えて 消[け]してしまったから", romaji: "Kaigi no shiryou o machigaete keshite shimatta kara" },
+          { jp: "ナオさんと けんか したから", romaji: "Nao-san to kenka shita kara" },
+          { jp: "財布[さいふ]を 駅[えき]に 忘[わす]れたから", romaji: "Saifu o eki ni wasureta kara" }
+        ],
+        answer: 1,
+        quickAnswer: "Takashi tidak sengaja menghapus file materi rapat secara permanen.",
+        explain: "Takashi berkata 「会議の資料を間違えて消しちゃったんだよ」 dan 「完全に削除しちゃったんだ」.",
+        optionExplains: [
+          "Salah: Masalahnya bukan terlambat masuk kantor, melainkan lembur dan menghapus file.",
+          "Benar: Ia tidak sengaja menghapus materi rapat secara permanen.",
+          "Salah: Nao justru menghibur dan menyemangati Takashi.",
+          "Salah: Dompet tertinggal tidak dibahas dalam dialog."
+        ]
+      },
+      {
+        id: "casex02_q2",
+        prompt: "「消[け]しちゃったんだ」を 丁寧[ていねい]な 形[かたち]に 直[なお]すと どれですか。",
+        promptRomaji: "'Keshichatta n da' o teinei na katachi ni naosu to dore desu ka.",
+        sub: "Pilih bentuk sopan (Bab 26 & 29) dari 消しちゃったんだ.",
+        options: [
+          { jp: "消[け]して おいたんです", romaji: "Keshite oita n desu" },
+          { jp: "消[け]して みたんです", romaji: "Keshite mita n desu" },
+          { jp: "消[け]して しまったんです", romaji: "Keshite shimatta n desu" },
+          { jp: "消[け]して くれたんです", romaji: "Keshite kureta n desu" }
+        ],
+        answer: 2,
+        quickAnswer: "～ちゃったんだ adalah bentuk kontraksi kasual dari ～てしまったんです.",
+        explain: "～てしまった menyusut menjadi ～ちゃった, dan ～んです berubah menjadi ～んだ di mode kasual.",
+        optionExplains: [
+          "Salah: ～ておいた berarti sudah disiapkan terlebih dulu.",
+          "Salah: ～てみた berarti sudah dicoba.",
+          "Benar: Padanan sopan yang tepat adalah 消してしまったんです.",
+          "Salah: ～てくれた berarti orang lain melakukan sesuatu untuk pembicara."
+        ]
+      },
+      {
+        id: "casex02_q3",
+        prompt: "タカシさんは 明日[あした]の 朝[あさ]までに 何[なに]を しなければ なりませんか。",
+        promptRomaji: "Takashi-san wa ashita no asa made ni nani o shinakereba narimasen ka.",
+        sub: "Perhatikan kalimat 「作り直さなきゃ」 milik Takashi.",
+        options: [
+          { jp: "資料[しりょう]を もう 一回[いっかい] 作[つく]り直[なお]す こと", romaji: "Shiryou o mou ikkai tsukurinaosu koto" },
+          { jp: "ゴミ箱[ばこ]を 掃除[そうじ] する こと", romaji: "Gomibako o souji suru koto" },
+          { jp: "友達[ともだち]に 資料[しりょう]を 送[おく]って もらう こと", romaji: "Tomodachi ni shiryou o okutte morau koto" },
+          { jp: "会社[かいしゃ]を 休[やす]む こと", romaji: "Kaisha o yasumu koto" }
+        ],
+        answer: 0,
+        quickAnswer: "Takashi harus membuat ulang materi rapat (作り直す) sebelum besok pagi.",
+        explain: "Kalimat 「明日の朝までにもう一回作り直さなきゃ」 artinya harus membuat ulang satu kali lagi sebelum besok pagi.",
+        optionExplains: [
+          "Benar: 作り直さなきゃ = 作り直さなければなりません.",
+          "Salah: ゴミ箱 merujuk pada Recycle Bin komputer, bukan menyapu tempat sampah.",
+          "Salah: Tidak ada permintaan mengirim file dari teman.",
+          "Salah: Tidak disebut soal libur dari kantor."
+        ]
+      }
+    ]
+  },
+  {
+    id: "cas-ex-03",
+    no: 3,
+    style: "casual",
+    category: "Makan & Kumpul",
+    title: "部屋[へや]で 鍋[なべ]パーティー — Masak & Patungan di Apartemen",
+    scene: "Yuu dan Sakura menyiapkan acara masak nabe bareng teman-teman di apartemen Yuu sambil membagi tugas persiapan dan patungan belanja.",
+    grammarFocus: "～ておく · ～てみる · ～ていく · ～よう",
+    roles: [
+      { id: "yuu", name: "ユウ (Yuu)", label: "Yuu · Tuan Rumah", gender: "male", avatar: "🧑", tempo: "normal" },
+      { id: "sakura", name: "サクラ (Sakura)", label: "Sakura · Teman", gender: "female", avatar: "👧", tempo: "lincah" }
+    ],
+    intro: {
+      speaker: "ナレーター (Kasual Ekstra #3)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "番外編[ばんがいへん]3、部屋[へや]で 鍋[なべ] パーティー。準備[じゅんび]の 「～て おく」と 挑戦[ちょうせん]の 「～て みる」を 聞[き]こう。",
+      tts: "ばんがいへんさん、へやで なべ パーティー。じゅんびの て おく と ちょうせんの て みる を きこう。",
+      romaji: "Bangai-hen 3, heya de nabe paatii. Junbi no '-te oku' to chousen no '-te miru' o kikou.",
+      id: "Ekstra 3: Masak & Patungan di Apartemen. Simak penggunaan '~te oku' untuk persiapan dan '~te miru' untuk mencoba."
+    },
+    lines: [
+      { speakerId: "sakura", speaker: "サクラ", gender: "female", jp: "ユウ、今日[きょう]の 晩[ばん]ごはん パーティー、何時[なんじ]ごろ 集[あつ]まるんだっけ？", tts: "ユウ、きょうの ばんごはん パーティー、なんじごろ あつまるんだっけ？", romaji: "Yuu, kyou no bangohan paatii, nan-ji goro atsumaru n dakke?", id: "Yuu, acara makan malam hari ini kumpul jam berapa ya?", note: "～だっけ？ = bertanya santai untuk mengingat kembali hal yang pernah dibahas." },
+      { speakerId: "yuu", speaker: "ユウ", gender: "male", jp: "6時[じ]だよ！みんなが 来[く]る 前[まえ]に、部屋[へや]を 片[かた]づけて おいたから 安心[あんしん]して。", tts: "ろくじだよ！みんなが くる まえに、へやを かたづけて おいたから あんしんして。", romaji: "Roku-ji da yo! Minna ga kuru mae ni, heya o katazukete oita kara anshin shite.", id: "Jam 6! Sebelum semuanya datang, kamar udah kuberessin lebih dulu kok, tenang aja.", note: "～ておいた = sudah melakukan persiapan sebelumnya (Bab 30)." },
+      { speakerId: "sakura", speaker: "サクラ", gender: "female", jp: "さすが！じゃあ わたしは スーパーで 野菜[やさい]と お肉[にく]を 買[か]って いくね。飲[の]み物[もの]は どうする？", tts: "さすが！じゃあ わたしは スーパーで やさいと おにくを かって いくね。のみものは どうする？", romaji: "Sasuga! Jaa watashi wa suupaa de yasai to oniku o katte iku ne. Nomimono wa dou suru?", id: "Mantap! Kalau gitu aku mampir beli sayur sama daging di supermarket ya. Minumannya gimana?", note: "買っていく = membeli lalu membawanya pergi menuju tempat tujuan." },
+      { speakerId: "yuu", speaker: "ユウ", gender: "male", jp: "ジュースと お茶[ちゃ]は もう 冷蔵庫[れいぞうこ]で 冷[ひ]やして おいたよ。あと、お皿[さら]も 並[なら]べて おくね。", tts: "ジュースと おちゃは もう れいぞうこで ひやして おいたよ。あと、おさらも ならべて おくね。", romaji: "Juusu to ocha wa mou reizouko de hiyashite oita yo. Ato, osara mo narabete oku ne.", id: "Jus sama teh udah kudinginin di kulkas. Terus piring-piring juga kusiapin tata dulu ya.", note: "並べておくね = menata lebih dulu sebelum acara dimulai." },
+      { speakerId: "sakura", speaker: "サクラ", gender: "female", jp: "助[たす]かる！あ、ネットで 見[み]た ピリ辛[から]の スープ、今日[きょう] 初[はじ]めて 作[つく]って みても いい？", tts: "たすかる！あ、ネットで みた ピリからの スープ、きょう はじめて つくって みても いい？", romaji: "Tasukaru! A, netto de mita pirikara no suupu, kyou hajimete tsukutte mite mo ii?", id: "Kebantu banget! Eh, kuah pedas gurih yang kulihat di internet, boleh nggak hari ini aku coba bikin pertama kali?", note: "作ってみてもいい？ = bolehkah aku coba buat? (Bab 40 + izin santai)." },
+      { speakerId: "yuu", speaker: "ユウ", gender: "male", jp: "もちろん！みんな 絶対[ぜったい] 喜[よろこ]ぶよ。あ、お金[かね]は 後[あと]で みんなと 割[わ]り勘[かん]に しようね。", tts: "もちろん！みんな ぜったい よろこぶよ。あ、おかねは あとで みんなと わりかんに しようね。", romaji: "Mochiron! Minna zettai yorokobu yo. A, okane wa ato de minna to warikan ni shiyou ne.", id: "Boleh banget! Teman-teman pasti seneng. Oh ya, biayanya nanti kita patungan rata ya.", note: "割り勘 (わりかん) = patungan / bayar bagi rata." },
+      { speakerId: "sakura", speaker: "サクラ", gender: "female", jp: "うん！レシート ちゃんと 取[と]って おくから、着[つ]いたら いくらだったか 教[おし]えるね。", tts: "うん！レシート ちゃんと とって おくから、ついたら いくらだったか おしえるね。", romaji: "Un! Reshiito chanto totte oku kara, tsuitara ikura datta ka oshieru ne.", id: "Siap! Struknya kusimpen baik-baik biar pas sampai nanti kukasih tahu totalnya berapa.", note: "取っておく = menyimpan sesuatu terlebih dahulu untuk keperluan nanti." }
+    ],
+    outro: {
+      speaker: "ナレーター (Kasual Ekstra #3)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "準備[じゅんび]や 保管[ほかん]には 「～て おく」、お試[ため]しには 「～て みる」を 使[つか]うと 生活[せいかつ] 会話[かいわ]が ぐっと 自然[しぜん]に なるよ。",
+      tts: "じゅんびや ほかんには て おく、おためしには て みる を つかうと せいかつ かいわが ぐっと しぜんに なるよ。",
+      romaji: "Junbi ya hokan ni wa '-te oku', otameshi ni wa '-te miru' o tsukau to seikatsu kaiwa ga gutto shizen ni naru yo.",
+      id: "Pakai '~te oku' untuk persiapan/menyimpan dan '~te miru' untuk mencoba hal baru dalam percakapan sehari-hari."
+    },
+    tips: [
+      "Dalam percakapan cepat antar teman, ～ておく sering disingkat menjadi ～とく (片づけといた, 取っとく).",
+      "Istilah patungan di Jepang adalah 割り勘 (warikan): 割り勘にしよう = ayo patungan."
+    ],
+    quiz: [
+      {
+        id: "casex03_q1",
+        prompt: "ユウさんは みんなが 来[く]る 前[まえ]に 何[なに]を して おきましたか。",
+        promptRomaji: "Yuu-san wa minna ga kuru mae ni nani o shite okimashita ka.",
+        sub: "Persiapan apa yang sudah dilakukan Yuu sebelumnya?",
+        options: [
+          { jp: "野菜[やさい]と お肉[にく]を 買[か]った", romaji: "Yasai to oniku o katta" },
+          { jp: "部屋[へや]を 片[かた]づけて、飲[の]み物[もの]を 冷[ひ]やした", romaji: "Heya o katazukete, nomimono o hiyashita" },
+          { jp: "ピリ辛[から]の スープを 作[つく]った", romaji: "Pirikara no suupu o tsukutta" },
+          { jp: "レシートを 全部[ぜんぶ] 捨[す]てた", romaji: "Reshiito o zenbu suteta" }
+        ],
+        answer: 1,
+        quickAnswer: "Yuu sudah merapikan kamar (片づけておいた) dan mendinginkan minuman (冷やしておいた).",
+        explain: "Yuu menyebutkan 「部屋を片づけておいた」 dan 「ジュースとお茶はもう冷蔵庫で冷やしておいたよ」.",
+        optionExplains: [
+          "Salah: Yang membeli sayur dan daging adalah Sakura.",
+          "Benar: Yuu merapikan ruangan dan mendinginkan minuman lebih dulu.",
+          "Salah: Sakura yang ingin mencoba membuat kuah pedas nanti.",
+          "Salah: Sakura justru menyimpan struk untuk patungan."
+        ]
+      },
+      {
+        id: "casex03_q2",
+        prompt: "サクラさんは どうして レシートを 取[と]って おきますか。",
+        promptRomaji: "Sakura-san wa doushite reshiito o totte okimasu ka.",
+        sub: "Mengapa Sakura menyimpan struk belanjanya?",
+        options: [
+          { jp: "後[あと]で みんなと 割[わ]り勘[かん]に する ため", romaji: "Ato de minna to warikan ni suru tame" },
+          { jp: "スーパーに 野菜[やさい]を 返[かえ]す ため", romaji: "Suupaa ni yasai o kaesu tame" },
+          { jp: "料理[りょうり]の レシピを 書[か]く ため", romaji: "Ryouri no reshipi o kaku tame" },
+          { jp: "自分[じぶん] ひとりだけで 払[はら]う ため", romaji: "Jibun hitori dake de harau tame" }
+        ],
+        answer: 0,
+        quickAnswer: "Karena nanti biayanya akan dibagi rata / patungan (割り勘) dengan teman-teman.",
+        explain: "Yuu berkata 「お金はあとでみんなと割り勘にしようね」, sehingga Sakura menyimpan struk untuk memberi tahu total biayanya.",
+        optionExplains: [
+          "Benar: Struk disimpan sebagai acuan hitung patungan.",
+          "Salah: Tidak ada rencana mengembalikan sayuran.",
+          "Salah: Resep diambil dari internet, bukan dari struk.",
+          "Salah: Justru untuk dibagi rata, bukan ditanggung sendiri."
+        ]
+      },
+      {
+        id: "casex03_q3",
+        prompt: "「初[はじ]めて 作[つく]って みても いい？」の 意味[いみ]に 一番[いちばん] 近[ちか]いのは どれですか。",
+        promptRomaji: "'Hajimete tsukutte mite mo ii?' no imi ni ichiban chikai no wa dore desu ka.",
+        sub: "Makna pola ～てみる pada kalimat Sakura.",
+        options: [
+          { jp: "前[まえ]から ずっと 作[つく]り 続[つづ]けて いる", romaji: "Mae kara zutto tsukuri tsuzukete iru" },
+          { jp: "ためしに 新[あたら]しい 料理[りょうり]に 挑戦[ちょうせん] する", romaji: "Tameshi ni atarashii ryouri ni chousen suru" },
+          { jp: "失敗[しっぱい] して もう 二度[にど]と 作[つく]らない", romaji: "Shippai shite mou nido to tsukuranai" },
+          { jp: "誰[だれ]かに 作[つく]る ように 頼[たの]む", romaji: "Dareka ni tsukuru you ni tanomu" }
+        ],
+        answer: 1,
+        quickAnswer: "～てみる berarti mencoba melakukan sesuatu untuk melihat hasilnya.",
+        explain: "Sakura ingin mencoba resep kuah baru yang ia lihat di internet untuk pertama kalinya.",
+        optionExplains: [
+          "Salah: Melakukan terus menerus memakai ～ていく atau ～続ける.",
+          "Benar: ～てみる menyatakan mencoba / bereksperimen melakukan sesuatu.",
+          "Salah: Penyesalan memakai ～てしまう, bukan ～てみる.",
+          "Salah: Meminta orang lain memakai ～てもらう / ～ように頼む."
+        ]
+      }
+    ]
+  },
+  {
+    id: "cas-ex-04",
+    no: 4,
+    style: "casual",
+    category: "Hobi & Tren Kota",
+    title: "話題[わだい]の カフェと 映画[えいが] — Rekomendasi Film, Game & Kafe",
+    scene: "Haruka dan Shou saling berbagi rekomendasi tentang kafe baru yang sedang viral, film anime terbaru, serta game co-op untuk dimainkan bersama.",
+    grammarFocus: "～らしい · ～みたい · ～そう（様態・伝聞）· ～って",
+    roles: [
+      { id: "haruka", name: "ハルカ (Haruka)", label: "Haruka · Teman Hobi", gender: "female", avatar: "👩", tempo: "lincah" },
+      { id: "shou", name: "ショウ (Shou)", label: "Shou · Teman Hobi", gender: "male", avatar: "🧑", tempo: "normal" }
+    ],
+    intro: {
+      speaker: "ナレーター (Kasual Ekstra #4)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "番外編[ばんがいへん]4、話題[わだい]の カフェと 映画[えいが]。「～らしい」「～みたい」「～そう」の 使[つか]い分[わ]けを 聞[き]こう。",
+      tts: "ばんがいへんよん、わだいの カフェと えいが。らしい、みたい、そう の つかいわけを きこう。",
+      romaji: "Bangai-hen 4, wadai no kafe to eiga. '-rashii' '-mitai' '-sou' no tsukaiwake o kikou.",
+      id: "Ekstra 4: Rekomendasi Film, Game & Kafe. Simak perbedaan '~rashii', '~mitai', dan '~sou' saat bertukar info."
+    },
+    lines: [
+      { speakerId: "haruka", speaker: "ハルカ", gender: "female", jp: "ねえ ショウ、駅前[えきまえ]に 新[あたら]しい カフェが できたの 知[し]ってる？SNSで すごく 人気[にんき] らしいよ。", tts: "ねえ ショウ、えきまえに あたらしい カフェが できたの しってる？エスエヌエスで すごく にんき らしいよ。", romaji: "Nee Shou, ekimae ni atarashii kafe ga dekita no shitteru? Esu-enu-esu de sugoku ninki rashii yo.", id: "Eh Shou, tahu nggak ada kafe baru buka di depan stasiun? Katanya lagi hits banget di medsos lho.", note: "～らしい = kabar yang didapat dari sumber/info luar (Bab 47)." },
+      { speakerId: "shou", speaker: "ショウ", gender: "male", jp: "あ、写真[しゃしん] 見[み]た！抹茶[まっちゃ]の パンケーキが めちゃくちゃ おいしそう だったよね。", tts: "あ、しゃしん みた！まっちゃの パンケーキが めちゃくちゃ おいしそう だったよね。", romaji: "A, shashin mita! Maccha no pankeeki ga mechakucha oishisou datta yo ne.", id: "Oh, aku lihat fotonya! Pancake matcha-nya kelihatan enak parah ya kan.", note: "KS-i (い→そう) = kelihatannya... dari tampilan visual (Bab 43)." },
+      { speakerId: "haruka", speaker: "ハルカ", gender: "female", jp: "うん！でも 週末[しゅうまつ]は かなり 混[こ]んでる みたいだから、午前中[ごぜんちゅう]に 行[い]くのが いいんだって。", tts: "うん！でも しゅうまつは かなり こんでる みたいだから、ごぜんちゅうに いくのが いいんだって。", romaji: "Un! Demo shuumatsu wa kanari konderu mitai dakara, gozenchuu ni iku no ga ii n datte.", id: "Iya! Tapi akhir pekan kayaknya lumayan ramai, jadi katanya bagusnya pergi pas pagi.", note: "～みたい = sepertinya/kayaknya. ～んだって = katanya begitu (informal dari ～そうです)." },
+      { speakerId: "shou", speaker: "ショウ", gender: "male", jp: "なるほど。じゃあ 朝[あさ] カフェに 行[い]ってから、話題[わだい]の アニメ 映画[えいが]も 観[み]ない？泣[な]けるくらい 感動[かんどう] する そうだ。", tts: "なるほど。じゃあ あさ カフェに いってから、わだいの アニメ えいがも みない？なけるくらい かんどう する そうだ。", romaji: "Naruhodo. Jaa asa kafe ni itte kara, wadai no anime eiga mo minai? Nakeru kurai kandou suru sou da.", id: "Oh gitu. Kalau gitu habis ke kafe pagi, sekalian nonton film anime yang lagi ramai yuk? Katanya bikin terharu sampai nangis.", note: "V-る + そうだ = katanya / menurut kabar (伝聞, Bab 47)." },
+      { speakerId: "haruka", speaker: "ハルカ", gender: "female", jp: "行[い]きたい！主題歌[しゅだいか]も すごく いい らしいしね。あ、最近[さいきん] ハマってる ゲームは どう？", tts: "いきたい！しゅだいかも すごく いい らしいしね。あ、さいきん ハマってる ゲームは どう？", romaji: "Ikitai! Shudaika mo sugoku ii rashii shi ne. A, saikin hamatteru geemu wa dou?", id: "Mau banget! Lagu temanya juga katanya bagus banget ya. Eh, game yang lagi kamu suka akhir-akhir ini gimana?", note: "ハマる = ketagihan / lagi suka banget main/nonton sesuatu." },
+      { speakerId: "shou", speaker: "ショウ", gender: "male", jp: "あれ、協力[きょうりょく] プレイが できる みたいだよ！今夜[こんや] オンラインで 一緒[いっしょ]に やって みない？", tts: "あれ、きょうりょく プレイが できる みたいだよ！こんや オンラインで いっしょに やって みない？", romaji: "Are, kyouryoku purei ga dekiru mitai da yo! Konya onrain de issho ni yatte minai?", id: "Itu kayaknya bisa main mode co-op bareng lho! Malam ini mau coba main online bareng?", note: "やってみない？ = mau coba lakukan bareng nggak?" },
+      { speakerId: "haruka", speaker: "ハルカ", gender: "female", jp: "いいね！じゃあ 夜[よる] 9時[じ]に つなぐね。楽[たの]しみすぎ！", tts: "いいね！じゃあ よる くじに つなぐね。たのしみすぎ！", romaji: "Ii ne! Jaa yoru ku-ji ni tsunagu ne. Tanoshimi-sugi!", id: "Gas! Kalau gitu jam 9 malam aku login ya. Nggak sabar banget!", note: "～すぎ = terlalu/banget (gaya lisan muda: 楽しみすぎ!)." }
+    ],
+    outro: {
+      speaker: "ナレーター (Kasual Ekstra #4)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "見[み]た目[め]の 印象[いんしょう]は 「～そう」、人[ひと]から 聞[き]いた 話[はなし]は 「～らしい・～そうだ・～って」で 上手[じょうず]に 伝[つた]えよう。",
+      tts: "みための いんしょうは そう、ひとから きいた はなしは らしい そうだ って で じょうずに つたえよう。",
+      romaji: "Mitame no inshou wa '-sou', hito kara kiita hanashi wa '-rashii / -sou da / -tte' de jouzu ni tsutaeyou.",
+      id: "Gunakan '~sou' untuk kesan visual langsung, dan '~rashii / ~sou da / ~tte' untuk info dari kabar atau review."
+    },
+    tips: [
+      "Beda tipis: おいしそう (kelihatan enak dari foto/tampilan), おいしいそうだ / らしい (katanya enak menurut ulasan/orang).",
+      "Dalam percakapan sangat kasual, 伝聞「～そうです」 sering diganti 「～んだって」 atau 「～って」."
+    ],
+    quiz: [
+      {
+        id: "casex04_q1",
+        prompt: "新[あたら]しい カフェに ついて、ハルカさんは 何[なに]と 言[い]っていますか。",
+        promptRomaji: "Atarashii kafe ni tsuite, Haruka-san wa nani to itte imasu ka.",
+        sub: "Apa info yang disampaikan Haruka mengenai kafe baru tersebut?",
+        options: [
+          { jp: "週末[しゅうまつ]は 誰[だれ]も いなくて 静[しず]か らしい", romaji: "Shuumatsu wa daremo inakute shizuka rashii" },
+          { jp: "SNSで 人気[にんき]で、週末[しゅうまつ]は 混[こ]んでる みたいだ", romaji: "SNS de ninki de, shuumatsu wa konderu mitai da" },
+          { jp: "夜[よる] 9時[じ]からしか 開[あ]いて いない そうだ", romaji: "Yoru ku-ji kara shika aite inai sou da" },
+          { jp: "パンケーキが まずそう だった", romaji: "Pankeeki ga mazusou datta" }
+        ],
+        answer: 1,
+        quickAnswer: "Kafe itu populer di medsos dan akhir pekan tampaknya ramai sehingga lebih baik datang pagi.",
+        explain: "Haruka berkata 「SNSですごく人気らしいよ」 dan 「週末はかなり混んでるみたいだから、午前中に行くのがいいんだって」.",
+        optionExplains: [
+          "Salah: Kafe itu justru ramai (混んでる) di akhir pekan.",
+          "Benar: Sesuai informasi Haruka tentang popularitas dan keramaiannya.",
+          "Salah: Jam 9 malam adalah jadwal mereka main game online.",
+          "Salah: Shou justru menilai pancake-nya kelihatan sangat lezat (おいしそう)."
+        ]
+      },
+      {
+        id: "casex04_q2",
+        prompt: "ショウさんは 今夜[こんや] 9時[じ]に 何[なに]を しようと 誘[さそ]いましたか。",
+        promptRomaji: "Shou-san wa konya ku-ji ni nani o shiyou to sasoimashita ka.",
+        sub: "Apa ajakan Shou untuk malam ini jam 9?",
+        options: [
+          { jp: "駅前[えきまえ]の カフェで パンケーキを 食[た]べる こと", romaji: "Ekimae no kafe de pankeeki o taberu koto" },
+          { jp: "映画[えいが]館[かん]で アニメを 観[み]る こと", romaji: "Eigakan de anime o miru koto" },
+          { jp: "オンラインで 協力[きょうりょく] ゲームを 一緒[いっしょ]に やる こと", romaji: "Onrain de kyouryoku geemu o issho ni yaru koto" },
+          { jp: "主題歌[しゅだいか]を カラオケで 歌[うた]う こと", romaji: "Shudaika o karaoke de utau koto" }
+        ],
+        answer: 2,
+        quickAnswer: "Shou mengajak main game co-op online bareng malam ini.",
+        explain: "Shou berkata 「今夜オンラインで一緒にやってみない？」 tentang game yang bisa 協力プレイ.",
+        optionExplains: [
+          "Salah: Kafe dan film direncanakan pagi hari (akhir pekan), bukan jam 9 malam ini.",
+          "Salah: Nonton film dilakukan setelah dari kafe pagi.",
+          "Benar: Keduanya sepakat login pukul 9 malam untuk main game bersama.",
+          "Salah: Karaoke tidak dibahas dalam dialog."
+        ]
+      },
+      {
+        id: "casex04_q3",
+        prompt: "「抹茶[まっちゃ]の パンケーキが おいしそう だった」の 「～そう」が 表[あらわ]すのは どれですか。",
+        promptRomaji: "'Maccha no pankeeki ga oishisou datta' no '-sou' ga arawasu no wa dore desu ka.",
+        sub: "Bedakan pola ～そう (様態 / tampak) vs ～そうだ (伝聞 / katanya).",
+        options: [
+          { jp: "写真[しゃしん]を 見[み]た ときの 本人[ほんにん]の 印象[いんしょう]（様子[ようす]）", romaji: "Shashin o mita toki no honnin no inshou (yousu)" },
+          { jp: "テレビの ニュースで 聞[き]いた 事実[じじつ]", romaji: "Terebi no nyuusu de kiita jijitsu" },
+          { jp: "昔[むかし] よく 食[た]べて いた 習慣[しゅうかん]", romaji: "Mukashi yoku tabete ita shuukan" },
+          { jp: "友達[ともだち]への 強[つよ]い 忠告[ちゅうこく]", romaji: "Tomodachi e no tsuyoi chuukoku" }
+        ],
+        answer: 0,
+        quickAnswer: "おいしそう (KS-i buang い + そう) menyatakan kesan langsung dari penglihatan/foto.",
+        explain: "Karena Shou melihat fotonya (写真見た), ia menilai tampilannya tampak lezat memakai ～そう (様態).",
+        optionExplains: [
+          "Benar: Kata sifat yang dibuang い/な lalu ditambah そう menunjukkan kesan visual.",
+          "Salah: Kabar/berita memakai bentuk kamus/kamus penuh + そうだ (おいしいそうだ).",
+          "Salah: Kebiasaan masa lalu memakai ～ていた.",
+          "Salah: Nasihat memakai ～ほうがいい."
+        ]
+      }
+    ]
+  },
+  {
+    id: "cas-ex-05",
+    no: 5,
+    style: "casual",
+    category: "Olahraga & Kesehatan",
+    title: "朝[あさ] ランと 健康[けんこう] 習慣[しゅうかん] — Ajak Olahraga & Jaga Kesehatan",
+    scene: "Kenta mengajak Aya mulai berlari pagi di taman, menjaga pola makan, dan mencoba gym bersama agar lebih sehat.",
+    grammarFocus: "～ようにする · ～ように（なる・気をつける）· ～ように（tujuan）",
+    roles: [
+      { id: "kenta", name: "ケンタ (Kenta)", label: "Kenta · Partner Lari", gender: "male", avatar: "🏃", tempo: "normal" },
+      { id: "aya", name: "アヤ (Aya)", label: "Aya · Teman", gender: "female", avatar: "👧", tempo: "lincah" }
+    ],
+    intro: {
+      speaker: "ナレーター (Kasual Ekstra #5)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "番外編[ばんがいへん]5、朝[あさ] ランと 健康[けんこう] 習慣[しゅうかん]。習慣[しゅうかん]づくりの 「～ように する」と 変化[へんか]の 「～ように なる」を 聞[き]こう。",
+      tts: "ばんがいへんご、あさ ランと けんこう しゅうかん。しゅうかんづくりの ように する と へんかの ように なる を きこう。",
+      romaji: "Bangai-hen 5, asa ran to kenkou shuukan. Shuukan-zukuri no '-you ni suru' to henka no '-you ni naru' o kikou.",
+      id: "Ekstra 5: Ajak Olahraga & Jaga Kesehatan. Simak penggunaan '~you ni suru' untuk kebiasaan dan '~you ni naru' untuk perubahan."
+    },
+    lines: [
+      { speakerId: "kenta", speaker: "ケンタ", gender: "male", jp: "アヤ、最近[さいきん] 全然[ぜんぜん] 運動[うんどう] してないから、先週[せんしゅう]から 毎朝[まいあさ] 公園[こうえん]を 走[はし]るように してるんだ。", tts: "アヤ、さいきん ぜんぜん うんどう してないから、せんしゅうから まいあさ こうえんを はしるように してるんだ。", romaji: "Aya, saikin zenzen undou shitenai kara, senshuu kara maiasa kouen o hashiru you ni shiteru n da.", id: "Aya, belakangan aku nggak olahraga sama sekali, jadi sejak minggu lalu aku membiasakan lari tiap pagi di taman.", note: "～ようにしてる = berusaha/membiasakan diri melakukan suatu kebiasaan (Bab 36)." },
+      { speakerId: "aya", speaker: "アヤ", gender: "female", jp: "えらいね！わたしなんか 夜[よる] お菓子[かし]を 食[た]べすぎちゃって、体[からだ]が 重[おも]く なって きたよ。", tts: "えらいね！わたしなんか よる おかしを たべすぎちゃって、からだが おもく なって きたよ。", romaji: "Erai ne! Watashi nanka yoru okashi o tabesugichatte, karada ga omoku natte kita yo.", id: "Rajin banget! Kalau aku malah keseringan makan camilan malam, badan jadi kerasa berat nih.", note: "食べすぎちゃって = kombinasi すぎる (terlalu) + ちゃう (menyesal)." },
+      { speakerId: "kenta", speaker: "ケンタ", gender: "male", jp: "じゃあ 一緒[いっしょ]に 走[はし]ろうよ！最初[さいしょ]は 無理[むり] しない ように、ゆっくり 20分[ぷん] ぐらいから 始[はじ]めれば いいよ。", tts: "じゃあ いっしょに はしろうよ！さいしょは むり しない ように、ゆっくり にじゅっぷん ぐらいから はじめれば いいよ。", romaji: "Jaa issho ni hashirou yo! Saisho wa muri shinai you ni, yukkuri nijuppun gurai kara hajimereba ii yo.", id: "Kalau gitu lari bareng yuk! Biar nggak terlalu memaksakan diri di awal, mulai pelan-pelan aja sekitar 20 menit.", note: "V-ない + ように = supaya tidak... (tujuan/harapan, Bab 36)." },
+      { speakerId: "aya", speaker: "アヤ", gender: "female", jp: "それなら 続[つづ]けられそう！あと、夜[よる] 遅[おそ]くに ラーメンを 食[た]べない ように 気[き]を つけるよ。", tts: "それなら つづけられそう！あと、よる おそくに ラーメンを たべない ように きを つけるよ。", romaji: "Sore nara tsuzukeraresou! Ato, yoru osoku ni raamen o tabenai you ni ki o tsukeru yo.", id: "Kalau segitu kayaknya bakal kuat lanjut! Terus aku bakal jaga-jaga supaya nggak makan ramen tengah malam.", note: "～ないように気をつける = berhati-hati agar tidak melakukan sesuatu." },
+      { speakerId: "kenta", speaker: "ケンタ", gender: "male", jp: "おっ、いいね！雨[あめ]の 日[ひ]は ジムに 行[い]って 筋[きん]トレも できる ように、体験[たいけん] 予約[よやく] して おこうか？", tts: "おっ、いいね！あめの ひは ジムに いって きんとれも できる ように、たいけん よやく して おこうか？", romaji: "O, ii ne! Ame no hi wa jimu ni itte kintore mo dekiru you ni, taiken yoyaku shite okou ka?", id: "Sip banget! Biar pas hari hujan juga bisa latihan beban di gym, gimana kalau kubooking sesi trial-nya?", note: "できる + ように = agar bisa... (kata kerja potensial + ように, Bab 36)." },
+      { speakerId: "aya", speaker: "アヤ", gender: "female", jp: "うん、お願[ねが]い！一人[ひとり]だと サボっちゃうけど、二人[ふたり]なら 頑張[がんば]れる ように なるね。", tts: "うん、おねがい！ひとりだと サボっちゃうけど、ふたりなら がんばれる ように なるね。", romaji: "Un, onegai! Hitori da to sabotchau kedo, futari nara ganbareru you ni naru ne.", id: "Iya, tolong ya! Kalau sendirian suka bolos, tapi kalau berdua pasti jadi bisa semangat.", note: "～ようになる = menjadi bisa / berubah keadaan (Bab 36)." },
+      { speakerId: "kenta", speaker: "ケンタ", gender: "male", jp: "よし！風邪[かぜ]を ひかない ように、毎日[まいにち] 水[みず]も たくさん 飲[の]んで、早[はや]く 寝[ね]ようね！", tts: "よし！かぜを ひかない ように、まいにち みずも たくさん のんで、はやく ねようね！", romaji: "Yoshi! Kaze o hikanai you ni, mainichi mizu mo takusan nonde, hayaku neyou ne!", id: "Oke! Supaya nggak masuk angin, tiap hari minum air yang banyak dan tidur lebih awal ya!", note: "～ないように = supaya tidak... (tujuan). 早[はや]く 寝[ね]ようね = ayo tidur lebih awal ya." }
+    ],
+    outro: {
+      speaker: "ナレーター (Kasual Ekstra #5)",
+      gender: "female",
+      tempo: "tenang",
+      jp: "「～ように する」は 自分[じぶん]の 努力[どりょく]や 習慣[しゅうかん]、「～ように なる」は 能力[のうりょく]や 状況[じょうきょう]の 変化[へんか]を 表[あらわ]すよ。",
+      tts: "ように する は じぶんの どりょくや しゅうかん、ように なる は のうりょくや じょうきょうの へんかを あらわすよ。",
+      romaji: "'-you ni suru' wa jibun no doryoku ya shuukan, '-you ni naru' wa nouryoku ya joukyou no henka o arawasu yo.",
+      id: "'~you ni suru' menyatakan usaha/kebiasaan rutin yang disengaja, sedangkan '~you ni naru' menyatakan perubahan kemampuan atau keadaan."
+    },
+    tips: [
+      "Pola rutin sedang berjalan: ～ようにしている (bentuk santai lisan: ～ようにしてる).",
+      "Sebelum ように untuk tujuan (Bab 36) pakai kata kerja tidak berkehendak seperti potensial (できる・走れる) atau bentuk negatif (無理しない・ひかない)."
+    ],
+    quiz: [
+      {
+        id: "casex05_q1",
+        prompt: "ケンタさんは 先週[せんしゅう]から どんな 習慣[しゅうかん]を 始[はじ]めましたか。",
+        promptRomaji: "Kenta-san wa senshuu kara donna shuukan o hajimemashita ka.",
+        sub: "Kebiasaan apa yang mulai dijalani Kenta sejak minggu lalu?",
+        options: [
+          { jp: "毎朝[まいあさ] 公園[こうえん]を 走[はし]る こと", romaji: "Maiasa kouen o hashiru koto" },
+          { jp: "夜[よる] 遅[おそ]くに ラーメンを 食[た]べる こと", romaji: "Yoru osoku ni raamen o taberu koto" },
+          { jp: "お菓子[かし]を 毎日[まいにち] 買[か]う こと", romaji: "Okashi o mainichi kau koto" },
+          { jp: "雨[あめ]の 日[ひ]に 会社[かいしゃ]を サボる こと", romaji: "Ame no hi ni kaisha o saboru koto" }
+        ],
+        answer: 0,
+        quickAnswer: "Sejak minggu lalu Kenta membiasakan diri lari pagi di taman setiap hari.",
+        explain: "Kenta berkata 「先週から毎朝公園を走るようにしてるんだ」.",
+        optionExplains: [
+          "Benar: Ia berlari di taman tiap pagi (毎朝公園を走るようにしてる).",
+          "Salah: Aya justru ingin menghindari makan ramen larut malam.",
+          "Salah: Makan camilan malam adalah masalah yang dikeluhkan Aya.",
+          "Salah: Kata サボる dipakai Aya tentang bolos olahraga jika sendirian."
+        ]
+      },
+      {
+        id: "casex05_q2",
+        prompt: "雨[あめ]の 日[ひ]も 運動[うんどう] できる ように、ケンタさんは 何[なに]を 提案[ていあん] しましたか。",
+        promptRomaji: "Ame no hi mo undou dekiru you ni, Kenta-san wa nani o teian shimashita ka.",
+        sub: "Usul Kenta agar tetap bisa berolahraga saat hari hujan.",
+        options: [
+          { jp: "家[いえ]で ずっと 寝[ね]て いる こと", romaji: "Ie de zutto nete iru koto" },
+          { jp: "ジムの 体験[たいけん] 予約[よやく]を して おく こと", romaji: "Jimu no taiken yoyaku o shite oku koto" },
+          { jp: "傘[かさ]を さして 20分[ぷん] 走[はし]る こと", romaji: "Kasa o sashite nijuppun hashiru koto" },
+          { jp: "お水[みず]を 買[か]わない こと", romaji: "Omizu o kawanai koto" }
+        ],
+        answer: 1,
+        quickAnswer: "Kenta mengusulkan untuk memesan sesi trial di gym (ジムの体験予約).",
+        explain: "Kenta berkata 「雨の日はジムに行って筋トレもできるように、体験予約しておこうか？」.",
+        optionExplains: [
+          "Salah: Tidur cepat disarankan untuk menjaga kesehatan, bukan tidur seharian saat hujan.",
+          "Benar: Memesan sesi trial di gym agar bisa latihan beban di dalam ruangan.",
+          "Salah: Tidak ada rencana lari memakai payung.",
+          "Salah: Kenta justru mengingatkan agar minum banyak air setiap hari."
+        ]
+      },
+      {
+        id: "casex05_q3",
+        prompt: "「ラーメンを 食[た]べない ように 気[き]を つける」と 「頑張[がんば]れる ように なる」の 違[ちが]いは どれですか。",
+        promptRomaji: "'Raamen o tabenai you ni ki o tsukeru' to 'Ganbareru you ni naru' no chigai wa dore desu ka.",
+        sub: "Bedakan makna ～ように気をつける dan ～ようになる (Bab 36).",
+        options: [
+          { jp: "前[まえ]は 気[き]を つける 意識[いしき]、後[あと]は 状態[じょうたい]の 変化[へんか]", romaji: "Mae wa ki o tsukeru ishiki, ato wa joutai no henka" },
+          { jp: "どちらも 過去[かこ]の 経験[けいけん]を 表[あらわ]す", romaji: "Dochira mo kako no keiken o arawasu" },
+          { jp: "どちらも 相手[あいて]への 禁止[きんし]を 表[あらわ]す", romaji: "Dochira mo aite e no kinshi o arawasu" },
+          { jp: "前[まえ]は 他人[たにん]の 噂[うわさ]、後[あと]は 自分[じぶん]の 予定[よてい]", romaji: "Mae wa tanin no uwasa, ato wa jibun no yotei" }
+        ],
+        answer: 0,
+        quickAnswer: "～ように気をつける = berhati-hati/berusaha agar...; ～ようになる = berubah menjadi bisa.",
+        explain: "「食べないように気をつける」 menunjukkan usaha sadar menghindari kebiasaan buruk, sedangkan 「頑張れるようになる」 menunjukkan perubahan keadaan menjadi mampu.",
+        optionExplains: [
+          "Benar: Yang pertama fokus pada usaha menjaga diri, yang kedua pada perubahan kondisi/kemampuan.",
+          "Salah: Pengalaman masa lalu memakai ～たことがある.",
+          "Salah: Larangan kepada lawan bicara memakai ～てはいけない / ～な.",
+          "Salah: Rumor memakai ～らしい/～そうだ, rencana memakai ～つもり."
+        ]
+      }
+    ]
+  }
+];

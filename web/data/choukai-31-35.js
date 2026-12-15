@@ -239,6 +239,488 @@
           "D salah: Tidak ada jadwal pindah minggu depan karena kamarnya belum ditemukan."
         ]
       }
+    ],
+    extraSessions: [
+      {
+        session: 2,
+        label: "Situasi Sehari-hari / Kerja",
+        title: "Bab 31 (Sesi 2): Rencana Liburan, Lembur & Pendaftaran Kursus",
+        grammarFocus: "意向形 (～よう) / ～ようと思っています / ～つもりです / ～予定です / まだ～ていません",
+        questions: [
+          {
+            id: "ch31_s2_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Di kantor saat menjelang istirahat siang, rekan kerja menanyakan rencana makan siang.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "もう すぐ 昼休[ひるやす]みですね。今日[きょう]は どこで 食[た]べる つもりですか。",
+                id: "Sebentar lagi istirahat siang ya. Hari ini kamu berencana makan di mana?"
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 何[なん]と 答[こた]えますか。",
+            promptId: "Apa yang dijawab oleh laki-laki itu?",
+            options: [
+              "いいえ、まだ お弁当[べんとう]を 買[か]いませんでした。",
+              "新[あたら]しい カレー屋[や]に 行[い]こうと 思[おも]って います。",
+              "きのう 食堂[しょくどう]で うどんを 食[た]べました。",
+              "はい、12時[じゅうにじ]から 会議[かいぎ]が 始[はじ]まります。"
+            ],
+            optionsRomaji: [
+              "Iie, mada obentou o kaimasen deshita.",
+              "Atarashii kareeya ni ikou to omotte imasu.",
+              "Kinou shokudou de udon o tabemashita.",
+              "Hai, juuniji kara kaigi ga hajimarimasu."
+            ],
+            optionsId: [
+              "Tidak, saya belum membeli kotak bekal.",
+              "Saya berencana pergi ke kedai kari yang baru.",
+              "Kemarin saya makan udon di kantin.",
+              "Ya, rapat dimulai pukul 12."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Pertanyaan niat makan siang (～つもりですか) dijawab tepat dengan niat bentuk volisional 「行こうと思っています」.",
+            explain: "Untuk menjawab pertanyaan rencana 「どこで食べるつもりですか」, pola 「V-意向形 + と思っています」 (berencana pergi ke...) sangat alami dipakai.",
+            optionExplains: [
+              "A salah: Menjawab dengan 「いいえ」 dan bentuk lampau tidak sesuai untuk pertanyaan kata tanya 「どこで」.",
+              "B benar: Menyatakan tujuan makan siang secara tepat dengan 「行こうと思っています」.",
+              "C salah: Membicarakan makanan kemarin, bukan rencana hari ini.",
+              "D salah: Menjawab jadwal rapat alih-alih tempat makan siang."
+            ]
+          },
+          {
+            id: "ch31_s2_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Dua rekan kantor membahas perkembangan persiapan pameran produk untuk bulan depan.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "来月[らいげつ]の 展覧会[てんらんかい]の 準備[じゅんび]は どこまで 進[すす]みましたか。",
+                id: "Persiapan pameran bulan depan sudah berjalan sampai mana?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "パンフレットは もう 印刷[いんさつ]しましたが、商品[しょうひん]の リストは まだ 作[つく]って いません。",
+                id: "Pamflet sudah saya cetak, tetapi daftar produknya belum saya buat."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "そうですか。いつ 作[つく]る 予定[よてい]ですか。",
+                id: "Begitu ya. Dijadwalkan buat kapan?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "今日[きょう] 残業[ざんぎょう]して 作[つく]ろうと 思[おも]って います。明日[あした]の 朝[あさ]、本社[ほんしゃ]へ メールで 送[おく]る つもりです。",
+                id: "Hari ini saya berencana lembur untuk membuatnya. Besok pagi saya berniat mengirimkannya lewat email ke kantor pusat."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 今日[きょう]、何[なに]を しますか。",
+            promptId: "Apa yang akan dilakukan perempuan itu hari ini?",
+            options: [
+              "パンフレットを 印刷[いんさつ]します。",
+              "本社[ほんしゃ]へ メールを 送[おく]ります。",
+              "展覧会[てんらんかい]の 会場[かいじょう]へ 行[い]きます。",
+              "商品[しょうひん]の リストを 作[つく]ります。"
+            ],
+            optionsRomaji: [
+              "Panfuretto o insatsushimasu.",
+              "Honsha e meeru o okurimasu.",
+              "Tenrankai no kaijou e ikimasu.",
+              "Shouhin no risuto o tsukurimasu."
+            ],
+            optionsId: [
+              "Mencetak pamflet.",
+              "Mengirim email ke kantor pusat.",
+              "Pergi ke tempat pameran.",
+              "Membuat daftar produk."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Pamflet sudah selesai (もう印刷しました), email dikirim besok pagi, sedangkan hari ini ia akan lembur membuat daftar produk (商品のリストはまだ作っていません → 今日残業して作ろうと思っています).",
+            explain: "Perhatikan pemisahan waktu: sudah (pamflet), hari ini (membuat daftar produk sambil lembur), dan besok pagi (mengirim email ke kantor pusat).",
+            optionExplains: [
+              "A salah: Pamflet sudah selesai dicetak sebelumnya.",
+              "B salah: Mengirim email ke kantor pusat direncanakan untuk besok pagi.",
+              "C salah: Tidak ada agenda pergi ke lokasi pameran hari ini.",
+              "D benar: Daftar produk belum dibuat dan direncanakan selesai dibuat saat lembur hari ini."
+            ]
+          },
+          {
+            id: "ch31_s2_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Seorang teman menanyakan rencana mahasiswa asing setelah lulus dari sekolah bahasa Jepang.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "アリさんは 日本語学校[にほんごがっこう]を 卒業[そつぎょう]したら、すぐ 国[くに]へ 帰[かえ]る 予定[よてい]ですか。",
+                id: "Ali, kalau sudah lulus dari sekolah bahasa Jepang, apakah kamu dijadwalkan langsung pulang ke negara asal?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "いいえ、まだ 帰[かえ]らない つもりです。日本[にほん]の 大学院[だいがくいん]に 入[はい]ろうと 思[おも]って います。",
+                id: "Tidak, saya berniat belum pulang dulu. Saya berencana masuk sekolah pascasarjana di Jepang."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "すごいですね。もう 試験[しけん]は 受[う]けましたか。",
+                id: "Hebat ya. Apakah sudah ikut ujiannya?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "いいえ、試験[しけん]は まだ 受[う]けて いません。来月[らいげつ] 申[もう]し込[こ]む 予定[よてい]です。",
+                id: "Belum, ujiannya belum saya ikuti. Bulan depan dijadwalkan mendaftar."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 卒業[そつぎょう]した あと、どうする つもりですか。",
+            promptId: "Setelah lulus, apa yang diniatkan oleh laki-laki itu?",
+            options: [
+              "日本[にほん]の 大学院[だいがくいん]に 入[はい]る つもりです。",
+              "すぐ 国[くに]へ 帰[かえ]って 会社[かいしゃ]に 入[はい]ります。",
+              "もう 一度[いちど] 日本語学校[にほんごがっこう]に 申[もう]し込[こ]みます。",
+              "大学院[だいがくいん]の 試験[しけん]を 受[う]けない つもりです。"
+            ],
+            optionsRomaji: [
+              "Nihon no daigakuin ni hairu tsumori desu.",
+              "Sugu kuni e kaette kaisha ni hairimasu.",
+              "Mou ichido nihongo gakkou ni moushikomimasu.",
+              "Daigakuin no shiken o ukenai tsumori desu."
+            ],
+            optionsId: [
+              "Berniat masuk sekolah pascasarjana di Jepang.",
+              "Langsung pulang ke negara asal dan masuk perusahaan.",
+              "Mendaftar lagi ke sekolah bahasa Jepang.",
+              "Berniat tidak mengikuti ujian pascasarjana."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Ali membantah langsung pulang (まだ帰らないつもりです) dan berencana melanjutkan ke pascasarjana di Jepang (日本の大学院に入ろうと思っています).",
+            explain: "Poin utama berada pada jawaban kedua: 「まだ帰らないつもりです」 diikuti rencana lanjut studi 「日本の大学院に入ろうと思っています」.",
+            optionExplains: [
+              "A benar: Sesuai dengan niat yang dinyatakan langsung oleh Ali.",
+              "B salah: Ia justru berniat tidak langsung pulang ke negara asalnya.",
+              "C salah: Ia akan mendaftar ujian pascasarjana bulan depan, bukan sekolah bahasa Jepang lagi.",
+              "D salah: Ia belum mengikuti ujian, bukan berniat tidak mengikutinya."
+            ]
+          },
+          {
+            id: "ch31_s2_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Dua karyawan mengobrol tentang rencana liburan panjang (連休) minggu depan.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "来週[らいしゅう]の 連休[れんきゅう]は どこかへ 出[で]かけますか。",
+                id: "Pada liburan panjang minggu depan apakah kamu pergi ke suatu tempat?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "ええ、家族[かぞく]と 温泉[おんせん]に 行[い]く 予定[よてい]だったんですが、仕事[しごと]が 忙[いそが]しく なって、まだ 休暇[きゅうか]を 取[と]って いないんです。行[い]けるか どうか わかりません。",
+                id: "Ya, tadinya dijadwalkan pergi ke pemandian air panas bersama keluarga, tapi pekerjaan jadi sibuk sehingga saya belum mengambil cuti. Saya tidak tahu bisa pergi atau tidak."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]の 連休[れんきゅう]の 予定[よてい]は どうですか。",
+            promptId: "Bagaimana kondisi rencana liburan panjang laki-laki itu?",
+            options: [
+              "もう 休暇[きゅうか]を 取[と]って、ホテルも 予約[よやく]しました。",
+              "温泉[おんせん]に 行[い]くのを やめて、一人[ひとり]で 帰国[きこく]します。",
+              "温泉[おんせん]に 行[い]く 予定[よてい]でしたが、仕事[しごと]で 行[い]けるか わかりません。",
+              "家族[かぞく]が 忙[いそが]しいので、家[いえ]で 休[やす]む ことに しました。"
+            ],
+            optionsRomaji: [
+              "Mou kyuuka o totte, hoteru mo yoyakushimashita.",
+              "Onsen ni iku no o yamete, hitori de kikokushimasu.",
+              "Onsen ni iku yotei deshita ga, shigoto de ikeru ka wakarimasen.",
+              "Kazoku ga isogashii node, ie de yasumu koto ni shimashita."
+            ],
+            optionsId: [
+              "Sudah mengambil cuti dan juga memesan hotel.",
+              "Membatalkan pergi ke onsen lalu pulang ke negara asal sendirian.",
+              "Semula dijadwalkan pergi ke onsen, tetapi karena pekerjaan belum tahu bisa pergi atau tidak.",
+              "Karena keluarga sibuk, diputuskan beristirahat di rumah."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Bentuk lampau 「予定だったんですが」 + 「まだ休暇を取っていない」 menunjukkan rencana onsen terancam batal karena kesibukan kerja.",
+            explain: "Nuansa 「V辞書形 + 予定だったんですが」 mengisyaratkan rencana awal kini tidak pasti terwujud akibat kendala baru (belum ambil cuti karena sibuk).",
+            optionExplains: [
+              "A salah: Ia jelas mengatakan belum mengambil cuti (まだ休暇を取っていません).",
+              "B salah: Tidak ada pembicaraan soal pulang ke negara asal.",
+              "C benar: Menangkap tepat kontras rencana awal 「行く予定だった」 dan ketidakpastian akibat pekerjaan.",
+              "D salah: Yang sibuk adalah pekerjaannya sendiri, bukan keluarganya."
+            ]
+          }
+        ]
+      },
+      {
+        session: 3,
+        label: "Tantangan Gaya Ujian",
+        title: "Bab 31 (Sesi 3): Tantangan Niat vs Jadwal & Jebakan Waktu",
+        grammarFocus: "意向形 / ～つもりです / ～予定です / まだ～ていません",
+        questions: [
+          {
+            id: "ch31_s3_1",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Panitia pesta membicarakan apa yang sudah selesai dan kapan sisa tugas akan dikerjakan untuk pernikahan teman.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "木村[きむら]さんの 結婚式[けっこんしき]の 準備[じゅんび]、何[なに]が 終[お]わって いますか。",
+                id: "Persiapan pernikahan Kimura, apa saja yang sudah selesai?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "お祝[いわ]いの プレゼントは もう 買[か]いました。でも、スピーチの 作文[さくぶん]は まだ 書[か]いて いません。",
+                id: "Hadiah ucapan selamat sudah saya beli. Tapi, naskah pidatonya belum saya tulis."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "じゃ、今日[きょう] 書[か]く 予定[よてい]ですか。",
+                id: "Kalau begitu, apakah dijadwalkan menulis hari ini?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "いえ、今晩[こんばん]は 兄[あに]と 食事[しょくじ]に 行[い]くので、明日[あした]の 朝[あさ] 早[はや]く 起[お]きて 書[か]こうと 思[おも]って います。",
+                id: "Tidak, malam ini saya pergi makan dengan kakak laki-laki, jadi besok pagi saya berencana bangun pagi untuk menulisnya."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 明日[あした]の 朝[あさ]、何[なに]を しますか。",
+            promptId: "Apa yang akan dilakukan laki-laki itu besok pagi?",
+            options: [
+              "結婚式[けっこんしき]の プレゼントを 買[か]います。",
+              "兄[あに]と 食事[しょくじ]に 行[い]きます。",
+              "スピーチの 作文[さくぶん]を 書[か]きます。",
+              "木村[きむら]さんに 電話[でんわ]を かけます。"
+            ],
+            optionsRomaji: [
+              "Kekkonshiki no purezento o kaimasu.",
+              "Ani to shokuji ni ikimasu.",
+              "Supiichi no sakubun o kakimasu.",
+              "Kimura-san ni denwa o kakemasu."
+            ],
+            optionsId: [
+              "Membeli hadiah pernikahan.",
+              "Pergi makan bersama kakak laki-laki.",
+              "Menulis naskah pidato.",
+              "Menelepon Kimura."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Hadiah sudah dibeli, malam ini makan bersama kakak, sehingga besok pagi ia berencana menulis naskah pidato (明日の朝…書こうと思っています).",
+            explain: "Soal gaya ujian menguji pengecoh waktu: masa lampau (買いました), malam ini (食事に行く), dan target pertanyaan yaitu besok pagi (作文を書こうと思っています).",
+            optionExplains: [
+              "A salah: Hadiah pernikahan sudah dibeli sebelumnya.",
+              "B salah: Makan dengan kakak adalah agenda malam ini (今晩), bukan besok pagi.",
+              "C benar: Tepat menyatakan rencana besok pagi untuk menulis naskah pidato.",
+              "D salah: Menelepon Kimura tidak disebut dalam dialog."
+            ]
+          },
+          {
+            id: "ch31_s3_2",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Seorang teman melihat brosur kursus dan mengajak ikut mendaftar kelas tenis bulan depan secara santai.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "来月[らいげつ]から テニス教室[きょうしつ]に 申[もう]し込[こ]もうと 思[おも]って いるんだけど、一緒[いっしょ]に どう？",
+                id: "Mulai bulan depan aku berencana mendaftar kelas tenis nih, gimana kalau bareng?"
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 何[なん]と 答[こた]えますか。",
+            promptId: "Apa respons yang paling tepat dari perempuan itu?",
+            options: [
+              "いいね！ わたしも ちょうど 運動[うんどう]を 始[はじ]めようと 思[おも]って いたんだ。",
+              "うん、きのうの 試合[しあい]は とても 面白[おもしろ]かったね。",
+              "ええ、もう 2年間[にねんかん] テニスを 習[なら]って いません。",
+              "すみません、テニスコートは 駅[えき]の 反対側[はんたいがわ]です。"
+            ],
+            optionsRomaji: [
+              "Ii ne! Watashi mo choudo undou o hajimeyou to omotte itanda.",
+              "Un, kinou no shiai wa totemo omoshirokatta ne.",
+              "Ee, mou ninenkan tenisu o naratte imasen.",
+              "Sumimasen, tenisukooto wa eki no hantaigawa desu."
+            ],
+            optionsId: [
+              "Ide bagus! Aku juga kebetulan berencana mau mulai berolahraga.",
+              "Ya, pertandingan kemarin sangat seru ya.",
+              "Ya, sudah 2 tahun saya tidak belajar tenis.",
+              "Maaf, lapangan tenis ada di seberang stasiun."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Ajakan santai 「申し込もうと思っているんだけど、一緒にどう？」 dijawab serasi dengan antusiasme dan niat serupa 「始めようと思っていたんだ」.",
+            explain: "Dalam bentuk kasual, ajakan 「～ようと思っているんだけど、一緒にどう？」 menuntut jawaban persetujuan/penolakan rencana, bukan cerita masa lalu atau petunjuk arah.",
+            optionExplains: [
+              "A benar: Menyetujui ajakan sekaligus menjelaskan niat pribadi dengan 「始めようと思っていた」.",
+              "B salah: Membahas pertandingan kemarin, tidak menanggapi ajakan mendaftar kelas.",
+              "C salah: Menyatakan lama tidak berlatih saja tidak menjawab ajakan 「一緒にどう？」.",
+              "D salah: Memberi tahu letak lapangan tenis tidak nyambung."
+            ]
+          },
+          {
+            id: "ch31_s3_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Di kantor cabang, manajer dan staf membicarakan perubahan jadwal kedatangan presiden direktur dari kantor pusat.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "本社[ほんしゃ]の 社長[しゃちょう]は 何曜日[なんようび]に こちらへ 来[く]る 予定[よてい]ですか。",
+                id: "Presiden direktur kantor pusat dijadwalkan datang ke sini hari apa?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "水曜日[すいようび]の 午後[ごご] 来[く]る 予定[よてい]でしたが、さっき 連絡[れんらく]が あって、木曜日[もくようび]の 午前[ごぜん]に 変[か]わりました。",
+                id: "Semula dijadwalkan datang Rabu sore, tetapi barusan ada kabar bahwa jadwalnya berubah menjadi Kamis pagi."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "そうですか。では、会議室[かいぎしつ]の 予約[よやく]も 変[か]えなければ なりませんね。",
+                id: "Begitu ya. Kalau begitu, reservasi ruang rapatnya juga harus diubah ya."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "はい、まだ 変更[へんこう]して いませんから、これから すぐ 予約[よやく]し直[なお]す つもりです。",
+                id: "Ya, karena belum saya ubah, mulai sekarang saya berniat langsung memesannya ulang."
+              }
+            ],
+            prompt: "社長[しゃちょう]は いつ 来[き]ますか。そして、女[おんな]の 人[ひと]は これから 何[なに]を しますか。",
+            promptId: "Kapan presiden direktur datang, dan apa yang akan dilakukan perempuan itu setelah ini?",
+            options: [
+              "水曜日[すいようび]の 午後[ごご]に 来[き]るので、資料[しりょう]を 印刷[いんさつ]します。",
+              "木曜日[もくようび]の 午後[ごご]に 来[き]るので、本社[ほんしゃ]へ 連絡[れんらく]します。",
+              "水曜日[すいようび]の 午前[ごぜん]に 来[き]るので、空港[くうこう]へ 迎[むか]えに 行[い]きます。",
+              "木曜日[もくようび]の 午前[ごぜん]に 来[き]るので、会議室[かいぎしつ]を 予約[よやく]し直[なお]します。"
+            ],
+            optionsRomaji: [
+              "Suiyoubi no gogo ni kuru node, shiryou o insatsushimasu.",
+              "Mokuyoubi no gogo ni kuru node, honsha e renrakushimasu.",
+              "Suiyoubi no gozen ni kuru node, kuukou e mukae ni ikimasu.",
+              "Mokuyoubi no gozen ni kuru node, kaigishitsu o yoyakushinaoshimasu."
+            ],
+            optionsId: [
+              "Datang Rabu sore, jadi mencetak dokumen.",
+              "Datang Kamis sore, jadi menghubungi kantor pusat.",
+              "Datang Rabu pagi, jadi menjemput ke bandara.",
+              "Datang Kamis pagi, jadi memesan ulang ruang rapat."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Jadwal berubah dari Rabu sore ke Kamis pagi (木曜日の午前), dan karena belum diubah, ia berniat memesan ulang ruang rapat (予約し直すつもりです).",
+            explain: "Soal ini menggabungkan koreksi jadwal (水曜午後 → 木曜午前) dan aksi yang belum dilakukan (まだ変更していません → 予約し直すつもりです).",
+            optionExplains: [
+              "A salah: Rabu sore adalah jadwal lama sebelum berubah, dan bukan mencetak dokumen.",
+              "B salah: Waktunya Kamis pagi, bukan sore, dan tindakannya memesan ulang ruang rapat.",
+              "C salah: Baik hari maupun aksinya tidak sesuai percakapan.",
+              "D benar: Merangkum tepat jadwal baru (Kamis pagi) serta niat memesan ulang ruang rapat."
+            ]
+          },
+          {
+            id: "ch31_s3_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Dua mahasiswa membahas rencana Mori berhenti kerja paruh waktu demi fokus pada skripsi.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "森[もり]さん、アルバイトを 辞[や]めるって 本当[ほんとう]ですか。",
+                id: "Mori, benarkah kamu akan berhenti dari kerja paruh waktu?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "ええ、今月[こんげつ] いっぱいで 辞[や]める つもりです。来月[らいげつ]から 卒業論文[そつぎょうろんぶん]に 集中[しゅうちゅう]しようと 思[おも]って います。",
+                id: "Ya, saya berniat berhenti akhir bulan ini. Mulai bulan depan saya berencana fokus pada skripsi."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "もう 店長[てんちょう]に 話[はな]しましたか。",
+                id: "Apakah kamu sudah bicara dengan kepala toko?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "いえ、まだ 話[はな]して いません。今日[きょう] 仕事[しごと]が 終[お]わった あと、相談[そうだん]する 予定[よてい]です。",
+                id: "Belum, saya belum bicara. Hari ini setelah kerja selesai, saya dijadwalkan berkonsultasi dengannya."
+              }
+            ],
+            prompt: "森[もり]さんに ついて 正[ただ]しいのは どれですか。",
+            promptId: "Pernyataan manakah yang benar mengenai Mori?",
+            options: [
+              "もう 店長[てんちょう]に 辞[や]める ことを 伝[つた]えました。",
+              "今月[こんげつ]で バイトを 辞[や]める つもりだが、店長[てんちょう]には まだ 話[はな]して いない。",
+              "来月[らいげつ]も 卒業論文[そつぎょうろんぶん]を 書[か]きながら アルバイトを 続[つづ]けます。",
+              "今日[きょう]から アルバイトを 休[やす]んで 論文[ろんぶん]を 書[か]く 予定[よてい]です。"
+            ],
+            optionsRomaji: [
+              "Mou tenchou ni yameru koto o tsutaemashita.",
+              "Kongetsu de baito o yameru tsumori da ga, tenchou ni wa mada hanashite inai.",
+              "Raigetsu mo sotsugyou ronbun o kakinagara arubaito o tsuzukemasu.",
+              "Kyou kara arubaito o yasunde ronbun o kaku yotei desu."
+            ],
+            optionsId: [
+              "Sudah memberi tahu kepala toko tentang berhenti kerja.",
+              "Berniat berhenti kerja paruh waktu bulan ini, tetapi belum bicara ke kepala toko.",
+              "Bulan depan pun tetap melanjutkan kerja paruh waktu sambil menulis skripsi.",
+              "Dijadwalkan libur kerja mulai hari ini untuk menulis skripsi."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Mori berniat berhenti akhir bulan ini (今月いっぱいで辞めるつもり) namun belum berbicara kepada kepala toko (まだ話していません).",
+            explain: "Pertanyaan ini menguji ketepatan menangkap dua status berbeda: niat yang sudah mantap (辞めるつもり) versus tindakan pelaporan yang belum dilakukan (まだ話していません).",
+            optionExplains: [
+              "A salah: Ia jelas menjawab 「まだ話していません」.",
+              "B benar: Menggabungkan tepat niat berhenti bulan ini dan fakta belum melapor ke kepala toko.",
+              "C salah: Bulan depan ia justru ingin fokus pada skripsi (集中しようと思っています).",
+              "D salah: Hari ini ia masih bekerja karena akan berkonsultasi setelah pekerjaan selesai."
+            ]
+          }
+        ]
+      }
     ]
   };
 
@@ -477,6 +959,474 @@
           "B salah: Tidak ada rencana membatalkan pertemuan hari ini.",
           "C benar: Mereka sepakat menunggu sedikit lagi di tempat tunggu (もう少し待ったほうがいいですね).",
           "D salah: Tidak disebutkan naik taksi atau pulang ke rumah."
+        ]
+      }
+    ],
+    extraSessions: [
+      {
+        session: 2,
+        label: "Situasi Sehari-hari / Kerja",
+        title: "Bab 32 (Sesi 2): Saran Kesehatan, Cuaca & Persiapan Kerja",
+        grammarFocus: "V-た / V-ない + ほうがいいです / ～でしょう / ～かもしれません",
+        questions: [
+          {
+            id: "ch32_s2_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Seorang rekan kerja sering lembur hingga larut malam dan terlihat sangat mengantuk.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "最近[さいきん]、毎日[まいにち] 夜[よる] 遅[おそ]くまで 働[はたら]いて いて、とても 眠[ねむ]いんです。",
+                id: "Akhir-akhir ini saya bekerja sampai larut malam setiap hari, jadi sangat mengantuk."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 何[なん]と 言[い]いますか。",
+            promptId: "Apa yang sebaiknya dikatakan oleh perempuan itu?",
+            options: [
+              "じゃあ、コーヒーを もっと 飲[の]まない ほうが いいですよ。",
+              "もう すぐ 晴[は]れるでしょうから、散歩[さんぽ]しましょう。",
+              "夜[よる] 遅[おそ]くまで ゲームを しても 大丈夫[だいじょうぶ]でしょう。",
+              "あまり 無理[むり]を しない ほうが いいですよ。早[はや]く 帰[かえ]って 休[やす]んで ください。"
+            ],
+            optionsRomaji: [
+              "Jaa, koohii o motto nomanai hou ga ii desu yo.",
+              "Mou sugu hareru deshou kara, sanposhimashou.",
+              "Yoru osoku made geemu o shitemo daijoubu deshou.",
+              "Amari muri o shinai hou ga ii desu yo. Hayaku kaette yasunde kudasai."
+            ],
+            optionsId: [
+              "Kalau begitu, sebaiknya jangan minum kopi lagi.",
+              "Karena sebentar lagi akan cerah, ayo jalan-jalan.",
+              "Meski main game sampai larut malam tidak apa-apa kan.",
+              "Sebaiknya jangan terlalu memaksakan diri. Cepatlah pulang dan beristirahat."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Keluhan kelelahan dan kurang tidur ditanggapi dengan saran empatik 「あまり無理をしないほうがいいですよ」.",
+            explain: "Pola 「V-ない + ほうがいいです」 dipakai untuk memberi saran agar tidak melakukan sesuatu yang membahayakan kesehatan, seperti 「無理をしないほうがいい」.",
+            optionExplains: [
+              "A salah: Saran berhenti minum kopi tidak menyelesaikan kelelahan kerja lembur.",
+              "B salah: Berbicara soal cuaca cerah dan jalan-jalan tidak relevan dengan keluhan kurang tidur.",
+              "C salah: Justru mendorong begadang lebih lama.",
+              "D benar: Memberi saran logis dan peduli untuk tidak memaksakan diri serta cepat beristirahat."
+            ]
+          },
+          {
+            id: "ch32_s2_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Dua rekan kerja memeriksa cuaca sebelum berangkat menemui klien di luar kantor.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "午後[ごご]から 会議[かいぎ]の ために 出[で]かけますが、外[そと]は 風[かぜ]が 強[つよ]いですね。",
+                id: "Siang ini kita keluar untuk rapat, di luar anginnya kencang ya."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "ええ、天気予報[てんきよほう]に よると、夕方[ゆうがた]から 雨[あめ]が 降[ふ]るかもしれません。傘[かさ]を 持[も]って 行[い]った ほうが いいですよ。",
+                id: "Ya, menurut prakiraan cuaca, mulai sore mungkin turun hujan. Sebaiknya kita bawa payung."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "そうですね。それに、電車[でんしゃ]が 混[こ]むかもしれませんから、早[はや]めに 出[で]ましょうか。",
+                id: "Betul juga. Selain itu, keretanya mungkin akan penuh, jadi bagaimana kalau berangkat lebih awal?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "はい、15分[じゅうごふん] 早[はや]く 会社[かいしゃ]を 出[で]た ほうが いいでしょう。",
+                id: "Ya, sebaiknya kita keluar kantor 15 menit lebih awal."
+              }
+            ],
+            prompt: "二人[ふたり]は これから どう しますか。",
+            promptId: "Apa yang akan dilakukan mereka berdua setelah ini?",
+            options: [
+              "傘[かさ]を 持[も]って、早[はや]めに 会社[かいしゃ]を 出[で]ます。",
+              "雨[あめ]が 止[や]むまで 会社[かいしゃ]で 待[ま]ちます。",
+              "会議[かいぎ]を 休[やす]んで、オンラインで 話[はな]します。",
+              "傘[かさ]を 買[か]わないで、タクシーで 駅[えき]へ 行[い]きます。"
+            ],
+            optionsRomaji: [
+              "Kasa o motte, hayame ni kaisha o demasu.",
+              "Ame ga yamu made kaisha de machimasu.",
+              "Kaigi o yasunde, onrain de hanashimasu.",
+              "Kasa o kawanaide, takushii de eki e ikimasu."
+            ],
+            optionsId: [
+              "Membawa payung dan berangkat dari kantor lebih awal.",
+              "Menunggu di kantor sampai hujan berhenti.",
+              "Meliburkan rapat dan berbicara secara daring.",
+              "Tidak membeli payung dan pergi ke stasiun naik taksi."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Mereka sepakat membawa payung karena mungkin hujan (雨が降るかもしれません) dan keluar kantor lebih awal karena kereta mungkin penuh (電車が混むかもしれません).",
+            explain: "Dua kemungkinan 「～かもしれません」 menghasilkan dua tindakan pencegahan dengan 「～たほうがいい」: membawa payung dan berangkat 15 menit lebih cepat.",
+            optionExplains: [
+              "A benar: Menggabungkan kedua keputusan mereka dalam percakapan.",
+              "B salah: Hujan bahkan belum turun; mereka tetap berangkat rapat.",
+              "C salah: Tidak ada rencana membatalkan atau mengganti rapat menjadi daring.",
+              "D salah: Mereka berencana naik kereta, bukan taksi."
+            ]
+          },
+          {
+            id: "ch32_s2_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Di ruang kesehatan perusahaan, perawat menasihati karyawan yang baru sembuh dari influenza.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "熱[ねつ]は 下[さ]がりましたか。",
+                id: "Apakah demamnya sudah turun?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "はい、でも まだ せきが 少[すこ]し 出[で]ます。明日[あした]、大切[たいせつ]な プレゼンが あるんですが…。",
+                id: "Ya, tapi batuknya masih keluar sedikit. Besok ada presentasi penting sih..."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "インフルエンザだったんですから、今週[こんしゅう]は まだ 会社[かいしゃ]に 来[こ]ない ほうが いいですよ。他[ほか]の 人[ひと]に うつるかもしれません。",
+                id: "Karena Anda terkena influenza, minggu ini sebaiknya jangan datang ke kantor dulu. Bisa jadi menular ke orang lain."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "わかりました。上司[じょうし]に 電話[でんわ]して 相談[そうだん]します。",
+                id: "Baik, saya akan menelepon atasan untuk berkonsultasi."
+              }
+            ],
+            prompt: "看護師[かんごし]は どうして 会社[かいしゃ]に 来[こ]ない ほうが いいと 言[い]いましたか。",
+            promptId: "Mengapa perawat mengatakan sebaiknya tidak datang ke kantor?",
+            options: [
+              "明日[あした]の プレゼンが 中止[ちゅうし]に なったから。",
+              "薬[くすり]を 飲[の]むと とても 眠[ねむ]く なるから。",
+              "他[ほか]の 人[ひと]に インフルエンザが うつる 可能性[かのうせい]が あるから。",
+              "熱[ねつ]が まだ 39度[さんじゅうきゅうど]も あるから。"
+            ],
+            optionsRomaji: [
+              "Ashita no purezen ga chuushi ni natta kara.",
+              "Kusuri o nomu to totemo nemuku naru kara.",
+              "Hoka no hito ni infuruenza ga utsuru kanousei ga aru kara.",
+              "Netsu ga mada sanjuukyuudo mo aru kara."
+            ],
+            optionsId: [
+              "Karena presentasi besok dibatalkan.",
+              "Karena minum obat membuat sangat mengantuk.",
+              "Karena ada kemungkinan influenza menular ke orang lain.",
+              "Karena demamnya masih setinggi 39 derajat."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Perawat menyarankan tidak masuk kerja minggu ini karena mungkin menular ke orang lain (他の人にうつるかもしれません).",
+            explain: "Alasan saran 「来ないほうがいいですよ」 langsung dijelaskan oleh kalimat berikutnya dengan pola dugaan 「うつるかもしれません」.",
+            optionExplains: [
+              "A salah: Presentasi tetap ada; belum dibatalkan.",
+              "B salah: Efek mengantuk dari obat tidak dibahas.",
+              "C benar: 「他の人にうつるかもしれません」 bermakna ada kemungkinan menular ke orang lain.",
+              "D salah: Laki-laki itu sudah menjawab bahwa demamnya sudah turun."
+            ]
+          },
+          {
+            id: "ch32_s2_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Dua teman memprediksi pertandingan sepak bola tim mereka melawan tim kuat besok.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "明日[あした]の サッカーの 試合[しあい]、ぼくたちの チームは 勝[か]てるでしょうか。",
+                id: "Pertandingan sepak bola besok, kira-kira tim kita bisa menang tidak ya?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "相手[あいて]の チームは 強[つよ]いから 難[むずか]しいかもしれません。でも、みんな 毎日[まいにち] 練習[れんしゅう]したから、いい 試合[しあい]に なるでしょう。",
+                id: "Karena tim lawan kuat, mungkin sulit. Tapi semua orang berlatih setiap hari, jadi pasti akan menjadi pertandingan yang bagus."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 明日[あした]の 試合[しあい]に ついて どう 思[おも]って いますか。",
+            promptId: "Bagaimana pendapat perempuan itu mengenai pertandingan besok?",
+            options: [
+              "相手[あいて]が 弱[よわ]いので、絶対[ぜったい]に 勝[か]てると 確信[かくしん]して いる。",
+              "勝[か]つのは 簡単[かんたん]ではないかもしれないが、いい 試合[しあい]に なると 思[おも]って いる。",
+              "練習[れんしゅう]が 足[た]りないので、試合[しあい]に 出[で]ない ほうが いいと 思[おも]って いる。",
+              "明日[あした]は 大雨[おおあめ]なので、試合[しあい]が なくなるだろうと 思[おも]って いる。"
+            ],
+            optionsRomaji: [
+              "Aite ga yowai node, zettai ni kateru to kakushinshite iru.",
+              "Katsu no wa kantan dewa nai kamoshirenai ga, ii shiai ni naru to omotte iru.",
+              "Renshuu ga tarinai node, shiai ni denai hou ga ii to omotte iru.",
+              "Ashita wa ooame na node, shiai ga nakunaru darou to omotte iru."
+            ],
+            optionsId: [
+              "Yakin pasti menang karena lawan lemah.",
+              "Menang mungkin tidak mudah, tapi ia berpikir pertandingan akan berlangsung bagus.",
+              "Berpikir sebaiknya tidak ikut bertanding karena kurang latihan.",
+              "Mengira pertandingan batal karena besok hujan lebat."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Perempuan itu memakai 「難しいかもしれません」 (mungkin sulit menang) dan 「いい試合になるでしょう」 (pasti jadi pertandingan bagus).",
+            explain: "Perhatikan perbedaan tingkat keyakinan: ketidakpastian hasil menang memakai 「かもしれません」, sementara keyakinan atas usaha latihan tim memakai 「でしょう」.",
+            optionExplains: [
+              "A salah: Ia justru menyebut tim lawan kuat (相手のチームは強い).",
+              "B benar: Merangkum tepat dua nuansa 「かもしれません」 dan 「でしょう」.",
+              "C salah: Tim justru sudah berlatih setiap hari.",
+              "D salah: Cuaca tidak dibicarakan sama sekali."
+            ]
+          }
+        ]
+      },
+      {
+        session: 3,
+        label: "Tantangan Gaya Ujian",
+        title: "Bab 32 (Sesi 3): Tantangan Tingkat Keyakinan & Saran Kontekstual",
+        grammarFocus: "～ほうがいいです / ～でしょう / ～かもしれません",
+        questions: [
+          {
+            id: "ch32_s3_1",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Penumpang bertanya kepada petugas stasiun mengenai keberangkatan kereta ekspres saat angin kencang.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "すみません、大阪[おおさか]行[ゆ]きの 特急[とっきゅう]は 定刻[ていこく]どおりに 出[で]ますか。",
+                id: "Permisi, apakah kereta ekspres tujuan Osaka berangkat tepat waktu?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "今[いま] 南[みなみ]の 方[ほう]で 強[つよ]い 風[かぜ]が 吹[ふ]いて いますから、10分[じゅっぷん]ぐらい 遅[おく]れるかもしれません。",
+                id: "Saat ini di arah selatan bertiup angin kencang, jadi mungkin terlambat sekitar 10 menit."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "そうですか。そのあと 止[と]まる ことも ありますか。",
+                id: "Begitu ya. Setelah itu apakah ada kemungkinan berhenti beroperasi?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "夕方[ゆうがた]には 風[かぜ]が 弱[よわ]く なるでしょうから、止[と]まる ことは ないと 思[おも]いますよ。ただ、駅[えき]の 中[なか]は 冷[ひ]えますから、上着[うわぎ]を 着[き]て 待[ま]った ほうが いいですよ。",
+                id: "Karena menjelang sore anginnya akan melemah, saya rasa tidak sampai berhenti. Hanya saja, di dalam stasiun dingin, jadi sebaiknya menunggu sambil memakai jaket."
+              }
+            ],
+            prompt: "駅員[えきいん]の 説明[せつめい]に 合[あ]って いるのは どれですか。",
+            promptId: "Manakah yang sesuai dengan penjelasan petugas stasiun?",
+            options: [
+              "特急[とっきゅう]は 風[かぜ]のため 今日[きょう]は 全部[ぜんぶ] 止[と]まります。",
+              "特急[とっきゅう]は 遅[おく]れないで、時間[じかん]どおりに 出発[しゅっぱつ]します。",
+              "夕方[ゆうがた]から 風[かぜ]が もっと 強[つよ]く なるので、帰[かえ]らない ほうが いいです。",
+              "少[すこ]し 遅[おく]れる 可能性[かのうせい]は あるが、止[と]まる ことは ないだろう。"
+            ],
+            optionsRomaji: [
+              "Tokkyuu wa kaze no tame kyou wa zenbu tomarimasu.",
+              "Tokkyuu wa okurenaide, jikandoori ni shuppatsushimasu.",
+              "Yuugata kara kaze ga motto tsuyoku naru node, kaeranai hou ga ii desu.",
+              "Sukoshi okureru kanousei wa aru ga, tomaru koto wa nai darou."
+            ],
+            optionsId: [
+              "Kereta ekspres berhenti semua hari ini karena angin.",
+              "Kereta ekspres tidak terlambat dan berangkat tepat waktu.",
+              "Karena mulai sore angin makin kencang, sebaiknya tidak pulang.",
+              "Ada kemungkinan terlambat sedikit, tetapi diperkirakan tidak akan berhenti."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Petugas memprediksi kemungkinan telat 10 menit (遅れるかもしれません) tetapi meyakini tidak akan berhenti karena angin mereda sore nanti (止まることはないと思います).",
+            explain: "Bandingkan dua prediksi petugas: keterlambatan ringan bersifat kemungkinan (～かもしれません), sedangkan berhentinya operasi kereta ditepis karena angin akan melemah (弱くなるでしょう).",
+            optionExplains: [
+              "A salah: Petugas menyatakan kereta tidak sampai berhenti (止まることはない).",
+              "B salah: Ada kemungkinan telat sekitar 10 menit.",
+              "C salah: Menjelang sore angin justru diperkirakan melemah (弱くなるでしょう).",
+              "D benar: Merangkum tepat dua poin dugaan petugas stasiun."
+            ]
+          },
+          {
+            id: "ch32_s3_2",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Seorang pengendara mendengar bunyi aneh dari mesin mobilnya dan ragu apakah aman mengemudi.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "さっきから 車[くるま]の エンジンから おかしな 音[おと]が するんです。このまま 運転[うんてん]しても 大丈夫[だいじょうぶ]でしょうか。",
+                id: "Dari tadi mesin mobil mengeluarkan suara aneh. Kalau tetap menyetir begini kira-kira aman tidak ya?"
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 何[なん]と 言[い]いますか。",
+            promptId: "Apa yang sebaiknya dikatakan laki-laki itu?",
+            options: [
+              "音[おと]が 静[しず]かですから、すぐ 帰[かえ]れるでしょう。",
+              "車[くるま]を 買[か]わない ほうが いいと 思[おも]いますよ。",
+              "危[あぶ]ないかもしれませんから、運転[うんてん]しない ほうが いいですよ。",
+              "エンジンが 新[あたら]しいので、もっと 速[はや]く 走[はし]った ほうが いいです。"
+            ],
+            optionsRomaji: [
+              "Oto ga shizuka desu kara, sugu kaereru deshou.",
+              "Kuruma o kawanai hou ga ii to omoimasu yo.",
+              "Abunai kamoshiremasen kara, unten shinai hou ga ii desu yo.",
+              "Enjin ga atarashii node, motto hayaku hashitta hou ga ii desu."
+            ],
+            optionsId: [
+              "Karena suaranya tenang, pasti bisa segera pulang.",
+              "Saya rasa sebaiknya jangan membeli mobil.",
+              "Karena mungkin berbahaya, sebaiknya jangan menyetir.",
+              "Karena mesinnya baru, sebaiknya melaju lebih cepat."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Keluhan suara mesin aneh dijawab dengan peringatan kemungkinan bahaya 「危ないかもしれませんから」 dan saran 「運転しないほうがいいですよ」.",
+            explain: "Menggabungkan alasan dugaan 「危ないかもしれません」 dan saran larangan halus 「運転しないほうがいいです」 sangat tepat untuk situasi keselamatan.",
+            optionExplains: [
+              "A salah: Bertentangan dengan keluhan suara mesin yang aneh (おかしな音).",
+              "B salah: Masalahnya bukan membeli mobil, melainkan menyetir mobil yang bermasalah.",
+              "C benar: Alasan dan saran keselamatan tepat sasaran.",
+              "D salah: Memacu kendaraan saat mesin berbunyi aneh sangat tidak masuk akal."
+            ]
+          },
+          {
+            id: "ch32_s3_3",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Dua mahasiswa membahas strategi belajar malam ini menjelang ujian tiga hari lagi.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "試験[しけん]まで あと 3日[みっか]ですね。合格[ごうかく]できるでしょうか。",
+                id: "Tinggal 3 hari lagi menuju ujian ya. Kira-kira bisa lulus tidak ya?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "毎日[まいにち] コツコツ 勉強[べんきょう]して いたから、きっと 合格[ごうかく]できるでしょう。",
+                id: "Karena kamu belajar sedikit demi sedikit setiap hari, pasti bisa lulus kok."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "でも、まだ 漢字[かんじ]が 少[すこ]し 心配[しんぱい]です。今夜[こんや]、徹夜[てつや]して 全部[ぜんぶ] 覚[おぼ]えた ほうが いいでしょうか。",
+                id: "Tapi saya masih agak khawatir dengan Kanji. Malam ini, apakah sebaiknya begadang semalaman menghafal semuanya?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "いえ、徹夜[てつや]は しない ほうが いいですよ。眠[ねむ]くて 試験[しけん]の 日[ひ]に 失敗[しっぱい]するかもしれません。苦手[にがて]な 漢字[かんじ]だけ 復習[ふくしゅう]して、早[はや]く 寝[ね]ましょう。",
+                id: "Tidak, sebaiknya jangan begadang. Nanti mengantuk dan bisa-bisa gagal di hari ujian. Ulangi saja Kanji yang sulit, lalu tidur cepat."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 今夜[こんや]、どう する ほうが いいですか。",
+            promptId: "Apa yang sebaiknya dilakukan perempuan itu malam ini?",
+            options: [
+              "苦手[にがて]な 漢字[かんじ]だけ 復習[ふくしゅう]して、早[はや]く 寝[ね]ます。",
+              "朝[あさ]まで 寝[ね]ないで、全部[ぜんぶ]の 漢字[かんじ]を 覚[おぼ]えます。",
+              "何[なに]も 勉強[べんきょう]しないで、すぐ 寝[ね]ます。",
+              "試験[しけん]を 受[う]けるのを あきらめます。"
+            ],
+            optionsRomaji: [
+              "Nigatena kanji dake fukushuushite, hayaku nemasu.",
+              "Asa made nenaide, zenbu no kanji o oboemasu.",
+              "Nanimo benkyoushinaide, sugu nemasu.",
+              "Shiken o ukeru no o akiramemasu."
+            ],
+            optionsId: [
+              "Mengulang Kanji yang dirasa sulit saja lalu tidur cepat.",
+              "Tidak tidur sampai pagi dan menghafal semua Kanji.",
+              "Tidak belajar apa pun dan langsung tidur.",
+              "Menyerah untuk mengikuti ujian."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Laki-laki itu melarang begadang karena bisa gagal akibat mengantuk, lalu menyarankan mengulang Kanji yang sulit saja dan cepat tidur.",
+            explain: "Perhatikan perubahan arah saran: perempuan bertanya apakah harus begadang (徹夜して覚えたほうがいいでしょうか), lalu ditolak tegas dengan 「徹夜はしないほうがいいですよ」 dan diganti saran konkret.",
+            optionExplains: [
+              "A benar: Sesuai saran akhir 「苦手な漢字だけ復習して、早く寝ましょう」.",
+              "B salah: Begadang (徹夜) justru dilarang karena berisiko mengantuk saat ujian.",
+              "C salah: Tetap disarankan mengulang Kanji yang lemah, bukan tidak belajar sama sekali.",
+              "D salah: Laki-laki itu justru yakin temannya akan lulus (きっと合格できるでしょう)."
+            ]
+          },
+          {
+            id: "ch32_s3_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Seorang anak bertanya tentang cuaca dan suhu di gunung kepada ibunya sebelum berangkat.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "お母[かあ]さん、山[やま]の 上[うえ]は まだ 寒[さむ]いでしょうか。",
+                id: "Ibu, di atas gunung kira-kira masih dingin tidak ya?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "街[まち]は 暖[あたた]かいけれど、山[やま]の 上[うえ]は 夜[よる]になると かなり 冷[ひ]えるでしょう。風邪[かぜ]を ひくかもしれませんから、厚[あつ]い セーターも 持[も]って 行[い]った ほうが いいわよ。",
+                id: "Di kota memang hangat, tapi di atas gunung kalau malam pasti cukup dingin. Karena mungkin bisa masuk angin, sebaiknya bawa sweter tebal juga ya."
+              }
+            ],
+            prompt: "お母[かあ]さんが 言[い]いたい ことは 何[なに]ですか。",
+            promptId: "Apa maksud yang ingin disampaikan ibu?",
+            options: [
+              "街[まち]も 山[やま]も 暖[あたた]かいから、薄[うす]い 服[ふく]で 十分[じゅうぶん]だ。",
+              "山[やま]は 冷[ひ]える 可能性[かのうせい]が 高[たか]いので、暖[あたた]かい 服[ふく]を 準備[じゅんび]した ほうが いい。",
+              "風邪[かぜ]を ひいて いるから、山[やま]へ 行[い]かない ほうが いい。",
+              "夜[よる]は 山[やま]の 天気[てんき]が 晴[は]れるので 心配[しんぱい]いらない。"
+            ],
+            optionsRomaji: [
+              "Machi mo yama mo atatakai kara, usui fuku de juubun da.",
+              "Yama wa hieru kanousei ga takai node, atatakai fuku o junbishita hou ga ii.",
+              "Kaze o hiite iru kara, yama e ikanai hou ga ii.",
+              "Yoru wa yama no tenki ga hareru node shinpai iranai."
+            ],
+            optionsId: [
+              "Karena kota dan gunung sama-sama hangat, pakaian tipis sudah cukup.",
+              "Karena di gunung besar kemungkinan dingin, sebaiknya menyiapkan pakaian hangat.",
+              "Karena sedang masuk angin, sebaiknya jangan pergi ke gunung.",
+              "Karena malam hari cuaca di gunung cerah, tidak perlu khawatir."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Ibu mengontraskan kota yang hangat dengan gunung yang cukup dingin saat malam (かなり冷えるでしょう), lalu menyarankan membawa sweter tebal.",
+            explain: "Pernyataan 「冷えるでしょう」 menandakan dugaan kuat, dan 「風邪をひくかもしれませんから、厚いセーターも持って行ったほうがいい」 menegaskan perlunya persiapan pakaian hangat.",
+            optionExplains: [
+              "A salah: Hanya di kota yang hangat; di gunung saat malam akan dingin.",
+              "B benar: Merangkum tepat dugaan suhu dingin di gunung dan saran membawa pakaian hangat.",
+              "C salah: Ia belum masuk angin; ibu hanya memperingatkan kemungkinan masuk angin jika kedinginan.",
+              "D salah: Tidak ada pembahasan soal langit cerah dan tidak perlu khawatir."
+            ]
+          }
         ]
       }
     ]
@@ -726,6 +1676,446 @@
           "D benar: Mencakup larangan mendorong/berlari dan perintah 「落ち着いて歩け！」 menuju 「運動場」."
         ]
       }
+    ],
+    extraSessions: [
+      {
+        session: 2,
+        label: "Situasi Sehari-hari / Kerja",
+        title: "Bab 33 (Sesi 2): Aturan Kantor, Rambu & Titip Pesan Telepon",
+        grammarFocus: "命令形 / 禁止形 / ～という意味です / ～と言っていました / ～と伝えていただけませんか",
+        questions: [
+          {
+            id: "ch33_s2_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Karyawan baru melihat papan tanda bertuliskan Kanji di pintu ruang server dan bertanya artinya kepada senior.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "すみません、あの ドアに 「立入禁止[たちいりきんし]」と 書[か]いて ありますが、どういう 意味[いみ]ですか。",
+                id: "Permisi, di pintu itu tertulis 'Tachiiri Kinshi', apa artinya ya?"
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 何[なん]と 答[こた]えますか。",
+            promptId: "Apa jawaban yang tepat dari perempuan itu?",
+            options: [
+              "「中[なか]に 入[はい]るな」と いう 意味[いみ]ですよ。",
+              "「ここへ 車[くるま]を 止[と]めろ」と いう 意味[いみ]ですよ。",
+              "「だれでも 無料[むりょう]で 入[はい]れる」と いう 意味[いみ]ですよ。",
+              "「ドアを 開[あ]けて おけ」と いう 意味[いみ]ですよ。"
+            ],
+            optionsRomaji: [
+              "'Naka ni hairuna' to iu imi desu yo.",
+              "'Koko e kuruma o tomero' to iu imi desu yo.",
+              "'Daredemo muryou de haireru' to iu imi desu yo.",
+              "'Doa o akete oke' to iu imi desu yo."
+            ],
+            optionsId: [
+              "Artinya 'Jangan masuk ke dalam'.",
+              "Artinya 'Parkirkan mobil di sini'.",
+              "Artinya 'Siapa pun boleh masuk gratis'.",
+              "Artinya 'Biarkan pintu tetap terbuka'."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: 「立入禁止」 berarti dilarang masuk, sehingga dijelaskan dengan bentuk larangan 「中に入るなという意味ですよ」.",
+            explain: "Dalam Bab 33, arti rambu atau papan peringatan sering dijelaskan menggunakan bentuk perintah (命令形) atau larangan (禁止形: V-辞書形 + な) + 「という意味です」.",
+            optionExplains: [
+              "A benar: Tepat menjelaskan makna 「立入禁止」 (Dilarang Masuk).",
+              "B salah: 「車を止めるな」 adalah larangan parkir, bukan 「立入禁止」.",
+              "C salah: Kebalikan dari arti sebenarnya; ini bukan area bebas masuk gratis.",
+              "D salah: Tidak ada hubungannya dengan membiarkan pintu terbuka."
+            ]
+          },
+          {
+            id: "ch33_s2_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Seorang staf menerima telepon dari Pak Tanaka yang menitipkan pesan untuk Ibu Sato karena ia sedang rapat.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "はい、IMCでございます。",
+                id: "Halo, dengan IMC di sini."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "田中[たなか]と 申[もう]しますが、佐藤[さとう]さんは いらっしゃいますか。",
+                id: "Saya Tanaka, apakah Ibu Sato ada di tempat?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "すみません、佐藤[さとう]は 今[いま] 会議中[かいぎちゅう]です。",
+                id: "Maaf, Sato saat ini sedang rapat."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "そうですか。では、「資料[しりょう]の 締[し]め切[き]りは 金曜日[きんようび]の 夕方[ゆうがた]5時[ごじ]に なった」と 伝[つた]えて いただけませんか。",
+                id: "Begitu ya. Kalau begitu, bisakah tolong sampaikan bahwa batas waktu dokumen menjadi hari Jumat sore jam 5?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "かしこまりました。会議[かいぎ]が 終[お]わったら すぐ 伝[つた]えます。",
+                id: "Baik, dimengerti. Setelah rapat selesai akan langsung saya sampaikan."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 会議[かいぎ]が 終[お]わった あと、佐藤[さとう]さんに 何[なに]と 伝[つた]えますか。",
+            promptId: "Apa yang akan disampaikan perempuan itu kepada Sato setelah rapat selesai?",
+            options: [
+              "「金曜日[きんようび]の 5時[ごじ]に 田中[たなか]さんの 会社[かいしゃ]へ 行[い]け」と 伝[つた]えます。",
+              "「田中[たなか]さんが 今日[きょう]の 会議[かいぎ]に 遅[おく]れる」と 伝[つた]えます。",
+              "「資料[しりょう]の 締[し]め切[き]りが 金曜日[きんようび]の 夕方[ゆうがた]5時[ごじ]に なった」と 伝[つた]えます。",
+              "「資料[しりょう]を もう 作[つく]らなくて いい」と 伝[つた]えます。"
+            ],
+            optionsRomaji: [
+              "'Kinyoubi no goji ni Tanaka-san no kaisha e ike' to tsutaemasu.",
+              "'Tanaka-san ga kyou no kaigi ni okureru' to tsutaemasu.",
+              "'Shiryou no shimekiri ga kinyoubi no yuugata goji ni natta' to tsutaemasu.",
+              "'Shiryou o mou tsukuranakute ii' to tsutaemasu."
+            ],
+            optionsId: [
+              "Menyampaikan 'Pergilah ke perusahaan Tanaka jam 5 hari Jumat'.",
+              "Menyampaikan 'Tanaka terlambat ke rapat hari ini'.",
+              "Menyampaikan 'Batas waktu dokumen menjadi Jumat sore jam 5'.",
+              "Menyampaikan 'Tidak usah membuat dokumen lagi'."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Pesan yang dititipkan oleh Pak Tanaka memakai 「～と伝えていただけませんか」 adalah tenggat dokumen menjadi Jumat pukul 5 sore.",
+            explain: "Perhatikan isi kutipan langsung sebelum 「と伝えていただけませんか」: 「資料の締め切りは金曜日の夕方5時になった」.",
+            optionExplains: [
+              "A salah: Bukan perintah mendatangi kantor Tanaka.",
+              "B salah: Yang sedang rapat adalah Sato, dan Tanaka tidak terlambat rapat.",
+              "C benar: Mengutip persis isi pesan titipan Tanaka.",
+              "D salah: Tenggatnya diubah menjadi Jumat jam 5, bukan dibatalkan."
+            ]
+          },
+          {
+            id: "ch33_s2_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Pelatih lari memberikan instruksi tegas kepada para anggota tim sebelum latihan di hari yang panas.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "いいか、今日[きょう]は とても 暑[あつ]い。無理[むり]をして 速[はや]く 走[はし]るな！ 自分[じぶん]の ペースを 守[まも]れ！ それから、30分[さんじゅっぷん]ごとに 必[かなら]ず 水[みず]を 飲[の]め！",
+                id: "Dengar, hari ini sangat panas. Jangan memaksakan diri berlari cepat! Jaga ritmemu sendiri! Lalu, setiap 30 menit pastikan minum air!"
+              }
+            ],
+            prompt: "コーチが 一番[いちばん] 注意[ちゅうい]して いる ことは 何[なに]ですか。",
+            promptId: "Hal apakah yang paling diperingatkan oleh pelatih?",
+            options: [
+              "暑[あつ]くても 絶対[ぜったい]に 休[やす]まないで 速[はや]く 走[はし]ること。",
+              "無理[むり]に 速[はや]く 走[はし]らず、自分[じぶん]の ペースを 守[まも]って 水[みず]を 飲[の]むこと。",
+              "練習[れんしゅう]が 終[お]わるまで 水[みず]を 飲[の]まないこと。",
+              "30分[さんじゅっぷん] 走[はし]ったら すぐ 家[いえ]へ 帰[かえ]ること。"
+            ],
+            optionsRomaji: [
+              "Atsukutemo zettai ni yasumanaide hayaku hashiru koto.",
+              "Muri ni hayaku hashirazu, jibun no peesu o mamotte mizu o nomu koto.",
+              "Renshuu ga owaru made mizu o nomanai koto.",
+              "Sanjuppun hashittara sugu ie e kaeru koto."
+            ],
+            optionsId: [
+              "Tetap berlari cepat tanpa istirahat meski panas.",
+              "Tidak memaksakan lari cepat, menjaga ritme sendiri, dan minum air.",
+              "Tidak minum air sampai latihan berakhir.",
+              "Langsung pulang ke rumah setelah berlari 30 menit."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Pelatih melarang lari cepat memaksa (走るな) dan memerintahkan menjaga ritme (守れ) serta minum air tiap 30 menit (飲め).",
+            explain: "Instruksi memakai bentuk larangan 「走るな」 dan bentuk perintah 「守れ」「飲め」 agar atlet terhindar dari bahaya cuaca panas.",
+            optionExplains: [
+              "A salah: Pelatih tegas melarang lari cepat memaksakan diri.",
+              "B benar: Merangkum tepat ketiga arahan pelatih.",
+              "C salah: Sebaliknya, harus minum air setiap 30 menit.",
+              "D salah: 30 menit adalah jeda waktu untuk minum air, bukan pulang."
+            ]
+          },
+          {
+            id: "ch33_s2_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Di kantor, seorang karyawan menyampaikan pesan dari Kepala Bagian Suzuki yang pesawatnya terlambat.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "鈴木[すずき]部長[ぶちょう]から 連絡[れんらく]が ありましたか。",
+                id: "Apakah sudah ada kabar dari Kepala Bagian Suzuki?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "ええ、「飛行機[ひこうき]が 遅[おく]れて いるから、今日[きょう]の 打[う]ち合[あ]わせは 明日[あした]の 朝[あさ]に 変更[へんこう]して ほしい」と 言[い]って いましたよ。",
+                id: "Ya, beliau bilang karena pesawatnya terlambat, beliau ingin pertemuan hari ini diubah ke besok pagi."
+              }
+            ],
+            prompt: "鈴木[すずき]部長[ぶちょう]は 何[なに]を 伝[つた]えたがって いますか。",
+            promptId: "Apa yang ingin disampaikan oleh Kepala Bagian Suzuki?",
+            options: [
+              "今日[きょう]の 打[う]ち合[あ]わせは 中止[ちゅうし]に して、来週[らいしゅう]に してほしい。",
+              "自分[じぶん]が いない 間[あいだ]に 今日[きょう]の 打[う]ち合[あ]わせを 終[お]わらせて ほしい。",
+              "空港[くうこう]まで 資料[しりょう]を 持[も]って 来[き]て ほしい。",
+              "飛行機[ひこうき]の 遅[おく]れの ため、今日[きょう]の 打[う]ち合[あ]わせを 明日[あした]の 朝[あさ]に 変[か]えて ほしい。"
+            ],
+            optionsRomaji: [
+              "Kyou no uchiawase wa chuushi ni shite, raishuu ni shite hoshii.",
+              "Jibun ga inai aida ni kyou no uchiawase o owarasete hoshii.",
+              "Kuukou made shiryou o motte kite hoshii.",
+              "Hikouki no okure no tame, kyou no uchiawase o ashita no asa ni kaete hoshii."
+            ],
+            optionsId: [
+              "Ingin pertemuan hari ini dibatalkan dan dipindah ke minggu depan.",
+              "Ingin pertemuan hari ini diselesaikan selagi beliau tidak ada.",
+              "Ingin dokumen dibawakan sampai ke bandara.",
+              "Karena pesawat terlambat, ingin pertemuan hari ini diubah ke besok pagi."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Kutipan 「～と言っていました」 menyampaikan alasan (pesawat terlambat) serta permintaan mengubah jadwal pertemuan ke besok pagi.",
+            explain: "Pola 「[kalimat biasa] + と言っていました」 melaporkan keinginan pihak ketiga secara akurat tanpa mengubah waktu tujuan (明日の朝).",
+            optionExplains: [
+              "A salah: Jadwal dipindah ke besok pagi, bukan minggu depan.",
+              "B salah: Pertemuan tidak dilaksanakan hari ini tanpanya.",
+              "C salah: Tidak ada permintaan membawakan dokumen ke bandara.",
+              "D benar: Menangkap tepat alasan dan waktu pengganti yang diminta Suzuki."
+            ]
+          }
+        ]
+      },
+      {
+        session: 3,
+        label: "Tantangan Gaya Ujian",
+        title: "Bab 33 (Sesi 3): Tantangan Kutipan Pesan, Perintah & Arti Tanda",
+        grammarFocus: "命令形 / 禁止形 / ～という意味です / ～と言っていました",
+        questions: [
+          {
+            id: "ch33_s3_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Seorang teman asing melihat papan di depan kedai ramen dan menanyakan artinya.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "あの 店[みせ]の 前[まえ]に 「本日休業[ほんじつきゅうぎょう]」と 書[か]いて ありますね。あれは どういう 意味[いみ]ですか。",
+                id: "Di depan toko itu tertulis 'Honjitsu Kyuugyou' ya. Itu artinya apa?"
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 何[なん]と 答[こた]えますか。",
+            promptId: "Apa jawaban yang tepat dari laki-laki itu?",
+            options: [
+              "「今日[きょう]は 全部[ぜんぶ] 半額[はんがく]だ」と いう 意味[いみ]ですよ。",
+              "「今[いま] アルバイトを 探[さが]して いる」と いう 意味[いみ]ですよ。",
+              "「今日[きょう]は 店[みせ]が 休[やす]みだ」と いう 意味[いみ]ですよ。",
+              "「今[いま] 店[みせ]が 開[あ]いて いる」と いう 意味[いみ]ですよ。"
+            ],
+            optionsRomaji: [
+              "'Kyou wa zenbu hangaku da' to iu imi desu yo.",
+              "'Ima arubaito o sagashite iru' to iu imi desu yo.",
+              "'Kyou wa mise ga yasumi da' to iu imi desu yo.",
+              "'Ima mise ga aite iru' to iu imi desu yo."
+            ],
+            optionsId: [
+              "Artinya 'Hari ini semuanya setengah harga'.",
+              "Artinya 'Sekarang sedang mencari pekerja paruh waktu'.",
+              "Artinya 'Hari ini tokonya tutup/libur'.",
+              "Artinya 'Sekarang tokonya sedang buka'."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: 「本日休業」 berarti hari ini libur/tutup, dijelaskan dengan 「今日は店が休みだという意味ですよ」.",
+            explain: "Istilah papan tanda toko Bab 33: 「本日休業」 (libur hari ini) vs 「営業中」 (sedang buka) vs 「募集中」 (sedang merekrut) vs 「割引」 (diskon).",
+            optionExplains: [
+              "A salah: Itu arti dari 「半額」 atau 「～割引」, bukan 「本日休業」.",
+              "B salah: Itu arti dari 「アルバイト募集中」.",
+              "C benar: Tepat menjelaskan kosakata tanda 「本日休業」.",
+              "D salah: Itu arti dari 「営業中」."
+            ]
+          },
+          {
+            id: "ch33_s3_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Pengawas pabrik memberikan instruksi keselamatan kerja sebelum mesin dioperasikan.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "いいか、今[いま]から 機械[きかい]を 動[うご]かすぞ。動[うご]いて いる 間[あいだ]は 絶対[ぜったい]に 手[て]を 入[い]れるな！ 危[あぶ]ない ことが あったら、すぐ あの 赤[あか]い ボタンを 押[お]せ！",
+                id: "Perhatikan, mulai sekarang kita jalankan mesinnya. Selama bergerak, sekali-kali jangan masukkan tangan! Kalau ada bahaya, langsung tekan tombol merah itu!"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "はい、わかりました。",
+                id: "Baik, dimengerti."
+              }
+            ],
+            prompt: "作業[さぎょう]する 人[ひと]は 危[あぶ]ない とき、どう しなければ なりませんか。",
+            promptId: "Saat terjadi bahaya, apa yang harus dilakukan oleh pekerja?",
+            options: [
+              "機械[きかい]の 中[なか]に 手[て]を 入[い]れて 止[と]めます。",
+              "すぐ 赤[あか]い ボタンを 押[お]します。",
+              "何[なに]も 押[お]さないで、外[そと]へ 逃[に]げます。",
+              "青[あお]い ボタンを 押[お]して 機械[きかい]を 速[はや]く 動[うご]かします。"
+            ],
+            optionsRomaji: [
+              "Kikai no naka ni te o irete tomemasu.",
+              "Sugu akai botan o oshimasu.",
+              "Nanimo osanaide, soto e nigemasu.",
+              "Aoi botan o oshite kikai o hayaku ugokashimasu."
+            ],
+            optionsId: [
+              "Memasukkan tangan ke dalam mesin lalu menghentikannya.",
+              "Segera menekan tombol merah.",
+              "Kabur keluar tanpa menekan apa pun.",
+              "Menekan tombol biru untuk mempercepat mesin."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Saat bahaya, instruktur memberi bentuk perintah 「すぐあの赤いボタンを押せ！」 (segera tekan tombol merah itu).",
+            explain: "Perhatikan perbedaan larangan 「手を入れるな」 (jangan masukkan tangan) dan perintah darurat 「赤いボタンを押せ」 (tekan tombol merah).",
+            optionExplains: [
+              "A salah: Memasukkan tangan saat mesin bergerak justru dilarang keras (入れるな).",
+              "B benar: Sesuai persis dengan bentuk perintah 「押せ！」.",
+              "C salah: Tidak diperintahkan kabur tanpa menekan tombol darurat.",
+              "D salah: Tombolnya berwarna merah, bukan biru."
+            ]
+          },
+          {
+            id: "ch33_s3_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Dua mahasiswa mengecek aturan benda yang boleh dan dilarang dibawa saat ujian minggu depan.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "リンさん、さっき 山田[やまだ]先生[せんせい]が 何[なに]か 言[い]って いましたか。",
+                id: "Rin, barusan apakah Pak Guru Yamada mengatakan sesuatu?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "はい。「来週[らいしゅう]の テストでは 辞書[じしょ]を 使[つか]うな。ただ、ペンと 消[け]しゴムは 忘[わす]れるな」と 言[い]って いましたよ。",
+                id: "Ya. Beliau berkata, 'Pada ujian minggu depan jangan gunakan kamus. Namun, jangan lupa pulpen dan penghapus'."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "えっ、電子辞書[でんしじしょ]も だめですか。",
+                id: "Eh, kamus elektronik juga tidak boleh?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "ええ、「すべての 辞書[じしょ]は 使用禁止[しようきんし]だ」と 黒板[こくばん]に も 書[か]いて ありました。",
+                id: "Ya, di papan tulis juga tertulis 'Semua kamus dilarang digunakan'."
+              }
+            ],
+            prompt: "来週[らいしゅう]の テストで 使[つか]っても いい ものは どれですか。",
+            promptId: "Benda manakah yang boleh digunakan saat ujian minggu depan?",
+            options: [
+              "紙[かみ]の 辞書[じしょ]と 電子辞書[でんしじしょ]",
+              "電子辞書[でんしじしょ]と ペン",
+              "教科書[きょうかしょ]と 消[け]しゴム",
+              "ペンと 消[け]しゴム"
+            ],
+            optionsRomaji: [
+              "Kami no jisho to denshi jisho",
+              "Denshi jisho to pen",
+              "Kyoukasho to keshigomu",
+              "Pen to keshigomu"
+            ],
+            optionsId: [
+              "Kamus kertas dan kamus elektronik",
+              "Kamus elektronik dan pulpen",
+              "Buku pelajaran dan penghapus",
+              "Pulpen dan penghapus"
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Semua jenis kamus dilarang (辞書を使うな / 使用禁止), sedangkan pulpen dan penghapus tidak boleh dilupakan (忘れるな).",
+            explain: "Perhatikan dua bentuk larangan 「～な」 yang maknanya berlawanan secara praktis: 「辞書を使うな」 (larangan memakai kamus) dan 「ペンと消しゴムは忘れるな」 (perintah agar membawa pulpen dan penghapus).",
+            optionExplains: [
+              "A salah: Semua kamus dilarang keras (すべての辞書は使用禁止だ).",
+              "B salah: Kamus elektronik juga termasuk yang dilarang.",
+              "C salah: Buku pelajaran tidak disebut diperbolehkan.",
+              "D benar: Hanya pulpen dan penghapus yang diminta untuk dibawa dan digunakan."
+            ]
+          },
+          {
+            id: "ch33_s3_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Di kantor, seorang karyawan menyampaikan pesan telepon berantai mengenai perubahan ruang rapat.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "高橋[たかはし]さん、林[はやし]さんから さっき 電話[でんわ]が あって、「今日[きょう]の 会議[かいぎ]は 3階[さんがい]の 第[だい]二[に]会議室[かいぎしつ]に なったと みんなに 伝[つた]えて ほしい」と 言[い]って いました。",
+                id: "Takahashi, barusan ada telepon dari Hayashi. Dia bilang ingin kamu menyampaikan kepada semua orang bahwa rapat hari ini pindah ke Ruang Rapat 2 di lantai 3."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "わかりました。元[もと]の 4階[よんかい]の 部屋[へや]は 使[つか]えないんですね。すぐ チームに 連絡[れんらく]します。",
+                id: "Dimengerti. Ruang lantai 4 yang semula tidak bisa dipakai ya. Saya langsung kabari tim."
+              }
+            ],
+            prompt: "林[はやし]さんの メッセージの 内容[ないよう]は どれですか。",
+            promptId: "Manakah isi pesan dari Hayashi?",
+            options: [
+              "今日[きょう]の 会議[かいぎ]の 場所[ばしょ]が 3階[さんがい]の 第[だい]二[に]会議室[かいぎしつ]に 変[か]わった ことを みんなに 伝[つた]えて ほしい。",
+              "4階[よんかい]の 部屋[へや]で 会議[かいぎ]を 始[はじ]めるから、すぐ 集[あつ]まって ほしい。",
+              "今日[きょう]の 会議[かいぎ]は 中止[ちゅうし]に なったので、3階[さんがい]へ 行[い]くな。",
+              "高橋[たかはし]さんだけで 3階[さんがい]の 部屋[へや]を 掃除[そうじ]して ほしい。"
+            ],
+            optionsRomaji: [
+              "Kyou no kaigi no basho ga sangai no daini kaigishitsu ni kawatta koto o minna ni tsutaete hoshii.",
+              "Yonkai no heya de kaigi o hajimeru kara, sugu atsumatte hoshii.",
+              "Kyou no kaigi wa chuushi ni natta node, sangai e ikuna.",
+              "Takahashi-san dake de sangai no heya o soujishite hoshii."
+            ],
+            optionsId: [
+              "Ingin agar perubahan tempat rapat hari ini ke Ruang Rapat 2 lantai 3 disampaikan kepada semua orang.",
+              "Ingin semuanya segera berkumpul karena rapat dimulai di ruangan lantai 4.",
+              "Karena rapat hari ini dibatalkan, jangan pergi ke lantai 3.",
+              "Ingin Takahashi sendirian membersihkan ruangan di lantai 3."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Pesan Hayashi via kutipan 「～と言っていました」 meminta agar perubahan lokasi ke Ruang Rapat 2 lantai 3 diinformasikan ke seluruh tim.",
+            explain: "Dalam kutipan bertingkat (「～になったと伝えてほしい」と言っていました), tangkap inti perubahan faktualnya (3階の第2会議室になった) dan siapa sasarannya (みんな).",
+            optionExplains: [
+              "A benar: Mengutip persis isi permintaan pesan Hayashi.",
+              "B salah: Lantai 4 adalah ruangan lama yang tidak digunakan.",
+              "C salah: Rapat tidak dibatalkan, hanya pindah ruangan.",
+              "D salah: Tidak ada perintah membersihkan ruangan."
+            ]
+          }
+        ]
+      }
     ]
   };
 
@@ -966,6 +2356,467 @@
           "D salah: Yang merakit dan salah pasang papan adalah suami, bukan istri."
         ]
       }
+    ],
+    extraSessions: [
+      {
+        session: 2,
+        label: "Situasi Sehari-hari / Kerja",
+        title: "Bab 34 (Sesi 2): Ikuti Panduan Masak, Rakit Alat & Urutan Kerja",
+        grammarFocus: "V-た / N の + とおりに / V-た / N の + あとで / V-て / V-ないで",
+        questions: [
+          {
+            id: "ch34_s2_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Di ruang fotokopi kantor, staf baru bertanya cara memasukkan kertas ke mesin fotokopi.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "すみません、コピー機[き]の 紙[かみ]の 入[い]れ方[かた]が わからないんですが…。",
+                id: "Permisi, saya tidak tahu cara memasukkan kertas ke mesin fotokopi..."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 何[なん]と 言[い]いますか。",
+            promptId: "Apa yang sebaiknya dikatakan oleh perempuan itu?",
+            options: [
+              "紙[かみ]を 入[い]れないで、そのまま コピーして ください。",
+              "機械[きかい]の 上[うえ]の 図[ず]の とおりに 入[い]れれば いいですよ。",
+              "コピーした あとで、紙[かみ]を 買[か]いに 行[い]きましょう。",
+              "昨日[きのう] わたしが 教[おし]えなかった とおりに やって ください。"
+            ],
+            optionsRomaji: [
+              "Kami o irenaide, sonomama kopiishite kudasai.",
+              "Kikai no ue no zu no toori ni irereba ii desu yo.",
+              "Kopiishita ato de, kami o kai ni ikimashou.",
+              "Kinou watashi ga oshienakatta toori ni yatte kudasai."
+            ],
+            optionsId: [
+              "Jangan masukkan kertas, langsung fotokopi saja begitu.",
+              "Masukkan saja persis seperti diagram yang ada di atas mesin.",
+              "Setelah memfotokopi, ayo pergi membeli kertas.",
+              "Lakukan sesuai yang kemarin tidak saya ajarkan."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Mengarahkan agar mengikuti diagram panduan dengan pola 「N の + とおりに」 (図のとおりに入れればいいですよ).",
+            explain: "Pola 「[Kata Benda] の + とおりに」 (sesuai/persis seperti...) sangat sering dipakai di tempat kerja untuk merujuk buku petunjuk atau diagram (説明書のとおりに / 図のとおりに).",
+            optionExplains: [
+              "A salah: Mesin tidak bisa memfotokopi jika kertasnya tidak dimasukkan.",
+              "B benar: Mengarahkan cara memasukkan kertas dengan merujuk diagram di mesin.",
+              "C salah: Tidak menjawab pertanyaan cara memasukkan kertas.",
+              "D salah: 「教えなかったとおりに」 secara logika dan tata bahasa janggal."
+            ]
+          },
+          {
+            id: "ch34_s2_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Senior menjelaskan urutan tugas penutup hari kepada staf baru sebelum pulang kantor.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "今日[きょう] 帰[かえ]る 前[まえ]に、この レポートを 部長[ぶちょう]に 出[だ]して ください。",
+                id: "Hari ini sebelum pulang, tolong serahkan laporan ini kepada Kepala Bagian."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "はい。そのまま 出[だ]しても いいですか。",
+                id: "Baik. Bolehkah langsung diserahkan begitu saja?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "いいえ、出[だ]す 前[まえ]に 漢字[かんじ]の 間違[まちが]いを 直[なお]して ください。そして、部長[ぶちょう]に 出[だ]した あとで、パソコンの 電源[でんげん]を 消[け]して 帰[かえ]って くださいね。",
+                id: "Jangan, sebelum diserahkan tolong perbaiki kesalahan Kanjinya. Lalu, setelah menyerahkan ke Kepala Bagian, matikan daya komputer baru pulang ya."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "わかりました。机[つくえ]の 鍵[かぎ]も 閉[し]めますか。",
+                id: "Mengerti. Apakah laci meja juga dikunci?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "ええ、パソコンを 消[け]してから 閉[し]めて ください。",
+                id: "Ya, setelah mematikan komputer barulah kunci mejanya."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は レポートを 出[だ]した あとで、まず 何[なに]を しますか。",
+            promptId: "Setelah menyerahkan laporan, apa hal pertama yang dilakukan laki-laki itu?",
+            options: [
+              "レポートの 漢字[かんじ]の 間違[まちが]いを 直[なお]します。",
+              "すぐ 机[つくえ]の 鍵[かぎ]を 閉[し]めて 家[いえ]へ 帰[かえ]ります。",
+              "パソコンの 電源[でんげん]を 消[け]します。",
+              "部長[ぶちょう]と 一緒[いっしょ]に レポートを 印刷[いんさつ]します。"
+            ],
+            optionsRomaji: [
+              "Repooto no kanji no machigai o naoshimasu.",
+              "Sugu tsukue no kagi o shimete ie e kaerimasu.",
+              "Pasokon no dengen o keshimasu.",
+              "Buchou to issho ni repooto o insatsushimasu."
+            ],
+            optionsId: [
+              "Memperbaiki kesalahan Kanji di laporan.",
+              "Langsung mengunci meja dan pulang ke rumah.",
+              "Mematikan daya komputer.",
+              "Mencetak laporan bersama Kepala Bagian."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Urutan lengkapnya: perbaiki Kanji → serahkan laporan → matikan komputer (出したあとで、パソコンの電源を消して) → kunci meja → pulang.",
+            explain: "Perhatikan penanda urutan 「～前に」「～あとで」「～てから」. Titik tanya adalah tepat setelah menyerahkan laporan (出したあとで、まず), yaitu mematikan daya komputer.",
+            optionExplains: [
+              "A salah: Memperbaiki Kanji dilakukan SEBELUM laporan diserahkan.",
+              "B salah: Mengunci meja dilakukan SETELAH mematikan komputer.",
+              "C benar: Tepat sesuai instruksi 「部長に出したあとで、パソコンの電源を消して」.",
+              "D salah: Mencetak bersama Kepala Bagian tidak disebutkan."
+            ]
+          },
+          {
+            id: "ch34_s2_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Seorang koki mengajari pegawai magang cara memasak oyakodon di dapur restoran.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "まず、玉[たま]ねぎを 切[き]って なべに 入[い]れます。水[みず]を 入[い]れないで、調味料[ちょうみりょう]と 鶏肉[とりにく]を 乗[の]せて ください。",
+                id: "Pertama, potong bawang bombai dan masukkan ke panci. Tanpa memasukkan air, taruh bumbu dan daging ayam di atasnya."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "それから 強火[つよび]に かけますか。",
+                id: "Setelah itu ditaruh di atas api besar?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "いいえ、中火[ちゅうび]に かけて 5分[ごふん] 煮[に]ます。よく 煮[に]えた あとで、卵[たまご]を 2個[にこ] 入[い]れて くださいね。",
+                id: "Jangan, taruh di api sedang lalu rebus 5 menit. Setelah matang rebusannya, masukkan 2 butir telur ya."
+              }
+            ],
+            prompt: "この 料理[りょうり]の 正[ただ]しい 作[つく]り方[かた]は どれですか。",
+            promptId: "Manakah cara memasak yang benar untuk hidangan ini?",
+            options: [
+              "水[みず]は 入[い]れずに 中火[ちゅうび]で 煮[に]た あとで、卵[たまご]を 入[い]れる。",
+              "水[みず]を たっぷり 入[い]れて、強火[つよび]で 5分[ごふん] 煮[に]る。",
+              "卵[たまご]を 先[さき]に 入[い]れてから、玉[たま]ねぎと 鶏肉[とりにく]を 切[き]る。",
+              "調味料[ちょうみりょう]を 使[つか]わないで、玉[たま]ねぎだけ 煮[に]る。"
+            ],
+            optionsRomaji: [
+              "Mizu wa irezu ni chuubi de nita ato de, tamago o ireru.",
+              "Mizu o tappuri irete, tsuyobi de gofun niru.",
+              "Tamago o saki ni irete kara, tamanegi to toriniku o kiru.",
+              "Choumiryou o tsukawanaide, tamanegi dake niru."
+            ],
+            optionsId: [
+              "Tanpa memasukkan air, rebus dengan api sedang lalu masukkan telur.",
+              "Masukkan banyak air, lalu rebus 5 menit dengan api besar.",
+              "Masukkan telur lebih dulu, baru potong bawang bombai dan ayam.",
+              "Tanpa memakai bumbu, rebus bawang bombai saja."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Merangkum tepat instruksi koki: tanpa air (水を入れないで), api sedang (中火), dan telur dimasukkan setelah matang (よく煮えたあとで、卵を2個).",
+            explain: "Soal ini menguji pemahaman gabungan pola 「V-ないで」 (tanpa menambah air) dan 「V-た + あとで」 (setelah matang baru masukkan telur).",
+            optionExplains: [
+              "A benar: Semua detail (tanpa air, api sedang, urutan telur) sesuai instruksi koki.",
+              "B salah: Koki melarang memasukkan air dan menolak api besar.",
+              "C salah: Telur dimasukkan paling akhir setelah direbus 5 menit.",
+              "D salah: Bumbu dan daging ayam wajib diletakkan di atas bawang."
+            ]
+          },
+          {
+            id: "ch34_s2_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Dua teman membicarakan perubahan kebiasaan minum sebelum tidur agar bisa tidur nyenyak.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "ゆうべは よく 寝[ね]られましたか。",
+                id: "Tadi malam apakah kamu bisa tidur nyenyak?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "ええ。いつもは 夜[よる] コーヒーを 飲[の]んで 寝[ね]るんですが、きのうは コーヒーを 飲[の]まないで、温[あたた]かい ミルクを 飲[の]んで 寝[ね]たんです。そしたら 朝[あさ]まで ぐっすり 眠[ねむ]れました。",
+                id: "Ya. Biasanya malam hari saya minum kopi lalu tidur, tapi kemarin saya tidak minum kopi dan malah minum susu hangat sebelum tidur. Hasilnya bisa tidur pulas sampai pagi."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]が ゆうべ よく 眠[ねむ]れた 理由[りゆう]は 何[なに]ですか。",
+            promptId: "Apa alasan laki-laki itu bisa tidur nyenyak tadi malam?",
+            options: [
+              "夜[よる] 遅[おそ]くまで コーヒーを 飲[の]んだから。",
+              "ミルクを 飲[の]まないで、すぐ 布団[ふとん]に 入[はい]ったから。",
+              "コーヒーと ミルクを 両方[りょうほう] 飲[の]んだから。",
+              "コーヒーを 飲[の]まずに、温[あたた]かい ミルクを 飲[の]んで 寝[ね]たから。"
+            ],
+            optionsRomaji: [
+              "Yoru osoku made koohii o nonda kara.",
+              "Miruku o nomanaide, sugu futon ni haitta kara.",
+              "Koohii to miruku o ryouhou nonda kara.",
+              "Koohii o nomazu ni, atatakai miruku o nonde neta kara."
+            ],
+            optionsId: [
+              "Karena minum kopi sampai larut malam.",
+              "Karena langsung masuk ke futon tanpa minum susu.",
+              "Karena minum kopi dan susu sekaligus.",
+              "Karena tidur setelah minum susu hangat tanpa minum kopi."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Ia mengganti kebiasaan kopi dengan susu hangat memakai kontras 「コーヒーを飲まないで、温かいミルクを飲んで寝た」.",
+            explain: "Perhatikan fungsi 「V1-ないで、V2」 (alih-alih V1, melakukan V2) yang mengontraskan kebiasaan lama dengan tindakan kemarin malam.",
+            optionExplains: [
+              "A salah: Kemarin malam ia justru tidak minum kopi.",
+              "B salah: Ia minum susu hangat sebelum tidur.",
+              "C salah: Ia hanya minum susu hangat, tidak minum kopi.",
+              "D benar: Merangkum tepat pola 「飲まないで」 (tanpa minum kopi) dan 「飲んで寝た」 (minum susu lalu tidur)."
+            ]
+          }
+        ]
+      },
+      {
+        session: 3,
+        label: "Tantangan Gaya Ujian",
+        title: "Bab 34 (Sesi 3): Tantangan Urutan Langkah & Kondisi Tanpa Aksi",
+        grammarFocus: "～とおりに / ～あとで / ～て / ～ないで",
+        questions: [
+          {
+            id: "ch34_s3_1",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Petugas loket menjelaskan prosedur pengisian formulir pendaftaran dan penempelan foto.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "まず、見本[みほん]の とおりに 黒[くろ]い ペンで 名前[なまえ]と 住所[じゅうしょ]を 書[か]いて ください。赤[あか]い ペンでは 書[か]かないで くださいね。",
+                id: "Pertama, tulislah nama dan alamat dengan pulpen hitam persis seperti contoh. Jangan menulis dengan pulpen merah ya."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "はい。書[か]いた あとで、写真[しゃしん]を 貼[は]りますか。",
+                id: "Baik. Setelah menulis, apakah saya menempelkan fotonya?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "いいえ、写真[しゃしん]は 貼[は]らないで、そのまま 窓口[まどぐち]へ 持[も]って 来[き]て ください。こちらで 貼[は]ります。",
+                id: "Tidak, jangan tempelkan fotonya, bawa langsung ke loket begitu saja. Kami yang akan menempelkannya di sini."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 何[なに]を して、窓口[まどぐち]へ 持[も]って 行[い]きますか。",
+            promptId: "Apa yang dilakukan laki-laki itu sebelum membawanya ke loket?",
+            options: [
+              "赤[あか]い ペンで 名前[なまえ]を 書[か]いて、写真[しゃしん]を 貼[は]ります。",
+              "黒[くろ]い ペンで 名前[なまえ]を 書[か]いた あとで、自分[じぶん]で 写真[しゃしん]を 貼[は]ります。",
+              "何[なに]も 書[か]かないで、見本[みほん]だけ 持[も]って 行[い]きます。",
+              "黒[くろ]い ペンで 書[か]いて、写真[しゃしん]は 貼[は]らずに 持[も]って 行[い]きます。"
+            ],
+            optionsRomaji: [
+              "Akai pen de namae o kaite, shashin o harimasu.",
+              "Kuroi pen de namae o kaita ato de, jibun de shashin o harimasu.",
+              "Nanimo kakanaide, mihon dake motte ikimasu.",
+              "Kuroi pen de kaite, shashin wa harazu ni motte ikimasu."
+            ],
+            optionsId: [
+              "Menulis nama dengan pulpen merah lalu menempelkan foto.",
+              "Setelah menulis nama dengan pulpen hitam, menempelkan foto sendiri.",
+              "Tidak menulis apa pun dan hanya membawa lembar contoh.",
+              "Menulis dengan pulpen hitam, lalu membawanya tanpa menempelkan foto."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Ia harus menulis sesuai contoh dengan pulpen hitam (見本のとおりに黒いペンで書いて), tetapi membawa tanpa menempel foto sendiri (貼らないで).",
+            explain: "Waspadai pengecoh pertanyaan kedua: meski laki-laki itu bertanya apakah foto ditempel setelah menulis, petugas menolak dan berkata 「貼らないで、そのまま持って来てください」.",
+            optionExplains: [
+              "A salah: Pulpen merah dilarang dan foto tidak boleh ditempel sendiri.",
+              "B salah: Petugas menegaskan pihak loket yang akan menempelkan foto.",
+              "C salah: Nama dan alamat tetap wajib ditulis dengan pulpen hitam.",
+              "D benar: Merangkum tepat aksi yang dilakukan (pulpen hitam) dan aksi yang dihindari (tanpa tempel foto)."
+            ]
+          },
+          {
+            id: "ch34_s3_2",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Di restoran Jepang, seorang tamu bertanya apakah ikan bakar di depannya dimakan langsung atau diberi kecap asin.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "この 焼[や]き魚[ざかな]、そのまま 食[た]べても いいですか。しょうゆを 付[つ]けますか。",
+                id: "Ikan bakar ini boleh dimakan langsung begitu saja? Atau diberi kecap asin?"
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 何[なん]と 言[い]いますか。",
+            promptId: "Apa yang sebaiknya dikatakan oleh perempuan itu?",
+            options: [
+              "そのまま 食[た]べないで、少[すこ]し しょうゆを 付[つ]けて 食[た]べて ください。",
+              "はい、わたしは しょうゆを 付[つ]けた あとで 買[か]いました。",
+              "いいえ、魚[さかな]の とおりに 食[た]べて ください。",
+              "ええ、箸[はし]を 使[つか]わないで 焼[や]いて ください。"
+            ],
+            optionsRomaji: [
+              "Sonomama tabenaide, sukoshi shouyu o tsukete tabete kudasai.",
+              "Hai, watashi wa shouyu o tsuketa ato de kaimashita.",
+              "Iie, sakana no toori ni tabete kudasai.",
+              "Ee, hashi o tsukawanaide yaite kudasai."
+            ],
+            optionsId: [
+              "Jangan dimakan begitu saja, cocolkan sedikit kecap asin lalu makanlah.",
+              "Ya, saya membelinya setelah memberi kecap asin.",
+              "Tidak, makanlah sesuai ikan.",
+              "Ya, pangganglah tanpa menggunakan sumpit."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Memakai pasangan kontras Bab 34 「そのまま食べないで、少ししょうゆを付けて食べてください」.",
+            explain: "Ketika menyarankan cara makan yang tepat menggantikan cara langsung, pola 「V1-ないで、V2-て ください」 sangat tepat dan natural.",
+            optionExplains: [
+              "A benar: Menjawab pertanyaan tentang kecap asin dengan jelas dan santun.",
+              "B salah: Membicarakan membeli setelah memberi kecap tidak masuk akal.",
+              "C salah: 「魚のとおりに」 tidak bermakna logis.",
+              "D salah: Ikan sudah dibakar dan tidak nyambung dengan pertanyaan."
+            ]
+          },
+          {
+            id: "ch34_s3_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Guru kerajinan mengajari murid cara melipat kertas origami tanpa gunting.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "さっき わたしが 折[お]った とおりに、三角[さんかく]に 2回[にかい] 折[お]って ください。",
+                id: "Persis seperti yang barusan saya lipat, lipatlah menjadi segitiga sebanyak 2 kali."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "先生[せんせい]、ここを 矢印[やじるし]の とおりに 切[き]りますか。",
+                id: "Bu Guru, bagian ini dipotong mengikuti tanda panah?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "いいえ、はさみは 使[つか]わないで 折[お]って ください。線[せん]の とおりに 折[お]った あとで、角[かど]を 上[うえ]に 上[あ]げます。",
+                id: "Jangan, lipatlah tanpa menggunakan gunting. Setelah melipat sesuai garisnya, angkat sudutnya ke atas."
+              }
+            ],
+            prompt: "生徒[せいと]は 先生[せんせい]の 説明[せつめい]の とおりに どう しますか。",
+            promptId: "Sesuai penjelasan guru, apa yang harus dilakukan murid?",
+            options: [
+              "矢印[やじるし]の とおりに はさみで 紙[かみ]を 切[き]ります。",
+              "はさみを 使[つか]わないで 線[せん]の とおりに 折[お]った あとで、角[かど]を 上[あ]げます。",
+              "四角[しかく]に 2回[にかい] 折[お]ってから、角[かど]を 下[さ]げます。",
+              "角[かど]を 上[あ]げた あとで、三角[さんかく]に 折[お]ります。"
+            ],
+            optionsRomaji: [
+              "Yajirushi no toori ni hasami de kami o kirimasu.",
+              "Hasami o tsukawanaide sen no toori ni otta ato de, kado o agemasu.",
+              "Shikaku ni nikai otte kara, kado o sagemasu.",
+              "Kado o ageta ato de, sankaku ni orimasu."
+            ],
+            optionsId: [
+              "Memotong kertas dengan gunting mengikuti tanda panah.",
+              "Melipat sesuai garis tanpa menggunakan gunting, lalu mengangkat sudutnya.",
+              "Melipat persegi 2 kali baru menurunkan sudutnya.",
+              "Melipat menjadi segitiga setelah mengangkat sudutnya."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Guru melarang memakai gunting (はさみは使わないで), menyuruh melipat sesuai garis (線のとおりに折ったあとで), lalu mengangkat sudutnya ke atas.",
+            explain: "Ketiga struktur Bab 34 muncul berurutan: 「～ないで」 (tanpa gunting), 「～とおりに」 (sesuai garis), dan 「～あとで」 (lalu mengangkat sudut).",
+            optionExplains: [
+              "A salah: Guru melarang memotong dengan gunting.",
+              "B benar: Merangkum tepat larangan gunting, lipatan sesuai garis, dan urutan mengangkat sudut.",
+              "C salah: Bentuknya segitiga (三角) bukan persegi, dan sudutnya diangkat bukan diturunkan.",
+              "D salah: Urutan terbalik; melipat segitiga dilakukan lebih awal."
+            ]
+          },
+          {
+            id: "ch34_s3_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Dua rekan kerja mengobrol tentang mengapa pria itu kehujanan tadi pagi.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "今朝[けさ]、駅[えき]まで 走[はし]ったのに 傘[かさ]を 忘[わす]れて 濡[ぬ]れて しまいました。",
+                id: "Tadi pagi, padahal sudah lari ke stasiun tapi saya lupa bawa payung sehingga kehujanan."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "朝[あさ]、天気予報[てんきよほう]を 見[み]ないで 家[いえ]を 出[で]たんですか。",
+                id: "Pagi tadi apakah kamu keluar rumah tanpa melihat prakiraan cuaca?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "ええ、起[お]きた あとで すぐ 着替[きが]えて 飛[と]び出[だ]したんです。明日[あした]からは 出[で]かける 前[まえ]に 必[かなら]ず 予報[よほう]を 見[み]て、傘[かさ]を 持[も]って 出[で]ます。",
+                id: "Ya, setelah bangun saya langsung ganti baju dan bergegas keluar. Mulai besok, sebelum pergi saya pasti lihat prakiraan cuaca dan keluar membawa payung."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]が 濡[ぬ]れて しまった 一番[いちばん]の 原因[げんいん]は 何[なに]ですか。",
+            promptId: "Apa penyebab utama laki-laki itu kehujanan?",
+            options: [
+              "傘[かさ]を 差[さ]して 駅[えき]まで 走[はし]ったから。",
+              "天気予報[てんきよほう]を 見[み]た あとで、傘[かさ]を 置[お]いて 行[い]ったから。",
+              "天気予報[てんきよほう]を 見[み]ないで 急[いそ]いで 家[いえ]を 出[で]たから。",
+              "着替[きが]えないで 電車[でんしゃ]に 乗[の]ったから。"
+            ],
+            optionsRomaji: [
+              "Kasa o sashite eki made hashitta kara.",
+              "Tenki yohou o mita ato de, kasa o oite itta kara.",
+              "Tenki yohou o minaide isoide ie o deta kara.",
+              "Kigaenaide densha ni notta kara."
+            ],
+            optionsId: [
+              "Karena berlari ke stasiun sambil membuka payung.",
+              "Karena meninggalkan payung setelah melihat prakiraan cuaca.",
+              "Karena buru-buru keluar rumah tanpa melihat prakiraan cuaca.",
+              "Karena naik kereta tanpa berganti pakaian."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Pria itu mengakui keluar terburu-buru tanpa mengecek prakiraan cuaca (見ないで家を出た) sehingga lupa membawa payung.",
+            explain: "Dialog ini mengontraskan penyebab kegagalan pagi ini (見ないで飛び出した) dengan perbaikan kebiasaan mulai besok (見て、傘を持って出ます).",
+            optionExplains: [
+              "A salah: Ia lupa membawa payung, jadi tidak membuka payung.",
+              "B salah: Ia sama sekali belum melihat prakiraan cuaca pagi tadi.",
+              "C benar: Tepat menangkap sebab utama sesuai 「見ないで…飛び出した」.",
+              "D salah: Ia sudah berganti pakaian setelah bangun (起きたあとですぐ着替えて)."
+            ]
+          }
+        ]
+      }
     ]
   };
 
@@ -1204,6 +3055,474 @@
           "B salah: Guru tidak menyuruh memprioritaskan tata bahasa terlebih dahulu.",
           "C benar: Tepat menangkap inti saran guru: 「長い時間じゃなくていい」「毎日聞けば聞くほど耳が慣れて来ます」.",
           "D salah: Guru tidak melarang mendengar di kereta; justru siswa itu sendiri yang berinisiatif mendengarkan berita di kereta."
+        ]
+      }
+    ],
+    extraSessions: [
+      {
+        session: 2,
+        label: "Situasi Sehari-hari / Kerja",
+        title: "Bab 35 (Sesi 2): Syarat Layanan, Rekomendasi & Cara Pakai Alat",
+        grammarFocus: "V-ば / KS-いければ / N なら / ～ば～ほど / Kata Tanya + V-ばいいですか",
+        questions: [
+          {
+            id: "ch35_s2_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Seorang rekan kerja ingin mengirim paket ke luar negeri dan menanyakan prosedurnya.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "海外[かいがい]へ 荷物[にもつ]を 送[おく]りたいんですが、どう すれば いいですか。",
+                id: "Saya ingin mengirim barang ke luar negeri, bagaimana caranya ya?"
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 何[なん]と 言[い]いますか。",
+            promptId: "Apa jawaban yang tepat dari laki-laki itu?",
+            options: [
+              "海外[かいがい]なら、先週[せんしゅう] 送[おく]りましたよ。",
+              "荷物[にもつ]を 運[はこ]べば 運[はこ]ぶほど 高[たか]く なりません。",
+              "郵便局[ゆうびんきょく]へ 持[も]って 行[い]って、特別[とくべつ]な 用紙[ようし]に 書[か]けば 送[おく]れますよ。",
+              "いいえ、郵便局[ゆうびんきょく]が 閉[し]まらなければ いいですよ。"
+            ],
+            optionsRomaji: [
+              "Kaigai nara, senshuu okurimashita yo.",
+              "Nimotsu o hakobeba hakobu hodo takaku narimasen.",
+              "Yuubinkyoku e motte itte, tokubetsuna youshi ni kakeba okuremasu yo.",
+              "Iie, yuubinkyoku ga shimaranakereba ii desu yo."
+            ],
+            optionsId: [
+              "Kalau ke luar negeri, minggu lalu saya sudah mengirim.",
+              "Semakin banyak membawa barang semakin tidak mahal.",
+              "Kalau dibawa ke kantor pos lalu ditulis di formulir khusus, bisa dikirim kok.",
+              "Tidak, asal kantor posnya tidak tutup tidak apa-apa."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Pertanyaan prosedur 「どうすればいいですか」 dijawab tepat dengan syarat bentuk kondisional 「書けば送れますよ」.",
+            explain: "Pola 「[Kata Tanya] + V-ばいいですか」 selalu meminta petunjuk langkah/syarat, sehingga paling tepat dijawab dengan 「V-ば + hasil/kemampuan」.",
+            optionExplains: [
+              "A salah: Hanya menceritakan pengalaman pribadi minggu lalu, bukan cara mengirim.",
+              "B salah: Pernyataan yang tidak logis dan tidak menjawab prosedur.",
+              "C benar: Memberi langkah konkret memakai bentuk kondisional 「書けば送れます」.",
+              "D salah: Menjawab dengan 「いいえ」 tidak sesuai untuk pertanyaan 「どうすればいいですか」."
+            ]
+          },
+          {
+            id: "ch35_s2_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Resepsionis gedung menjelaskan syarat dan langkah peminjaman ruang rapat di lantai atas.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "屋上[おくじょう]の 会議室[かいぎしつ]を 使[つか]いたいんですが、何[なに]が 必要[ひつよう]ですか。",
+                id: "Saya ingin memakai ruang rapat di atap gedung, apa saja yang diperlukan?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "使[つか]う 1週間[いっしゅうかん] 前[まえ]までに、総務部[そうむぶ]の 許可[きょか]を もらわなければ なりません。",
+                id: "Paling lambat 1 minggu sebelum dipakai, harus mendapat izin dari Bagian Umum."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "どう すれば 許可[きょか]が もらえますか。",
+                id: "Bagaimana caranya agar bisa mendapat izin?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "社内[しゃない]サイトの 申請書[しんせいしょ]に 名前[なまえ]と 目的[もくてき]を 入力[にゅうりょく]して 送[おく]れば 大丈夫[だいじょうぶ]です。当日[とうじつ]の 鍵[かぎ]なら、朝[あさ] 受付[うけつけ]で 借[か]りられますよ。",
+                id: "Cukup isi nama dan tujuan di formulir pengajuan situs internal lalu kirim, itu sudah cukup. Kalau kuncinya di hari H, bisa dipinjam di resepsionis pagi hari."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 許可[きょか]を もらうために、まず 何[なに]を すれば いいですか。",
+            promptId: "Untuk mendapatkan izin, apa yang harus dilakukan laki-laki itu terlebih dahulu?",
+            options: [
+              "社内[しゃない]サイトの 申請書[しんせいしょ]に 入力[にゅうりょく]して 送[おく]ります。",
+              "朝[あさ] 早[はや]く 受付[うけつけ]で 鍵[かぎ]を 借[か]ります。",
+              "直接[ちょくせつ] 屋上[おくじょう]へ 行[い]って 会議室[かいぎしつ]を 開[あ]けます。",
+              "1週間[いっしゅうかん] 後[ご]に 総務部[そうむぶ]へ 電話[でんわ]を かけます。"
+            ],
+            optionsRomaji: [
+              "Shanai saito no shinseisho ni nyuuryokushite okurimasu.",
+              "Asa hayaku uketsuke de kagi o karimasu.",
+              "Chokusetsu okujou e itte kaigishitsu o akemasu.",
+              "Isshuukan go ni soumubu e denwa o kakemasu."
+            ],
+            optionsId: [
+              "Mengisi dan mengirim formulir pengajuan di situs internal perusahaan.",
+              "Meminjam kunci di resepsionis pagi-pagi pada hari H.",
+              "Langsung naik ke atap dan membuka ruang rapat.",
+              "Menelepon Bagian Umum 1 minggu kemudian."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Untuk mendapat izin, syaratnya mengisi dan mengirim formulir di situs internal (入力して送れば大丈夫です); kunci baru dipinjam di hari H.",
+            explain: "Dialog ini membedakan syarat untuk izin (mengirim formulir online 1 minggu sebelumnya) dengan topik lanjutan memakai 「なら」 (当日の鍵なら = kalau soal kunci di hari H).",
+            optionExplains: [
+              "A benar: Menjelaskan tepat syarat memperoleh izin dari Bagian Umum.",
+              "B salah: Meminjam kunci dilakukan pada hari penggunaan (当日), bukan untuk mengurus izin awal.",
+              "C salah: Ruangan tidak bisa dibuka tanpa izin dan kunci dari resepsionis.",
+              "D salah: Batas waktunya 1 minggu SEBELUM (前までに), bukan 1 minggu sesudahnya lewat telepon."
+            ]
+          },
+          {
+            id: "ch35_s2_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Dua teman membicarakan rekomendasi tujuan wisata mendaki santai untuk bulan depan.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "来月[らいげつ]の ハイキング、どこへ 行[い]けば いいと 思[おも]いますか。",
+                id: "Pendakian santai bulan depan, menurutmu sebaiknya pergi ke mana ya?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "自然[しぜん]が 好[す]きなら、北[きた]の 村[むら]が おすすめですよ。10月[じゅうがつ]に 行[い]けば、山[やま]の 葉[は]の 色[いろ]が 赤[あか]く 変[かわ]わって とても きれいです。",
+                id: "Kalau suka alam, desa di utara sangat direkomendasikan. Kalau pergi di bulan Oktober, warna daun di gunung berubah merah dan sangat indah."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "交通[こうつう]は 不便[ふべん]じゃ ありませんか。",
+                id: "Transportasinya tidak merepotkan?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "駅[えき]から バスに 乗[の]れば 30分[さんじゅっぷん]で 着[つ]きますし、朝[あさ] 早[はや]ければ バスも すいて いますよ。",
+                id: "Kalau naik bus dari stasiun bisa sampai dalam 30 menit, dan kalau pagi-pagi busnya juga lengang kok."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]が 北[きた]の 村[むら]を おすすめする 理由[りゆう]に 合[あ]って いるのは どれですか。",
+            promptId: "Manakah yang sesuai dengan alasan laki-laki itu merekomendasikan desa di utara?",
+            options: [
+              "10月[じゅうがつ]に 行[い]けば、珍[めずら]しい 魚[さかな]が 食[た]べられるから。",
+              "駅[えき]から 歩[ある]いて 30分[さんじゅっぷん]で 着[つ]くから。",
+              "夕方[ゆうがた]の バスなら いつも すいて いるから。",
+              "10月[じゅうがつ]なら 美[うつく]しい 紅葉[こうよう]が 見[み]られて、アクセスも 悪[わる]くないから。"
+            ],
+            optionsRomaji: [
+              "Juugatsu ni ikeba, mezurashii sakana ga taberareru kara.",
+              "Eki kara aruite sanjuppun de tsuku kara.",
+              "Yuugata no basu nara itsumo suite iru kara.",
+              "Juugatsu nara utsukushii kouyou ga mirarete, akusesu mo warukunai kara."
+            ],
+            optionsId: [
+              "Karena kalau pergi bulan Oktober bisa makan ikan langka.",
+              "Karena jalan kaki dari stasiun sampai dalam 30 menit.",
+              "Karena kalau bus sore selalu lengang.",
+              "Karena jika bulan Oktober dapat melihat pemandangan daun musim gugur yang indah dan aksesnya tidak buruk."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Ia merekomendasikan desa utara karena warna daun merah di bulan Oktober (10月に行けば、葉の色が変わってきれい) dan bus 30 menit yang lengang di pagi hari.",
+            explain: "Perhatikan tiga penggunaan bentuk syarat: 「自然が好きなら」 (topik), 「10月に行けば」 (pemandangan), dan 「朝早ければ」 (kondisi bus lengang).",
+            optionExplains: [
+              "A salah: Yang dibahas adalah keindahan daun gunung, bukan ikan langka.",
+              "B salah: 30 menit ditempuh dengan naik bus, bukan berjalan kaki.",
+              "C salah: Bus yang lengang adalah bus pagi (朝早ければ), bukan sore.",
+              "D benar: Merangkum tepat keindahan daun merah Oktober dan kemudahan akses bus."
+            ]
+          },
+          {
+            id: "ch35_s2_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Dua rekan kantor membicarakan penggunaan perangkat lunak baru yang mulai dipakai di kantor.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "新[あたら]しい ソフトの 操作[そうさ] 方法[ほうほう]、難[むずか]しく ありませんか。",
+                id: "Cara pengoperasian perangkat lunak baru ini, tidak sulit ya?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "初[はじ]めは 困[こま]りましたが、毎日[まいにち] 使[つか]えば 使[つか]うほど 仕事[しごと]が 楽[らく]に なりますよ。わからない ところが あれば、いつでも 聞[き]いて くださいね。",
+                id: "Awalnya saya kerepotan, tapi semakin sering dipakai setiap hari pekerjaan menjadi semakin mudah. Kalau ada bagian yang tidak dimengerti, silakan tanya kapan saja."
+              }
+            ],
+            prompt: "男[おとこ]の 人[ひと]は 新[あたら]しい ソフトに ついて どう 思[おも]って いますか。",
+            promptId: "Bagaimana pendapat laki-laki itu mengenai perangkat lunak baru?",
+            options: [
+              "難[むずか]しすぎて、使[つか]えば 使[つか]うほど 困[こま]って しまう。",
+              "使[つか]い続[つづ]ければ 慣[な]れて、仕事[しごと]が どんどん 楽[らく]に なる。",
+              "初[はじ]めから 簡単[かんたん]だったので、誰[だれ]にも 聞[き]く 必要[ひつよう]が なかった。",
+              "古[ふる]い ソフトの ほうが 設備[せつび]も よくて 楽[らく]だ。"
+            ],
+            optionsRomaji: [
+              "Muzukashisugite, tsukaeba tsukau hodo komatte shimau.",
+              "Tsukaitsuzukereba narete, shigoto ga dondon raku ni naru.",
+              "Hajime kara kantan datta node, dare ni mo kiku hitsuyou ga nakatta.",
+              "Furui sofuto no hou ga setsubi mo yokute raku da."
+            ],
+            optionsId: [
+              "Terlalu sulit, semakin dipakai semakin merepotkan.",
+              "Jika terus dipakai akan terbiasa dan pekerjaan makin mudah.",
+              "Karena mudah sejak awal, tidak perlu bertanya kepada siapa pun.",
+              "Perangkat lunak lama lebih bagus fasilitasnya dan lebih mudah."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Meski awalnya bingung (初めは困りましたが), ia menegaskan semakin sering dipakai pekerjaan semakin ringan (使えば使うほど仕事が楽になります).",
+            explain: "Pola 「使えば使うほど楽になる」 menunjukkan hubungan positif berbanding lurus antara frekuensi pemakaian dan kemudahan kerja.",
+            optionExplains: [
+              "A salah: Bertolak belakang dengan makna 「仕事が楽になります」.",
+              "B benar: Menangkap tepat perubahan dari kesulitan awal menuju kemudahan melalui penggunaan rutin.",
+              "C salah: Ia mengakui awalnya mengalami kesulitan (初めは困りました).",
+              "D salah: Perangkat lunak lama tidak dibahas dalam percakapan."
+            ]
+          }
+        ]
+      },
+      {
+        session: 3,
+        label: "Tantangan Gaya Ujian",
+        title: "Bab 35 (Sesi 3): Tantangan Pengandaian, Topik なら & Perbandingan ば～ほど",
+        grammarFocus: "V-ば / KS-いければ / N なら / ～ば～ほど",
+        questions: [
+          {
+            id: "ch35_s3_1",
+            mondaiType: "quick_response",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            situation: "Di kantor, seorang karyawan silau terkena sinar matahari dan bertanya cara menutup tirai jendela.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "まぶしくて パソコンの 画面[がめん]が 見[み]えにくいんですが、カーテンを 閉[し]めても いいですか。",
+                id: "Silau sehingga layar komputer susah dilihat, bolehkah saya menutup tirainya?"
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は 何[なん]と 言[い]いますか。",
+            promptId: "Apa respons yang paling tepat dari perempuan itu?",
+            options: [
+              "はい、窓[まど]を 開[あ]ければ もっと 暗[くら]く なりますよ。",
+              "カーテンなら、洗濯[せんたく]すれば きれいになりますよ。",
+              "いいえ、画面[がめん]が 大[おお]きければ 大[おお]きいほど 見[み]えにくいです。",
+              "ええ、その 右[みぎ]の ひもを 引[ひ]けば 閉[し]まりますよ。"
+            ],
+            optionsRomaji: [
+              "Hai, mado o akereba motto kuraku narimasu yo.",
+              "Kaaten nara, sentakusureba kirei ni narimasu yo.",
+              "Iie, gamen ga ookikereba ookii hodo mienikui desu.",
+              "Ee, sono migi no himo o hikeba shimarimasu yo."
+            ],
+            optionsId: [
+              "Ya, kalau jendela dibuka akan jadi lebih gelap.",
+              "Kalau tirai, dicuci saja akan jadi bersih.",
+              "Tidak, semakin besar layar semakin susah terlihat.",
+              "Ya, kalau ditarik tali sebelah kanan itu akan menutup kok."
+            ],
+            answer: 3,
+            quickAnswer: "Jawaban D: Menyetujui permintaan menutup tirai sekaligus memberi petunjuk cara pakainya dengan 「ひもを引けば閉まりますよ」.",
+            explain: "Dalam percakapan praktis, izin menutup tirai diikuti penjelasan kondisi mekanis (jika tali kanan ditarik, tirai menutup) menggunakan bentuk ～ば.",
+            optionExplains: [
+              "A salah: Membuka jendela tidak membuat ruangan lebih gelap.",
+              "B salah: Membahas mencuci tirai tidak nyambung dengan masalah silau.",
+              "C salah: Bukan alasan penolakan yang logis untuk layar yang silau.",
+              "D benar: Menjawab izin secara alami sambil menjelaskan cara menutup tirai."
+            ]
+          },
+          {
+            id: "ch35_s3_2",
+            mondaiType: "task",
+            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            situation: "Seorang pekerja kantoran bertanya kepada petugas agen perjalanan cara termurah membeli tiket bus malam.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "港[みなと]まで 夜行[やこう]バスで 行[い]きたいんですが、安[やす]く なる 方法[ほうほう]は ありますか。",
+                id: "Saya ingin pergi ke pelabuhan naik bus malam, apakah ada cara agar lebih murah?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "学生[がくせい]なら 学生割引[がくせいわりびき]が 使[つか]えます。また、2週間[にしゅうかん] 前[まえ]までに 予約[よやく]すれば、さらに 20パーセント 安[やす]く なります。",
+                id: "Kalau mahasiswa bisa memakai diskon pelajar. Selain itu, kalau memesan paling lambat 2 minggu sebelumnya, harganya lebih murah lagi 20 persen."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "社会人[しゃかいじん]でも、早[はや]く 予約[よやく]すれば 安[やす]く なりますか。",
+                id: "Meski sudah bekerja, kalau memesan cepat apakah tetap jadi lebih murah?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "はい、2週間[にしゅうかん] 前[まえ]までの 予約[よやく]なら どなたでも 安[やす]く なります。インターネットで 申[もう]し込[こ]めば 手数料[てすうりょう]も かかりませんよ。",
+                id: "Ya, kalau pemesanan paling lambat 2 minggu sebelumnya siapa pun mendapat potongan harga. Kalau mendaftar lewat internet, biaya administrasinya juga gratis."
+              }
+            ],
+            prompt: "社会人[しゃかいじん]の 女[おんな]の 人[ひと]が 一番[いちばん] 安[やす]く チケットを 買[か]うには どう すれば いいですか。",
+            promptId: "Agar pekerja kantoran perempuan itu bisa membeli tiket paling murah, apa yang harus dilakukannya?",
+            options: [
+              "学生証[がくせいしょう]を 見[み]せて 窓口[まどぐち]で 買[か]います。",
+              "2週間[にしゅうかん] 前[まえ]までに インターネットで 予約[よやく]します。",
+              "出発[しゅっぱつ]の 当日[とうじつ]に 港[みなと]の 受付[うけつけ]で 買[か]います。",
+              "旅行社[りょこうしゃ]に 電話[でんわ]して 手数料[てすうりょう]を 払[はら]います。"
+            ],
+            optionsRomaji: [
+              "Gakuseishou o misete madoguchi de kaimasu.",
+              "Nishuukan mae made ni intaanetto de yoyakushimasu.",
+              "Shuppatsu no toujitsu ni minato no uketsuke de kaimasu.",
+              "Ryokousha ni denwashite tesuuryou o haraimasu."
+            ],
+            optionsId: [
+              "Menunjukkan kartu pelajar dan membeli di loket.",
+              "Memesan lewat internet paling lambat 2 minggu sebelumnya.",
+              "Membeli di resepsionis pelabuhan pada hari keberangkatan.",
+              "Menelepon agen perjalanan dan membayar biaya administrasi."
+            ],
+            answer: 1,
+            quickAnswer: "Jawaban B: Karena ia sudah bekerja (社会人), ia tidak mendapat diskon mahasiswa, jadi cara termurah adalah memesan 2 minggu sebelumnya (20% lebih murah) lewat internet (bebas biaya admin).",
+            explain: "Soal gaya ujian ini menguji penggabungan syarat sesuai profil penanya: profil bukan pelajar menyingkirkan diskon pelajar, lalu menggabungkan syarat waktu (2週間前までなら) dan kanal bebas biaya (インターネットで申し込めば).",
+            optionExplains: [
+              "A salah: Penanya adalah pekerja kantoran (社会人), bukan mahasiswa.",
+              "B benar: Menggabungkan kedua syarat diskon dan bebas biaya admin untuk umum.",
+              "C salah: Membeli di hari H tidak memenuhi syarat pesan 2 minggu sebelumnya.",
+              "D salah: Dengan mendaftar via internet ia justru terbebas dari biaya administrasi."
+            ]
+          },
+          {
+            id: "ch35_s3_3",
+            mondaiType: "point",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            situation: "Dua teman membandingkan kriteria sewa apartemen antara jarak ke stasiun, luas kamar, dan harga.",
+            audioLines: [
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "駅[えき]に 近[ちか]い 部屋[へや]を 探[さが]して いますか。",
+                id: "Apakah kamu sedang mencari kamar yang dekat dengan stasiun?"
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "ええ。でも、駅[えき]に 近[ちか]ければ 近[ちか]いほど 家賃[やちん]が 高[たか]く なるし、広[ひろ]い 部屋[へや]なら なおさらです。",
+                id: "Ya. Tapi, semakin dekat ke stasiun harga sewanya semakin mahal, apalagi kalau kamarnya luas."
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 0,
+                jp: "それなら、少[すこ]し 駅[えき]から 遠[とお]くても 自転車[じてんしゃ]で 10分[じゅっぷん]の 所[ところ]は どうですか。家賃[やちん]が 安[やす]ければ、広[ひろ]い 部屋[へや]に 住[す]めますよ。",
+                id: "Kalau begitu, bagaimana dengan tempat yang agak jauh tapi 10 menit naik sepeda dari stasiun? Kalau sewanya murah, kamu bisa tinggal di kamar luas lho."
+              },
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 1,
+                jp: "そうですね。自転車[じてんしゃ]で 通[かよ]えるなら、その ほうが いいかもしれません。",
+                id: "Betul juga. Kalau bisa pulang-pergi naik sepeda, mungkin itu lebih baik."
+              }
+            ],
+            prompt: "女[おんな]の 人[ひと]は どんな 部屋[へや]を 選[えら]びそうですか。",
+            promptId: "Kamar seperti apa yang kemungkinan besar akan dipilih perempuan itu?",
+            options: [
+              "駅[えき]から 自転車[じてんしゃ]で 10分[じゅっぷん]ぐらいで、家賃[やちん]が 安[やす]くて 広[ひろ]い 部屋[へや]。",
+              "家賃[やちん]が どんなに 高[たか]くても、駅[えき]の すぐ 前[まえ]の 狭[せま]い 部屋[へや]。",
+              "自転車[じてんしゃ]で 1時間[いちじかん] かかる 遠[とお]い 村[むら]の 部屋[へや]。",
+              "広[ひろ]ければ 広[ひろ]いほど いいので、駅[えき]の 隣[となり]の 一番[いちばん] 高[たか]い 部屋[へや]。"
+            ],
+            optionsRomaji: [
+              "Eki kara jitensha de juppun gurai de, yachin ga yasukute hiroi heya.",
+              "Yachin ga donna ni takakutemo, eki no sugu mae no semai heya.",
+              "Jitensha de ichijikan kakaru tooi mura no heya.",
+              "Hirokereba hiroi hodo ii node, eki no tonari no ichiban takai heya."
+            ],
+            optionsId: [
+              "Kamar yang luas dengan sewa murah sekitar 10 menit naik sepeda dari stasiun.",
+              "Kamar sempit tepat di depan stasiun berapa pun mahalnya sewa.",
+              "Kamar di desa jauh yang memakan waktu 1 jam naik sepeda.",
+              "Kamar termahal di sebelah stasiun karena semakin luas semakin baik."
+            ],
+            answer: 0,
+            quickAnswer: "Jawaban A: Perempuan itu tertarik pada usul kamar 10 menit naik sepeda dari stasiun yang lebih murah dan luas (自転車で通えるなら、そのほうがいいかもしれません).",
+            explain: "Perhatikan perubahan keputusan melalui pola 「それなら」 dan 「通えるなら」: karena dekat stasiun + luas terlalu mahal, pilihan paling realistis adalah jarak 10 menit sepeda.",
+            optionExplains: [
+              "A benar: Sesuai usulan yang disetujui perempuan tersebut di kalimat terakhir.",
+              "B salah: Ia tidak mengabaikan harga sewa (家賃が高くなるのが悩み).",
+              "C salah: Jarak sepedanya 10 menit, bukan 1 jam.",
+              "D salah: Kamar di sebelah stasiun yang luas dan termahal berada di luar anggarannya."
+            ]
+          },
+          {
+            id: "ch35_s3_4",
+            mondaiType: "nuance",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            situation: "Seorang guru menjelaskan cara memilih bahan bacaan bahasa Jepang yang efektif kepada siswanya.",
+            audioLines: [
+              {
+                speaker: "女[おんな]の 人[ひと]",
+                gender: "female",
+                slot: 0,
+                jp: "先生[せんせい]、読解[どっかい]を 上手[じょうず]に するには、どんな 本[ほん]を 読[よ]めば いいですか。難[むずか]しい 新聞[しんぶん]を 読[よ]めば 読[よ]むほど いいでしょうか。",
+                id: "Pak Guru, agar mahir membaca pemahaman, buku seperti apa yang sebaiknya dibaca? Apakah semakin sering membaca koran yang sulit semakin bagus?"
+              },
+              {
+                speaker: "男[おとこ]の 人[ひと]",
+                gender: "male",
+                slot: 1,
+                jp: "いや、難[むずか]しすぎると 続[つづ]きませんよ。自分[じぶん]の レベルに 合[あ]って いて、興味[きょうみ]が ある 本[ほん]なら、楽[たの]しみながら 読[よ]めます。楽[たの]しくて ページが 進[すす]めば 進[すす]むほど、自然[しぜん]に 語彙[ごい]が 増[ふ]えて 来[き]ます。",
+                id: "Tidak, kalau terlalu sulit tidak akan berlanjut. Kalau buku yang sesuai levelmu dan menarik minatmu, kamu bisa membacanya sambil menikmati. Semakin seru hingga halaman terus berlanjut, kosakata akan bertambah secara alami."
+              }
+            ],
+            prompt: "先生[せんせい]の アドバイスに 合[あ]って いるのは どれですか。",
+            promptId: "Manakah yang sesuai dengan nasihat guru?",
+            options: [
+              "レベルに 合[あ]わなくても、難[むずか]しい 新聞[しんぶん]ばかり 読[よ]めば いい。",
+              "興味[きょうみ]が ない 本[ほん]でも、我慢[がまん]して 毎日[まいにち] 辞書[じしょ]で 調[しら]べれば いい。",
+              "自分[じぶん]の レベルと 興味[きょうみ]に 合[あ]う 本[ほん]を 選[えら]んで、楽[たの]しく 読[よ]み進[すす]めれば いい。",
+              "読解[どっかい]の 本[ほん]なら、一冊[いっさつ] 読[よ]めば もう 十分[じゅうぶん]だ。"
+            ],
+            optionsRomaji: [
+              "Reberu ni awanakutemo, muzukashii shinbun bakari yomeba ii.",
+              "Kyoumi ga nai hon demo, gamanshite mainichi jisho de shirabereba ii.",
+              "Jibun no reberu to kyoumi ni au hon o erande, tanoshiku yomisusumereba ii.",
+              "Dokkai no hon nara, issatsu yomeba mou juubun da."
+            ],
+            optionsId: [
+              "Meski tidak sesuai level, cukup baca koran yang sulit saja.",
+              "Meski bukunya tidak menarik, cukup bersabar mencari kamus setiap hari.",
+              "Pilih buku yang sesuai level dan minat sendiri, lalu terus baca dengan senang hati.",
+              "Kalau buku pemahaman bacaan, membaca satu jilid saja sudah cukup."
+            ],
+            answer: 2,
+            quickAnswer: "Jawaban C: Guru menolak anggapan bahwa koran sulit makin baik, dan menekankan buku yang sesuai level serta minat (レベルに合っていて、興味がある本なら) agar terus maju.",
+            explain: "Guru mengoreksi pola 「難しすぎると続かない」 dan menggantinya dengan prinsip 「進めば進むほど、自然に語彙が増えて来る」 melalui bahan bacaan yang cocok.",
+            optionExplains: [
+              "A salah: Guru tegas menolak dengan 「いや、難しすぎると続きませんよ」.",
+              "B salah: Guru menekankan buku yang diminati dan menyenangkan, bukan dipaksakan.",
+              "C benar: Merangkum tepat seluruh syarat (level + minat) dan manfaat membaca berkelanjutan.",
+              "D salah: Tidak ada pernyataan bahwa membaca satu buku saja sudah cukup."
+            ]
+          }
         ]
       }
     ]

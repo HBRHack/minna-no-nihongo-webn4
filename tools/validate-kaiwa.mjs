@@ -222,6 +222,88 @@ if (loaded === 0 && allowEmpty && !requireAll && !onlyBabs) {
     }
   }
 
+  // Validasi tambahan Situasi Nyata (30) & Kasual Ekstra (5) bila flag --all aktif
+  if (requireAll) {
+    const checkExtraScenario = (item, idx, expectedId, expectedQuizPrefix) => {
+      const w = `${expectedId}`;
+      if (!item || typeof item !== "object") {
+        problems.push(`${w}: bukan objek`);
+        return 0;
+      }
+      if (item.id !== expectedId) problems.push(`${w}: id "${item.id}" ≠ "${expectedId}"`);
+      if (item.no !== idx + 1) problems.push(`${w}: no ${item.no} ≠ ${idx + 1}`);
+      checkText(w, "category", item.category);
+      checkText(w, "title", item.title);
+      checkText(w, "scene", item.scene);
+      checkNarrator(w, "intro", item.intro);
+      checkNarrator(w, "outro", item.outro);
+      const roles = Array.isArray(item.roles) ? item.roles : [];
+      if (roles.length < 2) problems.push(`${w}: minimal 2 roles`);
+      const roleMap = new Map(roles.map((r) => [r?.id, r]));
+      const lines = Array.isArray(item.lines) ? item.lines : [];
+      const minLines = expectedId.startsWith("sit-") && idx < 10 ? 5 : 6;
+      if (lines.length < minLines) problems.push(`${w}: minimal ${minLines} lines (ada ${lines.length})`);
+      lines.forEach((l, li) => {
+        const lw = `${w} line#${li + 1}`;
+        checkText(lw, "speakerId", l.speakerId);
+        checkText(lw, "speaker", l.speaker);
+        checkText(lw, "jp", l.jp, { japanese: true });
+        checkText(lw, "tts", l.tts, { japanese: true });
+        if (FURIGANA_MARKUP_RE.test(String(l.tts || "")) || /[\u4e00-\u9faf々\[\]]/.test(String(l.tts || ""))) {
+          problems.push(`${lw}: field tts mengandung kanji/markup`);
+        }
+        checkText(lw, "id", l.id);
+        if (l.speakerId && !roleMap.has(l.speakerId)) problems.push(`${lw}: speakerId "${l.speakerId}" tidak ada di roles`);
+      });
+      const minTips = expectedId.startsWith("sit-") && idx < 10 ? 1 : 2;
+      if (!Array.isArray(item.tips) || item.tips.length < minTips) problems.push(`${w}: tips minimal ${minTips}`);
+      const quiz = Array.isArray(item.quiz) ? item.quiz : [];
+      if (quiz.length !== 3) problems.push(`${w}: quiz harus 3 soal (ada ${quiz.length})`);
+      quiz.forEach((q, qi) => {
+        const qw = `${w} quiz#${qi + 1}`;
+        const expQId = `${expectedQuizPrefix}_q${qi + 1}`;
+        if (q.id !== expQId) problems.push(`${qw}: id "${q.id}" ≠ "${expQId}"`);
+        checkText(qw, "prompt", q.prompt, { japanese: true });
+        checkText(qw, "quickAnswer", q.quickAnswer);
+        checkText(qw, "explain", q.explain);
+        if (!Array.isArray(q.options) || q.options.length !== 4) problems.push(`${qw}: options harus 4`);
+        if (!Array.isArray(q.optionExplains) || q.optionExplains.length !== 4) problems.push(`${qw}: optionExplains harus 4`);
+        if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer > 3) problems.push(`${qw}: answer tidak valid`);
+      });
+      return quiz.length;
+    };
+
+    const extraSandbox = { window: {} };
+    vm.createContext(extraSandbox);
+    const sitFile = join(dataDir, "kaiwa-situasi-n4.js");
+    const casFile = join(dataDir, "kaiwa-casual-26-50.js");
+    if (!existsSync(sitFile)) problems.push("kaiwa-situasi-n4.js belum ada");
+    else vm.runInContext(readFileSync(sitFile, "utf8"), extraSandbox, { filename: "kaiwa-situasi-n4.js" });
+    if (!existsSync(casFile)) problems.push("kaiwa-casual-26-50.js belum ada");
+    else vm.runInContext(readFileSync(casFile, "utf8"), extraSandbox, { filename: "kaiwa-casual-26-50.js" });
+
+    const sitList = extraSandbox.window.MNN_N4_KAIWA_SITUASI || [];
+    if (sitList.length !== 30) problems.push(`MNN_N4_KAIWA_SITUASI: harus 30 skenario (ada ${sitList.length})`);
+    let sitQuizTotal = 0;
+    sitList.forEach((it, idx) => {
+      const n2 = String(idx + 1).padStart(2, "0");
+      sitQuizTotal += checkExtraScenario(it, idx, `sit-${n2}`, `sit${n2}`);
+    });
+
+    const casMap = extraSandbox.window.MNN_N4_KAIWA_CASUAL || {};
+    const casCount = Object.keys(casMap).filter((b) => Number(b) >= 26 && Number(b) <= 50).length;
+    if (casCount !== 25) problems.push(`MNN_N4_KAIWA_CASUAL: harus 25 bab (ada ${casCount})`);
+
+    const casExtra = extraSandbox.window.MNN_N4_KAIWA_CASUAL_EXTRA || [];
+    if (casExtra.length !== 5) problems.push(`MNN_N4_KAIWA_CASUAL_EXTRA: harus 5 skenario (ada ${casExtra.length})`);
+    let casExtraQuizTotal = 0;
+    casExtra.forEach((it, idx) => {
+      const n2 = String(idx + 1).padStart(2, "0");
+      casExtraQuizTotal += checkExtraScenario(it, idx, `cas-ex-${n2}`, `casex${n2}`);
+    });
+    console.log(`Kaiwa Situasi: ${sitList.length} (${sitQuizTotal} kuis) · Kasual Buku: ${casCount} · Kasual Ekstra: ${casExtra.length} (${casExtraQuizTotal} kuis).`);
+  }
+
   console.log(`File kaiwa N4 dimuat: ${loaded}.`);
   if (warnings.length) {
     console.log("\nCatatan:");

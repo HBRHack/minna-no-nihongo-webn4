@@ -4,7 +4,7 @@
  * dan limitasi fitur /mobile/ (paritas N5 v30).
  */
 
-export const ASSET_VERSION = "20261215-n4-v21";
+export const ASSET_VERSION = "20261221-n4-v23";
 export const N5_PREREQ_URL = "https://minna-no-nihongo-n5.netlify.app";
 
 export const STORAGE_KEYS = Object.freeze({

@@ -1106,6 +1106,14 @@ export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
     }
   }
 
+  const coreBabsByChar = {};
+  for (const k of coreArr) {
+    if (!k || !k.kanji) continue;
+    const bNum = Number(k.bab);
+    if (!coreBabsByChar[k.kanji]) coreBabsByChar[k.kanji] = new Set();
+    if (Number.isFinite(bNum) && bNum > 0) coreBabsByChar[k.kanji].add(bNum);
+  }
+
   const seenChar = new Set();
   const out = [];
 
@@ -1118,7 +1126,7 @@ export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
       id: k.id || `kn4_core_${k.kanji}`,
       kanji: k.kanji,
       bab: Number(k.bab) || 26,
-      babs: Array.from(new Set([Number(k.bab) || 26, ...(babsByChar[k.kanji] || [])])).sort((a, b) => a - b),
+      babs: Array.from(new Set([Number(k.bab) || 26, ...(coreBabsByChar[k.kanji] || []), ...(babsByChar[k.kanji] || [])])).sort((a, b) => a - b),
       on: k.on || "",
       kun: k.kun || "",
       arti: k.arti || "",
@@ -1127,6 +1135,7 @@ export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
       primaryReading: exList[0] ? extractKanjiBracketReading(exList[0].jp) : (k.kun || k.on || ""),
       examples: exList,
       isCore: true,
+      priority: "core",
       ed: Array.isArray(k.ed) ? k.ed : [1, 2]
     });
   }
@@ -1156,11 +1165,90 @@ export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
         arti: w.arti
       })),
       isCore: false,
+      priority: "extra",
       ed: [1, 2]
     });
   }
 
   return out.sort((a, b) => a.bab - b.bab || (a.isCore === b.isCore ? 0 : a.isCore ? -1 : 1));
+}
+
+/**
+ * Menandai seluruh entri mentah 250 Dek Kanji Inti N4 (`MNN_N4_KANJI`) sebagai Core
+ * tanpa mendeduplikasi 19 kanji lintas-bab.
+ */
+export function tagCoreN4KanjiEntries(coreKanji = []) {
+  return (Array.isArray(coreKanji) ? coreKanji : [])
+    .filter((k) => k && k.kanji)
+    .map((k) => ({
+      ...k,
+      bab: Number(k.bab) || 26,
+      isCore: true,
+      priority: "core"
+    }));
+}
+
+/**
+ * Mengecek kecocokan item kanji dengan filter Bab 26–50.
+ */
+export function matchesN4KanjiBabFilter(item, babFilter = "all") {
+  if (!item) return false;
+  if (babFilter === undefined || babFilter === null || babFilter === "all" || babFilter === "") return true;
+  const bNum = Number(babFilter);
+  if (!Number.isInteger(bNum) || bNum < BAB_RANGE.MIN || bNum > BAB_RANGE.MAX) return true;
+  if (Array.isArray(item.babs) && item.babs.length > 0) {
+    return item.babs.includes(bNum);
+  }
+  return Number(item.bab) === bNum;
+}
+
+/**
+ * Membangun playlist Kanji Writer khusus Core N4 (0 non-core leak), urut Bab 26–50.
+ */
+export function buildCoreN4KanjiWritePlaylist(catalogOrCore = [], babFilter = "all", strokesMap = null) {
+  const arr = Array.isArray(catalogOrCore) ? catalogOrCore : [];
+  const hasStrokes = strokesMap && typeof strokesMap === "object" && Object.keys(strokesMap).length > 0;
+  return arr
+    .filter((item) => {
+      if (!item || !item.kanji) return false;
+      const isCoreItem = item.isCore === true || item.priority === "core";
+      if (!isCoreItem) return false;
+      if (hasStrokes && !strokesMap[item.kanji]) return false;
+      return matchesN4KanjiBabFilter(item, babFilter);
+    })
+    .map((item) => ({
+      ...item,
+      isCore: true,
+      priority: "core",
+      hasStroke: hasStrokes ? Boolean(strokesMap[item.kanji]) : true
+    }))
+    .sort((a, b) => (Number(a.bab) || 99) - (Number(b.bab) || 99));
+}
+
+/**
+ * Memfilter pool Kuis Kanji N4 berdasarkan cakupan (`core`/`extra`/`all`/`custom`) & Bab (`all`/`26..50`).
+ */
+export function filterN4KanjiQuizPool(catalog = [], opts = {}) {
+  const arr = Array.isArray(catalog) ? catalog : [];
+  const scope = String(opts.scope || "core");
+  const babFilter = opts.babFilter !== undefined ? opts.babFilter : "all";
+  const selectedSet = new Set(Array.isArray(opts.selectedChars) ? opts.selectedChars : []);
+
+  let base;
+  if (scope === "core") {
+    base = arr.filter((x) => x && (x.isCore === true || x.priority === "core"));
+  } else if (scope === "extra") {
+    base = arr.filter((x) => x && (x.isCore === false || x.priority === "extra"));
+  } else if (scope === "custom") {
+    base = arr.filter((x) => x && selectedSet.has(x.kanji));
+  } else {
+    base = arr.filter(Boolean);
+  }
+
+  if (babFilter !== undefined && babFilter !== null && babFilter !== "all" && babFilter !== "") {
+    return base.filter((x) => matchesN4KanjiBabFilter(x, babFilter));
+  }
+  return base;
 }
 
 function pickDistinctStrings(correctStr, candidates, targetCount = 4) {

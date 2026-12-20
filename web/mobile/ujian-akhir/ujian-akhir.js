@@ -4,6 +4,7 @@
  */
 
 import { BAB_RANGE, STORAGE_KEYS } from "../../core/config.js";
+import { formatExamDurationLabel } from "../../core/final-exam.js";
 import { escapeHtml, jpFuriganaToRomaji, renderFuriganaHtml, stripFuriganaForTts } from "../../core/furigana.js";
 import { getQuestionQuickAnswer, renderOptionBreakdownHtml } from "../../core/question-explain.js";
 import {
@@ -109,6 +110,15 @@ export function formatClock(totalSec) {
   return `${mm}:${ss}`;
 }
 
+function sanitizeFlaggedMap(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
+  const out = {};
+  for (const [k, v] of Object.entries(raw)) {
+    if (k && v) out[String(k)] = true;
+  }
+  return out;
+}
+
 export function serializeDraft(session) {
   if (!session || !Array.isArray(session.questions) || session.questions.length === 0) return "";
   return JSON.stringify({
@@ -118,9 +128,12 @@ export function serializeDraft(session) {
     questions: session.questions,
     step: Math.max(0, Math.min(session.questions.length - 1, Number(session.step) || 0)),
     answers: session.answers || {},
+    flagged: sanitizeFlaggedMap(session.flagged),
     timeLeftSec: Math.max(0, Number(session.timeLeftSec) || 0),
-    timerMode: session.timerMode || "none",
+    elapsedSec: Math.max(0, Math.floor(Number(session.elapsedSec) || 0)),
+    timerMode: session.timerMode === "total_60" ? "total_min" : session.timerMode || "none",
     perQSeconds: Math.max(5, Number(session.perQSeconds) || 30),
+    totalMinutes: Math.max(1, Math.min(180, Math.floor(Number(session.totalMinutes) || 60))),
     correctionMode: session.correctionMode === "end" ? "end" : "drill",
     choukaiPlays: session.choukaiPlays || {},
     transcriptMode: Boolean(session.transcriptMode),
@@ -140,9 +153,15 @@ export function deserializeDraft(rawStr) {
       questions: d.questions,
       step,
       answers: d.answers && typeof d.answers === "object" ? d.answers : {},
+      flagged: sanitizeFlaggedMap(d.flagged),
       timeLeftSec: Math.max(0, Number(d.timeLeftSec) || 0),
-      timerMode: ["none", "per_q", "total_60"].includes(d.timerMode) ? d.timerMode : "none",
+      elapsedSec: Math.max(0, Math.floor(Number(d.elapsedSec) || 0)),
+      timerMode: (() => {
+        const rawMode = d.timerMode === "total_60" ? "total_min" : d.timerMode;
+        return ["none", "per_q", "total_min"].includes(rawMode) ? rawMode : "none";
+      })(),
       perQSeconds: Math.max(5, Number(d.perQSeconds) || 30),
+      totalMinutes: Math.max(1, Math.min(180, Math.floor(Number(d.totalMinutes) || 60))),
       correctionMode: d.correctionMode === "end" ? "end" : "drill",
       choukaiPlays: d.choukaiPlays && typeof d.choukaiPlays === "object" ? d.choukaiPlays : {},
       transcriptMode: Boolean(d.transcriptMode),
@@ -192,6 +211,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
     // Running session
     session: null,
     drawerOpen: false,
+    confirmOpen: false,
     // Result
     result: null,
     reviewFilter: "all",
@@ -459,29 +479,44 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
   function startSessionTimer() {
     stopExamTimer();
     const s = state.session;
-    if (!s || s.timerMode === "none") return;
+    if (!s) return;
     examTimerId = setInterval(() => {
-      if (state.phase !== "running" || !state.session) {
+      const cur = state.session;
+      if (state.phase !== "running" || !cur) {
         stopExamTimer();
         return;
       }
-      state.session.timeLeftSec = Math.max(0, state.session.timeLeftSec - 1);
+      cur.elapsedSec = (cur.elapsedSec || 0) + 1;
       const clockEl = document.getElementById("uaClockBadge");
-      if (clockEl) clockEl.textContent = `⏱ ${formatClock(state.session.timeLeftSec)}`;
-      if (state.session.timeLeftSec % 5 === 0) saveDraftNow();
 
-      if (state.session.timeLeftSec <= 0) {
-        if (state.session.timerMode === "total_60") {
-          finishSession("Waktu 60 menit habis");
-        } else if (state.session.timerMode === "per_q") {
-          const q = state.session.questions[state.session.step];
-          if (q && !state.session.answers[q.uid]) {
-            state.session.answers[q.uid] = { selectedOption: null, inputValue: "", ok: false, timedOut: true };
+      if (cur.timerMode === "none") {
+        if (clockEl) clockEl.textContent = `⏱ ${formatClock(cur.elapsedSec)}`;
+        if (cur.elapsedSec % 5 === 0) saveDraftNow();
+        return;
+      }
+
+      const activeQ = cur.questions[cur.step];
+      if (cur.timerMode === "per_q" && cur.correctionMode === "drill" && activeQ && cur.answers[activeQ.uid]) {
+        if (cur.elapsedSec % 5 === 0) saveDraftNow();
+        return;
+      }
+
+      cur.timeLeftSec = Math.max(0, cur.timeLeftSec - 1);
+      if (clockEl) clockEl.textContent = `⏱ ${formatClock(cur.timeLeftSec)}`;
+      if (cur.timeLeftSec % 5 === 0 || cur.elapsedSec % 5 === 0) saveDraftNow();
+
+      if (cur.timeLeftSec <= 0) {
+        if (cur.timerMode === "total_min" || cur.timerMode === "total_60") {
+          finishSession(`Waktu ${cur.totalMinutes || 60} menit habis`);
+        } else if (cur.timerMode === "per_q") {
+          const q = cur.questions[cur.step];
+          if (q && !cur.answers[q.uid]) {
+            cur.answers[q.uid] = { selectedOption: null, inputValue: "", ok: false, timedOut: true };
             saveDraftNow();
           }
-          if (state.session.step + 1 < state.session.questions.length) {
-            state.session.step += 1;
-            state.session.timeLeftSec = state.session.perQSeconds;
+          if (cur.step + 1 < cur.questions.length) {
+            cur.step += 1;
+            cur.timeLeftSec = cur.perQSeconds;
             saveDraftNow();
             render();
           } else {
@@ -495,31 +530,36 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
   function beginExamSession({ setup, questions, isWrongRetry = false, transcriptMode = false }) {
     stopAudio();
     stopExamTimer();
-    const timerMode = setup.timerMode || "none";
+    const timerMode = setup.timerMode === "total_60" ? "total_min" : setup.timerMode || "none";
     const perQSeconds = Math.max(5, Math.min(300, Number(setup.perQSeconds) || 30));
-    const timeLeftSec = timerMode === "total_60" ? TOTAL_60_SECONDS : timerMode === "per_q" ? perQSeconds : 0;
+    const totalMinutes = Math.max(1, Math.min(180, Math.floor(Number(setup.totalMinutes) || 60)));
+    const timeLeftSec = timerMode === "total_min" ? totalMinutes * 60 : timerMode === "per_q" ? perQSeconds : 0;
 
     state.session = {
       setup,
       questions,
       step: 0,
       answers: {},
+      flagged: {},
       choukaiPlays: {},
       timerMode,
       perQSeconds,
+      totalMinutes,
+      elapsedSec: 0,
       timeLeftSec,
       correctionMode: setup.correctionMode === "end" ? "end" : "drill",
       transcriptMode: Boolean(transcriptMode),
       isWrongRetry
     };
     state.drawerOpen = false;
+    state.confirmOpen = false;
     state.result = null;
     state.reviewFilter = "all";
     state.savedBanner = "";
     state.phase = "running";
     saveDraftNow();
     render();
-    if (timerMode !== "none") startSessionTimer();
+    startSessionTimer();
   }
 
   function finishSession(reason = "Selesai dikerjakan") {
@@ -534,8 +574,14 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
     state.result = {
       questions: s.questions,
       answers: s.answers,
+      flagged: sanitizeFlaggedMap(s.flagged),
       setup: s.setup,
       score,
+      timerMode: s.timerMode === "total_60" ? "total_min" : s.timerMode || "none",
+      perQSeconds: s.perQSeconds || 30,
+      totalMinutes: s.totalMinutes || 60,
+      elapsedSec: Math.max(0, Math.floor(Number(s.elapsedSec) || 0)),
+      timeLeftSec: Math.max(0, Math.floor(Number(s.timeLeftSec) || 0)),
       finishReason: reason,
       correctionMode: s.correctionMode,
       isWrongRetry: s.isWrongRetry
@@ -545,6 +591,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
       : "Selesai (gagal simpan localStorage).";
     state.session = null;
     state.drawerOpen = false;
+    state.confirmOpen = false;
     state.phase = "result";
     state.reviewFilter = "all";
     render();
@@ -714,16 +761,16 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
 
         <div class="ua-choice-grid" style="margin-bottom:10px;">
           <button type="button" class="ua-choice-card ${s.timerMode === "none" ? "is-selected" : ""}" data-ua-timer="none">
-            <span class="ua-choice-title">🌿 Santai (Tanpa Timer)</span>
-            <span class="ua-choice-desc">Fokus memahami pola N4 tanpa batasan waktu.</span>
+            <span class="ua-choice-title">🌿 Santai (Stopwatch)</span>
+            <span class="ua-choice-desc">Tanpa batas waktu, jam stopwatch tetap berjalan naik.</span>
           </button>
           <button type="button" class="ua-choice-card ${s.timerMode === "per_q" ? "is-selected" : ""}" data-ua-timer="per_q">
             <span class="ua-choice-title">⏱ Waktu Per Soal (5–300 detik)</span>
             <span class="ua-choice-desc">Setiap soal memiliki hitungan mundur sendiri.</span>
           </button>
-          <button type="button" class="ua-choice-card ${s.timerMode === "total_60" ? "is-selected" : ""}" data-ua-timer="total_60">
-            <span class="ua-choice-title">⌛ Total 60 Menit</span>
-            <span class="ua-choice-desc">Simulasi 60:00 penuh untuk seluruh paket soal.</span>
+          <button type="button" class="ua-choice-card ${s.timerMode === "total_min" || s.timerMode === "total_60" ? "is-selected" : ""}" data-ua-timer="total_min">
+            <span class="ua-choice-title">⌛ Total Menit Bebas (1–180m)</span>
+            <span class="ua-choice-desc">Atur durasi bebas 1–180 menit atau preset cepat.</span>
           </button>
         </div>
 
@@ -735,6 +782,16 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
                   <input type="number" class="ua-num-input" style="max-width:110px;" id="inpUaPerQSec" min="5" max="300" value="${esc(s.perQSecondsInput ?? s.perQSeconds)}">
                   ${[15, 20, 30, 45, 60]
                     .map((sec) => `<button type="button" class="ua-chip ${Number(s.perQSeconds) === sec ? "is-active" : ""}" data-ua-psec="${sec}">${sec}d</button>`)
+                    .join("")}
+                </div>
+              </div>`
+            : s.timerMode === "total_min" || s.timerMode === "total_60"
+            ? `<div class="ua-field" style="margin-bottom:12px;">
+                <label for="inpUaTotalMin">Total Menit Ujian (1–180)</label>
+                <div class="ua-row">
+                  <input type="number" class="ua-num-input" style="max-width:110px;" id="inpUaTotalMin" min="1" max="180" value="${esc(s.totalMinutesInput ?? s.totalMinutes ?? 60)}">
+                  ${[15, 30, 45, 60, 90]
+                    .map((min) => `<button type="button" class="ua-chip ${Number(s.totalMinutes ?? 60) === min ? "is-active" : ""}" data-ua-pmin="${min}">${min}m</button>`)
                     .join("")}
                 </div>
               </div>`
@@ -938,18 +995,26 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
       drillFeedbackHtml = `
         <div class="ua-banner ${rec.ok ? "is-ok" : "is-danger"}" style="margin-top:12px;">
           <strong>${rec.ok ? "✓ Benar!" : rec.timedOut ? "⏱ Waktu Soal Habis!" : "✕ Belum Tepat"}</strong>
-          ${quick ? `<div style="margin-top:4px;"><strong>⚡ Kunci:</strong> ${formatJpHtml(quick)}</div>` : ""}
+          ${quick ? `<div style="margin-top:4px;"><strong>⚡ Kunci Cepat:</strong> ${formatJpHtml(quick)}</div>` : ""}
           ${q.explain && q.explain !== quick ? `<div style="margin-top:4px;">${formatJpHtml(q.explain)}</div>` : ""}
-          ${q.type === "mcq" ? renderOptionBreakdownHtml(q, rec.selectedOption, { clsPrefix: "ua-opt-exp", showRomaji: state.showRomaji, showOptionId: false }) : ""}
+          ${q.type === "mcq" ? renderOptionBreakdownHtml(q, rec.selectedOption, { clsPrefix: "ua-opt-exp", showRomaji: state.showRomaji, showOptionId: true }) : ""}
         </div>
       `;
     }
+
+    const isSim = s.correctionMode === "end";
+    const flaggedMap = sanitizeFlaggedMap(s.flagged);
+    const isCurFlagged = Boolean(flaggedMap[q.uid]);
+    const flaggedCount = s.questions.filter((item) => Boolean(flaggedMap[item.uid])).length;
+    const unansweredCount = Math.max(0, total - answeredCount);
+    const firstEmptyIdx = s.questions.findIndex((item) => !s.answers[item.uid]);
+    const firstFlagIdx = s.questions.findIndex((item) => Boolean(flaggedMap[item.uid]));
 
     const drawerHtml = state.drawerOpen
       ? `<div class="ua-drawer-overlay" id="uaDrawerOverlay">
           <div class="ua-drawer-sheet">
             <div class="ua-run-meta">
-              <strong>Peta Nomor Soal (${answeredCount}/${total} Terjawab)</strong>
+              <strong>Peta Nomor (${answeredCount}/${total} Terjawab${isSim && flaggedCount > 0 ? ` · 🚩 Ragu: ${flaggedCount}` : ""})</strong>
               <button type="button" class="ua-chip" id="btnUaCloseDrawer">✕ Tutup</button>
             </div>
             <div class="ua-num-grid">
@@ -957,9 +1022,46 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
                 .map((item, idx) => {
                   const ans = Boolean(s.answers[item.uid]);
                   const cur = idx === s.step;
-                  return `<button type="button" class="ua-num-cell ${cur ? "is-current" : ""} ${ans ? "is-answered" : ""}" data-ua-jump="${idx}">${idx + 1}</button>`;
+                  const flg = isSim && Boolean(flaggedMap[item.uid]);
+                  return `<button type="button" class="ua-num-cell ${cur ? "is-current" : ""} ${ans ? "is-answered" : ""} ${flg ? "is-flagged" : ""}" data-ua-jump="${idx}" ${s.timerMode === "per_q" ? "disabled" : ""}>${idx + 1}</button>`;
                 })
                 .join("")}
+            </div>
+            ${
+              isSim
+                ? `<div class="ua-drawer-footer">
+                    <button type="button" class="ua-btn ua-btn-ok" id="btnUaFinishDrawer" style="width:100%;">✓ Selesaikan &amp; Kumpulkan Ujian (${answeredCount}/${total})</button>
+                  </div>`
+                : ""
+            }
+          </div>
+        </div>`
+      : "";
+
+    const confirmModalHtml = state.confirmOpen
+      ? `<div class="ua-modal-overlay" id="uaConfirmModal" role="dialog" aria-modal="true" aria-labelledby="uaConfirmTitle">
+          <div class="ua-modal-card">
+            <h3 id="uaConfirmTitle" style="margin:0;">Apakah kamu yakin ingin menyelesaikan ujian?</h3>
+            <div class="ua-muted">Terjawab: <strong>${answeredCount} / ${total}</strong></div>
+            ${
+              unansweredCount > 0
+                ? `<div class="ua-confirm-box is-warn">
+                    <div>⚠️ Masih ada <strong>${unansweredCount} soal</strong> belum dijawab.</div>
+                    ${s.timerMode !== "per_q" && firstEmptyIdx >= 0 ? `<button type="button" class="ua-chip" id="btnUaConfirmJumpEmpty">Cek Soal Kosong #${firstEmptyIdx + 1}</button>` : ""}
+                  </div>`
+                : `<div class="ua-confirm-box is-ok">✓ Semua soal sudah terjawab.</div>`
+            }
+            ${
+              isSim && flaggedCount > 0
+                ? `<div class="ua-confirm-box is-flag">
+                    <div>🚩 Ada <strong>${flaggedCount} soal</strong> ditandai ragu-ragu.</div>
+                    ${s.timerMode !== "per_q" && firstFlagIdx >= 0 ? `<button type="button" class="ua-chip is-flag" id="btnUaConfirmJumpFlag">Cek Soal Ragu #${firstFlagIdx + 1}</button>` : ""}
+                  </div>`
+                : ""
+            }
+            <div class="ua-modal-actions">
+              <button type="button" class="ua-btn" id="btnUaConfirmCancel">← Lanjut Kerjakan</button>
+              <button type="button" class="ua-btn ua-btn-ok" id="btnUaConfirmOk">✓ Ya, Selesai &amp; Lihat Skor</button>
             </div>
           </div>
         </div>`
@@ -971,17 +1073,19 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
           <div class="ua-row">
             <span class="ua-badge is-accent">${esc(q.badge || q.category)}</span>
             <span class="ua-badge">${s.step + 1} / ${total}</span>
-            ${s.timerMode !== "none" ? `<span class="ua-badge ua-clock is-warn" id="uaClockBadge">⏱ ${formatClock(s.timeLeftSec)}</span>` : ""}
+            <span class="ua-badge ua-clock ${s.timerMode === "none" ? "is-stopwatch" : "is-warn"}" id="uaClockBadge">⏱ ${formatClock(s.timerMode === "none" ? s.elapsedSec || 0 : s.timeLeftSec)}</span>
+            ${isSim && flaggedCount > 0 ? `<span class="ua-badge is-flag">🚩 ${flaggedCount}</span>` : ""}
           </div>
           <div class="ua-row">
-            <button type="button" class="ua-chip" id="btnUaOpenDrawer">🔢 Peta</button>
-            <button type="button" class="ua-chip" id="btnUaFinishEarly">Selesai</button>
+            <button type="button" class="ua-chip" id="btnUaOpenDrawer">☰ Nomor</button>
+            ${isSim ? `<button type="button" class="ua-chip is-finish-top" id="btnUaFinishTop">✓ Selesai (${answeredCount}/${total})</button>` : ""}
           </div>
         </div>
         <div class="ua-progress-track"><div class="ua-progress-fill" style="width:${pct}%"></div></div>
       </section>
 
       <section class="ua-card">
+        ${isSim ? `<div class="ua-flag-row"><button type="button" class="ua-chip ua-flag-btn ${isCurFlagged ? "is-flagged" : ""}" id="btnUaFlag">${isCurFlagged ? "🚩 Ditandai Ragu" : "🏳️ Tandai Ragu-ragu"}</button></div>` : ""}
         ${extraTopHtml}
         ${q.sub ? `<div class="ua-muted" style="margin-top:6px;">${formatJpHtml(q.sub)}</div>` : ""}
         <div class="ua-prompt-jp">${formatJpHtml(q.prompt)}</div>
@@ -992,15 +1096,16 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
 
       <section class="ua-card">
         <div class="ua-run-meta">
-          <button type="button" class="ua-btn" id="btnUaPrev" ${s.step <= 0 ? "disabled" : ""}>← Sebelumnya</button>
+          <button type="button" class="ua-btn" id="btnUaPrev" ${s.step <= 0 || s.timerMode === "per_q" ? "disabled" : ""}>← Sebelumnya</button>
           ${
             s.step + 1 < total
               ? `<button type="button" class="ua-btn ua-btn-primary" id="btnUaNext">Berikutnya →</button>`
-              : `<button type="button" class="ua-btn ua-btn-ok" id="btnUaFinishLast">✓ Selesaikan &amp; Nilai</button>`
+              : `<button type="button" class="ua-btn ua-btn-ok" id="btnUaFinishLast">✓ Selesai &amp; Lihat Skor</button>`
           }
         </div>
       </section>
       ${drawerHtml}
+      ${confirmModalHtml}
     `;
   }
 
@@ -1008,14 +1113,38 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
     const r = state.result;
     if (!r) return "";
     const sc = r.score;
+    const flaggedMap = sanitizeFlaggedMap(r.flagged);
     const wrongs = r.questions.filter((q) => !r.answers[q.uid]?.ok);
-    const listToShow = state.reviewFilter === "wrong" ? wrongs : r.questions;
+    const flaggedList = r.questions.filter((q) => Boolean(flaggedMap[q.uid]));
+    const showFlagFilter = r.correctionMode === "end" || flaggedList.length > 0;
+    const listToShow =
+      state.reviewFilter === "wrong"
+        ? wrongs
+        : state.reviewFilter === "flagged"
+        ? flaggedList
+        : r.questions;
+    const remLabel =
+      r.timerMode === "total_min" || r.timerMode === "total_60"
+        ? formatExamDurationLabel(r.timeLeftSec || 0)
+        : r.timerMode === "per_q"
+        ? `Per Soal (${r.perQSeconds || 30}d/soal)`
+        : "Tanpa Batas (Stopwatch)";
 
     return `
       <section class="ua-card ua-banner ${sc.pct >= 75 ? "is-ok" : "is-warn"}">
         <span class="ua-badge ${sc.pct >= 75 ? "is-ok" : "is-warn"}">${esc(r.finishReason)}</span>
         <h2 style="margin:6px 0 4px;">Skor Akhir N4: ${sc.pct}% (${sc.totalCorrect} / ${sc.totalQuestions} Benar)</h2>
         <p class="ua-muted" style="margin:0;">${esc(state.savedBanner)}</p>
+        <div class="ua-time-summary">
+          <div class="ua-stat-box">
+            <span class="ua-time-lbl">⏱ Waktu Mengerjakan</span>
+            <strong>${esc(formatExamDurationLabel(r.elapsedSec || 0))}</strong>
+          </div>
+          <div class="ua-stat-box">
+            <span class="ua-time-lbl">⌛ Waktu Sisa</span>
+            <strong>${esc(remLabel)}</strong>
+          </div>
+        </div>
         <div class="ua-stat-grid">
           ${sc.categories
             .map(
@@ -1047,6 +1176,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
           <div class="ua-row">
             <button type="button" class="ua-chip ${state.reviewFilter === "all" ? "is-active" : ""}" data-ua-rfilter="all">Semua (${r.questions.length})</button>
             <button type="button" class="ua-chip ${state.reviewFilter === "wrong" ? "is-active" : ""}" data-ua-rfilter="wrong">Salah Saja (${wrongs.length})</button>
+            ${showFlagFilter ? `<button type="button" class="ua-chip ${state.reviewFilter === "flagged" ? "is-active" : ""}" data-ua-rfilter="flagged">🚩 Ragu-ragu (${flaggedList.length})</button>` : ""}
           </div>
         </div>
         <div class="ua-choice-grid">
@@ -1054,17 +1184,22 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
             .map((q) => {
               const rec = r.answers[q.uid] || {};
               const ok = Boolean(rec.ok);
+              const isFlg = Boolean(flaggedMap[q.uid]);
               const quick = getQuestionQuickAnswer(q);
               return `
                 <article class="ua-review-item ${ok ? "is-ok" : "is-bad"}">
                   <div class="ua-run-meta">
                     <span class="ua-badge">${esc(q.badge || q.category)} · #${q.number}</span>
-                    <span class="ua-badge ${ok ? "is-ok" : "is-danger"}">${ok ? "✓ Benar" : "✕ Salah"}</span>
+                    <div class="ua-row">
+                      ${isFlg ? `<span class="ua-badge is-flag">🚩 Ditandai Ragu</span>` : ""}
+                      <span class="ua-badge ${ok ? "is-ok" : "is-danger"}">${ok ? "✓ Benar" : "✕ Salah"}</span>
+                    </div>
                   </div>
                   <div style="font-family:var(--font-jp);font-weight:700;">${formatJpHtml(q.prompt)}</div>
-                  ${quick ? `<div style="font-size:12.5px;"><strong>⚡ Kunci:</strong> ${formatJpHtml(quick)}</div>` : ""}
+                  ${quick ? `<div style="font-size:12.5px;"><strong>⚡ Kunci Cepat:</strong> ${formatJpHtml(quick)}</div>` : ""}
+                  ${q.explain && q.explain !== quick ? `<div style="font-size:12.5px;margin-top:2px;">${formatJpHtml(q.explain)}</div>` : ""}
                   ${q.type === "input" ? `<div class="ua-muted">Jawabanmu: <strong>${esc(rec.inputValue || "(kosong)")}</strong> · Benar: <strong>${esc(q.displayAnswer || q.accepted?.[0] || "")}</strong></div>` : ""}
-                  ${q.type === "mcq" ? renderOptionBreakdownHtml(q, rec.selectedOption, { clsPrefix: "ua-opt-exp", showRomaji: state.showRomaji, showOptionId: false }) : ""}
+                  ${q.type === "mcq" ? renderOptionBreakdownHtml(q, rec.selectedOption, { clsPrefix: "ua-opt-exp", showRomaji: state.showRomaji, showOptionId: true }) : ""}
                 </article>
               `;
             })
@@ -1160,10 +1295,28 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
         const sec = Math.max(5, Math.min(300, Math.floor(Number(t.value) || 30)));
         state.setup = { ...state.setup, perQSeconds: sec, perQSecondsInput: t.value };
         saveSetupToPrefs();
+      } else if (t.id === "inpUaTotalMin") {
+        const min = Math.floor(Number(t.value));
+        state.setup = {
+          ...state.setup,
+          totalMinutes: Number.isFinite(min) ? min : state.setup.totalMinutes,
+          totalMinutesInput: t.value
+        };
+        saveSetupToPrefs();
       }
     });
 
     root.addEventListener("click", (e) => {
+      if (e.target && e.target.id === "uaConfirmModal") {
+        state.confirmOpen = false;
+        render();
+        return;
+      }
+      if (e.target && e.target.id === "uaDrawerOverlay") {
+        state.drawerOpen = false;
+        render();
+        return;
+      }
       const presetBtn = e.target.closest("[data-ua-preset]");
       if (presetBtn) {
         const p = presetBtn.getAttribute("data-ua-preset");
@@ -1233,6 +1386,14 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
         render();
         return;
       }
+      const pmin = e.target.closest("[data-ua-pmin]");
+      if (pmin) {
+        const mVal = Number(pmin.getAttribute("data-ua-pmin"));
+        state.setup = sanitizeMobileFinalSetup({ ...state.setup, totalMinutes: mVal, totalMinutesInput: String(mVal) });
+        saveSetupToPrefs();
+        render();
+        return;
+      }
       const corr = e.target.closest("[data-ua-corr]");
       if (corr) {
         state.setup = sanitizeMobileFinalSetup({ ...state.setup, correctionMode: corr.getAttribute("data-ua-corr") });
@@ -1251,7 +1412,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
           state.session = draft;
           state.phase = "running";
           render();
-          if (draft.timerMode !== "none") startSessionTimer();
+          startSessionTimer();
         }
       } else if (id === "btnUaDiscardDraft") {
         clearDraft();
@@ -1281,6 +1442,8 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
       } else if (id === "btnUaBackSetup" || id === "btnUaBackToSetup") {
         stopAudio();
         stopExamTimer();
+        state.confirmOpen = false;
+        state.drawerOpen = false;
         state.phase = "setup";
         render();
       } else if (id === "btnUaAudioOk" && state.assembled) {
@@ -1322,10 +1485,49 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
         if (state.session.timerMode === "per_q") state.session.timeLeftSec = state.session.perQSeconds;
         saveDraftNow();
         render();
-      } else if (id === "btnUaFinishEarly" || id === "btnUaFinishLast") {
+      } else if (id === "btnUaFlag" && state.session && state.session.correctionMode === "end") {
+        const curQ = state.session.questions[state.session.step];
+        if (curQ) {
+          state.session.flagged = sanitizeFlaggedMap(state.session.flagged);
+          if (state.session.flagged[curQ.uid]) delete state.session.flagged[curQ.uid];
+          else state.session.flagged[curQ.uid] = true;
+          saveDraftNow();
+          render();
+        }
+      } else if (id === "btnUaFinishTop" || id === "btnUaFinishDrawer" || id === "btnUaFinishLast") {
+        state.drawerOpen = false;
+        state.confirmOpen = true;
+        render();
+      } else if (id === "btnUaConfirmOk") {
         finishSession("Diselesaikan peserta");
+      } else if (id === "btnUaConfirmCancel") {
+        state.confirmOpen = false;
+        render();
+      } else if (id === "btnUaConfirmJumpEmpty" && state.session) {
+        const idx = state.session.questions.findIndex((item) => !state.session.answers[item.uid]);
+        state.confirmOpen = false;
+        if (idx >= 0) {
+          stopAudio();
+          state.session.step = idx;
+          saveDraftNow();
+        }
+        render();
+      } else if (id === "btnUaConfirmJumpFlag" && state.session) {
+        const fMap = sanitizeFlaggedMap(state.session.flagged);
+        const idx = state.session.questions.findIndex((item) => Boolean(fMap[item.uid]));
+        state.confirmOpen = false;
+        if (idx >= 0) {
+          stopAudio();
+          state.session.step = idx;
+          saveDraftNow();
+        }
+        render();
+      } else if (e.target.id === "uaConfirmModal") {
+        state.confirmOpen = false;
+        render();
       } else if (btn.hasAttribute("data-ua-rfilter")) {
-        state.reviewFilter = btn.getAttribute("data-ua-rfilter") === "wrong" ? "wrong" : "all";
+        const rf = btn.getAttribute("data-ua-rfilter");
+        state.reviewFilter = rf === "wrong" || rf === "flagged" ? rf : "all";
         render();
       } else if (id === "btnUaRetryWrong" && state.result) {
         const wrongs = state.result.questions
@@ -1333,6 +1535,18 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
           .map((q, idx) => ({ ...q, uid: `mob_ua_retry_${idx + 1}`, number: idx + 1 }));
         if (wrongs.length > 0) {
           beginExamSession({ setup: state.result.setup, questions: wrongs, isWrongRetry: true });
+        }
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        if (state.confirmOpen) {
+          state.confirmOpen = false;
+          render();
+        } else if (state.drawerOpen) {
+          state.drawerOpen = false;
+          render();
         }
       }
     });

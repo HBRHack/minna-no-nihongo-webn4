@@ -1002,10 +1002,169 @@ rt {
 }
 .exam-dot-btn.is-current { border-color: var(--color-accent); box-shadow: 0 0 0 2px var(--color-accent-soft); }
 .exam-dot-btn.is-answered { background: var(--color-accent-soft); border-color: var(--color-accent-border); }
-.exam-dot-btn.is-flagged { border-style: dashed; border-color: var(--color-warn); }
+.exam-dot-btn.is-flagged,
+.sim-num-btn.is-flagged {
+  position: relative;
+  background: rgba(245, 158, 11, 0.16);
+  border-color: #d97706;
+  color: #92400e;
+}
+:root[data-theme="dark"] .sim-num-btn.is-flagged,
+[data-theme="dark"] .sim-num-btn.is-flagged {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+.sim-num-btn.is-flagged::after {
+  content: "🚩";
+  position: absolute;
+  top: -7px;
+  right: -6px;
+  font-size: 10px;
+  line-height: 1;
+}
+.quiz-mode-bar {
+  gap: 10px;
+  align-items: center;
+}
+.quiz-top-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.exam-flag-bar {
+  display: flex;
+  justify-content: flex-end;
+}
+.final-flag-btn.is-flagged {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: #d97706;
+  color: #92400e;
+  font-weight: 700;
+}
+:root[data-theme="dark"] .final-flag-btn.is-flagged,
+[data-theme="dark"] .final-flag-btn.is-flagged {
+  background: rgba(245, 158, 11, 0.24);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+.flag-review-badge {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border-color: #d97706 !important;
+  color: #92400e !important;
+  font-weight: 700;
+}
+:root[data-theme="dark"] .flag-review-badge,
+[data-theme="dark"] .flag-review-badge {
+  background: rgba(245, 158, 11, 0.22) !important;
+  border-color: #f59e0b !important;
+  color: #fde68a !important;
+}
+.exam-confirm-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(15, 23, 42, 0.56);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.exam-confirm-card {
+  width: 100%;
+  max-width: 460px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg, 16px);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+}
+.exam-confirm-meta {
+  font-size: 14px;
+  color: var(--color-ink-muted);
+}
+.exam-confirm-box {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+.exam-confirm-box.is-warn {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: #d97706;
+  color: #92400e;
+}
+.exam-confirm-box.is-flag {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: #d97706;
+  color: #92400e;
+}
+.exam-confirm-box.is-ok {
+  background: rgba(22, 163, 74, 0.12);
+  border-color: #16a34a;
+  color: #166534;
+}
+:root[data-theme="dark"] .exam-confirm-box.is-warn,
+:root[data-theme="dark"] .exam-confirm-box.is-flag,
+[data-theme="dark"] .exam-confirm-box.is-warn,
+[data-theme="dark"] .exam-confirm-box.is-flag {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+:root[data-theme="dark"] .exam-confirm-box.is-ok,
+[data-theme="dark"] .exam-confirm-box.is-ok {
+  background: rgba(22, 163, 74, 0.22);
+  border-color: #22c55e;
+  color: #bbf7d0;
+}
+.exam-confirm-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
 .exam-timer-pill {
   font-variant-numeric: tabular-nums;
   font-weight: 700;
+}
+.exam-timer-pill.is-stopwatch {
+  background: var(--color-paper-muted);
+  border-color: var(--color-border);
+  color: var(--color-ink);
+}
+.final-time-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+.final-time-box {
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-paper-muted);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.final-time-box strong {
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.final-time-lbl {
+  font-size: 12px;
+  color: var(--color-ink-muted);
+  font-weight: 600;
 }
 
 /* N5 Parity: Overview Peta Bab, Dashboard, CTA Banner, Kaiwa CD, & Tes Akhir */

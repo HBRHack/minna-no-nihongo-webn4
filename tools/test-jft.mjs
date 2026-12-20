@@ -185,6 +185,15 @@ assert.match(htmlFull, /\[N5\]|N5/);
 assert.match(htmlFull, /\[N4\]|N4/);
 assert.match(htmlFull, /Breakdown Level N5 vs N4/);
 
+// 6. Milestone B (v23 / N5 v66 Parity): modal konfirmasi terpusat, tombol flag amber, & filter hasil Ragu-ragu
+const jftCode = readFileSync(join(root, "web", "jft", "jft.js"), "utf8");
+assert.match(jftCode, /id="jftConfirmModal"/);
+assert.match(jftCode, /id="btnJftConfirmJumpFlag"/);
+assert.match(jftCode, /id="btnJftConfirmJumpEmpty"/);
+assert.match(jftCode, /jft-btn-warn"[\s\S]{0,60}id="btnJftFlag"/);
+assert.match(jftCode, /state\.reviewFilter === "flagged"/);
+assert.match(jftCode, /\["flagged", `🚩 Ragu-ragu/);
+
 console.log(
-  `OK: test-jft N4 lulus (Full=17N5+34N4, OnlyN4=51N4, TO1/2/3 deterministik, 0/N, Skor 10–250, Draft, & PDF A4 valid).`
+  `OK: test-jft N4 lulus (Full=17N5+34N4, OnlyN4=51N4, TO1/2/3 deterministik, 0/N, Skor 10–250, Draft, PDF A4, & Modal Konfirmasi/Ragu-ragu valid).`
 );

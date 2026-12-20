@@ -15,6 +15,7 @@ import {
   buildFinalExamQuestions,
   buildProfileBackupJson,
   clampChapterQuizCount,
+  formatExamDurationLabel,
   sampleChapterQuizQuestions,
   validateFinalSetup
 } from "./core/final-exam.js";
@@ -69,6 +70,7 @@ import { getQuestionQuickAnswer, renderOptionBreakdownHtml } from "./core/questi
 import {
   MAX_FLASHCARD_REQUEUE,
   buildCombinedN4KanjiCatalog,
+  buildCoreN4KanjiWritePlaylist,
   buildKanjiQuizQuestions,
   buildKotobaHintState,
   buildKotobaKanaBlocks,
@@ -80,6 +82,7 @@ import {
   createFlashcardSession,
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
+  filterN4KanjiQuizPool,
   getSkillSessions,
   gradeFlashcard,
   insertKotobaRetryOffset,
@@ -90,7 +93,8 @@ import {
   shouldShowKotobaPromptEmoji,
   summarizeKotobaRecallAchievements,
   summarizeSeenCounts,
-  summarizeSkillBabProgress
+  summarizeSkillBabProgress,
+  tagCoreN4KanjiEntries
 } from "./core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -336,8 +340,14 @@ const state = {
   kanjiViewMode: "deck", // "deck" | "write" | "drill"
   kanjiSearch: "",
   kanjiQuizMode: "mix", // "mix" | "read" | "meaning" | "jukugo"
+  kanjiQuizScope: "core", // "core" | "all" | "custom"
+  kanjiQuizSelected: [],
   kanjiQuizCount: 15, // 10 | 15 | 20 | "all"
   kanjiQuizSession: null,
+  kanjiWriteMode: "core_playlist", // "core_playlist" | "per_bab"
+  kanjiWriteCoreBab: "all", // "all" | 26..50
+  kanjiWriteAutoNext: true,
+  kanjiWriteAutoNextTimer: null,
   kanjiWriteDataset: "dek", // "dek" | "kotoba"
   kanjiWriteBabs: [26],
   kanjiWriteSelected: [],
@@ -364,6 +374,7 @@ const state = {
   mensetsuCategory: "all",
   refSearch: "",
   finalReviewFilter: "all",
+  finalConfirmOpen: false,
   dokkaiSession: null,
   dokkaiSessionNo: 1,
   dokkaiShowId: false,
@@ -1268,10 +1279,11 @@ function examBadgeLabel(q) {
 /**
  * Merender kotak Jawaban Cepat + Pembahasan + Analisis 4 opsi A/B/C/D (auto-open bila salah).
  */
-function renderQuestionExplainBox(q, pickedIdx, { showRomaji = true, clsPrefix = "opt-exp", showOptionId = true } = {}) {
+function renderQuestionExplainBox(q, pickedIdx, { showRomaji = true, clsPrefix = "opt-exp", showOptionId = true, alwaysOpen = false } = {}) {
   if (!q) return "";
   const hasPicked = pickedIdx !== undefined && pickedIdx !== null;
   const isWrong = hasPicked && pickedIdx !== q.answer;
+  const openBreakdown = alwaysOpen || isWrong;
   const qa = getQuestionQuickAnswer(q);
   const breakdown = renderOptionBreakdownHtml(q, pickedIdx, { clsPrefix, showRomaji, showOptionId });
   return `
@@ -1281,10 +1293,10 @@ function renderQuestionExplainBox(q, pickedIdx, { showRomaji = true, clsPrefix =
           ? `<div class="quick-answer-pill">⚡ <strong>Jawaban Cepat:</strong> ${renderFuriganaHtml(qa)}</div>`
           : ""
       }
-      <div class="explain-main-text"><strong>Pembahasan:</strong> ${renderFuriganaHtml(q.explain || "")}</div>
+      ${q.explain && q.explain !== qa ? `<div class="explain-main-text"><strong>Pembahasan:</strong> ${renderFuriganaHtml(q.explain || "")}</div>` : ""}
       ${
         breakdown
-          ? `<details class="explain-breakdown" ${isWrong ? "open" : ""}>
+          ? `<details class="explain-breakdown" ${openBreakdown ? "open" : ""}>
               <summary>${isWrong ? "🔍 Analisis Lengkap 4 Opsi (A / B / C / D) — dibuka otomatis" : "🔍 Lihat Analisis 4 Opsi (A / B / C / D)"}</summary>
               ${breakdown}
             </details>`
@@ -1301,11 +1313,22 @@ function extractKanjiChars(text) {
   return [...new Set(hits)];
 }
 
+function clearKanjiWriteAutoNextTimer() {
+  if (state.kanjiWriteAutoNextTimer) {
+    clearTimeout(state.kanjiWriteAutoNextTimer);
+    state.kanjiWriteAutoNextTimer = null;
+  }
+}
+
 function getKanjiWritePool(dataset = state.kanjiWriteDataset, selectedBabs = state.kanjiWriteBabs) {
-  if (!Array.isArray(selectedBabs) || selectedBabs.length === 0) return [];
-  const wantedBabs = new Set(selectedBabs.map(Number));
   const strokes = window.MNN_N4_KANJI_STROKES || {};
   const strokesLoaded = Object.keys(strokes).length > 0;
+  if (state.kanjiWriteMode === "core_playlist") {
+    const coreTagged = tagCoreN4KanjiEntries(window.MNN_N4_KANJI || []);
+    return buildCoreN4KanjiWritePlaylist(coreTagged, state.kanjiWriteCoreBab, strokesLoaded ? strokes : null);
+  }
+  if (!Array.isArray(selectedBabs) || selectedBabs.length === 0) return [];
+  const wantedBabs = new Set(selectedBabs.map(Number));
   if (dataset === "kotoba") {
     const out = [];
     const seen = new Set();
@@ -1336,9 +1359,11 @@ function getKanjiWritePool(dataset = state.kanjiWriteDataset, selectedBabs = sta
 }
 
 function advanceKanjiWriteCard(nextIdxOffset = 1) {
+  clearKanjiWriteAutoNextTimer();
   const ses = state.kanjiWriteSession;
   if (!ses) return;
   const nextIdx = ses.idx + nextIdxOffset;
+  if (nextIdx < 0) return;
   if (nextIdx >= ses.deck.length) {
     if (sanitizeLoopTarget(ses.loopTarget) === 0 && ses.baseItems.length > 0) {
       ses.round = (ses.round || 1) + 1;
@@ -1354,8 +1379,8 @@ function advanceKanjiWriteCard(nextIdxOffset = 1) {
     const prof = getActiveProfile();
     recordProfileHistory(prof, {
       kind: "kanji_write",
-      scope: `${state.kanjiWriteDataset}`,
-      label: `Tulis Kanji N4 (${ses.deck.length} kartu · ${ses.practiceMode === "test" ? "Test" : "Hafalan"})`,
+      scope: state.kanjiWriteMode === "core_playlist" ? `core_${state.kanjiWriteCoreBab}` : `${state.kanjiWriteDataset}`,
+      label: `Tulis Kanji N4 (${state.kanjiWriteMode === "core_playlist" ? "Core Playlist" : "Per-Bab"} · ${ses.deck.length} kartu · ${ses.practiceMode === "test" ? "Test" : "Hafalan"})`,
       correct: ses.passedCount || 0,
       total: ses.deck.length
     });
@@ -1371,6 +1396,7 @@ function advanceKanjiWriteCard(nextIdxOffset = 1) {
 }
 
 async function mountActiveKanjiWriter(autoAnimate = false) {
+  clearKanjiWriteAutoNextTimer();
   const stageEl = $("kanjiWriteStage");
   const ses = state.kanjiWriteSession;
   if (!stageEl || !ses || ses.finished) {
@@ -1402,12 +1428,12 @@ async function mountActiveKanjiWriter(autoAnimate = false) {
       writer.animateCharacter({
         onComplete: () => {
           if ((state.kanjiWriteRenderToken || 0) === renderToken) {
-            writer.quiz(buildQuizHandlers(cur, ses, charData));
+            writer.quiz(buildQuizHandlers(cur, ses, charData, renderToken));
           }
         }
       });
     } else {
-      writer.quiz(buildQuizHandlers(cur, ses, charData));
+      writer.quiz(buildQuizHandlers(cur, ses, charData, renderToken));
     }
   } catch (err) {
     if ($("kanjiWriteStage")) {
@@ -1416,7 +1442,7 @@ async function mountActiveKanjiWriter(autoAnimate = false) {
   }
 }
 
-function buildQuizHandlers(cur, ses, charData) {
+function buildQuizHandlers(cur, ses, charData, renderToken = state.kanjiWriteRenderToken) {
   return {
     onMistake: () => {
       ses.mistakes = (ses.mistakes || 0) + 1;
@@ -1428,6 +1454,7 @@ function buildQuizHandlers(cur, ses, charData) {
       }
     },
     onComplete: () => {
+      if ((state.kanjiWriteRenderToken || 0) !== renderToken) return;
       ses.charCompleted = true;
       ses.passedCount = (ses.passedCount || 0) + 1;
       const prof = getActiveProfile();
@@ -1445,6 +1472,15 @@ function buildQuizHandlers(cur, ses, charData) {
       if (msgEl) msgEl.textContent = state.kanjiWriteStatus;
       const nextBtn = $("btnKanjiWriteNext");
       if (nextBtn) nextBtn.disabled = false;
+      if (state.kanjiWriteAutoNext && (sanitizeLoopTarget(ses.loopTarget) === 0 || ses.idx + 1 < ses.deck.length)) {
+        clearKanjiWriteAutoNextTimer();
+        state.kanjiWriteAutoNextTimer = setTimeout(() => {
+          if ((state.kanjiWriteRenderToken || 0) !== renderToken || !state.kanjiWriteSession || state.kanjiWriteSession.finished) return;
+          if (state.view === "kanji" && state.kanjiViewMode === "write") {
+            advanceKanjiWriteCard(1);
+          }
+        }, 750);
+      }
     }
   };
 }
@@ -3972,63 +4008,90 @@ function renderChapterView() {
 }
 
 function renderKanjiWriteSubView(profile) {
+  const isCoreMode = state.kanjiWriteMode === "core_playlist";
   const pool = getKanjiWritePool(state.kanjiWriteDataset, state.kanjiWriteBabs);
   const availPool = pool.filter((k) => k.hasStroke !== false);
   const selectedSet = new Set(state.kanjiWriteSelected || []);
-  const targetItems = selectedSet.size > 0 ? availPool.filter((k) => selectedSet.has(k.kanji)) : availPool;
+  const targetItems = isCoreMode ? availPool : selectedSet.size > 0 ? availPool.filter((k) => selectedSet.has(k.kanji)) : availPool;
   const kwMap = profile.kanjiWrite || {};
   const ses = state.kanjiWriteSession;
+  const coreBabOptions = Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i)
+    .map((b) => `<option value="${b}" ${String(state.kanjiWriteCoreBab) === String(b) ? "selected" : ""}>Bab ${b} (10 Kanji Inti)</option>`)
+    .join("");
 
   const subHeader = `
     <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
       <div class="toolbar-row">
         <div>
           <span class="edition-pill">✍️ Koreksi Goresan &amp; Kuis Tulis Kanji Offline (hanzi-writer)</span>
-          <h2 style="margin-top:6px;">Pilih Sumber Kanji, Bab, Karakter, Toleransi &amp; Loop</h2>
+          <h2 style="margin-top:6px;">${isCoreMode ? "Playlist Kanji Inti N4 (250 Dek, 0 Non-Core)" : "Pilih Sumber Kanji, Bab, Karakter, Toleransi & Loop"}</h2>
         </div>
-        <div class="filter-chips">
-          <button type="button" class="filter-chip ${state.kanjiWriteDataset === "dek" ? "is-active" : ""}" data-kw-dataset="dek">📘 250 Dek Kanji</button>
-          <button type="button" class="filter-chip ${state.kanjiWriteDataset === "kotoba" ? "is-active" : ""}" data-kw-dataset="kotoba">🔤 Kanji Kotoba N4 (663)</button>
-        </div>
-      </div>
-
-      <div>
-        <div class="toolbar-row" style="margin-bottom:6px;">
-          <span class="stat-lbl"><strong>1. Pilih Bab (${state.kanjiWriteBabs.length}/25 dipilih):</strong></span>
-          <div class="filter-chips">
-            <button type="button" class="filter-chip" data-kw-bab-preset="all">Semua 25 Bab</button>
-            <button type="button" class="filter-chip" data-kw-bab-preset="26-30">26–30</button>
-            <button type="button" class="filter-chip" data-kw-bab-preset="31-35">31–35</button>
-            <button type="button" class="filter-chip" data-kw-bab-preset="36-40">36–40</button>
-            <button type="button" class="filter-chip" data-kw-bab-preset="41-45">41–45</button>
-            <button type="button" class="filter-chip" data-kw-bab-preset="46-50">46–50</button>
-          </div>
-        </div>
-        <div class="filter-chips">
-          ${Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i).map((b) => {
-            const on = state.kanjiWriteBabs.includes(b);
-            return `<button type="button" class="filter-chip ${on ? "is-active" : ""}" data-kw-bab="${b}">${b}</button>`;
-          }).join("")}
+        <div class="filter-chips" role="group" aria-label="Mode Playlist Kanji Writer">
+          <button type="button" class="filter-chip ${isCoreMode ? "is-active" : ""}" data-kw-mode="core_playlist">🎯 Core Playlist (250 Inti N4)</button>
+          <button type="button" class="filter-chip ${!isCoreMode ? "is-active" : ""}" data-kw-mode="per_bab">📚 Per-Bab (Kosakata Bab 26–50)</button>
         </div>
       </div>
 
-      <div>
-        <div class="toolbar-row" style="margin-bottom:6px;">
-          <span class="stat-lbl"><strong>2. Multi-Pilih Kanji Satuan (${selectedSet.size ? `${selectedSet.size} dipilih` : `Semua ${availPool.length} karakter Bab`}):</strong></span>
-          <div class="filter-chips">
-            <button type="button" class="filter-chip" id="btnKwSelectAll">Pilih Semua Bab Ini</button>
-            <button type="button" class="filter-chip" id="btnKwClearChars">Reset (Pakai Semua)</button>
-          </div>
-        </div>
-        <div class="kw-char-picker">
-          ${availPool.slice(0, 120).map((k) => {
-            const on = selectedSet.has(k.kanji);
-            const prog = kwMap[k.kanji];
-            return `<button type="button" class="kw-char-chip ${on ? "is-active" : ""} ${prog ? "is-done" : ""}" data-kw-char="${escapeHtml(k.kanji)}" title="${escapeHtml(k.arti || "")}">${escapeHtml(k.kanji)}${prog ? `<sup>${prog.attempts}×</sup>` : ""}</button>`;
-          }).join("")}
-          ${availPool.length > 120 ? `<span class="stat-lbl">… +${availPool.length - 120} karakter lagi (persempit Bab untuk pilih satuan).</span>` : ""}
-        </div>
-      </div>
+      ${
+        isCoreMode
+          ? `<div class="toolbar-row">
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                <label class="stat-lbl" for="selectKwCoreBab"><strong>Filter Core Playlist:</strong></label>
+                <select id="selectKwCoreBab" class="search-input" style="flex:0 0 auto;min-width:210px;">
+                  <option value="all" ${state.kanjiWriteCoreBab === "all" ? "selected" : ""}>Semua Core (250 Entri · Bab 26–50)</option>
+                  ${coreBabOptions}
+                </select>
+                <span class="edition-pill">${availPool.length} Kanji Core siap ditulis (0 non-core)</span>
+              </div>
+              <label class="stat-lbl" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer;">
+                <input type="checkbox" id="chkKwAutoNext" ${state.kanjiWriteAutoNext ? "checked" : ""}>
+                Auto-lanjut (750ms) setelah selesai
+              </label>
+            </div>`
+          : `<div class="toolbar-row">
+              <span class="stat-lbl"><strong>Sumber Per-Bab:</strong></span>
+              <div class="filter-chips">
+                <button type="button" class="filter-chip ${state.kanjiWriteDataset === "dek" ? "is-active" : ""}" data-kw-dataset="dek">📘 250 Dek Kanji</button>
+                <button type="button" class="filter-chip ${state.kanjiWriteDataset === "kotoba" ? "is-active" : ""}" data-kw-dataset="kotoba">🔤 Kanji Kotoba N4 (663)</button>
+              </div>
+            </div>
+            <div>
+              <div class="toolbar-row" style="margin-bottom:6px;">
+                <span class="stat-lbl"><strong>1. Pilih Bab (${state.kanjiWriteBabs.length}/25 dipilih):</strong></span>
+                <div class="filter-chips">
+                  <button type="button" class="filter-chip" data-kw-bab-preset="all">Semua 25 Bab</button>
+                  <button type="button" class="filter-chip" data-kw-bab-preset="26-30">26–30</button>
+                  <button type="button" class="filter-chip" data-kw-bab-preset="31-35">31–35</button>
+                  <button type="button" class="filter-chip" data-kw-bab-preset="36-40">36–40</button>
+                  <button type="button" class="filter-chip" data-kw-bab-preset="41-45">41–45</button>
+                  <button type="button" class="filter-chip" data-kw-bab-preset="46-50">46–50</button>
+                </div>
+              </div>
+              <div class="filter-chips">
+                ${Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i).map((b) => {
+                  const on = state.kanjiWriteBabs.includes(b);
+                  return `<button type="button" class="filter-chip ${on ? "is-active" : ""}" data-kw-bab="${b}">${b}</button>`;
+                }).join("")}
+              </div>
+            </div>
+            <div>
+              <div class="toolbar-row" style="margin-bottom:6px;">
+                <span class="stat-lbl"><strong>2. Multi-Pilih Kanji Satuan (${selectedSet.size ? `${selectedSet.size} dipilih` : `Semua ${availPool.length} karakter Bab`}):</strong></span>
+                <div class="filter-chips">
+                  <button type="button" class="filter-chip" id="btnKwSelectAll">Pilih Semua Bab Ini</button>
+                  <button type="button" class="filter-chip" id="btnKwClearChars">Reset (Pakai Semua)</button>
+                </div>
+              </div>
+              <div class="kw-char-picker">
+                ${availPool.slice(0, 120).map((k) => {
+                  const on = selectedSet.has(k.kanji);
+                  const prog = kwMap[k.kanji];
+                  return `<button type="button" class="kw-char-chip ${on ? "is-active" : ""} ${prog ? "is-done" : ""}" data-kw-char="${escapeHtml(k.kanji)}" title="${escapeHtml(k.arti || "")}">${escapeHtml(k.kanji)}${prog ? `<sup>${prog.attempts}×</sup>` : ""}</button>`;
+                }).join("")}
+                ${availPool.length > 120 ? `<span class="stat-lbl">… +${availPool.length - 120} karakter lagi (persempit Bab untuk pilih satuan).</span>` : ""}
+              </div>
+            </div>`
+      }
 
       <div class="toolbar-row">
         <div class="filter-chips" style="align-items:center;">
@@ -4109,10 +4172,19 @@ function renderKanjiWriteSubView(profile) {
               : ""
           }
           <div class="toolbar-row" style="margin-top:14px;">
-            <button type="button" class="pill-btn" id="btnKanjiWriteSkip">Lewati →</button>
-            <button type="button" class="pill-btn pill-btn-accent" id="btnKanjiWriteNext" ${!ses.charCompleted ? "disabled" : ""}>${
-              sanitizeLoopTarget(ses.loopTarget) === 0 || ses.idx + 1 < ses.deck.length ? "Lanjut Kanji Berikutnya →" : "Selesaikan Sesi ✓"
-            }</button>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <button type="button" class="pill-btn" id="btnKwPrev" ${ses.idx <= 0 ? "disabled" : ""}>◀ Sebelumnya</button>
+              <label class="stat-lbl" style="display:inline-flex;gap:6px;align-items:center;cursor:pointer;">
+                <input type="checkbox" id="chkKwAutoNext" ${state.kanjiWriteAutoNext ? "checked" : ""}>
+                Auto-lanjut 750ms
+              </label>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="pill-btn" id="btnKanjiWriteSkip">Lewati →</button>
+              <button type="button" class="pill-btn pill-btn-accent" id="btnKanjiWriteNext" ${!ses.charCompleted ? "disabled" : ""}>${
+                sanitizeLoopTarget(ses.loopTarget) === 0 || ses.idx + 1 < ses.deck.length ? "Berikutnya ▶" : "Selesaikan Sesi ✓"
+              }</button>
+            </div>
           </div>
         </div>
       </div>
@@ -4305,6 +4377,11 @@ function renderKanjiView() {
   const scopedPool = all.filter((k) =>
     state.kanjiFilterBab === "all" ? true : Number(k.bab) === Number(state.kanjiFilterBab) || (Array.isArray(k.babs) && k.babs.includes(Number(state.kanjiFilterBab)))
   );
+  const quizPool = filterN4KanjiQuizPool(combinedKanji, {
+    scope: state.kanjiQuizScope,
+    babFilter: state.kanjiFilterBab,
+    selectedChars: state.kanjiQuizSelected
+  });
   const filtered = scopedPool.filter((k) => {
     if (!q) return true;
     return [k.kanji, k.on, k.kun, k.arti, k.primaryWord, k.primaryReading].some((f) => String(f || "").toLowerCase().includes(q));
@@ -4314,6 +4391,7 @@ function renderKanjiView() {
     const ex = (k.examples || [])[0];
     const prog = profile.kanjiWrite?.[k.kanji];
     const readProg = profile.kanjiRead?.[k.kanji];
+    const isQuizPicked = state.kanjiQuizSelected.includes(k.kanji);
     const readBadge = readProg?.mastered ? "📖 Hafal" : readProg?.attempts > 0 ? `📖 ${readProg.correct}/${readProg.attempts}` : "";
     return `
       <article class="kanji-tile">
@@ -4322,6 +4400,7 @@ function renderKanjiView() {
           <div style="display:flex;gap:4px;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
             ${readBadge ? `<span class="edition-pill ${readProg?.mastered ? "mastery-pill" : ""}">${escapeHtml(readBadge)}</span>` : ""}
             <span class="edition-pill">Bab ${k.bab}${k.isCore === false ? " · Kotoba" : ""}</span>
+            ${state.kanjiQuizScope === "custom" ? `<button type="button" class="filter-chip ${isQuizPicked ? "is-active" : ""}" data-kj-pick="${escapeHtml(k.kanji)}" title="Masukkan ke kuis manual">${isQuizPicked ? "✓" : "+"}</button>` : ""}
             <button type="button" class="pill-btn" data-write-word-chars="${escapeHtml(k.kanji)}" data-write-bab="${k.bab}" title="Latih tulis Kanji ini">✍️</button>
           </div>
         </div>
@@ -4346,7 +4425,7 @@ function renderKanjiView() {
   const babOptions = Array.from({ length: BAB_RANGE.TOTAL }, (_, i) => BAB_RANGE.MIN + i)
     .map((b) => `<option value="${b}" ${String(state.kanjiFilterBab) === String(b) ? "selected" : ""}>Bab ${b}</option>`)
     .join("");
-  const quizQtyLabel = state.kanjiQuizCount === "all" ? scopedPool.length : Math.min(Number(state.kanjiQuizCount) || 15, scopedPool.length);
+  const quizQtyLabel = state.kanjiQuizCount === "all" ? quizPool.length : Math.min(Number(state.kanjiQuizCount) || 15, quizPool.length);
 
   return `
     <section class="hero-card">
@@ -4361,9 +4440,15 @@ function renderKanjiView() {
         <button type="button" class="filter-chip ${!isKotobaDataset ? "is-active" : ""}" data-kanji-dataset="dek">📘 250 Inti N4 (${coreKanji.length})</button>
         <button type="button" class="filter-chip ${isKotobaDataset ? "is-active" : ""}" data-kanji-dataset="kotoba">📚 Semua Kanji Kotoba N4 (${combinedKanji.length})</button>
       </div>
+      <div class="filter-chips" style="margin-top:8px;" role="group" aria-label="Cakupan Kuis Kanji">
+        <span class="stat-lbl" style="align-self:center;">Cakupan Kuis:</span>
+        <button type="button" class="filter-chip ${state.kanjiQuizScope === "core" ? "is-active" : ""}" data-kj-scope="core">🎯 Inti · Mudah (Core N4)</button>
+        <button type="button" class="filter-chip ${state.kanjiQuizScope === "all" ? "is-active" : ""}" data-kj-scope="all">📚 Semua Kanji Kotoba</button>
+        <button type="button" class="filter-chip ${state.kanjiQuizScope === "custom" ? "is-active" : ""}" data-kj-scope="custom">✅ Pilihan Manual (${state.kanjiQuizSelected.length})</button>
+      </div>
       <div class="toolbar-row" style="margin-top:10px;">
-        <select id="selectKanjiBab" class="search-input" style="flex:0 0 auto;min-width:140px;">
-          <option value="all" ${state.kanjiFilterBab === "all" ? "selected" : ""}>Semua Bab (26–50)</option>
+        <select id="selKanjiQuizBab" class="search-input" style="flex:0 0 auto;min-width:155px;" aria-label="Filter Bab Kanji & Kuis">
+          <option value="all" ${state.kanjiFilterBab === "all" ? "selected" : ""}>Semua Bab 26–50</option>
           ${babOptions}
         </select>
         <select id="selectKanjiQuizMode" class="search-input" style="flex:0 0 auto;min-width:160px;" aria-label="Mode Kuis Kanji">
@@ -4373,10 +4458,10 @@ function renderKanjiView() {
           <option value="jukugo" ${state.kanjiQuizMode === "jukugo" ? "selected" : ""}>🧩 Mode: Jukugo/Kata</option>
         </select>
         <select id="selectKanjiQuizCount" class="search-input" style="flex:0 0 auto;min-width:120px;" aria-label="Jumlah Soal Kuis Kanji">
-          ${[["10", "10 Soal"], ["15", "15 Soal"], ["20", "20 Soal"], ["all", `Semua (${scopedPool.length})`]].map(([v, lbl]) => `<option value="${v}" ${String(state.kanjiQuizCount) === v ? "selected" : ""}>${lbl}</option>`).join("")}
+          ${[["10", "10 Soal"], ["15", "15 Soal"], ["20", "20 Soal"], ["all", `Semua (${quizPool.length})`]].map(([v, lbl]) => `<option value="${v}" ${String(state.kanjiQuizCount) === v ? "selected" : ""}>${lbl}</option>`).join("")}
         </select>
         <input type="search" id="inputKanjiSearch" class="search-input" placeholder="Cari kanji, bacaan, atau arti..." value="${escapeHtml(state.kanjiSearch)}">
-        <button type="button" class="pill-btn pill-btn-accent" id="btnStartKanjiQuiz" ${scopedPool.length === 0 ? "disabled" : ""}>📝 Mulai Kuis Kanji (${quizQtyLabel})</button>
+        <button type="button" class="pill-btn pill-btn-accent" id="btnStartKanjiQuiz" ${quizPool.length === 0 ? "disabled" : ""}>📝 Mulai Kuis Kanji (${quizQtyLabel})</button>
       </div>
     </section>
     <section class="kanji-grid">${cards}</section>
@@ -4610,6 +4695,7 @@ function stopFinalExamTimer() {
 
 function clearFinalExamSession() {
   stopFinalExamTimer();
+  state.finalConfirmOpen = false;
   state.finalExam = null;
 }
 
@@ -4635,6 +4721,7 @@ function finishFinalExam(reason = "Diselesaikan peserta") {
   const fe = state.finalExam;
   if (!fe) return;
   stopFinalExamTimer();
+  state.finalConfirmOpen = false;
   fe.finished = true;
   fe.finishReason = reason;
   let correct = 0;
@@ -4672,21 +4759,30 @@ function finishFinalExam(reason = "Diselesaikan peserta") {
 function startFinalExamTimerInterval() {
   stopFinalExamTimer();
   const fe = state.finalExam;
-  if (!fe || fe.finished || fe.timerMode === "none") return;
+  if (!fe || fe.finished) return;
   fe.timerId = setInterval(() => {
-    if (!state.finalExam || state.finalExam.finished) {
+    const cur = state.finalExam;
+    if (!cur || cur.finished) {
       stopFinalExamTimer();
       return;
     }
-    state.finalExam.remainingSec = Math.max(0, state.finalExam.remainingSec - 1);
+    cur.elapsedSec = (cur.elapsedSec || 0) + 1;
     const el = $("feTimerDisplay");
-    if (el) el.textContent = formatExamClock(state.finalExam.remainingSec);
-    if (state.finalExam.remainingSec <= 0) {
-      if (state.finalExam.timerMode === "total_60") {
-        finishFinalExam("Waktu 60 menit habis");
-      } else if (state.finalExam.idx + 1 < state.finalExam.questions.length) {
-        state.finalExam.idx += 1;
-        state.finalExam.remainingSec = state.finalExam.perQSeconds;
+    if (cur.timerMode === "none") {
+      if (el) el.textContent = `⏱ ${formatExamClock(cur.elapsedSec)}`;
+      return;
+    }
+    if (cur.timerMode === "per_q" && cur.correctionMode === "drill" && cur.answers[cur.idx] !== undefined) {
+      return;
+    }
+    cur.remainingSec = Math.max(0, cur.remainingSec - 1);
+    if (el) el.textContent = `⏱ ${formatExamClock(cur.remainingSec)}`;
+    if (cur.remainingSec <= 0) {
+      if (cur.timerMode === "total_min" || cur.timerMode === "total_60") {
+        finishFinalExam(`Waktu ${cur.totalMinutes || 60} menit habis`);
+      } else if (cur.idx + 1 < cur.questions.length) {
+        cur.idx += 1;
+        cur.remainingSec = cur.perQSeconds;
         renderWorkspace();
       } else {
         finishFinalExam("Waktu soal terakhir habis");
@@ -4697,6 +4793,11 @@ function startFinalExamTimerInterval() {
 
 function startFinalExam() {
   const draft = state.prefs.finalSetup;
+  if (draft.timerMode === "total_60") {
+    draft.timerMode = "total_min";
+    draft.totalMinutes = Number(draft.totalMinutes) || 60;
+    draft.totalMinutesInput = String(draft.totalMinutes);
+  }
   const check = validateFinalSetup(draft);
   if (!check.valid) {
     renderWorkspace();
@@ -4715,7 +4816,7 @@ function startFinalExam() {
   });
   if (!questions.length) return;
 
-  const initSec = norm.timerMode === "total_60" ? 3600 : norm.timerMode === "per_q" ? norm.perQSeconds : 0;
+  const initSec = norm.timerMode === "total_min" ? norm.totalMinutes * 60 : norm.timerMode === "per_q" ? norm.perQSeconds : 0;
   clearFinalExamSession();
   state.finalReviewFilter = "all";
   state.finalExam = {
@@ -4726,6 +4827,9 @@ function startFinalExam() {
     flagged: new Set(),
     timerMode: norm.timerMode,
     perQSeconds: norm.perQSeconds,
+    totalMinutes: norm.totalMinutes,
+    totalBudgetSec: norm.timerMode === "total_min" ? norm.totalMinutes * 60 : 0,
+    elapsedSec: 0,
     remainingSec: initSec,
     timerId: null,
     correctionMode: norm.correctionMode,
@@ -4762,6 +4866,12 @@ function updateFinalSetupLiveUI() {
     const sBad = setup.timerMode === "per_q" && (!Number.isInteger(sRaw) || sRaw < 5 || sRaw > 300);
     sInput.classList.toggle("is-invalid", Boolean(sBad));
   }
+  const mInput = $("inputFinalTotalMinutes");
+  if (mInput) {
+    const mRaw = Number(String(setup.totalMinutesInput ?? setup.totalMinutes ?? 60).trim());
+    const mBad = setup.timerMode === "total_min" && (!Number.isInteger(mRaw) || mRaw < 1 || mRaw > 180);
+    mInput.classList.toggle("is-invalid", Boolean(mBad));
+  }
 
   const warnBox = $("finalSetupWarnings");
   if (warnBox) {
@@ -4780,6 +4890,19 @@ function updateFinalSetupLiveUI() {
     const modeText = setup.correctionMode === "drill" ? "Langsung Koreksi" : "Simulasi Ujian";
     launchBtn.textContent = check.valid ? `Mulai Tes Akhir (${check.total} Soal · ${modeText}) →` : "Perbaiki Pengaturan untuk Memulai";
   }
+}
+
+function nextFinalQ() {
+  const fe = state.finalExam;
+  if (!fe || fe.finished) return;
+  if (fe.idx + 1 >= fe.questions.length) {
+    state.finalConfirmOpen = true;
+    renderWorkspace();
+    return;
+  }
+  fe.idx += 1;
+  if (fe.timerMode === "per_q") fe.remainingSec = fe.perQSeconds;
+  renderWorkspace();
 }
 
 function renderFinalExamView() {
@@ -4806,15 +4929,25 @@ function renderFinalExamView() {
       })
       .join("");
 
-    const timerCustomHtml = setup.timerMode === "per_q"
-      ? `<div class="final-timer-custom-row">
-          <label for="inputPerQSeconds" style="font-size:13px;font-weight:700;">Atur Detik per Soal (5–300 detik):</label>
-          <input type="number" class="final-num-input" id="inputPerQSeconds" min="5" max="300" value="${escapeHtml(setup.perQSecondsInput ?? setup.perQSeconds)}">
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            ${[15, 20, 30, 45, 60].map((sec) => `<button type="button" class="filter-chip ${Number(setup.perQSecondsInput ?? setup.perQSeconds) === sec ? "is-active" : ""}" data-preset-sec="${sec}">${sec}d</button>`).join("")}
-          </div>
-        </div>`
-      : "";
+    const effectiveTimerMode = setup.timerMode === "total_60" ? "total_min" : setup.timerMode;
+    const timerCustomHtml =
+      effectiveTimerMode === "per_q"
+        ? `<div class="final-timer-custom-row">
+            <label for="inputPerQSeconds" style="font-size:13px;font-weight:700;">Atur Detik per Soal (5–300 detik):</label>
+            <input type="number" class="final-num-input" id="inputPerQSeconds" min="5" max="300" value="${escapeHtml(setup.perQSecondsInput ?? setup.perQSeconds)}">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              ${[15, 20, 30, 45, 60].map((sec) => `<button type="button" class="filter-chip ${Number(setup.perQSecondsInput ?? setup.perQSeconds) === sec ? "is-active" : ""}" data-preset-sec="${sec}">${sec}d</button>`).join("")}
+            </div>
+          </div>`
+        : effectiveTimerMode === "total_min"
+        ? `<div class="final-timer-custom-row">
+            <label for="inputFinalTotalMinutes" style="font-size:13px;font-weight:700;">Atur Total Waktu Ujian (1–180 menit):</label>
+            <input type="number" class="final-num-input" id="inputFinalTotalMinutes" min="1" max="180" value="${escapeHtml(setup.totalMinutesInput ?? setup.totalMinutes ?? 60)}">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              ${[15, 30, 45, 60, 90].map((min) => `<button type="button" class="filter-chip ${Number(setup.totalMinutesInput ?? setup.totalMinutes ?? 60) === min ? "is-active" : ""}" data-preset-min="${min}">${min}m</button>`).join("")}
+            </div>
+          </div>`
+        : "";
 
     const qBad = (Number.isFinite(check.quota) && check.quota > FINAL_MAX_PER_BAB) || (setup.syncMode === "quota" && (!Number.isInteger(check.quota) || check.quota < 1));
     const tBad = !Number.isInteger(check.total) || check.total <= 0 || check.total > FINAL_HARD_CAP || (check.k > 0 && check.total > check.k * FINAL_MAX_PER_BAB);
@@ -4880,17 +5013,17 @@ function renderFinalExamView() {
               </div>
             </div>
             <div class="final-choice-grid" role="radiogroup" aria-label="Pilihan timer Tes Akhir">
-              <button type="button" class="final-choice-card ${setup.timerMode === "none" ? "is-selected" : ""}" data-final-timer="none">
-                <span class="final-choice-title">🌿 Santai (Tanpa Timer)</span>
-                <span class="final-choice-desc">Kerjakan tenang tanpa hitungan mundur waktu.</span>
+              <button type="button" class="final-choice-card ${effectiveTimerMode === "none" ? "is-selected" : ""}" data-final-timer="none">
+                <span class="final-choice-title">🌿 Santai (Stopwatch)</span>
+                <span class="final-choice-desc">Tanpa batas waktu, jam stopwatch tetap berjalan naik.</span>
               </button>
-              <button type="button" class="final-choice-card ${setup.timerMode === "per_q" ? "is-selected" : ""}" data-final-timer="per_q">
+              <button type="button" class="final-choice-card ${effectiveTimerMode === "per_q" ? "is-selected" : ""}" data-final-timer="per_q">
                 <span class="final-choice-title">⏱ Waktu Per Soal (Detik Bebas)</span>
                 <span class="final-choice-desc">Atur detik/soal bebas (15, 20, 30, 45, atau 60 detik).</span>
               </button>
-              <button type="button" class="final-choice-card ${setup.timerMode === "total_60" ? "is-selected" : ""}" data-final-timer="total_60">
-                <span class="final-choice-title">⌛ Total 60 Menit</span>
-                <span class="final-choice-desc">Simulasi 60:00 penuh untuk seluruh paket soal.</span>
+              <button type="button" class="final-choice-card ${effectiveTimerMode === "total_min" ? "is-selected" : ""}" data-final-timer="total_min">
+                <span class="final-choice-title">⌛ Total Menit Bebas (1–180m)</span>
+                <span class="final-choice-desc">Atur durasi bebas 1–180 menit atau preset 15/30/45/60/90m.</span>
               </button>
             </div>
             ${timerCustomHtml}
@@ -4936,26 +5069,38 @@ function renderFinalExamView() {
     const wrongQuestions = fe.questions.filter((q, i) => fe.answers[i] !== q.answer);
     const pct = fe.questions.length ? Math.round((correctCount / fe.questions.length) * 100) : 0;
     const filter = state.finalReviewFilter || "all";
+    const flaggedCount = fe.questions.filter((_, i) => fe.flagged.has(i)).length;
+    const showFlagFilter = fe.correctionMode === "end" || flaggedCount > 0;
     const items = fe.questions
-      .map((q, i) => ({ q, i, ok: fe.answers[i] === q.answer }))
-      .filter((x) => (filter === "wrong" ? !x.ok : filter === "correct" ? x.ok : true));
+      .map((q, i) => ({ q, i, ok: fe.answers[i] === q.answer, isFlagged: fe.flagged.has(i) }))
+      .filter((x) => (filter === "wrong" ? !x.ok : filter === "correct" ? x.ok : filter === "flagged" ? x.isFlagged : true));
 
     const reviewHtml = items
-      .map(({ q, i, ok }) => {
+      .map(({ q, i, ok, isFlagged }) => {
         const picked = fe.answers[i];
         return `
           <article class="final-review-item ${ok ? "is-correct" : "is-wrong"}">
             <div class="toolbar-row">
               <strong>No. ${i + 1} · ${escapeHtml(examBadgeLabel(q))}</strong>
-              <span class="edition-pill">${ok ? "✅ Benar" : picked === undefined ? "⚪ Tidak dijawab" : "❌ Salah"}</span>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+                ${isFlagged ? `<span class="edition-pill flag-review-badge">🚩 Ditandai Ragu</span>` : ""}
+                <span class="edition-pill">${ok ? "✅ Benar" : picked === undefined ? "⚪ Tidak dijawab" : "❌ Salah"}</span>
+              </div>
             </div>
             <div class="jp-main" style="font-size:16px;">${renderFuriganaHtml(q.prompt || "")}</div>
             <div class="stat-lbl">Jawaban Anda: ${picked !== undefined ? renderFuriganaHtml(q.options?.[picked]?.jp || "-") : "—"} ${!ok ? `· Kunci: <strong>${renderFuriganaHtml(q.options?.[q.answer]?.jp || "")}</strong>` : ""}</div>
-            ${renderQuestionExplainBox(q, picked)}
+            ${renderQuestionExplainBox(q, picked, { showRomaji: state.prefs.readingAid === "romaji" || state.prefs.kotobaRomajiMode !== "off", alwaysOpen: true })}
           </article>
         `;
       })
       .join("");
+
+    const remainingLabel =
+      fe.timerMode === "total_min" || fe.timerMode === "total_60"
+        ? formatExamDurationLabel(fe.remainingSec)
+        : fe.timerMode === "per_q"
+        ? `Mode Per Soal (${fe.perQSeconds}d/soal)`
+        : "Tanpa Batas (Stopwatch)";
 
     return `
       <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
@@ -4964,6 +5109,16 @@ function renderFinalExamView() {
           <span class="edition-pill">${fe.selectedBabs.length} Bab · ${fe.correctionMode === "drill" ? "Drill" : "Simulasi Ujian"}</span>
         </div>
         <h2>Hasil Tes Akhir N4: ${pct}% (${correctCount} / ${fe.questions.length} benar)</h2>
+        <div class="final-time-summary">
+          <div class="final-time-box">
+            <span class="final-time-lbl">⏱ Waktu Mengerjakan</span>
+            <strong>${escapeHtml(formatExamDurationLabel(fe.elapsedSec || 0))}</strong>
+          </div>
+          <div class="final-time-box">
+            <span class="final-time-lbl">⌛ Waktu Sisa</span>
+            <strong>${escapeHtml(remainingLabel)}</strong>
+          </div>
+        </div>
         <p class="page-lead">${pct >= 80 ? "Lulus ambang N4 (≥80%)! Skor terbaik tersimpan di profil aktif." : "Tinjau pembahasan tiap soal di bawah atau ulangi khusus soal yang salah."}</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           ${wrongQuestions.length ? `<button type="button" class="pill-btn pill-btn-warn" id="btnFeRetryWrong">Ulangi ${wrongQuestions.length} Soal Salah Saja</button>` : ""}
@@ -4979,6 +5134,7 @@ function renderFinalExamView() {
             <button type="button" class="filter-chip ${filter === "all" ? "is-active" : ""}" data-fe-rev-filter="all">Semua (${fe.questions.length})</button>
             <button type="button" class="filter-chip ${filter === "wrong" ? "is-active" : ""}" data-fe-rev-filter="wrong">Salah (${wrongQuestions.length})</button>
             <button type="button" class="filter-chip ${filter === "correct" ? "is-active" : ""}" data-fe-rev-filter="correct">Benar (${correctCount})</button>
+            ${showFlagFilter ? `<button type="button" class="filter-chip ${filter === "flagged" ? "is-active" : ""}" data-fe-rev-filter="flagged">🚩 Ragu-ragu (${flaggedCount})</button>` : ""}
           </div>
         </div>
         ${reviewHtml || `<p class="stat-lbl">Tidak ada soal pada filter ini.</p>`}
@@ -4989,40 +5145,87 @@ function renderFinalExamView() {
   const q = fe.questions[fe.idx];
   const picked = fe.answers[fe.idx];
   const answered = picked !== undefined;
-  const showFeedback = fe.correctionMode === "drill" && answered;
+  const isDrill = fe.correctionMode === "drill";
+  const showFeedback = isDrill && answered;
   const flagged = fe.flagged.has(fe.idx);
-  const progressPct = fe.questions.length ? Math.round(((fe.idx + 1) / fe.questions.length) * 100) : 0;
+  const totalQ = fe.questions.length;
+  const answeredCount = Object.keys(fe.answers).length;
+  const unansweredCount = Math.max(0, totalQ - answeredCount);
+  const flaggedCount = fe.flagged.size;
+  const firstEmptyIdx = fe.questions.findIndex((_, idx) => fe.answers[idx] === undefined);
+  const firstFlagIdx = fe.questions.findIndex((_, idx) => fe.flagged.has(idx));
+  const progressPct = totalQ ? Math.round(((fe.idx + 1) / totalQ) * 100) : 0;
 
   const dotsHtml = fe.questions
     .map((_, idx) => {
       const cls = [
         "exam-dot-btn",
+        "sim-num-btn",
         idx === fe.idx ? "is-current" : "",
         fe.answers[idx] !== undefined ? "is-answered" : "",
-        fe.flagged.has(idx) ? "is-flagged" : ""
+        !isDrill && fe.flagged.has(idx) ? "is-flagged" : ""
       ]
         .filter(Boolean)
         .join(" ");
-      return `<button type="button" class="${cls}" data-fe-jump="${idx}">${idx + 1}</button>`;
+      return `<button type="button" class="${cls}" data-fe-jump="${idx}" ${fe.timerMode === "per_q" ? "disabled" : ""}>${idx + 1}</button>`;
     })
     .join("");
 
+  const navRightHtml =
+    fe.idx + 1 < totalQ
+      ? `<button type="button" class="pill-btn pill-btn-accent" id="btnFeNext">Berikutnya →</button>`
+      : `<button type="button" class="pill-btn pill-btn-accent" id="btnFinalLastFinish">✓ Selesai &amp; Lihat Skor</button>`;
+
+  const confirmModalHtml = state.finalConfirmOpen
+    ? `<div class="exam-confirm-backdrop" id="finalConfirmModal" role="dialog" aria-modal="true" aria-labelledby="finalConfirmTitle">
+        <div class="exam-confirm-card">
+          <h3 id="finalConfirmTitle" style="margin:0;">Apakah kamu yakin ingin menyelesaikan ujian?</h3>
+          <div class="exam-confirm-meta">Terjawab: <strong>${answeredCount} / ${totalQ}</strong></div>
+          ${
+            unansweredCount > 0
+              ? `<div class="exam-confirm-box is-warn">
+                  <div>⚠️ Masih ada <strong>${unansweredCount} soal</strong> yang belum dijawab.</div>
+                  ${fe.timerMode !== "per_q" && firstEmptyIdx >= 0 ? `<button type="button" class="pill-btn" id="btnFinalConfirmJumpEmpty">Cek Soal Kosong #${firstEmptyIdx + 1}</button>` : ""}
+                </div>`
+              : `<div class="exam-confirm-box is-ok">✓ Semua soal sudah terjawab.</div>`
+          }
+          ${
+            !isDrill && flaggedCount > 0
+              ? `<div class="exam-confirm-box is-flag">
+                  <div>🚩 Ada <strong>${flaggedCount} soal</strong> ditandai ragu-ragu.</div>
+                  ${fe.timerMode !== "per_q" && firstFlagIdx >= 0 ? `<button type="button" class="pill-btn pill-btn-warn" id="btnFinalConfirmJumpFlag">Cek Soal Ragu #${firstFlagIdx + 1}</button>` : ""}
+                </div>`
+              : ""
+          }
+          <div class="exam-confirm-actions">
+            <button type="button" class="pill-btn" id="btnFinalConfirmCancel">← Lanjut Kerjakan</button>
+            <button type="button" class="pill-btn pill-btn-accent" id="btnFinalConfirmOk">✓ Ya, Selesai &amp; Lihat Skor</button>
+          </div>
+        </div>
+      </div>`
+    : "";
+
   return `
     <section class="block-card" style="display:flex;flex-direction:column;gap:12px;">
-      <div class="toolbar-row">
+      <div class="toolbar-row quiz-mode-bar">
         <div class="pill-row" style="margin:0;">
-          <span class="edition-pill">Soal ${fe.idx + 1} / ${fe.questions.length}</span>
+          <span class="edition-pill">Soal ${fe.idx + 1} / ${totalQ}</span>
           <span class="edition-pill">${escapeHtml(examBadgeLabel(q))}</span>
-          ${fe.timerMode !== "none" ? `<span class="edition-pill exam-timer-pill" id="feTimerDisplay">⏱ ${formatExamClock(fe.remainingSec)}</span>` : ""}
+          <span class="edition-pill exam-timer-pill ${fe.timerMode === "none" ? "is-stopwatch" : ""}" id="feTimerDisplay">⏱ ${formatExamClock(fe.timerMode === "none" ? fe.elapsedSec || 0 : fe.remainingSec)}</span>
+          ${!isDrill && flaggedCount > 0 ? `<span class="edition-pill flag-review-badge">🚩 Ragu: ${flaggedCount}</span>` : ""}
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <div class="quiz-top-actions">
           ${q.bab ? `<button type="button" class="pill-btn" data-open-cheat="${q.bab}">⚡ Intip Rumus Bab ${q.bab}</button>` : ""}
-          <button type="button" class="pill-btn ${flagged ? "pill-btn-warn" : ""}" id="btnFeToggleFlag">${flagged ? "⚑ Ditandai" : "⚐ Tandai"}</button>
+          ${!isDrill ? `<button type="button" class="pill-btn pill-btn-accent" id="btnSubmitAllFinal">✓ Selesai / Kumpulkan (${answeredCount}/${totalQ})</button>` : ""}
           <button type="button" class="pill-btn pill-btn-warn" id="btnFeQuit">✕ Keluar Tes</button>
         </div>
       </div>
 
       <div class="progress-track"><div class="progress-fill" style="width:${progressPct}%"></div></div>
+
+      ${!isDrill ? `<div class="exam-flag-bar">
+        <button type="button" class="pill-btn final-flag-btn ${flagged ? "is-flagged" : ""}" id="btnFinalFlag">${flagged ? "🚩 Ditandai Ragu" : "🏳️ Tandai Ragu-ragu"}</button>
+      </div>` : ""}
 
       <div class="jp-main" style="font-size:21px;">${renderFuriganaHtml(q.prompt || "")}</div>
       ${q.promptRomaji ? `<div class="romaji">${escapeHtml(q.promptRomaji)}</div>` : ""}
@@ -5049,21 +5252,17 @@ function renderFinalExamView() {
           })
           .join("")}
       </div>
-      ${showFeedback ? renderQuestionExplainBox(q, picked) : ""}
+      ${showFeedback ? renderQuestionExplainBox(q, picked, { showRomaji: state.prefs.readingAid === "romaji" || state.prefs.kotobaRomajiMode !== "off", alwaysOpen: true }) : ""}
 
       <div class="toolbar-row">
         <button type="button" class="pill-btn" id="btnFePrev" ${fe.idx === 0 || fe.timerMode === "per_q" ? "disabled" : ""}>← Sebelumnya</button>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          ${
-            fe.idx + 1 < fe.questions.length
-              ? `<button type="button" class="pill-btn pill-btn-accent" id="btnFeNext">Soal Berikutnya →</button>`
-              : ""
-          }
-          <button type="button" class="pill-btn pill-btn-warn" id="btnFeFinish">✓ Kumpulkan &amp; Koreksi (${Object.keys(fe.answers).length}/${fe.questions.length})</button>
+          ${navRightHtml}
         </div>
       </div>
       <div class="exam-nav-dots" aria-label="Navigasi nomor soal">${dotsHtml}</div>
     </section>
+    ${confirmModalHtml}
   `;
 }
 
@@ -5673,6 +5872,8 @@ function bindEvents() {
       const chars = extractKanjiChars(writeWordBtn.getAttribute("data-write-word-chars") || "");
       const babNum = Number(writeWordBtn.getAttribute("data-write-bab")) || state.activeBab;
       if (chars.length > 0) {
+        clearKanjiWriteAutoNextTimer();
+        state.kanjiWriteMode = "per_bab";
         const allK = [...(window.MNN_N4_KANJI || []), ...getKanjiWritePool("kotoba", [babNum])];
         const items = chars.map((ch) => allK.find((k) => k.kanji === ch) || { id: `direct_${ch}`, kanji: ch, bab: babNum, arti: "Latihan Kanji", on: "", kun: "" });
         state.kanjiViewMode = "write";
@@ -5739,6 +5940,24 @@ function bindEvents() {
       }
       return;
     }
+    const kjScopeBtn = e.target.closest("[data-kj-scope]");
+    if (kjScopeBtn) {
+      const sc = kjScopeBtn.getAttribute("data-kj-scope");
+      state.kanjiQuizScope = sc === "all" || sc === "custom" ? sc : "core";
+      state.kanjiQuizSession = null;
+      renderWorkspace();
+      return;
+    }
+    const kjPickBtn = e.target.closest("[data-kj-pick]");
+    if (kjPickBtn) {
+      const ch = kjPickBtn.getAttribute("data-kj-pick");
+      const set = new Set(state.kanjiQuizSelected || []);
+      if (set.has(ch)) set.delete(ch);
+      else set.add(ch);
+      state.kanjiQuizSelected = [...set];
+      renderWorkspace();
+      return;
+    }
     const kdSetBtn = e.target.closest("[data-kanji-dataset]");
     if (kdSetBtn) {
       state.kanjiDataset = kdSetBtn.getAttribute("data-kanji-dataset") === "kotoba" ? "kotoba" : "dek";
@@ -5763,6 +5982,21 @@ function bindEvents() {
             if (state.view === "kanji" && state.kanjiViewMode === "write") renderWorkspace();
           });
       }
+      renderWorkspace();
+      return;
+    }
+    const kwModeBtn = e.target.closest("[data-kw-mode]");
+    if (kwModeBtn) {
+      clearKanjiWriteAutoNextTimer();
+      state.kanjiWriteMode = kwModeBtn.getAttribute("data-kw-mode") === "per_bab" ? "per_bab" : "core_playlist";
+      state.kanjiWriteSelected = [];
+      state.kanjiWriteSession = null;
+      state.kanjiWriteStatus = "";
+      ensureKanjiWriterAssets({ basePath: "." })
+        .then(() => {
+          if (state.view === "kanji" && state.kanjiViewMode === "write") renderWorkspace();
+        })
+        .catch(() => {});
       renderWorkspace();
       return;
     }
@@ -5911,6 +6145,15 @@ function bindEvents() {
       const sec = Number(feSecPreset.getAttribute("data-preset-sec")) || 30;
       state.prefs.finalSetup.perQSeconds = sec;
       state.prefs.finalSetup.perQSecondsInput = String(sec);
+      persistPrefs(window.localStorage, state.prefs);
+      renderWorkspace();
+      return;
+    }
+    const feMinPreset = e.target.closest("[data-preset-min]");
+    if (feMinPreset) {
+      const min = Number(feMinPreset.getAttribute("data-preset-min")) || 60;
+      state.prefs.finalSetup.totalMinutes = min;
+      state.prefs.finalSetup.totalMinutesInput = String(min);
       persistPrefs(window.localStorage, state.prefs);
       renderWorkspace();
       return;
@@ -6337,16 +6580,24 @@ function bindEvents() {
       renderWorkspace();
     } else if (tId === "btnStartKanjiQuiz") {
       const fullCatalog = getCombinedN4KanjiCatalogMemo();
-      const datasetPool = state.kanjiDataset === "kotoba" ? fullCatalog : fullCatalog.filter((k) => k.isCore !== false);
-      const scoped =
-        state.kanjiFilterBab === "all"
-          ? datasetPool
-          : datasetPool.filter(
-              (k) => Number(k.bab) === Number(state.kanjiFilterBab) || (Array.isArray(k.babs) && k.babs.includes(Number(state.kanjiFilterBab)))
-            );
-      const questions = buildN4KanjiQuizDeck(scoped, fullCatalog, state.kanjiQuizMode, state.kanjiQuizCount);
+      const scope = state.kanjiQuizScope || "core";
+      const babFilter = state.kanjiFilterBab || "all";
+      const scoped = filterN4KanjiQuizPool(fullCatalog, {
+        scope,
+        babFilter,
+        selectedChars: state.kanjiQuizSelected
+      });
+      const distractorCatalog = scope === "core" ? fullCatalog.filter((k) => k.isCore === true || k.priority === "core") : fullCatalog;
+      const questions = buildN4KanjiQuizDeck(scoped, distractorCatalog, state.kanjiQuizMode, state.kanjiQuizCount);
       if (questions.length > 0) {
-        state.kanjiQuizSession = { questions, idx: 0, answers: {}, finished: false };
+        state.kanjiQuizSession = {
+          questions,
+          idx: 0,
+          answers: {},
+          finished: false,
+          scope,
+          babFilter
+        };
       }
       renderWorkspace();
     } else if (tId === "btnNextKanjiQuiz" && state.kanjiQuizSession) {
@@ -6356,14 +6607,19 @@ function bindEvents() {
       } else {
         kq.finished = true;
         const ok = kq.questions.filter((q, i) => kq.answers[i] === q.answer).length;
-        const scopeKey = `${state.kanjiDataset === "kotoba" ? "allk_" : ""}${state.kanjiFilterBab === "all" ? "all" : `bab_${state.kanjiFilterBab}`}`;
+        const scope = kq.scope || state.kanjiQuizScope || "core";
+        const babF = kq.babFilter !== undefined ? kq.babFilter : state.kanjiFilterBab;
+        const scopePrefix = scope === "core" ? "core_" : scope === "custom" ? "custom_" : "allk_";
+        const scopeKey = `${scopePrefix}${babF === "all" ? "all" : `bab_${babF}`}`;
+        const babLabel = babF === "all" ? "Bab 26–50" : `Bab ${babF}`;
+        const scopeLabel = scope === "core" ? "Core Mudah" : scope === "custom" ? "Pilihan Manual" : "Semua Kotoba";
         const prof = getActiveProfile();
         prof.kanji = prof.kanji || {};
         prof.kanji[scopeKey] = upsertBestScore(prof.kanji[scopeKey], ok, kq.questions.length);
         recordProfileHistory(prof, {
           kind: "kanji_quiz",
           scope: scopeKey,
-          label: `Kuis Kanji N4 (${scopeKey} · ${state.kanjiQuizMode})`,
+          label: `Kuis Kanji N4 (${babLabel} · ${scopeLabel} · ${state.kanjiQuizMode})`,
           correct: ok,
           total: kq.questions.length
         });
@@ -6529,6 +6785,7 @@ function bindEvents() {
         renderWorkspace();
       }
     } else if (tId === "btnCloseKanjiWrite") {
+      clearKanjiWriteAutoNextTimer();
       state.kanjiWriteSession = null;
       activeWriterInstance = null;
       renderWorkspace();
@@ -6541,6 +6798,8 @@ function bindEvents() {
     } else if (tId === "btnKwToggleOutline") {
       state.kanjiWriteShowOutline = !state.kanjiWriteShowOutline;
       renderWorkspace();
+    } else if (tId === "btnKwPrev" && state.kanjiWriteSession) {
+      advanceKanjiWriteCard(-1);
     } else if ((tId === "btnKanjiWriteSkip" || tId === "btnKanjiWriteNext") && state.kanjiWriteSession) {
       advanceKanjiWriteCard(1);
     } else if (tId === "btnApplyKdCustomLoop") {
@@ -6777,7 +7036,7 @@ function bindEvents() {
       renderWorkspace();
     } else if (tId === "btnQuizFinish") finishQuizAndSave();
     else if (tId === "btnLaunchFinalExam") startFinalExam();
-    else if (tId === "btnFeToggleFlag" && state.finalExam && !state.finalExam.finished) {
+    else if (tId === "btnFinalFlag" && state.finalExam && !state.finalExam.finished && state.finalExam.correctionMode === "end") {
       if (state.finalExam.flagged.has(state.finalExam.idx)) state.finalExam.flagged.delete(state.finalExam.idx);
       else state.finalExam.flagged.add(state.finalExam.idx);
       renderWorkspace();
@@ -6785,12 +7044,27 @@ function bindEvents() {
       state.finalExam.idx -= 1;
       if (state.finalExam.timerMode === "per_q") state.finalExam.remainingSec = state.finalExam.perQSeconds;
       renderWorkspace();
-    } else if (tId === "btnFeNext" && state.finalExam && state.finalExam.idx + 1 < state.finalExam.questions.length) {
-      state.finalExam.idx += 1;
-      if (state.finalExam.timerMode === "per_q") state.finalExam.remainingSec = state.finalExam.perQSeconds;
+    } else if (tId === "btnFeNext" && state.finalExam) {
+      nextFinalQ();
+    } else if ((tId === "btnSubmitAllFinal" || tId === "btnFinalLastFinish") && state.finalExam && !state.finalExam.finished) {
+      state.finalConfirmOpen = true;
       renderWorkspace();
-    } else if (tId === "btnFeFinish" && state.finalExam) finishFinalExam("Diselesaikan peserta");
-    else if (tId === "btnFeQuit") {
+    } else if (tId === "btnFinalConfirmOk" && state.finalExam && !state.finalExam.finished) {
+      finishFinalExam("Diselesaikan peserta");
+    } else if (tId === "btnFinalConfirmCancel" || e.target.id === "finalConfirmModal") {
+      state.finalConfirmOpen = false;
+      renderWorkspace();
+    } else if (tId === "btnFinalConfirmJumpEmpty" && state.finalExam && !state.finalExam.finished) {
+      const idx = state.finalExam.questions.findIndex((_, i) => state.finalExam.answers[i] === undefined);
+      state.finalConfirmOpen = false;
+      if (idx >= 0) state.finalExam.idx = idx;
+      renderWorkspace();
+    } else if (tId === "btnFinalConfirmJumpFlag" && state.finalExam && !state.finalExam.finished) {
+      const idx = state.finalExam.questions.findIndex((_, i) => state.finalExam.flagged.has(i));
+      state.finalConfirmOpen = false;
+      if (idx >= 0) state.finalExam.idx = idx;
+      renderWorkspace();
+    } else if (tId === "btnFeQuit") {
       if (confirmLeaveFinalExam()) renderWorkspace();
     } else if (tId === "btnFeBackToSetup") {
       clearFinalExamSession();
@@ -6799,7 +7073,9 @@ function bindEvents() {
       const wrongs = state.finalExam.questions.filter((q, i) => state.finalExam.answers[i] !== q.answer);
       if (wrongs.length) {
         const prev = state.finalExam;
-        const initSec = prev.timerMode === "total_60" ? 3600 : prev.timerMode === "per_q" ? prev.perQSeconds : 0;
+        const initMin = Number(prev.totalMinutes) || 60;
+        const normMode = prev.timerMode === "total_60" ? "total_min" : prev.timerMode;
+        const initSec = normMode === "total_min" ? initMin * 60 : normMode === "per_q" ? prev.perQSeconds : 0;
         clearFinalExamSession();
         state.finalReviewFilter = "all";
         state.finalExam = {
@@ -6808,8 +7084,11 @@ function bindEvents() {
           idx: 0,
           answers: {},
           flagged: new Set(),
-          timerMode: prev.timerMode,
+          timerMode: normMode,
           perQSeconds: prev.perQSeconds,
+          totalMinutes: initMin,
+          totalBudgetSec: normMode === "total_min" ? initMin * 60 : 0,
+          elapsedSec: 0,
           remainingSec: initSec,
           timerId: null,
           correctionMode: prev.correctionMode,
@@ -6893,8 +7172,27 @@ function bindEvents() {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      if (state.finalConfirmOpen) {
+        state.finalConfirmOpen = false;
+        renderWorkspace();
+        return;
+      }
       if (state.cheatModalOpen) closeCheatModal();
       if (state.profileModalOpen) closeProfileModal();
+      return;
+    }
+    if (
+      e.key === "Enter" &&
+      state.view === "final_exam" &&
+      state.finalExam &&
+      !state.finalExam.finished &&
+      !state.finalConfirmOpen &&
+      state.finalExam.correctionMode === "drill" &&
+      state.finalExam.answers[state.finalExam.idx] !== undefined &&
+      !["INPUT", "TEXTAREA", "SELECT", "BUTTON"].includes(document.activeElement?.tagName || "")
+    ) {
+      e.preventDefault();
+      nextFinalQ();
     }
   });
 
@@ -7238,15 +7536,28 @@ function bindEvents() {
       if (Number.isFinite(parsed)) setup.perQSeconds = parsed;
       persistPrefs(window.localStorage, state.prefs);
       updateFinalSetupLiveUI();
+    } else if (e.target.id === "inputFinalTotalMinutes") {
+      const setup = state.prefs.finalSetup;
+      setup.totalMinutesInput = e.target.value;
+      const parsed = Math.floor(Number(e.target.value));
+      if (Number.isFinite(parsed)) setup.totalMinutes = parsed;
+      persistPrefs(window.localStorage, state.prefs);
+      updateFinalSetupLiveUI();
     }
   });
 
   $("workspace")?.addEventListener("change", (e) => {
     if (e.target.id === "selectQuizLimit") state.quizSetupLimit = clampChapterQuizCount(e.target.value);
     else if (e.target.id === "chkQuizShuffle") state.quizShuffle = Boolean(e.target.checked);
-    else if (e.target.id === "selectKanjiBab") {
+    else if (e.target.id === "selectKanjiBab" || e.target.id === "selKanjiQuizBab") {
       state.kanjiFilterBab = e.target.value;
       renderWorkspace();
+    } else if (e.target.id === "selectKwCoreBab") {
+      state.kanjiWriteCoreBab = e.target.value === "all" ? "all" : Number(e.target.value) || "all";
+      state.kanjiWriteSession = null;
+      renderWorkspace();
+    } else if (e.target.id === "chkKwAutoNext") {
+      state.kanjiWriteAutoNext = Boolean(e.target.checked);
     } else if (e.target.id === "selectKanjiQuizMode") {
       state.kanjiQuizMode = ["mix", "read", "meaning", "jukugo"].includes(e.target.value) ? e.target.value : "mix";
       renderWorkspace();

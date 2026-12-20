@@ -214,6 +214,32 @@ html[data-theme="dark"] .jft-btn-ok {
   color: var(--danger);
 }
 
+.jft-btn-warn {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: #d97706;
+  color: #92400e;
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .jft-btn-warn {
+  background: rgba(245, 158, 11, 0.24);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+.jft-pill.is-flag {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: #d97706;
+  color: #92400e;
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .jft-pill.is-flag {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
 .jft-btn:disabled {
   opacity: 0.48;
   cursor: not-allowed;
@@ -489,12 +515,86 @@ html[data-theme="dark"] .jft-btn-ok {
   box-shadow: 0 0 0 2px var(--accent-soft);
 }
 
+.jft-num-btn.is-flagged {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: #d97706;
+  color: #92400e;
+}
+
+html[data-theme="dark"] .jft-num-btn.is-flagged {
+  background: rgba(245, 158, 11, 0.24);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
 .jft-num-btn.is-flagged::after {
   content: "🚩";
   position: absolute;
   top: -5px;
   right: -3px;
   font-size: 10px;
+}
+
+.jft-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(15, 23, 42, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.jft-modal-card {
+  width: 100%;
+  max-width: 470px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.jft-confirm-box {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.jft-confirm-box.is-warn,
+.jft-confirm-box.is-flag {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: #d97706;
+  color: #92400e;
+}
+
+.jft-confirm-box.is-ok {
+  background: var(--ok-bg);
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+html[data-theme="dark"] .jft-confirm-box.is-warn,
+html[data-theme="dark"] .jft-confirm-box.is-flag {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+.jft-modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
 }
 
 .jft-passage-box {

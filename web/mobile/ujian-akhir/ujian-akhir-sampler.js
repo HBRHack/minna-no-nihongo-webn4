@@ -86,9 +86,11 @@ export function defaultMobileFinalSetup() {
     dokkaiPassages: 1, // 1 | 2 | 3 (each = 4 sequential questions)
     includeChoukai: false,
     choukaiCount: 4, // 4 | 8 | 12
-    timerMode: "none", // "none" | "per_q" | "total_60"
+    timerMode: "none", // "none" | "per_q" | "total_min"
     perQSeconds: 30,
     perQSecondsInput: "30",
+    totalMinutes: 60,
+    totalMinutesInput: "60",
     correctionMode: "drill" // "drill" | "end"
   };
 }
@@ -132,9 +134,12 @@ export function sanitizeMobileFinalSetup(raw) {
   const includeChoukai = Boolean(raw.includeChoukai);
   const choukaiCount = sanitizeCountChoice(raw.choukaiCount, [4, 8, 12], 4);
 
-  const timerMode = ["none", "per_q", "total_60"].includes(raw.timerMode) ? raw.timerMode : "none";
+  const rawTimerMode = raw.timerMode === "total_60" ? "total_min" : raw.timerMode;
+  const timerMode = ["none", "per_q", "total_min"].includes(rawTimerMode) ? rawTimerMode : "none";
   const secNum = Math.floor(Number(raw.perQSeconds));
   const perQSeconds = Number.isFinite(secNum) ? Math.max(5, Math.min(300, secNum)) : 30;
+  const minNum = Math.floor(Number(raw.totalMinutes));
+  const totalMinutes = Number.isFinite(minNum) ? Math.max(1, Math.min(180, minNum)) : 60;
   const correctionMode = raw.correctionMode === "end" ? "end" : "drill";
 
   return {
@@ -155,6 +160,8 @@ export function sanitizeMobileFinalSetup(raw) {
     timerMode,
     perQSeconds,
     perQSecondsInput: raw.perQSecondsInput !== undefined ? String(raw.perQSecondsInput) : String(perQSeconds),
+    totalMinutes,
+    totalMinutesInput: raw.totalMinutesInput !== undefined ? String(raw.totalMinutesInput) : String(totalMinutes),
     correctionMode
   };
 }
@@ -231,11 +238,20 @@ export function validateMobileFinalSetup(setup) {
     }
   }
 
+  const normalizedTimerMode = s.timerMode === "total_60" ? "total_min" : s.timerMode;
   const secStr = String(s.perQSecondsInput !== undefined ? s.perQSecondsInput : s.perQSeconds).trim();
   const perQSeconds = secStr === "" ? NaN : Number(secStr);
-  if (s.timerMode === "per_q") {
+  if (normalizedTimerMode === "per_q") {
     if (!Number.isInteger(perQSeconds) || perQSeconds < 5 || perQSeconds > 300) {
       errors.push("Waktu per soal harus bilangan bulat antara 5 hingga 300 detik.");
+    }
+  }
+
+  const minStr = String(s.totalMinutesInput !== undefined ? s.totalMinutesInput : (s.totalMinutes ?? 60)).trim();
+  const totalMinutes = minStr === "" ? NaN : Number(minStr);
+  if (normalizedTimerMode === "total_min") {
+    if (!Number.isInteger(totalMinutes) || totalMinutes < 1 || totalMinutes > 180) {
+      errors.push("Total waktu ujian harus bilangan bulat antara 1 hingga 180 menit.");
     }
   }
 
@@ -257,7 +273,8 @@ export function validateMobileFinalSetup(setup) {
     quota,
     total,
     estimatedTotal: estTotal,
-    perQSeconds: Number.isInteger(perQSeconds) ? perQSeconds : 30
+    perQSeconds: Number.isInteger(perQSeconds) ? perQSeconds : 30,
+    totalMinutes: Number.isInteger(totalMinutes) ? totalMinutes : 60
   };
 }
 

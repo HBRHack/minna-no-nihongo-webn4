@@ -127,8 +127,11 @@ const draftJson = serializeDraft({
   questions: exam.questions.slice(0, 3),
   step: 2,
   answers: { [exam.questions[0].uid]: { selectedOption: 0, ok: true } },
+  flagged: { [exam.questions[1].uid]: true },
   timeLeftSec: 1200,
+  elapsedSec: 245,
   timerMode: "total_60",
+  totalMinutes: 45,
   perQSeconds: 30,
   correctionMode: "end",
   choukaiPlays: { [exam.questions[0].uid]: 2 },
@@ -137,8 +140,51 @@ const draftJson = serializeDraft({
 const restored = deserializeDraft(draftJson);
 assert.equal(restored.step, 2);
 assert.equal(restored.correctionMode, "end");
+assert.equal(restored.timerMode, "total_min");
+assert.equal(restored.totalMinutes, 45);
+assert.equal(restored.elapsedSec, 245);
+assert.deepEqual(restored.flagged, { [exam.questions[1].uid]: true });
 assert.equal(formatClock(125), "02:05");
 
+// 8. Validasi totalMinutes (1..180) & migrasi total_60 -> total_min
+for (const validMin of [1, 45, 180]) {
+  const s = sanitizeMobileFinalSetup({ ...def, timerMode: "total_min", totalMinutes: validMin, totalMinutesInput: String(validMin) });
+  assert.equal(validateMobileFinalSetup(s).valid, true, `totalMinutes=${validMin} harus valid`);
+}
+for (const badMin of [0, 181, -5]) {
+  const s = { ...def, timerMode: "total_min", totalMinutes: badMin, totalMinutesInput: String(badMin) };
+  assert.equal(validateMobileFinalSetup(s).valid, false, `totalMinutes=${badMin} harus ditolak`);
+}
+const migratedSetup = sanitizeMobileFinalSetup({ ...def, timerMode: "total_60" });
+assert.equal(migratedSetup.timerMode, "total_min");
+assert.equal(migratedSetup.totalMinutes, 60);
+
+// 9. Pastikan PC (app.js) & Mobile Ujian Akhir (ujian-akhir.js) memanggil renderOptionBreakdownHtml pada Drill & Result
+const appJsSrc = readFileSync(join(root, "web", "app.js"), "utf8");
+const uaJsSrc = readFileSync(join(root, "web", "mobile", "ujian-akhir", "ujian-akhir.js"), "utf8");
+assert.match(appJsSrc, /renderOptionBreakdownHtml\(/);
+assert.ok((uaJsSrc.match(/renderOptionBreakdownHtml\(/g) || []).length >= 2, "ujian-akhir.js wajib memanggil renderOptionBreakdownHtml di Drill dan Result");
+
+// 10. Milestone B (v23 / N5 v66 Parity): Peletakan aman tombol Selesai, Modal Konfirmasi, & 🚩 Ragu-ragu (PC + HP)
+assert.doesNotMatch(uaJsSrc, /btnUaFinishEarly/);
+assert.doesNotMatch(uaJsSrc, /window\.confirm\(/);
+assert.match(uaJsSrc, /id="btnUaFinishTop"/);
+assert.match(uaJsSrc, /id="btnUaFinishDrawer"/);
+assert.match(uaJsSrc, /id="btnUaFlag"/);
+assert.match(uaJsSrc, /id="uaConfirmModal"/);
+assert.match(uaJsSrc, /data-ua-rfilter="flagged"/);
+
+const navStart = appJsSrc.indexOf("const navRightHtml =");
+const navEnd = appJsSrc.indexOf("const confirmModalHtml =", navStart);
+assert.ok(navStart > 0 && navEnd > navStart, "navRightHtml dan confirmModalHtml wajib ditemukan di app.js");
+const navSlice = appJsSrc.slice(navStart, navEnd);
+assert.doesNotMatch(navSlice, /btnSubmitAllFinal/);
+assert.match(appJsSrc, /quiz-top-actions[\s\S]{0,260}id="btnSubmitAllFinal"/);
+assert.match(appJsSrc, /function nextFinalQ\(\)[\s\S]{0,220}state\.finalConfirmOpen = true/);
+assert.match(appJsSrc, /id="btnFinalFlag"/);
+assert.match(appJsSrc, /id="finalConfirmModal"/);
+assert.match(appJsSrc, /data-fe-rev-filter="flagged"/);
+
 console.log(
-  `OK: test-mobile-final N4 lulus (Komplit=${exam.summary.total} soal, Dokkai utuh=${dokQs.length / 4} bacaan, prioritas 0/N, Draft & Audio Gate valid).`
+  `OK: test-mobile-final N4 lulus (Komplit=${exam.summary.total} soal, Dokkai utuh=${dokQs.length / 4} bacaan, prioritas 0/N, Draft elapsed/total_min/flagged, Pembahasan ABCD, Konfirmasi Aman & Audio Gate valid).`
 );

@@ -10,3 +10,6 @@ node_modules/
 .scratch/
 !web/vendor/
 !web/vendor/hanzi-writer.min.js
+
+# Code skeleton (local only, jangan di-commit)
+.codemap/

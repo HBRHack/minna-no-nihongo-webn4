@@ -40,7 +40,8 @@ export function renderOptionBreakdownHtml(q, pickedIdx, opts = {}) {
   const items = q.options
     .map((opt, idx) => {
       const jp = typeof opt === "string" ? opt : opt?.jp || opt?.text || "";
-      const romaji = (typeof opt === "string" ? "" : opt?.romaji || "") || jpFuriganaToRomaji(jp);
+      const explicitOptRomaji = Array.isArray(q.optionsRomaji) && q.optionsRomaji[idx] ? String(q.optionsRomaji[idx]) : "";
+      const romaji = (typeof opt === "string" ? "" : opt?.romaji || "") || explicitOptRomaji || jpFuriganaToRomaji(jp);
       const isCorrect = idx === q.answer;
       const isPickedWrong = pickedIdx === idx && !isCorrect;
       const stateCls = isCorrect ? "is-correct" : isPickedWrong ? "is-picked-wrong" : "is-wrong";

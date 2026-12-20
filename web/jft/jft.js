@@ -1092,9 +1092,44 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
       .join("");
 
     const isLastSection = state.activeSection === 4;
+    const flaggedInSecQs = secQs.filter((q) => state.flagged.has(q.uid));
+    const flaggedInSec = flaggedInSecQs.length;
+    const firstEmptyInSecIdx = secQs.findIndex((q) => !Number.isInteger(state.answers[q.uid]));
+    const firstFlagInSecIdx = secQs.findIndex((q) => state.flagged.has(q.uid));
     const actionLabel = isLastSection
       ? "✅ Kumpulkan Ujian JFT"
       : `🔒 Kunci Seksi ${state.activeSection} & Lanjut Seksi ${state.activeSection + 1} →`;
+    const confirmModalHtml = state.pendingLockConfirm
+      ? `<div class="jft-modal-backdrop" id="jftConfirmModal" role="dialog" aria-modal="true" aria-labelledby="jftConfirmTitle">
+          <div class="jft-modal-card">
+            <h3 id="jftConfirmTitle" style="margin:0;">${isLastSection ? "Apakah kamu yakin ingin menyelesaikan ujian?" : `Kunci Seksi ${state.activeSection} & lanjut ke Seksi ${state.activeSection + 1}?`}</h3>
+            <div class="jft-muted">Terjawab di Seksi ${state.activeSection}: <strong>${answeredInSec} / ${secQs.length}</strong></div>
+            ${
+              unansweredInSec > 0
+                ? `<div class="jft-confirm-box is-warn">
+                    <div>⚠️ Masih ada <strong>${unansweredInSec} soal</strong> belum dijawab di Seksi ${state.activeSection}.</div>
+                    ${firstEmptyInSecIdx >= 0 ? `<button type="button" class="jft-btn" id="btnJftConfirmJumpEmpty">Cek Soal Kosong #${firstEmptyInSecIdx + 1}</button>` : ""}
+                  </div>`
+                : `<div class="jft-confirm-box is-ok">✓ Semua soal Seksi ${state.activeSection} sudah terjawab.</div>`
+            }
+            ${
+              flaggedInSec > 0
+                ? `<div class="jft-confirm-box is-flag">
+                    <div>🚩 Ada <strong>${flaggedInSec} soal</strong> ditandai ragu-ragu di Seksi ${state.activeSection}.</div>
+                    ${firstFlagInSecIdx >= 0 ? `<button type="button" class="jft-btn jft-btn-warn" id="btnJftConfirmJumpFlag">Cek Soal Ragu #${firstFlagInSecIdx + 1}</button>` : ""}
+                  </div>`
+                : ""
+            }
+            <p class="jft-muted" style="font-size:12px; margin:0;">${isLastSection ? "Skor & pembahasan lengkap akan langsung ditampilkan." : "Seksi yang sudah dikunci tidak dapat dibuka kembali (aturan CAT)."}</p>
+            <div class="jft-modal-actions">
+              <button type="button" class="jft-btn" id="btnJftCancelAdvance">← Lanjut Kerjakan</button>
+              <button type="button" class="jft-btn jft-btn-ok" id="btnJftConfirmAdvance">
+                ${isLastSection ? "✓ Ya, Selesai & Lihat Skor" : `✓ Ya, Kunci & Masuk Seksi ${state.activeSection + 1}`}
+              </button>
+            </div>
+          </div>
+        </div>`
+      : "";
 
     return `
       ${renderStepperHtml()}
@@ -1122,7 +1157,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
         <section class="jft-card" style="margin-bottom:0;">
           <div class="jft-top-actions" style="justify-content:space-between;">
             <span class="jft-pill is-accent">Seksi ${secInfo.section} (${esc(secInfo.jpTitle)}) · Soal ${activeIdxInSec + 1} / ${secQs.length}</span>
-            <button type="button" class="jft-btn ${state.flagged.has(activeQ.uid) ? "jft-btn-danger" : ""}" id="btnJftFlag">
+            <button type="button" class="jft-btn ${state.flagged.has(activeQ.uid) ? "jft-btn-warn" : ""}" id="btnJftFlag">
               ${state.flagged.has(activeQ.uid) ? "🚩 Ditandai Ragu" : "🏳️ Tandai Ragu-ragu"}
             </button>
           </div>
@@ -1138,7 +1173,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
 
         <aside class="jft-card jft-nav-panel" style="margin-bottom:0;">
           <h3 style="margin-bottom:4px;">Peta Seksi ${state.activeSection}</h3>
-          <div class="jft-muted" style="font-size:12.5px;">Terjawab: <strong>${answeredInSec}/${secQs.length}</strong></div>
+          <div class="jft-muted" style="font-size:12.5px;">Terjawab: <strong>${answeredInSec}/${secQs.length}</strong>${flaggedInSec > 0 ? ` · <span class="jft-pill is-flag" style="padding:1px 7px; font-size:11px;">🚩 Ragu: ${flaggedInSec}</span>` : ""}</div>
           <div class="jft-num-grid">
             ${secQs
               .map((q, idx) => {
@@ -1157,25 +1192,12 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
 
           <p class="jft-muted" style="font-size:12px;">Seksi yang sudah dikunci tidak dapat dibuka kembali (aturan CAT).</p>
 
-          ${state.pendingLockConfirm ? `
-            <div class="jft-banner is-warn" style="font-size:12.5px; padding:10px 12px;">
-              ${unansweredInSec > 0
-                ? `Masih ada <strong>${unansweredInSec} soal</strong> belum dijawab di Seksi ${state.activeSection}.`
-                : `Semua soal Seksi ${state.activeSection} terjawab.`}
-              <div class="jft-actions" style="margin-top:8px;">
-                <button type="button" class="jft-btn jft-btn-ok" id="btnJftConfirmAdvance" style="width:100%;">
-                  ${isLastSection ? "Ya, Kumpulkan Sekarang" : `Ya, Kunci & Masuk Seksi ${state.activeSection + 1}`}
-                </button>
-                <button type="button" class="jft-btn" id="btnJftCancelAdvance" style="width:100%;">Batal</button>
-              </div>
-            </div>
-          ` : `
-            <button type="button" class="jft-btn ${isLastSection ? "jft-btn-ok" : "jft-btn-primary"}" id="btnJftAdvanceSection" style="width:100%;">
-              ${actionLabel}
-            </button>
-          `}
+          <button type="button" class="jft-btn ${isLastSection ? "jft-btn-ok" : "jft-btn-primary"}" id="btnJftAdvanceSection" style="width:100%;">
+            ${actionLabel}
+          </button>
         </aside>
       </div>
+      ${confirmModalHtml}
     `;
   }
 
@@ -1187,9 +1209,11 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
     const allQs = pack.questions || [];
     const hasMixedLevels = pack.scope === "full_a2" || sc.byLevel.N5.total > 0;
 
+    const flaggedTotal = allQs.filter((q) => state.flagged.has(q.uid)).length;
     const filteredQs = allQs.filter((q) => {
       const ok = Number.isInteger(state.answers[q.uid]) && state.answers[q.uid] === q.answer;
       if (state.reviewFilter === "wrong") return !ok;
+      if (state.reviewFilter === "flagged") return state.flagged.has(q.uid);
       if (/^sec[1-4]$/.test(state.reviewFilter)) {
         return Number(q.section) === Number(state.reviewFilter.slice(3));
       }
@@ -1201,6 +1225,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
     const filterBtns = [
       ["all", "Semua"],
       ["wrong", `Salah Saja (${sc.totalQuestions - sc.totalCorrect})`],
+      ["flagged", `🚩 Ragu-ragu (${flaggedTotal})`],
       ["sec1", "S1 Vocab"],
       ["sec2", "S2 Kaiwa"],
       ["sec3", "S3 Listening"],
@@ -1309,6 +1334,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
           .map((q) => {
             const picked = state.answers[q.uid];
             const isOk = Number.isInteger(picked) && picked === q.answer;
+            const isFlg = state.flagged.has(q.uid);
             const lvl = resolveQuestionLevel(q);
             return `
             <article class="jft-review-item ${isOk ? "is-ok" : "is-bad"}">
@@ -1316,6 +1342,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
                 <div class="jft-top-actions">
                   <span class="jft-level-pill is-${lvl.toLowerCase()}">[${lvl}]</span>
                   <span class="jft-pill">#${q.number} · ${esc(q.badge || `Seksi ${q.section}`)}${q.bab ? ` · Bab ${q.bab}` : ""}</span>
+                  ${isFlg ? `<span class="jft-pill is-flag">🚩 Ditandai Ragu</span>` : ""}
                 </div>
                 <span class="jft-pill ${isOk ? "is-ok" : "is-danger"}">
                   ${isOk
@@ -1754,6 +1781,44 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
         render();
       });
     }
+
+    const modalBackdrop = document.getElementById("jftConfirmModal");
+    if (modalBackdrop) {
+      modalBackdrop.addEventListener("click", (ev) => {
+        if (ev.target === modalBackdrop) {
+          state.pendingLockConfirm = false;
+          render();
+        }
+      });
+    }
+
+    const btnJumpEmpty = document.getElementById("btnJftConfirmJumpEmpty");
+    if (btnJumpEmpty) {
+      btnJumpEmpty.addEventListener("click", () => {
+        const target = secQs.find((q) => !Number.isInteger(state.answers[q.uid]));
+        state.pendingLockConfirm = false;
+        if (target) {
+          stopJftAudio();
+          state.activeUid = target.uid;
+          saveDraftNow();
+        }
+        render();
+      });
+    }
+
+    const btnJumpFlag = document.getElementById("btnJftConfirmJumpFlag");
+    if (btnJumpFlag) {
+      btnJumpFlag.addEventListener("click", () => {
+        const target = secQs.find((q) => state.flagged.has(q.uid));
+        state.pendingLockConfirm = false;
+        if (target) {
+          stopJftAudio();
+          state.activeUid = target.uid;
+          saveDraftNow();
+        }
+        render();
+      });
+    }
   }
 
   function wireResultEvents() {
@@ -1827,6 +1892,13 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
 
     window.addEventListener("resize", () => {
       if (state.phase !== "exam") render();
+    });
+
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && state.pendingLockConfirm) {
+        state.pendingLockConfirm = false;
+        render();
+      }
     });
 
     if (

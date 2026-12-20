@@ -40,6 +40,8 @@ export function defaultFinalSetup() {
     timerMode: "none",
     perQSeconds: 30,
     perQSecondsInput: "30",
+    totalMinutes: 60,
+    totalMinutesInput: "60",
     correctionMode: "drill"
   };
 }
@@ -78,9 +80,12 @@ export function sanitizeFinalSetup(raw) {
       : Math.min(FINAL_HARD_CAP, selectedBabs.length * quotaPerBab);
   if (selectedBabs.length === 0) totalDesired = 0;
 
-  const timerMode = ["none", "per_q", "total_60"].includes(raw.timerMode) ? raw.timerMode : "none";
+  const rawTimerMode = raw.timerMode === "total_60" ? "total_min" : raw.timerMode;
+  const timerMode = ["none", "per_q", "total_min"].includes(rawTimerMode) ? rawTimerMode : "none";
   const secNum = Math.floor(Number(raw.perQSeconds));
   const perQSeconds = Number.isFinite(secNum) ? Math.max(5, Math.min(300, secNum)) : 30;
+  const minNum = Math.floor(Number(raw.totalMinutes));
+  const totalMinutes = Number.isFinite(minNum) ? Math.max(1, Math.min(180, minNum)) : 60;
   const correctionMode = raw.correctionMode === "end" ? "end" : "drill";
 
   return {
@@ -93,6 +98,8 @@ export function sanitizeFinalSetup(raw) {
     timerMode,
     perQSeconds,
     perQSecondsInput: String(perQSeconds),
+    totalMinutes,
+    totalMinutesInput: String(totalMinutes),
     correctionMode
   };
 }

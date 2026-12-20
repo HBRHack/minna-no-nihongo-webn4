@@ -21,6 +21,7 @@ import {
 import {
   MAX_FLASHCARD_REQUEUE,
   buildCombinedN4KanjiCatalog,
+  buildCoreN4KanjiWritePlaylist,
   buildKanjiQuizQuestions,
   buildKotobaHintState,
   buildKotobaKanaBlocks,
@@ -33,6 +34,7 @@ import {
   createFlashcardSession,
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
+  filterN4KanjiQuizPool,
   getKotobaRecallBabStatus,
   getSkillSessions,
   gradeFlashcard,
@@ -49,7 +51,8 @@ import {
   shouldShowKotobaQuizKanji,
   summarizeKotobaRecallAchievements,
   summarizeSeenCounts,
-  summarizeSkillBabProgress
+  summarizeSkillBabProgress,
+  tagCoreN4KanjiEntries
 } from "../web/core/study-engines.js";
 import {
   KAIWA_TIMING,
@@ -72,7 +75,13 @@ import {
   upsertBestScore,
   validateImportPayload
 } from "../web/core/store.js";
-import { buildFinalExamQuestions, sampleChapterQuizQuestions, shuffleOptionsAndRemapAnswer } from "../web/core/final-exam.js";
+import {
+  buildFinalExamQuestions,
+  formatExamDurationLabel,
+  sampleChapterQuizQuestions,
+  shuffleOptionsAndRemapAnswer,
+  validateFinalSetup
+} from "../web/core/final-exam.js";
 import {
   buildConjugationDrillPool,
   buildConjugationDrillQuestion,
@@ -1165,4 +1174,100 @@ test("3-Session Skill Helpers: getSkillSessions, recordSkillSessionScore, & back
   const sumDone = summarizeSkillBabProgress(afterS2, sessions);
   assert.equal(sumDone.isTuntas, true);
   assert.equal(sumDone.doneSessions, 3);
+});
+
+test("Milestone A (v22 / N5 v65 Parity): Timer Stopwatch/Menit Bebas, Pembahasan A/B/C/D, Core Playlist 250, & Filter Kuis Kanji Per-Bab", async () => {
+  const vm = await import("node:vm");
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+
+  // 1. formatExamDurationLabel
+  assert.equal(formatExamDurationLabel(0), "0 detik");
+  assert.equal(formatExamDurationLabel(45), "45 detik");
+  assert.equal(formatExamDurationLabel(125), "2 menit 5 detik");
+  assert.equal(formatExamDurationLabel(3600), "1 jam");
+  assert.equal(formatExamDurationLabel(3900), "1 jam 5 menit");
+
+  // 2. validateFinalSetup total_min (1..180) & migrasi total_60 -> total_min
+  const baseSetup = sanitizeFinalSetup({ selectedBabs: [26, 27], quotaPerBab: 2, totalDesired: 4, correctionMode: "end" });
+  assert.equal(validateFinalSetup({ ...baseSetup, timerMode: "total_min", totalMinutes: 1, totalMinutesInput: "1" }).valid, true);
+  assert.equal(validateFinalSetup({ ...baseSetup, timerMode: "total_min", totalMinutes: 45, totalMinutesInput: "45" }).valid, true);
+  assert.equal(validateFinalSetup({ ...baseSetup, timerMode: "total_min", totalMinutes: 180, totalMinutesInput: "180" }).valid, true);
+  assert.equal(validateFinalSetup({ ...baseSetup, timerMode: "total_min", totalMinutes: 0, totalMinutesInput: "0" }).valid, false);
+  assert.equal(validateFinalSetup({ ...baseSetup, timerMode: "total_min", totalMinutes: 181, totalMinutesInput: "181" }).valid, false);
+  assert.equal(validateFinalSetup({ ...baseSetup, timerMode: "total_min", totalMinutes: NaN, totalMinutesInput: "abc" }).valid, false);
+
+  const migrated = validateFinalSetup({ ...baseSetup, timerMode: "total_60" });
+  assert.equal(migrated.valid, true);
+  assert.equal(migrated.normalized.timerMode, "total_min");
+  assert.equal(migrated.normalized.totalMinutes, 60);
+  const sanitizedMigrated = sanitizeFinalSetup({ timerMode: "total_60" });
+  assert.equal(sanitizedMigrated.timerMode, "total_min");
+  assert.equal(sanitizedMigrated.totalMinutes, 60);
+
+  // 3. renderOptionBreakdownHtml supports optionsRomaji (Choukai) & showRomaji toggle
+  const chBrkOn = renderOptionBreakdownHtml(
+    {
+      options: ["駅", "銀行"],
+      optionsRomaji: ["eki", "ginkou"],
+      optionsId: ["stasiun", "bank"],
+      answer: 1,
+      optionExplains: ["Bukan stasiun.", "Benar bank."]
+    },
+    0,
+    { showRomaji: true, showOptionId: true }
+  );
+  assert.match(chBrkOn, /\(eki\)/);
+  assert.match(chBrkOn, /\(ginkou\)/);
+  assert.match(chBrkOn, /stasiun/);
+  assert.match(chBrkOn, /is-picked-wrong/);
+  assert.match(chBrkOn, /is-correct/);
+  const chBrkOff = renderOptionBreakdownHtml(
+    {
+      options: ["駅", "銀行"],
+      optionsRomaji: ["eki", "ginkou"],
+      answer: 1,
+      optionExplains: ["A", "B"]
+    },
+    0,
+    { showRomaji: false, showOptionId: false }
+  );
+  assert.doesNotMatch(chBrkOff, /\(eki\)/);
+
+  // 4. buildCoreN4KanjiWritePlaylist & filterN4KanjiQuizPool on real N4 data
+  const sb = { window: {} };
+  for (const blk of ["26-30", "31-35", "36-40", "41-45", "46-50"]) {
+    vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL(`../web/data/kanji-${blk}.js`, import.meta.url)), "utf8"), sb);
+    vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL(`../web/data/kotoba-${blk}.js`, import.meta.url)), "utf8"), sb);
+  }
+  vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL("../web/data/kanji-strokes-n4.js", import.meta.url)), "utf8"), sb);
+  const coreRaw = sb.window.MNN_N4_KANJI || [];
+  const strokes = sb.window.MNN_N4_KANJI_STROKES || {};
+  const kotobaByBab = sb.window.MNN_N4_KOTOBA || {};
+  const combined = buildCombinedN4KanjiCatalog(coreRaw, kotobaByBab);
+
+  const corePlaylist250 = buildCoreN4KanjiWritePlaylist(tagCoreN4KanjiEntries(coreRaw), "all", strokes);
+  assert.equal(corePlaylist250.length, 250);
+  assert.equal(corePlaylist250.filter((k) => !k.isCore || k.priority !== "core").length, 0);
+  for (let b = 26; b <= 50; b++) {
+    const babList = buildCoreN4KanjiWritePlaylist(tagCoreN4KanjiEntries(coreRaw), b, strokes);
+    assert.equal(babList.length, 10, `Core playlist Bab ${b} harus tepat 10 kanji`);
+    assert.equal(babList.every((k) => Number(k.bab) === b && k.isCore), true);
+  }
+  const coreUniqueFromCombined = buildCoreN4KanjiWritePlaylist(combined, "all", strokes);
+  assert.equal(coreUniqueFromCombined.length, 231);
+  assert.equal(coreUniqueFromCombined.every((k) => k.isCore === true), true);
+
+  // filterN4KanjiQuizPool: core / all / custom x all / 26..50
+  const quizCoreAll = filterN4KanjiQuizPool(combined, { scope: "core", babFilter: "all" });
+  assert.equal(quizCoreAll.every((k) => k.isCore === true), true);
+  const quizCore26 = filterN4KanjiQuizPool(combined, { scope: "core", babFilter: 26 });
+  assert.ok(quizCore26.length >= 10);
+  assert.equal(quizCore26.every((k) => k.isCore === true && (k.babs.includes(26) || k.bab === 26)), true);
+  const quizAll30 = filterN4KanjiQuizPool(combined, { scope: "all", babFilter: 30 });
+  assert.ok(quizAll30.length >= 10);
+  assert.equal(quizAll30.every((k) => k.babs.includes(30) || k.bab === 30), true);
+  const pickedTwo = [coreRaw[0].kanji, coreRaw[1].kanji];
+  const quizCustom = filterN4KanjiQuizPool(combined, { scope: "custom", babFilter: "all", selectedChars: pickedTwo });
+  assert.equal(quizCustom.length, 2);
 });

@@ -10,6 +10,25 @@ import { filterTestablePool } from "./edition.js";
 import { orderSeenLeastFirst } from "./study-engines.js";
 
 /**
+ * Memformat durasi detik menjadi label Bahasa Indonesia yang ramah dibaca.
+ * @param {unknown} sec
+ * @returns {string}
+ */
+export function formatExamDurationLabel(sec) {
+  const total = Math.max(0, Math.round(Number(sec) || 0));
+  const hrs = Math.floor(total / 3600);
+  const mins = Math.floor((total % 3600) / 60);
+  const secs = total % 60;
+  if (hrs > 0) {
+    return mins > 0 ? `${hrs} jam ${mins} menit` : `${hrs} jam`;
+  }
+  if (mins > 0) {
+    return secs > 0 ? `${mins} menit ${secs} detik` : `${mins} menit`;
+  }
+  return `${secs} detik`;
+}
+
+/**
  * Membatasi jumlah soal kuis per bab paling banyak `CHAPTER_QUIZ_MAX` (25 soal/sesi).
  * Sesi kuis per bab dilarang meminta 50–100 soal sekaligus.
  * @param {unknown} val
@@ -183,7 +202,8 @@ export function validateFinalSetup(setup) {
     }
   }
 
-  const timerMode = ["none", "per_q", "total_60"].includes(setup.timerMode) ? setup.timerMode : null;
+  const rawTimerMode = setup.timerMode === "total_60" ? "total_min" : setup.timerMode;
+  const timerMode = ["none", "per_q", "total_min"].includes(rawTimerMode) ? rawTimerMode : null;
   if (!timerMode) {
     errors.push("Mode timer tidak dikenali.");
   }
@@ -192,6 +212,15 @@ export function validateFinalSetup(setup) {
   const perQSeconds = timerMode === "per_q" ? (rawSecStr === "" ? NaN : Number(rawSecStr)) : 30;
   if (timerMode === "per_q" && (!Number.isInteger(perQSeconds) || perQSeconds < 5 || perQSeconds > 300)) {
     errors.push("Timer per soal harus berupa angka bulat 5–300 detik.");
+  }
+
+  const rawMinStr =
+    setup.totalMinutesInput !== undefined
+      ? String(setup.totalMinutesInput).trim()
+      : String(setup.totalMinutes ?? 60);
+  const totalMinutes = timerMode === "total_min" ? (rawMinStr === "" ? NaN : Number(rawMinStr)) : 60;
+  if (timerMode === "total_min" && (!Number.isInteger(totalMinutes) || totalMinutes < 1 || totalMinutes > 180)) {
+    errors.push("Total waktu ujian harus berupa angka bulat 1–180 menit.");
   }
 
   const correctionMode = ["drill", "end"].includes(setup.correctionMode) ? setup.correctionMode : null;
@@ -217,6 +246,7 @@ export function validateFinalSetup(setup) {
           syncMode,
           timerMode,
           perQSeconds,
+          totalMinutes: Number.isInteger(totalMinutes) ? Math.max(1, Math.min(180, totalMinutes)) : 60,
           correctionMode
         }
       : null

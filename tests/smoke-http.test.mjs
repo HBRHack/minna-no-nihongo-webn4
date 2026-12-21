@@ -137,7 +137,9 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(bodyText, /seenBankCounts/);
         assert.match(bodyText, /__N4_BOOTED__/);
         assert.equal(/SKIP_WAITING|skipWaiting/.test(bodyText), false, "Mobile tidak boleh memaksa SW langsung aktif");
-        assert.equal(/Uji Cepat Referensi|data-mref-q/.test(bodyText), false, "Referensi Mobile wajib tanpa kuis");
+        assert.match(bodyText, /buildN4RefQuizDeck/);
+        assert.match(bodyText, /data-mref-quiz-start/);
+        assert.equal(/Uji Cepat Referensi/.test(bodyText), false, "Nama kuis Referensi lama tidak boleh tersisa");
         assert.equal(/\[10,\s*20,\s*50,\s*100\]/.test(bodyText), false, "Mobile Kuis Modul tidak boleh menyertakan 50 atau 100");
       }
       if (jsPath === "/app.js") {
@@ -174,7 +176,9 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.match(bodyText, /seenBankCounts/);
         assert.match(bodyText, /__N4_BOOTED__/);
         assert.equal(/SKIP_WAITING|skipWaiting/.test(bodyText), false, "Desktop tidak boleh memaksa SW langsung aktif");
-        assert.equal(/Uji Cepat Referensi|data-ref-q/.test(bodyText), false, "Referensi Desktop wajib tanpa kuis");
+        assert.match(bodyText, /buildN4RefQuizDeck/);
+        assert.match(bodyText, /data-ref-quiz-start/);
+        assert.equal(/Uji Cepat Referensi/.test(bodyText), false, "Nama kuis Referensi lama tidak boleh tersisa");
         assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(bodyText), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
       }
     }

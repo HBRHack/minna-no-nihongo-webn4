@@ -10,6 +10,7 @@
 import { BAB_RANGE } from "./config.js";
 import { filterTestablePool, isLegacyOnlyItem } from "./edition.js";
 import { inferKotobaEmoji } from "./emot-visual.js";
+import { jpFuriganaToRomaji } from "./furigana.js";
 
 export const MAX_FLASHCARD_REQUEUE = 2;
 
@@ -1302,6 +1303,8 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
 
     const exList = Array.isArray(item.examples) ? item.examples : [];
     const firstEx = exList[0] || null;
+    const exRom = firstEx ? (firstEx.romaji || jpFuriganaToRomaji(firstEx.jp || "")) : "";
+    const exSuffix = firstEx ? ` · Contoh: ${firstEx.jp}${exRom ? ` (${exRom})` : ""} = ${firstEx.arti}` : "";
     let prompt = item.kanji;
     let sub = "";
     let speakText = item.primaryReading || item.kanji;
@@ -1314,12 +1317,13 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
         const bareWord = stripKanjiBracketMarkup(firstEx.jp) || item.primaryWord || item.kanji;
         const exRead = firstEx.kana || extractKanjiBracketReading(firstEx.jp) || item.primaryReading;
         if (bareWord && exRead) {
+          const jRom = firstEx.romaji || jpFuriganaToRomaji(exRead);
           prompt = bareWord;
           sub = `Bab ${item.bab} · Apa cara baca kata/jukugo ini? (${firstEx.arti || item.arti})`;
           speakText = exRead;
           correctText = exRead;
           distPool = allWordReadings;
-          explain = `${bareWord} dibaca 「${exRead}」 (${firstEx.arti || item.arti}).`;
+          explain = `${firstEx.jp} dibaca 「${exRead}」${jRom ? ` (${jRom})` : ""} = ${firstEx.arti || item.arti}.`;
         } else {
           qMode = "meaning";
         }
@@ -1336,14 +1340,15 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
         speakText = item.primaryReading || item.kanji;
         correctText = coreRead;
         distPool = allReadings;
-        explain = `Kanji ${item.kanji} (${item.arti}): On [${item.on || "—"}] · Kun [${item.kun || "—"}].`;
+        explain = `Kanji ${item.kanji} (${item.arti}): On [${item.on || "—"}] · Kun [${item.kun || "—"}]${exSuffix}.`;
       } else if (item.primaryWord && item.primaryReading) {
+        const pRom = jpFuriganaToRomaji(item.primaryReading);
         prompt = item.primaryWord;
         sub = `Kanji Kotoba Bab ${item.bab} (${item.kanji}) · Pilih cara baca kata ini`;
         speakText = item.primaryReading;
         correctText = item.primaryReading;
         distPool = allWordReadings;
-        explain = `${item.primaryWord} (kanji ${item.kanji}) dibaca 「${item.primaryReading}」 = ${item.arti}.`;
+        explain = `${firstEx?.jp || item.primaryWord} (kanji ${item.kanji}) dibaca 「${item.primaryReading}」${pRom ? ` (${pRom})` : ""} = ${item.arti}.`;
       } else {
         qMode = "meaning";
       }
@@ -1357,7 +1362,7 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
       speakText = item.primaryReading || item.kanji;
       correctText = item.arti;
       distPool = allMeanings;
-      explain = `${item.kanji} = ${item.arti}${firstEx ? ` · Contoh: ${firstEx.jp} (${firstEx.arti})` : ""}`;
+      explain = `${item.kanji} = ${item.arti}${exSuffix}`;
     }
 
     const rawOpts = pickDistinctStrings(correctText, distPool, 4);
@@ -1611,4 +1616,114 @@ export function summarizeSkillBabProgress(savedEntry, allSessions) {
     isTuntas: totalPct >= 75,
     bySession
   };
+}
+
+/**
+ * Bangun deck kuis interaktif pilihan ganda 4 opsi dari referensi N4.
+ * @param {Array} refs - window.MNN_N4_REFERENCES
+ * @param {{ scope?: string, count?: number, direction?: "mix"|"jp2id"|"id2jp", rng?: () => number }} opts
+ */
+export function buildN4RefQuizDeck(refs, { scope = "all", count = 10, direction = "mix", rng = Math.random } = {}) {
+  const list = Array.isArray(refs) ? refs : [];
+  const allItems = [];
+  list.forEach((r) => {
+    (r.items || []).forEach((it, itemIdx) => {
+      if (!it || !it.jp || !it.id) return;
+      allItems.push({
+        refId: r.id,
+        refCategory: r.category || "",
+        refTitle: r.title || "",
+        jp: String(it.jp),
+        read: String(it.read || ""),
+        id: String(it.id),
+        note: String(it.note || ""),
+        audio: String(it.audio || it.jp),
+        itemKey: `${r.id}#${itemIdx}`
+      });
+    });
+  });
+
+  if (allItems.length === 0) return [];
+
+  let scopedPool = allItems;
+  if (scope === "buku") {
+    scopedPool = allItems.filter((it) => it.refCategory === "buku_hidup" || it.refCategory === "buku_lampiran");
+  } else if (scope === "survive") {
+    scopedPool = allItems.filter((it) => !it.refCategory.startsWith("buku_"));
+  } else if (scope && scope !== "all") {
+    scopedPool = allItems.filter((it) => it.refId === scope);
+  }
+  if (scopedPool.length === 0) return [];
+
+  const shuffleWithRng = (arr) => {
+    const out = arr.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      const tmp = out[i];
+      out[i] = out[j];
+      out[j] = tmp;
+    }
+    return out;
+  };
+
+  const targetCount = Math.max(1, Math.min(Number(count) || 10, scopedPool.length));
+  const pickedTargets = shuffleWithRng(scopedPool).slice(0, targetCount);
+
+  return pickedTargets.map((target, idx) => {
+    const dir = direction === "mix" ? (idx % 2 === 0 ? "jp2id" : "id2jp") : direction;
+    const seenJp = new Set([target.jp.trim().toLowerCase()]);
+    const seenId = new Set([target.id.trim().toLowerCase()]);
+    const distractors = [];
+
+    const tiers = [
+      allItems.filter((x) => x.refId === target.refId && x.itemKey !== target.itemKey),
+      allItems.filter((x) => x.refId !== target.refId && x.refCategory === target.refCategory),
+      allItems.filter((x) => x.refCategory !== target.refCategory)
+    ];
+
+    for (const tier of tiers) {
+      if (distractors.length >= 3) break;
+      for (const cand of shuffleWithRng(tier)) {
+        if (distractors.length >= 3) break;
+        const cJp = cand.jp.trim().toLowerCase();
+        const cId = cand.id.trim().toLowerCase();
+        if (seenJp.has(cJp) || seenId.has(cId)) continue;
+        seenJp.add(cJp);
+        seenId.add(cId);
+        distractors.push(cand);
+      }
+    }
+
+    const rawOpts = shuffleWithRng([
+      { ...target, isCorrect: true },
+      ...distractors.map((d) => ({ ...d, isCorrect: false }))
+    ]);
+
+    const options = rawOpts.map((opt) =>
+      dir === "jp2id"
+        ? { label: opt.id, subLabel: "", isJp: false, isCorrect: opt.isCorrect }
+        : { label: opt.jp, subLabel: opt.read, isJp: true, isCorrect: opt.isCorrect }
+    );
+    const correctIdx = options.findIndex((o) => o.isCorrect);
+
+    return {
+      id: `refq_${idx}_${target.refId}`,
+      dir,
+      refId: target.refId,
+      refTitle: target.refTitle,
+      promptLabel: dir === "jp2id"
+        ? "Pilih arti Indonesia yang paling tepat:"
+        : "Pilih ungkapan / istilah Jepang yang paling tepat:",
+      promptJp: dir === "jp2id" ? target.jp : "",
+      promptRomaji: dir === "jp2id" ? target.read : "",
+      promptId: dir === "id2jp" ? target.id : "",
+      audio: target.audio,
+      explain: target.note || `${target.jp} (${target.read}) = ${target.id}`,
+      answerJp: target.jp,
+      answerRomaji: target.read,
+      answerId: target.id,
+      options,
+      correctIdx
+    };
+  });
 }

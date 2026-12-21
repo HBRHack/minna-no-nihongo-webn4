@@ -51,6 +51,7 @@ import {
   buildKotobaKanaBlocks,
   buildKotobaQuizQuestions,
   buildN4KanjiQuizDeck,
+  buildN4RefQuizDeck,
   buildRepeatNotice,
   clampKotobaQuizCount,
   convertLiveRomajiInput,
@@ -152,7 +153,9 @@ const state = {
   kanjiDrillCustomLoop: 3,
   kanjiDrillHideClue: false,
   kanjiDrillSession: null,
-  refCategory: "all", // "all" | "rambu" | "administrasi" | "komunikasi" | "survive" | "mensetsu"
+  refCategory: "all", // "all" | "buku_hidup" | "buku_lampiran" | "rambu" | "administrasi" | "komunikasi" | "survive" | "mensetsu"
+  fondasiCategory: "all",
+  refQuiz: null,
   refSubView: "list", // "list" | "fondasi" | "stats"
   mensetsuCategory: "all",
   refSearch: "",
@@ -187,7 +190,7 @@ const $ = (id) => document.getElementById(id);
 // Rute PC (#/bab/26/quiz, #/lab, #/tes-akhir) tetap diterima dan dipetakan ke
 // tab terdekat, supaya deep link yang dibuka di HP tidak nyasar.
 let applyingRoute = true;
-const REF_CATEGORIES = ["all", "rambu", "administrasi", "komunikasi", "survive", "mensetsu"];
+const REF_CATEGORIES = ["all", "buku_hidup", "buku_lampiran", "rambu", "administrasi", "komunikasi", "survive", "mensetsu"];
 
 function clampRouteBab(value) {
   const num = Number(value);
@@ -2444,27 +2447,62 @@ function renderRefsTab() {
   `;
 
   if (state.refSubView === "fondasi") {
-    const f = window.MNN_N4_FONDASI || { title: "Fondasi N4", subtitle: "", cards: [] };
-    const cards = (f.cards || []).map((c) => `
+    const f = window.MNN_N4_FONDASI || { title: "Fondasi N4", subtitle: "", categories: [], cards: [] };
+    const fCats = Array.isArray(f.categories) ? f.categories : [];
+    const allCards = Array.isArray(f.cards) ? f.cards : [];
+    const validCatIds = new Set(["all", ...fCats.map((c) => c.id)]);
+    const activeCat = validCatIds.has(state.fondasiCategory) ? state.fondasiCategory : "all";
+    state.fondasiCategory = activeCat;
+    const activeCatMeta = fCats.find((c) => c.id === activeCat) || null;
+    const visibleCards = activeCat === "all" ? allCards : allCards.filter((c) => c.category === activeCat);
+    const countForCat = (cid) => cid === "all" ? allCards.length : allCards.filter((c) => c.category === cid).length;
+
+    const fondasiHeader = `
+      <article class="m-card">
+        <span class="m-ed-pill is-ed2">${allCards.length} Pilar Fondasi N4</span>
+        <h2 style="margin-top:6px;">${renderFuriganaHtml(f.title || "Fondasi N4")}</h2>
+        <p style="font-size:12px;">${renderFuriganaHtml(f.subtitle || "")}</p>
+        ${fCats.length ? `
+          <div class="m-chip-row" style="margin-top:8px;">
+            <button type="button" class="m-chip ${activeCat === "all" ? "is-active" : ""}" data-mfondasi-cat="all">📚 Semua (${countForCat("all")})</button>
+            ${fCats.map((c) => `<button type="button" class="m-chip ${activeCat === c.id ? "is-active" : ""}" data-mfondasi-cat="${escapeHtml(c.id)}">${renderFuriganaHtml(c.label)} (${countForCat(c.id)})</button>`).join("")}
+          </div>
+          ${activeCatMeta && activeCatMeta.desc ? `<div style="font-size:11.5px;color:var(--color-ink-muted);margin-top:5px;">${renderFuriganaHtml(activeCatMeta.desc)}</div>` : ""}
+        ` : ""}
+      </article>
+    `;
+
+    const cards = visibleCards.map((c) => `
       <article class="m-card">
         <span class="m-ed-pill is-ed2">${escapeHtml(c.badge || "Fondasi N4")}</span>
-        <h2 style="margin-top:6px;">${escapeHtml(c.title || "")}</h2>
+        <h2 style="margin-top:6px;">${renderFuriganaHtml(c.title || "")}</h2>
         <p style="font-size:12.5px;">${renderFuriganaHtml(c.summary || "")}</p>
+        ${c.why ? `<div class="m-preview-box" style="margin-top:6px;"><strong style="font-size:11.5px;">1 · Konteks &amp; Alasan</strong><div style="font-size:12px;margin-top:2px;">${renderFuriganaHtml(c.why)}</div></div>` : ""}
+        ${c.analogy ? `<div class="m-preview-box" style="margin-top:6px;"><strong style="font-size:11.5px;">2 · Analogi / Model Mental</strong><div style="font-size:12px;margin-top:2px;">${renderFuriganaHtml(c.analogy)}</div></div>` : ""}
+        ${c.formula ? `
+          <div class="m-preview-box" style="margin-top:6px;">
+            <strong style="font-size:11.5px;">3 · Rumus Inti</strong>
+            <div class="m-jp" style="font-size:13.5px;margin-top:2px;">${renderFuriganaHtml(c.formula)}</div>
+            ${c.formulaRomaji ? `<div class="romaji">${escapeHtml(c.formulaRomaji)}</div>` : ""}
+          </div>
+        ` : ""}
         <div class="m-item-list" style="margin-top:8px;">
           ${(c.points || []).map((pt) => `
             <div class="m-item-card">
               <div class="m-row-between">
-                <strong style="font-size:12.5px;color:var(--color-accent);">${escapeHtml(pt.label || "")}</strong>
+                <strong style="font-size:12.5px;color:var(--color-accent);">${renderFuriganaHtml(pt.label || "")}</strong>
                 ${pt.audio ? `<button type="button" class="m-top-pill" data-mspeak="${escapeHtml(pt.audio)}">🔊</button>` : ""}
               </div>
               <div class="m-jp" style="font-size:15px;">${renderFuriganaHtml(pt.jp || "")}</div>
-              <div style="font-size:12px;">${escapeHtml(pt.id || "")}</div>
+              ${pt.romaji ? `<div class="romaji">${escapeHtml(pt.romaji)}</div>` : ""}
+              <div style="font-size:12px;">${renderFuriganaHtml(pt.id || "")}</div>
+              ${pt.note ? `<div style="font-size:11.5px;color:var(--color-ink-muted);margin-top:2px;">💡 ${renderFuriganaHtml(pt.note)}</div>` : ""}
             </div>
           `).join("")}
         </div>
       </article>
     `).join("");
-    return subBar + cards;
+    return subBar + fondasiHeader + cards;
   }
 
   if (state.refSubView === "stats") {
@@ -2566,6 +2604,8 @@ function renderRefsTab() {
   const mensetsu = window.MNN_N4_MENSETSU || { meta: {}, categories: [], questions: [] };
   const cats = [
     { id: "all", label: "Semua" },
+    { id: "buku_hidup", label: "📘 Buku: Hidup" },
+    { id: "buku_lampiran", label: "📚 Buku: Lampiran" },
     { id: "rambu", label: "🚧 Rambu" },
     { id: "administrasi", label: "📮 Alamat & Gaji" },
     { id: "komunikasi", label: "🗣️ Komunikasi" },
@@ -2580,11 +2620,82 @@ function renderRefsTab() {
   });
 
   const q = state.refSearch.trim().toLowerCase();
+  const prof = getActiveProfile();
+  const refScores = prof.refs || {};
+
+  if (state.refQuiz) {
+    const rq = state.refQuiz;
+    const total = rq.questions.length;
+    if (total === 0 || rq.idx >= total) {
+      const pct = total > 0 ? Math.round((rq.correct / total) * 100) : 0;
+      return subBar + `
+        <article class="m-card" style="display:flex;flex-direction:column;gap:10px;">
+          <span class="m-ed-pill is-ed2">HASIL · ${escapeHtml(rq.label)}</span>
+          <h2 style="font-size:22px;margin:0;">${rq.correct} / ${total} (${pct}%)</h2>
+          <p style="font-size:12.5px;margin:0;">${pct >= 80 ? "Mantap! Istilah referensi N4 sudah dikuasai dengan baik." : "Bagus! Ulangi sekali lagi untuk mengunci hafalan."}</p>
+          <button type="button" class="m-btn-primary" data-mref-quiz-retry="1">🔁 Ulangi Kuis</button>
+          <button type="button" class="m-btn-soft" data-mref-quiz-close="1">← Kembali ke Daftar</button>
+        </article>
+      `;
+    }
+    const cur = rq.questions[rq.idx];
+    const answered = rq.picked !== null;
+    const isOk = answered && rq.picked === cur.correctIdx;
+    return subBar + `
+      <article class="m-card" style="display:flex;flex-direction:column;gap:10px;">
+        <div class="m-row-between">
+          <span class="m-ed-pill is-ed2">Soal ${rq.idx + 1}/${total}</span>
+          <button type="button" class="m-chip" data-mref-quiz-close="1">← Tutup</button>
+        </div>
+        <div style="font-size:11.5px;color:var(--color-ink-muted);">${escapeHtml(cur.refTitle)} · ${escapeHtml(cur.promptLabel)}</div>
+        <div class="m-row-between" style="align-items:flex-start;">
+          <div style="flex:1 1 auto;">
+            ${cur.promptJp ? `<div class="m-jp" style="font-size:19px;">${renderFuriganaHtml(cur.promptJp)}</div>` : ""}
+            ${cur.promptRomaji ? `<div class="romaji">${escapeHtml(cur.promptRomaji)}</div>` : ""}
+            ${cur.promptId ? `<div style="font-size:16.5px;font-weight:700;">${escapeHtml(cur.promptId)}</div>` : ""}
+          </div>
+          ${cur.promptJp ? `<button type="button" class="m-top-pill" data-mspeak="${escapeHtml(cur.audio)}">🔊</button>` : ""}
+        </div>
+        <div class="m-opt-list">
+          ${cur.options.map((opt, oi) => {
+            let cls = "m-opt-btn";
+            if (answered) {
+              if (oi === cur.correctIdx) cls += " is-correct";
+              else if (oi === rq.picked) cls += " is-wrong";
+            }
+            return `
+              <button type="button" class="${cls}" data-mref-quiz-opt="${oi}" ${answered ? "disabled" : ""}>
+                <span class="m-opt-main ${opt.isJp ? "m-jp" : ""}">${opt.isJp ? renderFuriganaHtml(opt.label) : escapeHtml(opt.label)}</span>
+                ${opt.subLabel ? `<span class="romaji" style="font-size:11px;">${escapeHtml(opt.subLabel)}</span>` : ""}
+              </button>
+            `;
+          }).join("")}
+        </div>
+        ${answered ? `
+          <div class="m-explain ${isOk ? "is-correct-state" : "is-wrong-state"}" style="display:flex;flex-direction:column;gap:4px;">
+            <div class="m-row-between">
+              <strong>${isOk ? "✓ Benar!" : "✗ Belum tepat"}</strong>
+              <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(cur.audio)}">🔊</button>
+            </div>
+            <div class="m-jp" style="font-size:14.5px;">${renderFuriganaHtml(cur.answerJp)}</div>
+            <div style="font-size:12.5px;font-weight:700;">${escapeHtml(cur.answerId)}</div>
+            <div style="font-size:11.5px;color:var(--color-ink-muted);">💡 ${renderFuriganaHtml(cur.explain)}</div>
+          </div>
+          <button type="button" class="m-btn-primary" data-mref-quiz-next="1">${rq.idx + 1 >= total ? "Lihat Hasil →" : "Soal Berikutnya →"}</button>
+        ` : ""}
+      </article>
+    `;
+  }
+
   const filterCard = `
     <article class="m-card">
-      <h2 style="margin-bottom:4px;">🇯🇵 Panduan Survive &amp; Mensetsu N4 (Tanpa Kuis)</h2>
-      <p style="font-size:12px;margin-bottom:8px;">Rambu, alamat &amp; resi paket, slip gaji, komunikasi 本音/建前, Mensetsu Keigo, SIM/Wi-Fi &amp; NHK.</p>
-      <input type="search" id="mSearchRefs" class="m-search" placeholder="Cari rambu, gaji, mensetsu, NHK..." value="${escapeHtml(state.refSearch)}" style="margin-bottom:8px;">
+      <h2 style="margin-bottom:4px;">🇯🇵 Referensi Buku Minna II, Ekstra &amp; Mensetsu N4</h2>
+      <p style="font-size:12px;margin-bottom:8px;">12 modul resmi Buku Minna II + 11 panduan survive + 3 ekstra N4/SSW (Onomatope, Telepon/Email, Kasir/Kafe) + kuis interaktif!</p>
+      <div class="m-chip-row" style="margin-bottom:8px;">
+        <button type="button" class="m-chip is-active" data-mref-quiz-start="buku">🎲 Kuis Buku (20)</button>
+        <button type="button" class="m-chip" data-mref-quiz-start="all">🎲 Kuis Semua (20)</button>
+      </div>
+      <input type="search" id="mSearchRefs" class="m-search" placeholder="Cari rambu, onomatope, telepon, gaji..." value="${escapeHtml(state.refSearch)}" style="margin-bottom:8px;">
       <div class="m-chip-row">
         ${cats.map((c) => `<button type="button" class="m-chip ${state.refCategory === c.id ? "is-active" : ""}" data-mref-cat="${c.id}">${escapeHtml(c.label)} (${counts[c.id]})</button>`).join("")}
       </div>
@@ -2644,19 +2755,28 @@ function renderRefsTab() {
   });
 
   const catLabels = {
+    buku_hidup: "📘 Buku Minna II · Hidup",
+    buku_lampiran: "📚 Buku Minna II · Lampiran",
     rambu: "🚧 Rambu & Publik",
     administrasi: "📮 Alamat, Gaji & Dokumen",
     komunikasi: "🗣️ Komunikasi & Kerja",
     survive: "📡 Internet, NHK & Survive"
   };
 
-  const body = refs.map((ref) => `
+  const body = refs.map((ref) => {
+    const sc = refScores[ref.id];
+    const qCount = Math.min(10, (ref.items || []).length);
+    return `
     <article class="m-card">
-      <div class="m-ed-row">
-        <span class="m-ed-pill is-ed2">${escapeHtml(catLabels[ref.category] || "🇯🇵 Panduan")}</span>
-        <span class="m-ed-pill is-ed2">${(ref.items || []).length} poin</span>
+      <div class="m-row-between" style="gap:6px;flex-wrap:wrap;">
+        <div class="m-ed-row" style="margin:0;">
+          <span class="m-ed-pill is-ed2">${escapeHtml(catLabels[ref.category] || "🇯🇵 Panduan")}</span>
+          <span class="m-ed-pill is-ed2">${(ref.items || []).length} poin</span>
+          ${sc ? `<span class="m-ed-pill is-ed2">Best ${sc.bestPct}%</span>` : ""}
+        </div>
+        <button type="button" class="m-chip is-active" data-mref-quiz-start="${escapeHtml(ref.id)}">⚡ Kuis (${qCount})</button>
       </div>
-      <h2>${escapeHtml(ref.icon || "🇯🇵")} ${renderFuriganaHtml(ref.title || "")}</h2>
+      <h2 style="margin-top:6px;">${escapeHtml(ref.icon || "🇯🇵")} ${renderFuriganaHtml(ref.title || "")}</h2>
       <p>${renderFuriganaHtml(ref.summary || "")}</p>
       <div class="m-item-list" style="margin-top:10px;">
         ${(ref.items || []).map((it) => `
@@ -2672,7 +2792,8 @@ function renderRefsTab() {
         `).join("")}
       </div>
     </article>
-  `).join("");
+  `;
+  }).join("");
 
   return subBar + filterCard + (body || `<article class="m-card"><p>Tidak ada panduan yang cocok dengan "${escapeHtml(state.refSearch)}".</p></article>`);
 }
@@ -3292,6 +3413,7 @@ function bindEvents() {
     const mrefSubBtn = e.target.closest("[data-mref-sub]");
     if (mrefSubBtn) {
       state.refSubView = mrefSubBtn.getAttribute("data-mref-sub") || "list";
+      state.refQuiz = null;
       renderTab();
       return;
     }
@@ -3686,9 +3808,77 @@ function bindEvents() {
       renderTab();
       return;
     }
+    const mrefQuizStartBtn = e.target.closest("[data-mref-quiz-start]");
+    if (mrefQuizStartBtn) {
+      const scope = mrefQuizStartBtn.getAttribute("data-mref-quiz-start") || "all";
+      const allRefs = window.MNN_N4_REFERENCES || window.MNN_N4_REFERENSI || [];
+      const count = scope === "all" || scope === "buku" ? 20 : 10;
+      const targetRef = allRefs.find((r) => r.id === scope);
+      const label = scope === "all"
+        ? "Kuis Acak Semua Referensi"
+        : scope === "buku"
+        ? "Kuis Buku Minna II"
+        : `Kuis · ${stripFuriganaForTts(targetRef?.title || scope)}`;
+      const questions = buildN4RefQuizDeck(allRefs, { scope, count, direction: "mix" });
+      if (questions.length > 0) {
+        state.refQuiz = { scope, label, questions, idx: 0, picked: null, correct: 0 };
+        renderTab();
+      }
+      return;
+    }
+    const mrefQuizOptBtn = e.target.closest("[data-mref-quiz-opt]");
+    if (mrefQuizOptBtn && state.refQuiz && state.refQuiz.picked === null) {
+      const pick = Number(mrefQuizOptBtn.getAttribute("data-mref-quiz-opt"));
+      const cur = state.refQuiz.questions[state.refQuiz.idx];
+      state.refQuiz.picked = pick;
+      if (cur && pick === cur.correctIdx) state.refQuiz.correct += 1;
+      renderTab();
+      return;
+    }
+    if (e.target.closest("[data-mref-quiz-next]") && state.refQuiz) {
+      const rq = state.refQuiz;
+      rq.idx += 1;
+      rq.picked = null;
+      if (rq.idx >= rq.questions.length) {
+        const prof = getActiveProfile();
+        prof.refs = prof.refs || {};
+        prof.refs[rq.scope] = upsertBestScore(prof.refs[rq.scope], rq.correct, rq.questions.length);
+        recordProfileHistory(prof, {
+          kind: "refs",
+          scope: rq.scope,
+          label: rq.label,
+          correct: rq.correct,
+          total: rq.questions.length
+        });
+        showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+      }
+      renderTab();
+      return;
+    }
+    if (e.target.closest("[data-mref-quiz-retry]") && state.refQuiz) {
+      const { scope, label } = state.refQuiz;
+      const allRefs = window.MNN_N4_REFERENCES || window.MNN_N4_REFERENSI || [];
+      const count = scope === "all" || scope === "buku" ? 20 : 10;
+      const questions = buildN4RefQuizDeck(allRefs, { scope, count, direction: "mix" });
+      state.refQuiz = { scope, label, questions, idx: 0, picked: null, correct: 0 };
+      renderTab();
+      return;
+    }
+    if (e.target.closest("[data-mref-quiz-close]")) {
+      state.refQuiz = null;
+      renderTab();
+      return;
+    }
+    const mfondasiCatBtn = e.target.closest("[data-mfondasi-cat]");
+    if (mfondasiCatBtn) {
+      state.fondasiCategory = mfondasiCatBtn.getAttribute("data-mfondasi-cat") || "all";
+      renderTab();
+      return;
+    }
     const mrefCatBtn = e.target.closest("[data-mref-cat]");
     if (mrefCatBtn) {
       state.refCategory = mrefCatBtn.getAttribute("data-mref-cat") || "all";
+      state.refQuiz = null;
       renderTab();
       return;
     }

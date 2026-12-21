@@ -1,5 +1,247 @@
-/* PANDUAN SURVIVE & HIDUP DI JEPANG (REFERENSI PRAKTIS — TANPA KUIS) */
+/* REFERENSI RESMI BUKU MINNA NO NIHONGO II (BAB 26–50) + PANDUAN SURVIVE & HIDUP DI JEPANG (TANPA KUIS)
+ * Urutan: 12 Modul Resmi Buku Minna II (8 Hidup & Budaya + 4 Lampiran Tata Bahasa) → 11 Modul Survive & Kerja Jepang.
+ * Seluruh Kanji pada 12 modul buku baru memakai format furigana ketat 漢字[かな]; field audio bersih kana untuk TTS.
+ */
 window.MNN_N4_REFERENCES = [
+  /* ===== BAGIAN 1A: REFERENSI RESMI BUKU MINNA NO NIHONGO II — HIDUP & BUDAYA (8 MODUL) ===== */
+  {
+    id: "mnn2_toko_jasa_dan_kamar",
+    category: "buku_hidup",
+    icon: "🏠",
+    title: "Toko Jasa Lokal & Denah Apartemen (Bab 27–28)",
+    subtitle: "Kosakata layanan sekitar tempat tinggal, kelas kursus lokal, serta istilah sewa kamar & denah hunian dari Minna II Bab 27–28.",
+    summary: "Saat mencari tempat tinggal atau kebutuhan harian di Jepang, Anda akan sering bertemu istilah denah seperti 1K・1DK・2LDK serta jenis toko jasa lokal (クリーニング・修理[しゅうり]・美容院[びよういん]) tanpa terjemahan Inggris.",
+    items: [
+      { jp: "クリーニング屋[や] / 修理[しゅうり]屋[や]", read: "kuriiningu-ya / shuuri-ya", id: "Toko laundry dry-clean / Bengkel perbaikan barang & sepatu", note: "Biasa ada di dekat stasiun. Cek jam buka dan tanda 定休日[ていきゅうび] (hari libur rutin).", audio: "クリーニングや。しゅうりや" },
+      { jp: "美容院[びよういん] / 床屋[とこや]", read: "biyouin / tokoya", id: "Salon rambut (pria & wanita) / Pangkas rambut pria", note: "Di 美容院[びよういん] umumnya perlu reservasi (予約[よやく]) terlebih dahulu lewat aplikasi atau telepon.", audio: "びよういん。とこや" },
+      { jp: "〜教室[きょうしつ] (料理[りょうり]・ヨガ・英会話[えいかいわ])", read: "~kyoushitsu (ryouri / yoga / eikaiwa)", id: "Kelas kursus lokal (memasak, yoga, percakapan Inggris)", note: "Muncul di Bab 27 bersama bentuk potensial (習[なら]えます). Cek papan pengumuman 公民館[こうみんかん] untuk kelas murah.", audio: "りょうりきょうしつ。えいかいわきょうしつ" },
+      { jp: "1K / 1DK / 2LDK", read: "wan-kee / wan-dii-kee / nii-eru-dii-kee", id: "1 Kamar+Dapur kecil / 1 Kamar+Ruang makan-dapur / 2 Kamar+Ruang tamu-makan-dapur", note: "K = Kitchen (< 4,5 畳[じょう]), DK = Dining Kitchen (4,5–8 畳[じょう]), LDK = Living Dining Kitchen (≥ 8 畳[じょう]).", audio: "ワンケー。ワンディーケー。にエルディーケー" },
+      { jp: "和室[わしつ] / 洋室[ようしつ] / 畳[たたみ]", read: "washitsu / youshitsu / tatami", id: "Kamar gaya Jepang / Kamar gaya Barat / Tikar lantai tatami", note: "Ukuran kamar Jepang dihitung dalam 畳[じょう] (1 畳[じょう] ≈ 1,62 m²). Contoh: 6 畳[じょう] = sekitar 9,7 m².", audio: "わしつ。ようしつ。たたみ" },
+      { jp: "押[お]し入[い]れ / クローゼット / 網戸[あみど]", read: "oshiire / kuroozetto / amido", id: "Lemari pintu geser kamar Jepang / Lemari gantung / Pintu kasa nyamuk", note: "押[お]し入[い]れ dirancang untuk menyimpan 布団[ふとん] (kasur lipat futon).", audio: "おしいれ。クローゼット。あみど" },
+      { jp: "管理人[かんりにん] / 大家[おおや]さん / 不動産屋[ふどうさんや]", read: "kanrinin / ooya-san / fudousan-ya", id: "Pengelola gedung / Pemilik apartemen / Agen properti", note: "Bila ada kebocoran atau kerusakan fasilitas, segera hubungi 管理人[かんりにん] atau 大家[おおや]さん.", audio: "かんりにん。おおやさん。ふどうさんや" },
+      { jp: "家賃[やちん] / 共益費[きょうえきひ] / 駐車場[ちゅうしゃじょう]", read: "yachin / kyouekihi / chuushajou", id: "Uang sewa bulanan / Biaya perawatan area bersama / Tempat parkir", note: "Selain 家賃[やちん], periksa kontrak apakah ada 敷金[しききん] (deposit) dan 礼金[れいきん] (uang terima kasih hangus).", audio: "やちん。きょうえきひ。ちゅうしゃじょう" }
+    ]
+  },
+  {
+    id: "mnn2_barang_hilang_dan_kerusakan",
+    category: "buku_hidup",
+    icon: "🧳",
+    title: "Barang Hilang & Laporan Kerusakan (Bab 29)",
+    subtitle: "Kosakata saat tertinggal barang di kereta (網棚[あみだな]) atau melapor ke pos polisi (交番[こうばん]) beserta deskripsi kerusakan.",
+    summary: "Referensi Minna II Bab 29 memadukan kata kerja otomatis (壊[こわ]れる・割[わ]れる・折[お]れる・破[やぶ]れる) dengan kosakata barang hilang (忘[わす]れ物[もの]・落[お]とし物[もの]) yang wajib dipakai saat melapor ke petugas stasiun.",
+    items: [
+      { jp: "忘[わす]れ物[もの] / 落[お]とし物[もの]", read: "wasuremono / otoshimono", id: "Barang yang tertinggal / Barang yang jatuh (hilang)", note: "Ucapkan 「財布[さいふ]を 落[お]としました」 (dompet jatuh) atau 「電車[でんしゃ]に 忘[わす]れました」 (tertinggal di kereta).", audio: "わすれもの。おとしもの" },
+      { jp: "網棚[あみだな] / 駅員室[えきいんしつ] / 交番[こうばん]", read: "amidana / ekiinshitsu / kouban", id: "Rak atas kepala di kereta / Ruang petugas stasiun / Pos polisi", note: "Jika tertinggal di kereta, lapor dulu ke 駅員室[えきいんしつ]; setelah beberapa hari biasanya dipindah ke kantor polisi (警察署[けいさつしょ]).", audio: "あみだな。えきいんしつ。こうばん" },
+      { jp: "書類[しょるい] / 免許証[めんきょしょう] / 印鑑[いんかん]", read: "shorui / menkyoshou / inkan", id: "Dokumen penting / SIM (surat izin mengemudi) / Stempel pribadi", note: "Catat nomor penting kartu dan foto dokumen di HP agar laporan 紛失届[ふんしつとどけ] (laporan kehilangan) cepat.", audio: "しょるい。めんきょしょう。いんかん" },
+      { jp: "壊[こわ]れる / 割[わ]れる / 折[お]れる", read: "kowareru / wareru / oreru", id: "Rusak (mesin/benda) / Pecah berkeping (kaca/piring) / Patah (kayu/tulang/tangkai)", note: "Bentuk hasil Bab 29: 壊[こわ]れています (sedang dalam keadaan rusak), 割[わ]れています (pecah).", audio: "こわれる。われる。おれる" },
+      { jp: "破[やぶ]れる / 汚[よご]れる / 外[はず]れる", read: "yabureru / yogoreru / hazureru", id: "Robek (kertas/kain) / Kotor (terkena noda) / Copot/lepas (kancing/tutup)", note: "Contoh: 「ボタンが 外[はず]れています」 (kancingnya lepas), 「シャツが 汚[よご]れました」 (kemejanya kotor).", audio: "やぶれる。よごれる。はずれる" },
+      { jp: "色[いろ]・形[かたち]・大[おお]きさ・模様[もよう]", read: "iro / katachi / ookisa / moyou", id: "Warna · Bentuk · Ukuran · Motif (ciri barang hilang)", note: "Sebutkan ciri secara berurutan: warna + motif + jenis (例[れい]: 黒[くろ]い 革[かわ]の かばん).", audio: "いろ。かたち。おおきさ。もよう" },
+      { jp: "丸[まる]い / 四角[しかく]い / 細長[ほそなが]い", read: "marui / shikakui / hosonagai", id: "Bulat / Kotak (segi empat) / Panjang & ramping", note: "Berguna untuk mendeskripsikan payung, dompet, kotak kacamata, atau botol.", audio: "まるい。しかくい。ほそながい" },
+      { jp: "〜側[がわ] / 〜辺[へん] / 真[ま]ん中[なか]", read: "~gawa / ~hen / mannaka", id: "Sebelah/sisi ~ / Sekitar area ~ / Tepat di tengah", note: "Contoh posisi barang: 「前[まえ]の 車両[しゃりょう]の 窓側[まどがわ]」 (sisi jendela gerbong depan).", audio: "がわ。へん。まんなか" }
+    ]
+  },
+  {
+    id: "mnn2_bencana_dan_tas_darurat",
+    category: "buku_hidup",
+    icon: "🚨",
+    title: "Tas Darurat, Bencana Alam & Reaksi Emosi (Bab 30 & 39)",
+    subtitle: "Daftar isi 非常袋[ひじょうぶくろ] (persiapan ～ておきます Bab 30) plus kosakata bencana, gangguan kota, & reaksi perasaan (Bab 39).",
+    summary: "Buku Minna II Bab 30 menekankan persiapan sebelum bencana (準備[じゅんび]して おきます), sedangkan Bab 39 melatih cara menyebutkan sebab akibat bencana/kecelakaan serta perasaan yang timbul karenanya.",
+    items: [
+      { jp: "非常袋[ひじょうぶくろ] / 非常食[ひじょうしょく]", read: "hijoubukuro / hijoushoku", id: "Tas siaga darurat / Makanan tahan lama darurat", note: "Simpan 非常袋[ひじょうぶくろ] dekat pintu keluar (玄関[げんかん]) dan periksa tanggal kedaluwarsa tiap setengah tahun.", audio: "ひじょうぶくろ。ひじょうしょく" },
+      { jp: "懐中電灯[かいちゅうでんとう] / 乾電池[かんでんち] / モバイルバッテリー", read: "kaichuu dentou / kandenchi / mobairu batterii", id: "Senter / Baterai kering / Powerbank", note: "Pastikan powerbank terisi penuh saat ada peringatan 台風[たいふう] (topan).", audio: "かいちゅうでんとう。かんでんち" },
+      { jp: "軍手[ぐんて] / 救急箱[きゅうきゅうばこ] / 笛[ふえ]", read: "gunte / kyuukyuubako / fue", id: "Sarung tangan kerja kain / Kotak P3K / Peluit darurat", note: "軍手[ぐんて] melindungi tangan dari pecahan kaca; 笛[ふえ] dipakai untuk meminta tolong bila terjebak.", audio: "ぐんて。きゅうきゅうばこ。ふえ" },
+      { jp: "地震[じしん] / 津波[つなみ] / 台風[たいふう] / 洪水[こうずい]", read: "jishin / tsunami / taifuu / kouzui", id: "Gempa bumi / Tsunami / Topan / Banjir", note: "Gunakan partikel で pada Bab 39 untuk sebab: 「台風[たいふう]で 電車[でんしゃ]が 止[と]まりました」.", audio: "じしん。つなみ。たいふう。こうずい" },
+      { jp: "火事[かじ] / 停電[ていでん] / 断水[だんすい]", read: "kaji / teiden / dansui", id: "Kebakaran / Pemadaman listrik / Air mati", note: "Saat 地震[じしん] besar, bila keluar mengungsi matikan sekring listrik (ブレーカー) agar mencegah 火事[かじ].", audio: "かじ。ていでん。だんすい" },
+      { jp: "交通事故[こうつうじこ] / 渋滞[じゅうたい] / 事故[じこ]", read: "koutsuu jiko / juutai / jiko", id: "Kecelakaan lalu lintas / Kemacetan parah / Insiden", note: "Saat telat kerja karena 電車[でんしゃ]の 事故[じこ], minta 遅延証明書[ちえんしょうめいしょ] di gerbang stasiun.", audio: "こうつうじこ。じゅうたい" },
+      { jp: "安心[あんしん]します / びっくりします / がっかりします", read: "anshin shimasu / bikkuri shimasu / gakkari shimasu", id: "Merasa lega / Terkejut kaget / Kecewa berat", note: "Bentuk sebab Bab 39: 「ニュースを 聞[き]いて、びっくりしました」 (Kaget mendengar berita).", audio: "あんしんします。びっくりします。がっかりします" },
+      { jp: "心配[しんぱい]します / 恥[は]ずかしい / 複雑[ふくざつ]", read: "shinpai shimasu / hazukashii / fukuzatsu", id: "Khawatir / Malu / Rumit (perasaan atau masalah)", note: "Kata kerja/sifat emosi sering dipasangkan dengan bentuk て sebagai penyebab langsung.", audio: "しんぱいします。はずかしい。ふくざつ" }
+    ]
+  },
+  {
+    id: "mnn2_pendidikan_dan_kursus",
+    category: "buku_hidup",
+    icon: "🎓",
+    title: "Sistem Pendidikan Jepang & Kursus Hobi (Bab 31 & 48)",
+    subtitle: "Jenjang sekolah di Jepang dari TK sampai Pascasarjana (Bab 31) serta daftar les tradisional/modern (習[なら]い事[ごと], Bab 48).",
+    summary: "Jenjang wajib belajar Jepang adalah 9 tahun (6 tahun SD + 3 tahun SMP). Informasi ini sering muncul di percakapan rencana masa depan (～つもり・～予定[よてい], Bab 31) dan cerita anak yang les (習[なら]い事[ごと], Bab 48).",
+    items: [
+      { jp: "幼稚園[ようちえん] / 保育園[ほいくえん]", read: "youchien / hoikuen", id: "Taman kanak-kanak (TK) / Tempat penitipan anak (Daycare)", note: "保育園[ほいくえん] khusus bagi anak yang kedua orang tuanya bekerja penuh waktu.", audio: "ようちえん。ほいくえん" },
+      { jp: "小学校[しょうがっこう] (6年[ねん]) / 中学校[ちゅうがっこう] (3年[ねん])", read: "shougakkou / chuugakkou", id: "Sekolah Dasar (SD, 6 thn) / Sekolah Menengah Pertama (SMP, 3 thn)", note: "Keduanya termasuk 義務教育[ぎむきょういく] (pendidikan wajib) di Jepang.", audio: "しょうがっこう。ちゅうがっこう" },
+      { jp: "高校[こうこう] (高等[こうとう]学校[がっこう]) / 専門学校[せんもんがっこう]", read: "koukou / senmon gakkou", id: "SMA (3 thn) / Sekolah Vokasi Kejuruan (2–3 thn)", note: "Lulusan 専門学校[せんもんがっこう] (desain, IT, otomotif, tata boga) sangat diminati industri Jepang.", audio: "こうこう。せんもんがっこう" },
+      { jp: "大学[だいがく] / 大学院[だいがくいん] / 留学[りゅうがく]", read: "daigaku / daigakuin / ryuugaku", id: "Universitas (S1, 4 thn) / Pascasarjana (S2/S3) / Studi ke luar negeri", note: "Tahun ajaran baru Jepang dimulai setiap bulan April (4月[がつ]) dan lulus bulan Maret (3月[がつ]).", audio: "だいがく。だいがくいん。りゅうがく" },
+      { jp: "入学式[にゅうがくしき] / 卒業式[そつぎょうしき] / 試験[しけん]", read: "nyuugakushiki / sotsugyoushiki / shiken", id: "Upacara masuk sekolah / Upacara kelulusan / Ujian", note: "Pada bulan Maret–April, bunga 桜[さくら] (sakura) mekar bertepatan dengan masa 卒業[そつぎょう] dan 入学[にゅうがく].", audio: "にゅうがくしき。そつぎょうしき。しけん" },
+      { jp: "書道[しょどう] / 茶道[さどう] / 華道[かどう]", read: "shodou / sadou / kadou", id: "Kaligrafi Jepang / Upacara minum teh / Seni merangkai bunga (Ikebana)", note: "Akhiran 道[どう] berarti 'jalan/seni disiplin'. Banyak tersedia kelas percobaan (体験[たいけん]).", audio: "しょどう。さどう。かどう" },
+      { jp: "空手[からて] / 柔道[じゅうどう] / 剣道[けんどう]", read: "karate / juudou / kendou", id: "Karate / Judo / Kendo (seni pedang bambu)", note: "Sering muncul bersama kalimat kausatif Bab 48: 「子[こ]どもに 空手[からて]を 習[なら]わせます」.", audio: "からて。じゅうどう。けんどう" },
+      { jp: "塾[じゅく] / 習[なら]い事[ごと] / 英会話[えいかいわ]", read: "juku / naraigoto / eikaiwa", id: "Bimbingan belajar (Bimbel) / Kursus & les / Percakapan bahasa Inggris", note: "Banyak pelajar Jepang pergi ke 塾[じゅく] sepulang sekolah untuk persiapan ujian masuk SMA/Universitas.", audio: "じゅく。ならいごと。えいかいわ" }
+    ]
+  },
+  {
+    id: "mnn2_cuaca_dan_wisata",
+    category: "buku_hidup",
+    icon: "🌤️",
+    title: "Ramalan Cuaca & Brosur Wisata (Bab 32 & 35)",
+    subtitle: "Istilah 天気予報[てんきよほう] (晴[は]れ・曇[くも]り・降水確率[こうすいかくりつ]) untuk Bab 32 (～でしょう) dan istilah brosur wisata untuk Bab 35.",
+    summary: "Memahami kosakata ramalan cuaca memudahkan Anda menyimak berita pagi TV dan merencanakan perjalanan dengan tepat, terutama saat musim hujan (梅雨[つゆ]) dan musim topan (台風[たいふう]).",
+    items: [
+      { jp: "晴[は]れ / 曇[くも]り / 雨[あめ] / 雪[ゆき]", read: "hare / kumori / ame / yuki", id: "Cerah / Mendung (berawan) / Hujan / Salju", note: "Tanda ramalan TV: ☀ = 晴[は]れ, ☁ = 曇[くも]り, ☂ = 雨[あめ], ☃ = 雪[ゆき].", audio: "はれ。くもり。あめ。ゆき" },
+      { jp: "〜のち〜 / 〜一時[いちじ]〜 / ところにより", read: "~nochi~ / ~ichiji~ / tokoro ni yori", id: "Kemudian berubah menjadi / Sementara diselingi / Di beberapa wilayah", note: "Contoh: 「曇[くも]り のち 雨[あめ]」 = mendung lalu hujan. 「ところにより 雨[あめ]」 = hujan lokal di sebagian tempat.", audio: "のち。いちじ。ところにより" },
+      { jp: "降水確率[こうすいかくりつ] / 最高気温[さいこうきおん] / 最低気温[さいていきおん]", read: "kousui kakuritsu / saikou kion / saitei kion", id: "Kemungkinan hujan (%) / Suhu tertinggi / Suhu terendah", note: "Bila 降水確率[こうすいかくりつ] ≥ 50%, sebaiknya bawa payung lipat (折[お]りたたみ傘[がさ]).", audio: "こうすいかくりつ。さいこうきおん。さいていきおん" },
+      { jp: "雷[かみなり] / 霧[きり] / 強風[きょうふう] / 湿気[しっけ]", read: "kaminari / kiri / kyoufuu / shikke", id: "Petir/guntur / Kabut / Angin kencang / Kelembapan udara", note: "Musim panas Jepang sangat lembap (湿気[しっけ]が 高[たか]い) dan sering terjadi 夕立[ゆうだち] (hujan petir sore).", audio: "かみなり。きり。きょうふう。しっけ" },
+      { jp: "梅雨[つゆ] / 花粉症[かふんしょう] / 熱中症[ねっちゅうしょう]", read: "tsuyu / kafunshou / necchuushou", id: "Musim hujan (Juni–Juli) / Alergi serbuk sari / Sengatan panas (heatstroke)", note: "Tiga istilah kesehatan musim wajib di Jepang: 花粉症[かふんしょう] (semi), 梅雨[つゆ] (awal panas), 熱中症[ねっちゅうしょう] (puncak panas).", audio: "つゆ。かふんしょう。ねっちゅうしょう" },
+      { jp: "旅館[りょかん] / 温泉[おんせん] / 露天風呂[ろてんぶろ]", read: "ryokan / onsen / rotenburo", id: "Penginapan tradisional Jepang / Pemandian air panas / Kolam onsen terbuka", note: "Di 旅館[りょかん] biasanya harga sudah termasuk 朝夕食[あさゆうしょく] (sarapan & makan malam kaiseki).", audio: "りょかん。おんせん。ろてんぶろ" },
+      { jp: "案内書[あんないしょ] / 景色[けしき] / お土産[みやげ]", read: "annaisho / keshiki / omiyage", id: "Buku panduan wisata / Pemandangan / Oleh-oleh khas daerah", note: "Budaya kantor Jepang: pulang dari liburan di daerah selalu membawa お土産[みやげ] kotak isi kue satuan untuk rekan.", audio: "あんないしょ。けしき。おみやげ" },
+      { jp: "指定席[していせき] / 自由席[じゆうせき] / 片道[かたみち]・往復[おうふく]", read: "shiteiseki / jiyuuseki / katamichi / oufuku", id: "Kursi bernomor (reservasi) / Kursi bebas / Sekali jalan · Pulang pergi", note: "Pada musim sibuk seperti ゴールデンウィーク atau お盆[ぼん], selalu pesan 指定席[していせき].", audio: "していせき。じゆうせき。かたみち。おうふく" }
+    ]
+  },
+  {
+    id: "mnn2_memasak_dan_bumbu",
+    category: "buku_hidup",
+    icon: "🍳",
+    title: "Cara Memasak & Bumbu Dapur Jepang (Bab 34)",
+    subtitle: "Kata kerja memasak langkah demi langkah (～とおりに・～あとで) dan nama bumbu dasar dapur di resep & supermarket Jepang.",
+    summary: "Saat mengikuti resep Jepang (レシピ) atau memasak di rumah sendiri, kata kerja teknik masak (焼[や]く・煮[に]る・炒[いた]める・揚[あ]げる・蒸[む]す) serta kanji bumbu (醤油[しょうゆ]・味噌[みそ]・酢[す]) paling sering muncul di kemasan.",
+    items: [
+      { jp: "切[き]る / 洗[あら]う / 皮[かわ]を むく", read: "kiru / arau / kawa o muku", id: "Memotong / Mencuci / Mengupas kulit (sayur/buah)", note: "Langkah awal resep Bab 34: 「野菜[やさい]を 洗[あら]った あとで、細[こま]かく 切[き]ります」.", audio: "きる。あらう。かわをむく" },
+      { jp: "焼[や]く / 炒[いた]める / 揚[あ]げる", read: "yaku / itameru / ageru", id: "Memanggang / Menumis (dengan sedikit minyak) / Menggoreng (minyak banyak)", note: "Bedakan: 焼[や]き魚[ざかな] (ikan bakar), 野菜炒[やさいいた]め (tumis sayur), 唐揚[からあ]げ (ayam goreng).", audio: "やく。いためる。あげる" },
+      { jp: "煮[に]る / 蒸[む]す / ゆでる", read: "niru / musu / yuderu", id: "Merebus dengan bumbu (semur) / Mengukus / Merebus air biasa", note: "Contoh: 卵[たまご]を ゆでる (rebus telur), 肉[にく]じゃがを 煮[に]る (masak semur daging-kentang).", audio: "にる。むす。ゆでる" },
+      { jp: "混[ま]ぜる / 炊[た]く / 温[あたた]める", read: "mazeru / taku / atatameru", id: "Mengaduk / Menanak nasi (rice cooker) / Menghangatkan", note: "炊飯器[すいはんき] adalah penanak nasi listrik (rice cooker).", audio: "まぜる。たく。あたためる" },
+      { jp: "醤油[しょうゆ] / 味噌[みそ] / みりん", read: "shouyu / miso / mirin", id: "Kecap asin Jepang / Pasta kedelai fermentasi / Mirin (bumbu masak manis)", note: "Catatan halal: みりん dan sebagian 醤油[しょうゆ] mengandung alkohol fermentasi — cek label 原材料名[げんざいりょうめい].", audio: "しょうゆ。みそ。みりん" },
+      { jp: "塩[しお] / 砂糖[さとう] / 酢[す]", read: "shio / satou / su", id: "Garam / Gula / Cuka", note: "Tiga dari 5 bumbu pokok Jepang (さしすせそ): 砂糖[さとう] (sa), 塩[しお] (shi), 酢[す] (su), 醤油[しょうゆ] (se), 味噌[みそ] (so).", audio: "しお。さとう。す" },
+      { jp: "油[あぶら] / こしょう / ソース", read: "abura / koshou / soosu", id: "Minyak goreng / Lada (merica) / Saus kental gurih", note: "Hati-hati pada kemasan bertuliskan 豚脂[とんし] (lard/lemak babi) atau 動物油脂[どうぶつゆし].", audio: "あぶら。こしょう。ソース" },
+      { jp: "鍋[なべ] / フライパン / 包丁[ほうちょう] / まな板[いた]", read: "nabe / furaipan / houchou / manaita", id: "Panci / Wajan penggorengan / Pisau dapur / Talenan", note: "Saat membuang 包丁[ほうちょう] rusak, bungkus koran tebal dan beri tulisan 「キケン」.", audio: "なべ。フライパン。ほうちょう。まないた" }
+    ]
+  },
+  {
+    id: "mnn2_warisan_bahan_dan_sifat",
+    category: "buku_hidup",
+    icon: "🏛️",
+    title: "Kesehatan, Warisan Dunia, Bahan & Sifat Orang (Bab 36–38)",
+    subtitle: "Kebiasaan sehat (Bab 36), bahan pembuatan & 世界遺産[せかいいさん] (Bab 37), serta sifat kepribadian seseorang (Bab 38).",
+    summary: "Menggabungkan referensi tiga bab penting: kosakata gaya hidup sehat (運動[うんどう]・食事[しょくじ]), bahan baku dalam kalimat pasif (～から 作[つく]られる), dan kata sifat menilai karakter seseorang.",
+    items: [
+      { jp: "木[き] / 石[いし] / 鉄[てつ] / 紙[かみ]", read: "ki / ishi / tetsu / kami", id: "Kayu / Batu / Besi / Kertas", note: "Pola Bab 37: 「で」 untuk bahan yang masih terlihat jelas (木[き]で 作[つく]られています).", audio: "き。いし。てつ。かみ" },
+      { jp: "ガラス / プラスチック / 皮[かわ] / 布[ぬの]", read: "garasu / purasuchikku / kawa / nuno", id: "Kaca / Plastik / Kulit (bahan jaket/tas) / Kain", note: "Untuk bahan yang berubah wujud kimia (seperti beras jadi sake), gunakan 「から」: 「米[こめ]から 作[つく]られます」.", audio: "ガラス。プラスチック。かわ。ぬの" },
+      { jp: "世界遺産[せかいいさん] / 発明[はつめい] / 発見[はっけん]", read: "sekai isan / hatsumei / hakken", id: "Warisan Dunia (UNESCO) / Penemuan alat baru / Penemuan fakta/tempat", note: "Contoh pasif Bab 37: 「富士山[ふじさん]は 世界遺産[せかいいさん]に 登録[とうろく]されました」.", audio: "せかいいさん。はつめい。はっけん" },
+      { jp: "運動[うんどう]不足[ぶそく] / 睡眠[すいみん] / 栄養[えいよう]", read: "undou busoku / suimin / eiyou", id: "Kurang olahraga / Tidur (istirahat) / Nutrisi & gizi", note: "Pola kebiasaan sehat Bab 36: 「毎日[まいにち] 30分[ぷん] 歩[ある]くように しています」.", audio: "うんどうぶそく。すいみん。えいよう" },
+      { jp: "まじめ（な） / 熱心[ねっしん]（な） / 責任感[せきにんかん]", read: "majime (na) / nesshin (na) / sekininkan", id: "Serius & tekun / Antusias & rajin / Rasa tanggung jawab", note: "Sifat positif yang paling dicari perusahaan Jepang saat wawancara kerja (Mensetsu).", audio: "まじめ。ねっしん。せきにんかん" },
+      { jp: "優[やさ]しい / 厳[きび]しい / 丁寧[ていねい]（な）", read: "yasashii / kibishii / teinei (na)", id: "Baik hati & ramah / Tegas & disiplin / Sopan & teliti", note: "Jangan tertukar: 優[やさ]しい (baik hati) berbeda dengan 易[やさ]しい (mudah/gampang).", audio: "やさしい。きびしい。ていねい" },
+      { jp: "失礼[しつれい]（な） / 器用[きよう]（な） / 不器用[ぶきよう]（な）", read: "shitsurei (na) / kiyou (na) / bukiyou (na)", id: "Tidak sopan / Terampil cekatan tangan / Kurang terampil (kaku)", note: "Pada konteks kerja kerajinan atau masak, 手先[てさき]が 器用[きよう] (tangan terampil) adalah pujian besar.", audio: "しつれい。きよう。ぶきよう" },
+      { jp: "明[あか]るい / 静[しず]か（な） / 活発[かっぱつ]（な）", read: "akarui / shizuka (na) / kappatsu (na)", id: "Ceria & terbuka / Tenang & kalem / Aktif & energik", note: "Pola Bab 38: 「田中[たなか]さんは 気持[きも]ちが 明[あか]るい 人[ひと]です」.", audio: "あかるい。しずか。かっぱつ" }
+    ]
+  },
+  {
+    id: "mnn2_acara_tahunan_salon_berita",
+    category: "buku_hidup",
+    icon: "🎏",
+    title: "Acara Tahunan, Salon Rambut & Berita (Bab 41, 44, 47)",
+    subtitle: "Kalender 年中行事[ねんじゅうぎょうじ] & tradisi hadiah (Bab 41), pesan gaya rambut di 美容院[びよういん] (Bab 44), serta kosakata berita (Bab 47).",
+    summary: "Tiga topik budaya & kehidupan nyata yang melengkapi paruh akhir buku Minna no Nihongo II: tradisi musiman Jepang, dialog praktis potong rambut, dan istilah berita harian NHK.",
+    items: [
+      { jp: "お正月[しょうがつ] / 初詣[はつもうで] / お年玉[としだま]", read: "oshougatsu / hatsumoude / otoshidama", id: "Tahun Baru / Kunjungan pertama ke kuil awal tahun / Uang saku tahun baru untuk anak", note: "1–3 Januari banyak toko tutup atau beroperasi jam khusus (年末年始[ねんまつねんし]).", audio: "おしょうがつ。はつもうで。おとしだま" },
+      { jp: "お花見[はなみ] / 七夕[たなばた] / お盆[ぼん]", read: "ohanami / tanabata / obon", id: "Piknik melihat sakura (April) / Festival bintang (7 Juli) / Libur arwah leluhur (Agustus)", note: "Pada minggu お盆[ぼん] (pertengahan Agustus), harga tiket kereta/pesawat naik dan jalanan macet (帰省[きせい]).", audio: "おはなみ。たなばた。おぼん" },
+      { jp: "七五三[しちごさん] / お中元[ちゅうげん] / お歳暮[せいぼ]", read: "shichigosan / ochuugen / oseibo", id: "Perayaan anak usia 3-5-7 thn / Hadiah musim panas / Hadiah akhir tahun", note: "お中元[ちゅうげん] (Juli) dan お歳暮[せいぼ] (Desember) adalah budaya memberi bingkisan terima kasih kepada atasan/relasi.", audio: "しちごさん。おちゅうげん。おせいぼ" },
+      { jp: "カット / 前髪[まえがみ] / すいてください", read: "katto / maegami / suite kudasai", id: "Potong rambut / Poni depan / Tolong tipiskan (layer tipis)", note: "Tunjukkan foto contoh lalu bilang: 「これくらい 短[みじか]く してください」 (pendekkan kira-kira segini).", audio: "カット。まえがみ。すいてください" },
+      { jp: "シャンプー / パーマ / カラー", read: "shanpuu / paama / karaa", id: "Cuci rambut (keramas) / Keriting permanen / Cat warna rambut", note: "Banyak 美容院[びよういん] memasang paket 1000円[えん]カット (potong cepat 10 menit tanpa keramas).", audio: "シャンプー。パーマ。カラー" },
+      { jp: "ニュース / 記事[きじ] / 天気予報[てんきよほう]", read: "nyuusu / kiji / tenkiyohou", id: "Berita (TV/radio) / Artikel (koran/web) / Ramalan cuaca", note: "Dipakai bersama kabar Bab 47: 「ニュースによると、〜そうです」 (Menurut berita, katanya...).", audio: "ニュース。きじ。てんきよほう" },
+      { jp: "経済[けいざい] / 政治[せいじ] / 選挙[せんきょ]", read: "keizai / seiji / senkyo", id: "Ekonomi / Politik / Pemilihan umum (Pemilu)", note: "Kosakata inti agar bisa menangkap topik utama saat membaca NHK NEWS WEB EASY.", audio: "けいざい。せいじ。せんきょ" },
+      { jp: "発表[はっぴょう] / 調査[ちょうさ] / 予定[よてい]", read: "happyou / chousa / yotei", id: "Pengumuman resmi / Survei & penyelidikan / Jadwal rencana", note: "Contoh: 「調査[ちょうさ]に よると、物価[ぶっか]が 上[あ]がるそうです」.", audio: "はっぴょう。ちょうさ。よてい" }
+    ]
+  },
+
+  /* ===== BAGIAN 1B: LAMPIRAN TATA BAHASA & KOSAKATA WAJIB MINNA NO NIHONGO II (4 MODUL) ===== */
+  {
+    id: "mnn2_ukuran_dan_satuan",
+    category: "buku_lampiran",
+    icon: "📏",
+    title: "Ukuran, Dimensi & Satuan Lanjutan (Bab 40 & 42)",
+    subtitle: "Kata benda dimensi (長[なが]さ・重[おも]さ・高[たか]さ・広[ひろ]さ) dan cara baca satuan panjang, berat, volume, suhu, & persen.",
+    summary: "Mengubah kata sifat-い menjadi kata benda ukuran cukup ganti akhiran ～い → ～さ (長[なが]い → 長[なが]さ). Tabel ini merangkum satuan fisik & angka yang paling sering keluar di soal dokkai/choukai N4.",
+    items: [
+      { jp: "長[なが]さ / 重[おも]さ / 高[たか]さ", read: "nagasa / omosa / takasa", id: "Panjang (m/cm) / Berat (kg/g) / Tinggi (m/cm)", note: "Rumus: [Kata Sifat-い hapus い] ＋ さ → kata benda ukuran (例[れい]: 高[たか]い → 高[たか]さ).", audio: "ながさ。おもさ。たかさ" },
+      { jp: "広[ひろ]さ / 深[ふか]さ / 速[はや]さ / 厚[あつ]さ", read: "hirosa / fukasa / hayasa / atsusa", id: "Luas area / Kedalaman / Kecepatan / Ketebalan", note: "Dipakai dalam kalimat tanya Bab 40: 「この プールは 深[ふか]さが どのくらい ありますか」.", audio: "ひろさ。ふかさ。はやさ。あつさ" },
+      { jp: "ミリ (mm) / センチ (cm) / メートル (m) / キロ (km)", read: "miri / senchi / meetoru / kiro", id: "Milimeter / Sentimeter / Meter / Kilometer", note: "Tanya panjang: 「何[なん]センチですか」. Awas: 1 km juga dibaca いちキロ (sama seperti 1 kg, bedakan dari konteks).", audio: "ミリ。センチ。メートル。キロ" },
+      { jp: "グラム (g) / キログラム (kg) / トン (t)", read: "guramu / kiroguramu / ton", id: "Gram / Kilogram / Ton", note: "Di supermarket Jepang, harga daging/buah sering ditulis per 100g (100グラムあたり).", audio: "グラム。キログラム。トン" },
+      { jp: "ミリリットル (ml) / リットル (l) / ㏄ (cc)", read: "miririttoru / rittoru / shii-shii", id: "Mililiter / Liter / Centimeter kubik (setara ml)", note: "Botol minum umum 500 ml dibaca ごひゃくミリリットル; bensin dihitung per リットル.", audio: "ミリリットル。リットル" },
+      { jp: "℃ (度[ど]) / マイナス (－)", read: "do / mainasu", id: "Derajat Celsius / Minus (di bawah nol)", note: "Contoh: 38.5℃ = さんじゅうはちてんごど; −3℃ = マイナスさんど.", audio: "ど。マイナスさんど" },
+      { jp: "％ (パーセント) / 割[わり] (10%)", read: "paasento / wari", id: "Persen / Persepuluh (1 wari = 10%, 2 wari = 20%, hangaku = 50%)", note: "Di supermarket sering tertulis 「3割[わり]引[び]き」 = diskon 30%!", audio: "パーセント。さんわりびき" },
+      { jp: "回[かい] / 倍[ばい] / 度[ど]", read: "kai / bai / do", id: "Kali (frekuensi) / Kali lipat (ganda) / Derajat atau kali", note: "Perubahan bunyi: 1回[いっかい], 6回[ろっかい], 8回[はっかい], 10回[じゅっかい]; 2倍[にばい] (2× lipat).", audio: "いっかい。にばい。いちど" },
+      { jp: "面積[めんせき] / ㎡ (平方[へいほう]メートル)", read: "menseki / heihou meetoru", id: "Luas wilayah / Meter persegi (m²)", note: "Wajib muncul di brosur apartemen bersama jumlah 畳[じょう] (tikar tatami).", audio: "めんせき。へいほうメートル" },
+      { jp: "時速[じそく] 〜キロ / 約[やく]〜 / 以内[いない]・以上[いじょう]・以下[いか]", read: "jisoku ~kiro / yaku~ / inai / ijou / ika", id: "Kecepatan ~km/jam / Kira-kira / Maksimal dalam · ≥ · ≤", note: "10日[とおか]以内[いない] berarti paling lambat dalam 10 hari (termasuk hari ke-10).", audio: "じそく。やく。いない。いじょう。いか" }
+    ]
+  },
+  {
+    id: "mnn2_pasangan_jidoshi_tadoshi",
+    category: "buku_lampiran",
+    icon: "⚖️",
+    title: "14 Pasangan Wajib 自動詞[じどうし] vs 他動詞[たどうし] (Bab 29–30)",
+    subtitle: "Daftar lengkap 14 pasangan kata kerja otomatis (partikel が) vs disengaja (partikel を) — jebakan nomor 1 di ujian JLPT N4.",
+    summary: "自動詞[じどうし] (intransitif) fokus pada benda & keadaan alami (partikel が ＋ ています), sedangkan 他動詞[たどうし] (transitif) fokus pada tindakan manusia (partikel を ＋ てあります). Hafalkan secara berpasangan!",
+    items: [
+      { jp: "開[あ]く [が] ↔ 開[あ]ける [を]", read: "aku ↔ akeru", id: "Terbuka (sendiri) ↔ Membuka (oleh orang)", note: "自動詞[じどうし]: ドアが 開[あ]いています (pintu dalam keadaan terbuka). 他動詞[たどうし]: ドアを 開[あ]けます.", audio: "あく。あける" },
+      { jp: "閉[し]まる [が] ↔ 閉[し]める [を]", read: "shimaru ↔ shimeru", id: "Tertutup ↔ Menutup", note: "自動詞[じどうし] berakhiran -aru sering punya pasangan 他動詞[たどうし] -eru.", audio: "しまる。しめる" },
+      { jp: "つく [が] ↔ つける [を]", read: "tsuku ↔ tsukeru", id: "Menyala (lampu/AC) ↔ Menyalakan", note: "Contoh: 「電気[でんき]が ついています」 (lampunya menyala).", audio: "つく。つける" },
+      { jp: "消[き]える [が] ↔ 消[け]す [を]", read: "kieru ↔ kesu", id: "Padam / hilang ↔ Memadamkan / menghapus", note: "Pasangan ini juga berlaku untuk tulisan papan tulis dan api kompor.", audio: "きえる。けす" },
+      { jp: "壊[こわ]れる [が] ↔ 壊[こわ]す [を]", read: "kowareru ↔ kowasu", id: "Rusak (alat/mesin/benda) ↔ Merusak", note: "Pola Bab 29: 「パソコンが 壊[こわ]れて しまいました」 (laptopnya rusak).", audio: "こわれる。こわす" },
+      { jp: "割[わ]れる [が] ↔ 割[わ]る [を]", read: "wareru ↔ waru", id: "Pecah (kaca/gelas/piring) ↔ Memecahkan", note: "Bentuk -reru hampir selalu 自動詞[じどうし] (terjadi), -su/-ru umumnya 他動詞[たどうし].", audio: "われる。わる" },
+      { jp: "折[お]れる [が] ↔ 折[お]る [を]", read: "oreru ↔ oru", id: "Patah (ranting/tulang/tangkai) ↔ Mematahkan / melipat", note: "Juga bisa dipakai untuk makna melipat kertas (折[お]り紙[がみ]).", audio: "おれる。おる" },
+      { jp: "破[やぶ]れる [が] ↔ 破[やぶ]る [を]", read: "yabureru ↔ yaburu", id: "Robek (kertas/baju/kantong) ↔ Merobek / melanggar aturan", note: "約束[やくそく]を 破[やぶ]る = mengingkari janji.", audio: "やぶれる。やぶる" },
+      { jp: "汚[よご]れる [が] ↔ 汚[よご]す [を]", read: "yogoreru ↔ yogosu", id: "Kotor (terkena noda) ↔ Mengotori", note: "Contoh: 「服[ふく]が 汚[よご]れています」 vs 「服[ふく]を 汚[よご]して しまいました」.", audio: "よごれる。よごす" },
+      { jp: "止[と]まる [が] ↔ 止[と]める [を]", read: "tomaru ↔ tomeru", id: "Berhenti (mobil/jam/mesin) ↔ Menghentikan / memarkir", note: "Sama-sama punya pasangan -aru ↔ -eru.", audio: "とまる。とめる" },
+      { jp: "直[なお]る [が] ↔ 直[なお]す [を]", read: "naoru ↔ naosu", id: "Membaik / sudah benar ↔ Memperbaiki / membetulkan", note: "Untuk sembuh dari sakit dipakai Kanji 治[なお]る / 治[なお]す.", audio: "なおる。なおす" },
+      { jp: "落[お]ちる [が] ↔ 落[お]とす [を]", read: "ochiru ↔ otosu", id: "Jatuh (sendiri) ↔ Menjatuhkan / menghilangkan", note: "財布[さいふ]を 落[お]とした = dompetku jatuh/hilang.", audio: "おちる。おとす" },
+      { jp: "見[み]つかる [が] ↔ 見[み]つける [を]", read: "mitsukaru ↔ mitsukeru", id: "Ketemu / ditemukan ↔ Menemukan / mencari sampai dapat", note: "Contoh: 「鍵[かぎ]が 見[み]つかりました」 (kuncinya sudah ketemu!).", audio: "みつかる。みつける" },
+      { jp: "始[はじ]まる [が] ↔ 始[はじ]める [を]", read: "hajimaru ↔ hajimeru", id: "Dimulai (acara/kelas) ↔ Memulai (seseorang memulai)", note: "Pasangan sejenis: 終[お]わる (selesai) · 変[か]わる ↔ 変[か]える (berubah ↔ mengubah).", audio: "はじまる。はじめる" }
+    ]
+  },
+  {
+    id: "mnn2_keigo_dan_memberi_menerima",
+    category: "buku_lampiran",
+    icon: "🙇",
+    title: "Matriks Keigo 4 Lapis & Memberi-Menerima (Bab 41, 49–50)",
+    subtitle: "Ringkasan satu tabel perubahan kata kerja spesial: 普通形[ふつうけい] ↔ 丁寧語[ていねいご] ↔ 尊敬語[そんけいご] (meninggikan lawan) ↔ 謙譲語[けんじょうご] (merendahkan diri).",
+    summary: "Aturan emas: 尊敬語[そんけいご] HANYA untuk aksi atasan/tamu/pelanggan; 謙譲語[けんじょうご] HANYA untuk aksi diri sendiri atau anggota perusahaan sendiri saat berbicara ke pihak luar/atasan. Jangan tertukar!",
+    items: [
+      { jp: "行[い]く・来[く]る・いる → いらっしゃる （尊[そん]） ／ 参[まい]る・おる （謙[けん]）", read: "iku/kuru/iru -> irassharu (sonkeigo) / mairu, oru (kenjougo)", id: "Pergi · Datang · Ada/berada", note: "尊[そん] = 尊敬語[そんけいご] (untuk atasan/tamu); 謙[けん] = 謙譲語[けんじょうご] (untuk diri sendiri). 参[まい]ります & おります juga sopan netral.", audio: "いらっしゃる。まいる。おる" },
+      { jp: "食[た]べる・飲[の]む → 召[め]し上[あ]がる （尊[そん]） ／ いただく （謙[けん]）", read: "taberu/nomu -> meshiagaru (sonkeigo) / itadaku (kenjougo)", id: "Makan · Minum", note: "Contoh ke tamu: 「どうぞ 召[め]し上[あ]がってください」. Diri sendiri: 「おいしく いただきました」.", audio: "めしあがる。いただく" },
+      { jp: "見[み]る → ご覧[らん]に なる （尊[そん]） ／ 拝見[はいけん]する （謙[けん]）", read: "miru -> goran ni naru (sonkeigo) / haiken suru (kenjougo)", id: "Melihat / membaca", note: "Contoh: 「資料[しりょう]を ご覧[らん]ください」 (Silakan lihat dokumennya) / 「メールを 拝見[はいけん]しました」.", audio: "ごらんになる。はいけんする" },
+      { jp: "言[い]う → おっしゃる （尊[そん]） ／ 申[もう]す （謙[けん]）", read: "iu -> ossharu (sonkeigo) / mousu (kenjougo)", id: "Berkata / bernama", note: "Perkenalan diri formal: 「〜と 申[もう]します」. Menyebut ucapan atasan: 「部長[ぶちょう]が おっしゃいました」.", audio: "おっしゃる。もうす" },
+      { jp: "する → なさる （尊[そん]） ／ いたす （謙[けん]）", read: "suru -> nasaru (sonkeigo) / itasu (kenjougo)", id: "Melakukan", note: "Ungkapan kerja wajib: 「確認[かくにん]いたします」 (Akan saya periksa).", audio: "なさる。いたす" },
+      { jp: "知[し]っている → ご存[ぞん]じ （尊[そん]） ／ 存[ぞん]じております （謙[けん]）", read: "shitte iru -> gozonji (sonkeigo) / zonjite orimasu (kenjougo)", id: "Mengetahui / kenal", note: "Untuk menjawab 'tidak tahu' secara sopan: 「存[ぞん]じません」 (bukan 知[し]りません).", audio: "ごぞんじ。ぞんじております" },
+      { jp: "聞[き]く・訪[たず]ねる → 伺[うかが]う （謙[けん]）", read: "kiku/tazuneru -> ukagau (kenjougo)", id: "Bertanya / mengunjungi (rumah atau kantor atasan/klien)", note: "Contoh: 「明日[あした] 10時[じ]に 伺[うかが]います」 (Besok jam 10 saya akan berkunjung).", audio: "うかがう" },
+      { jp: "会[あ]う → お目[め]に かかる （謙[けん]）", read: "au -> ome ni kakaru (kenjougo)", id: "Bertemu (dengan atasan/klien)", note: "Contoh: 「お目[め]に かかれて うれしいです」 (Senang dapat bertemu dengan Anda).", audio: "おめにかかる" },
+      { jp: "Rumus Umum: お ＋ [Vます hapus ます] ＋ に なる （尊[そん]） ／ ＋ する （謙[けん]）", read: "o + [V-masu stem] + ni naru (sonkeigo) / + suru (kenjougo)", id: "Pola sopan otomatis untuk kata kerja reguler", note: "Contoh: お持[も]ちになる (sonkeigo) vs お持[も]ちする (kenjougo); お待[ま]ちになる (sonkeigo) vs お待[ま]ちする (kenjougo).", audio: "おもちになる。おもちする。おまちする" },
+      { jp: "Memberi (dari saya): やる [bawah] · あげる [setara] · 差[さ]し上[あ]げる [atas]", read: "yaru / ageru / sashiageru", id: "Memberi kepada: anak/hewan · teman · atasan/orang tua", note: "Hati-hati: jangan pakai 差[さ]し上[あ]げる terlalu sering langsung di depan atasan karena kadang terasa menggurui; cukup pakai Vてさしあげましょうか → お〜しましょうか.", audio: "やる。あげる。さしあげる" },
+      { jp: "Menerima: もらう [biasa] · いただく [sopan/atasan]", read: "morau / itadaku", id: "Menerima dari orang lain (subjek = penerima + に/から)", note: "Bentuk jasa Bab 41: 「部長[ぶちょう]に 教[おし]えて いただきました」 (Diajari oleh Pak Manajer).", audio: "もらう。いただく" },
+      { jp: "Memberi (ke saya): くれる [biasa] · くださる [sopan/atasan]", read: "kureru / kudasaru", id: "Orang lain memberi kepada saya/keluarga saya", note: "Contoh jasa Bab 41: 「先生[せんせい]が 説明[せつめい]して くださいました」. Bentuk sopan permintaan: ～て ください.", audio: "くれる。くださる" }
+    ]
+  },
+  {
+    id: "mnn2_adverbia_dan_konjungsi",
+    category: "buku_lampiran",
+    icon: "🔗",
+    title: "14 Adverbia & Kata Sambung Wajib N4 (Bab 26–50)",
+    subtitle: "Kata keterangan (副詞[ふくし]) dan penghubung kalimat (接続詞[せつぞくし]) penentu nuansa dalam soal bacaan (Dokkai) & isi rumpang JLPT N4.",
+    summary: "Banyak soal pilihan ganda N4 sengaja menguji apakah adverbia tertentu cocok dengan bentuk negatif (例[れい]: ぜんぜん・あまり) atau perintah/keinginan (例[れい]: ぜひ). Hafalkan pasangannya!",
+    items: [
+      { jp: "ずいぶん", read: "zuibun", id: "Cukup banyak / lumayan sekali (biasanya perasaan terkejut akan perubahan)", note: "Contoh: 「ずいぶん 暖[あたた]かく なりましたね」 (Sudah jadi cukup hangat ya!).", audio: "ずいぶん" },
+      { jp: "はっきり", read: "hakkiri", id: "Dengan jelas & tegas (terlihat, terdengar, atau berbicara)", note: "Contoh: 「ここからは 富士山[ふじさん]が はっきり 見[み]えます」 (Bab 27).", audio: "はっきり" },
+      { jp: "やっと", read: "yatto", id: "Akhirnya (setelah usaha/menunggu lama — bernuansa lega)", note: "Contoh: 「やっと 仕事[しごと]が 終[お]わりました」 (Akhirnya selesai juga!).", audio: "やっと" },
+      { jp: "かなり", read: "kanari", id: "Cukup / lumayan jauh di atas rata-rata", note: "Lebih kuat daripada 少[すこ]し, sedikit di bawah とても.", audio: "かなり" },
+      { jp: "必[かなら]ず", read: "kanarazu", id: "Pasti / wajib tanpa gagal (aturan, janji, atau kejadian pasti)", note: "Contoh: 「明日[あした] 必[かなら]ず 連絡[れんらく]します」.", audio: "かならず" },
+      { jp: "絶対[ぜったい]に", read: "zettai ni", id: "Mutlak / sama sekali tidak boleh (+ negatif / larangan / tekad kuat)", note: "Contoh: 「ここには 絶対[ぜったい]に 入[はい]らないで ください」.", audio: "ぜったいに" },
+      { jp: "ぜひ", read: "zehi", id: "Sangat ingin / pastikan datang (selalu diikuti ～たい / ～てください / ～ましょう)", note: "Tidak boleh dipakai untuk fakta masa lalu biasa — wajib nuansa ajakan/keinginan.", audio: "ぜひ" },
+      { jp: "急[きゅう]に", read: "kyuu ni", id: "Tiba-tiba / mendadak", note: "Contoh: 「急[きゅう]に 雨[あめ]が 降[ふ]り出[だ]しました」.", audio: "きゅうに" },
+      { jp: "たいてい / ほとんど", read: "taitei / hotondo", id: "Biasanya (mayoritas) / Hampir seluruhnya (dengan negatif = hampir tidak)", note: "Contoh: 「週末[しゅうまつ]は たいてい 家[いえ]に います」 / 「ほとんど 残[のこ]って いません」.", audio: "たいてい。ほとんど" },
+      { jp: "たとえば", read: "tatoeba", id: "Sebagai contoh / misalnya", note: "Dipakai untuk memberi ilustrasi konkret setelah pernyataan umum.", audio: "たとえば" },
+      { jp: "それに", read: "sore ni", id: "Lagipula / tambahan lagi (menambah alasan searah)", note: "Pasangan akrab pola ～し、～し (Bab 28): 「安[やす]いし、それに おいしいです」.", audio: "それに" },
+      { jp: "それで", read: "sore de", id: "Karena itu / sehingga (akibat logis dari kalimat sebelumnya)", note: "Contoh: 「道[みち]が 混[こ]んで いました。それで 遅[おく]れました」.", audio: "それで" },
+      { jp: "すると", read: "suru to", id: "Lalu / maka segera setelah itu (kejadian yang tak terduga)", note: "Sering muncul dalam bacaan cerita: 「窓[まど]を 開[あ]けました。すると 鳥[とり]が 入[はい]って 来[き]ました」.", audio: "すると" },
+      { jp: "ところが / しかし", read: "tokoro ga / shikashi", id: "Akan tetapi / namun ternyata (berlawanan dari dugaan)", note: "Penanda perubahan arah utama pada teks Dokkai N4 — baca kalimat sesudahnya dengan teliti!", audio: "ところが。しかし" }
+    ]
+  },
+
+  /* ===== BAGIAN 2: PANDUAN SURVIVE & HIDUP DI JEPANG (11 MODUL LAMA — UTUH) ===== */
   {
     id: "rambu_publik_jepang",
     category: "rambu",
@@ -214,6 +456,76 @@ window.MNN_N4_REFERENCES = [
       { jp: "お世[せ]話[わ]になりました / これからもよろしくお願[ねが]いします", read: "osewa ni narimashita / korekara mo yoroshiku onegaishimasu", id: "Terima kasih banyak atas bantuan selama ini / Mohon kerja samanya terus ke depan", note: "Wajib saat pindah tempat kerja, lulus, atau mengucapkan salam perpisahan resmi.", audio: "おせわに なりました。これからも よろしく おねがいします" },
       { jp: "頑[がん]張[ば]りましょう！ / 応援[おうえん]しています", read: "ganbarimashou! / ouen shite imasu", id: "Ayo semangat berusaha bersama! / Saya selalu mendukung Anda!", note: "Hati-hati memakai 頑張[がんば]ってください ke orang yang sedang kelelahan berat/sakit — lebih baik pakai 応援[おうえん]しています atau 無理[むり]しないでね (jangan memaksakan diri).", audio: "がんばりましょう。おうえんしています" },
       { jp: "ご愁[しゅう]傷[しょう]様[さま]です / お見[み]舞[ま]い申[もう]し上[あ]げます", read: "goshuushousama desu / omimai moushiagemasu", id: "Turut berduka cita sedalam-dalamnya (kabar duka) / Semoga tabah & cepat pulih (musibah/sakit)", note: "Kata penting ketika rekan kerja atau kenalan Jepang mengalami musibah keluarga/bencana.", audio: "ごしゅうしょうさまです。おみまい もうしあげます" }
+    ]
+  },
+
+  /* ===== BAGIAN 2B: TAMBAHAN EKSTRA JLPT N4 / JFT A2 / KERJA SSW (3 MODUL) ===== */
+  {
+    id: "ekstra_onomatope_n4",
+    category: "komunikasi",
+    icon: "✨",
+    title: "Onomatope Wajib N4 (擬音語[ぎおんご]・擬態語[ぎたいご])",
+    subtitle: "14 kata ekspresi bunyi & keadaan yang sangat sering dipakai penutur asli Jepang di percakapan harian, anime, serta soal Choukai N4.",
+    summary: "Bahasa Jepang kaya akan kata tiruan keadaan (擬態語[ぎたいご]). Menguasai 14 kata inti ini membuat percakapan Anda langsung terdengar jauh lebih alami daripada sekadar terjemahan buku teks.",
+    items: [
+      { jp: "ぎりぎり", read: "girigiri", id: "Nyaris / mepet banget (waktu, uang, atau skor lulus)", note: "Contoh: 「終電[しゅうでん]に ぎりぎり 間[ま]に 合[あ]いました」 (nyaris ketinggalan kereta terakhir).", audio: "ぎりぎり" },
+      { jp: "ぴったり", read: "pittari", id: "Pas banget / cocok sempurna (ukuran, waktu, atau tebakan)", note: "Contoh: 「この 靴[くつ]は サイズが ぴったりです」.", audio: "ぴったり" },
+      { jp: "しっかり", read: "shikkari", id: "Dengan kuat, mantap, & sungguh-sungguh", note: "Contoh: 「朝[あさ]ごはんを しっかり 食[た]べて ください」.", audio: "しっかり" },
+      { jp: "はっきり", read: "hakkiri", id: "Dengan jelas & tegas (terlihat, terdengar, atau berbicara)", note: "Contoh: 「もっと はっきり 話[はな]して ください」.", audio: "はっきり" },
+      { jp: "ゆっくり", read: "yukkuri", id: "Pelan-pelan / santai tanpa terburu-buru", note: "Contoh: 「週末[しゅうまつ]は 家[いえ]で ゆっくり 休[やす]みました」.", audio: "ゆっくり" },
+      { jp: "びっくり (する)", read: "bikkuri (suru)", id: "Kaget / terkejut tiba-tiba", note: "Dipakai sangat sering di percakapan sehari-hari menggantikan 驚[おどろ]く.", audio: "びっくり" },
+      { jp: "がっかり (する)", read: "gakkari (suru)", id: "Kecewa / lesu karena tidak sesuai harapan", note: "Contoh: 「試験[しけん]に 落[お]ちて がっかりしました」.", audio: "がっかり" },
+      { jp: "うっかり (する)", read: "ukkari (suru)", id: "Tidak sengaja / teledor karena lengah", note: "Contoh: 「うっかり 約束[やくそく]を 忘[わす]れて しまいました」.", audio: "うっかり" },
+      { jp: "どんどん", read: "dondon", id: "Terus-menerus dengan cepat / makin maju", note: "Contoh: 「日本語[にほんご]が どんどん 上手[じょうず]に なりますね」.", audio: "どんどん" },
+      { jp: "だんだん", read: "dandan", id: "Sedikit demi sedikit / lama-kelamaan (bertahap)", note: "Contoh: 「秋[あき]に なって だんだん 涼[すず]しく なりました」.", audio: "だんだん" },
+      { jp: "ぺらぺら", read: "perapera", id: "Lancar banget (bahasa asing) / juga berarti tipis sekali (kertas/kain)", note: "Contoh: 「日本語[にほんご]が ぺらぺらですね」.", audio: "ぺらぺら" },
+      { jp: "ぐっすり", read: "gussuri", id: "Tidur nyenyak sekali (pulas)", note: "Contoh: 「疲[つか]れて いたので、ぐっすり 眠[ねむ]れました」.", audio: "ぐっすり" },
+      { jp: "いらいら (する)", read: "iraira (suru)", id: "Kesal / gelisah jengkel (mis. saat macet atau menunggu lama)", note: "Contoh: 「電車[でんしゃ]が 遅[おく]れて いらいらしました」.", audio: "いらいら" },
+      { jp: "どきどき (する)", read: "dokidoki (suru)", id: "Berdebar-debar (gugup, tegang sebelum wawancara, atau senang)", note: "Contoh: 「面接[めんせつ]の 前[まえ]は どきどきします」.", audio: "どきどき" }
+    ]
+  },
+  {
+    id: "ekstra_telepon_email_kerja",
+    category: "komunikasi",
+    icon: "📞",
+    title: "Bahasa Telepon, Chat & Email Kerja Dasar (電話[でんわ]・メール対応[たいおう])",
+    subtitle: "Ungkapan sopan wajib saat mengangkat telepon kantor, mengirim chat/email izin kerja, dan konfirmasi jadwal di perusahaan Jepang.",
+    summary: "Di dunia kerja Jepang, salam pembuka telepon dan email sangat baku. Gunakan template ini agar pesan Anda ke atasan, rekan, atau klien selalu terdengar profesional.",
+    items: [
+      { jp: "お世[せ]話[わ]に なって おります", read: "osewa ni natte orimasu", id: "Terima kasih atas kerja sama & dukungannya selama ini (pembuka email/telepon resmi)", note: "Wajib ditulis di baris pertama email bisnis atau saat telepon ke klien.", audio: "おせわに なって おります" },
+      { jp: "お電話[でんわ] ありがとうございます（〜株式会社[かぶしきがいしゃ]です）", read: "odenwa arigatou gozaimasu (~kabushiki gaisha desu)", id: "Terima kasih telah menelepon (PT ~ di sini)", note: "Di kantor JANGAN menjawab telepon dengan 「もしもし」 — sebutkan nama perusahaan lalu nama Anda.", audio: "おでんわ ありがとうございます" },
+      { jp: "少々[しょうしょう] お待[ま]ち ください", read: "shoushou omachi kudasai", id: "Mohon tunggu sebentar (lebih sopan dari ちょっと待[ま]ってください)", note: "Standar saat menyambungkan telepon atau memeriksa data pelanggan.", audio: "しょうしょう おまち ください" },
+      { jp: "折[お]り 返[かえ]し お電話[でんわ] いたします", read: "orikaeshi odenwa itashimasu", id: "Saya akan segera menelepon kembali", note: "Dipakai saat yang dicari sedang tidak ada di tempat atau Anda butuh waktu mengecek informasi.", audio: "おりかえし おでんわ いたします" },
+      { jp: "申[もう]し 訳[わけ] ございませんが、〜", read: "moushiwake gozaimasen ga, ~", id: "Mohon maaf sebesar-besarnya, tetapi… (pembuka penolakan/kabar buruk)", note: "Contoh: 「申[もう]し訳[わけ]ございませんが、担当者[たんとうしゃ]は 只今[ただいま] 席[せき]を 外[はず]しております」.", audio: "もうしわけ ございませんが" },
+      { jp: "承知[しょうち] いたしました", read: "shouchi itashimashita", id: "Baik, saya mengerti / laksanakan (sangat sopan ke atasan/klien)", note: "Hindari 「了解[りょうかい]しました」 ke atasan tinggi; gunakan 承知[しょうち]いたしました atau かしこまりました.", audio: "しょうち いたしました" },
+      { jp: "確認[かくにん] いたします", read: "kakunin itashimasu", id: "Akan segera saya periksa / konfirmasi", note: "Bentuk rendah hati (謙譲語[けんじょうご]) dari 確認[かくにん]します.", audio: "かくにん いたします" },
+      { jp: "ご連絡[れんらく] ありがとうございます", read: "gorenraku arigatou gozaimasu", id: "Terima kasih atas informasinya / telah menghubungi", note: "Pembuka balasan email atau chat LINE kantor yang sopan dan aman.", audio: "ごれんらく ありがとうございます" },
+      { jp: "添付[てんぷ] ファイルを ご確認[かくにん] ください", read: "tenpu fairu o gokakunin kudasai", id: "Mohon periksa file lampiran pada email ini", note: "Setelah kirim email dengan lampiran, selalu pastikan filenya tidak lupa terpasang.", audio: "てんぷファイルを ごかくにん ください" },
+      { jp: "体調不良[たいちょうふりょう]で 休[やす]ませて いただけますか / 遅刻[ちこく]しそうです", read: "taichou furyou de yasumasete itadakemasu ka / chikoku shisou desu", id: "Izin tidak masuk karena kurang sehat / Kemungkinan saya akan terlambat", note: "Untuk cuti berbayar, gunakan istilah 有給休暇[ゆうきゅうきゅうか] (disingkat 有給[ゆうきゅう]).", audio: "たいちょうふりょうで やすませて いただけますか。ちこくしそうです" },
+      { jp: "日程[にってい]の 調整[ちょうせい]を お願[ねが]い いたします", read: "nittei no chousei o onegai itashimasu", id: "Mohon kerja samanya untuk penyesuaian jadwal", note: "Berguna saat mengatur rapat, interview, atau tukar shift kerja.", audio: "にっていの ちょうせいを おねがい いたします" },
+      { jp: "引[ひ]き 続[つづ]き よろしく お願[ねが]い いたします", read: "hikitsuzuki yoroshiku onegai itashimasu", id: "Mohon kerja samanya terus ke depannya (salam penutup email kerja)", note: "Jauh lebih profesional untuk menutup email bisnis dibandingkan バイバイ atau またね.", audio: "ひきつづき よろしく おねがい いたします" }
+    ]
+  },
+  {
+    id: "ekstra_kasir_kafe_restoran",
+    category: "survive",
+    icon: "☕",
+    title: "Dialog Praktis Kasir, Kafe & Restoran Lanjutan (レジ・カフェ・飲食店[いんしょくてん])",
+    subtitle: "Pertanyaan cepat staf kasir (pajak 10% vs 8%, sendok/sumpit, bayar IC/QR) serta kalimat pesan makan & minta pantangan bahan.",
+    summary: "Di Jepang, pajak konsumsi makanan berbeda: makan di tempat (店内[てんない]) = 10%, sedangkan bawa pulang (お持[も]ち帰[かえ]り) = 8%. Kuasai dialog praktis berikut agar transaksi di kafe dan restoran mulus.",
+    items: [
+      { jp: "店内[てんない]で お召[め]し 上[あ]がりですか / お持[も]ち 帰[かえ]りですか", read: "tennai de omeshiagari desu ka / omochikaeri desu ka", id: "Makan di tempat (pajak 10%) atau bawa pulang / take-out (pajak 8%)?", note: "Jawab singkat: 「店内[てんない]で」 (di sini) atau 「持[も]ち帰[かえ]りで」 (bawa pulang).", audio: "てんないで おめしあがりですか。おもちかえりですか" },
+      { jp: "温[あたた]めますか", read: "atatamemasu ka", id: "Apakah makanannya ingin dihangatkan?", note: "Sering ditanyakan di konbini & kafe roti. Jawab: 「はい、お願[ねが]いします」 atau 「大丈夫[だいじょうぶ]です」.", audio: "あたためますか" },
+      { jp: "お箸[はし]は 何膳[なんぜん] お付[つ]け しますか / スプーン", read: "ohashi wa nanzen otsuke shimasu ka / supuun", id: "Perlu berapa pasang sumpit? / Sendok", note: "Jawab: 「一膳[いちぜん] お願[ねが]いします」 (1 pasang) atau 「いりません」 (tidak perlu).", audio: "おはしは なんぜん おつけしますか" },
+      { jp: "お支払[しはら]い 方法[ほうほう]: 現金[げんきん]・クレジットカード・交通系[こうつうけい]IC・バーコード決済[けっさい]", read: "oshiharai houhou: genkin / kurejitto kaado / koutsuukei IC / baakoodo kessai", id: "Metode bayar: Tunai · Kartu Kredit · Suica/PASMO · QR (PayPay dll.)", note: "Tinggal sebut metodenya: 「Suicaで」 atau 「カードで お願[ねが]いします」.", audio: "げんきん。クレジットカード。こうつうけいアイシー。バーコードけっさい" },
+      { jp: "レシートは ご利用[りよう]ですか", read: "reshiito wa goriyou desu ka", id: "Apakah Anda memerlukan struk belanja?", note: "Jawab: 「はい、お願[ねが]いします」 (ambil untuk catat pengeluaran/reimburse) atau 「いりません」.", audio: "レシートは ごりようですか" },
+      { jp: "お水[みず]（お冷[ひ]や）を お願[ねが]いします", read: "omizu (ohiya) o onegai shimasu", id: "Minta air putih (di restoran Jepang biasanya gratis)", note: "Di banyak restoran ramen/kafe, air putih sistem ambil sendiri (セルフサービス).", audio: "おみずを おねがいします" },
+      { jp: "お会計[かいけい]を お願[ねが]いします", read: "okaikei o onegai shimasu", id: "Minta bon / saya mau bayar", note: "Di Jepang umumnya tidak perlu memberi tip — bayar di kasir dekat pintu keluar dengan membawa kertas nomor meja.", audio: "おかいけいを おねがいします" },
+      { jp: "別々[べつべつ]で お願[ねが]いします / 一緒[いっしょ]で", read: "betsubetsu de onegai shimasu / issho de", id: "Bayar pisah masing-masing / Bayar gabung jadi satu", note: "Saat ramai di jam sibuk, sebagian restoran meminta 1 orang bayar dulu baru patungan di luar.", audio: "べつべつで おねがいします。いっしょで" },
+      { jp: "食[た]べ放題[ほうだい] / 飲[の]み放題[ほうだい]", read: "tabehoudai / nomihoudai", id: "Makan sepuasnya (All You Can Eat) / Minum sepuasnya (Free Flow)", note: "Selalu periksa batas waktu (通常[つうじょう] 90–120分[ぷん]) dan aturan sisa makanan.", audio: "たべほうだい。のみほうだい" },
+      { jp: "アレルギーが あります / 豚肉[ぶたにく]・アルコール抜[ぬ]きで お願[ねが]いします", read: "arerugii ga arimasu / butaniku / arukooru nuki de onegai shimasu", id: "Saya punya alergi / Tolong tanpa daging babi · tanpa alkohol", note: "Akhiran 抜[ぬ]き berarti 'tanpa bahan tersebut'. Selalu tanyakan juga soal kaldu atau bumbu masak.", audio: "アレルギーが あります。ぶたにく、アルコールぬきで おねがいします" },
+      { jp: "禁煙席[きんえんせき] / 個室[こしつ]", read: "kin'enseki / koshitsu", id: "Meja bebas rokok / Ruang privat (terpisah)", note: "Staf akan menanyakan jumlah tamu: 「何名様[なんめいさま]ですか」 (Berapa orang?).", audio: "きんえんせき。こしつ" },
+      { jp: "おすすめは 何[なん]ですか", read: "osusume wa nan desu ka", id: "Apa menu rekomendasi di sini?", note: "Kalimat sederhana yang sangat membantu saat daftar menu seluruhnya berkanji tanpa foto.", audio: "おすすめは なんですか" }
     ]
   }
 ];

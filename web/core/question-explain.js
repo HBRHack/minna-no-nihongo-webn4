@@ -50,7 +50,7 @@ export function renderOptionBreakdownHtml(q, pickedIdx, opts = {}) {
         ? String(q.optionExplains[idx] || "")
         : isCorrect
         ? String(q.explain || "Sesuai dengan pola tata bahasa dan konteks kalimat.")
-        : `Kurang tepat untuk konteks soal ini — bentuk yang tepat adalah 「${correctClean}」.`;
+        : `Kurang tepat untuk konteks soal ini — bentuk yang tepat adalah 「${correctJp || correctClean}」.`;
 
       const romHtml = showRomaji && romaji ? ` <span class="${escapeHtml(cls)}-romaji">(${escapeHtml(romaji)})</span>` : "";
       const idHtml =

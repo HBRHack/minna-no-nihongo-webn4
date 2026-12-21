@@ -47,6 +47,7 @@ import {
   orderSeenLeastFirst,
   recordSkillSessionScore,
   sanitizeKotobaRecallCount,
+  buildN4RefQuizDeck,
   shouldShowKotobaPromptEmoji,
   shouldShowKotobaQuizKanji,
   summarizeKotobaRecallAchievements,
@@ -635,14 +636,26 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
   assert.equal(sanitizePrefs({ kaiwaWithIntro: false }).kaiwaWithIntro, false);
   assert.equal(sanitizePrefs({}).kaiwaWithIntro, true);
 
-  // 4. Referensi Reset -> 10 Panduan Survive Jepang (Tanpa Kuis) + Kaiwa Casual Bab 26–50
+  // 4. Referensi: 12 Modul Resmi Buku Minna II + 11 Survive + 3 Ekstra N4/SSW + Kuis Interaktif
   const refPath = fileURLToPath(new URL("../web/data/referensi-n4.js", import.meta.url));
   const refSandbox = { window: {} };
   vm.runInNewContext(fs.readFileSync(refPath, "utf8"), refSandbox);
   const refs = refSandbox.window.MNN_N4_REFERENCES;
-  assert.equal(refs.length, 11, `Expected 11 survival guide modules, got ${refs.length}`);
-  assert.ok(Array.isArray(refSandbox.window.MNN_N4_REFERENSI) && refSandbox.window.MNN_N4_REFERENSI.length === 11);
+  assert.equal(refs.length, 26, `Expected 26 reference modules (12 Minna II + 11 survive + 3 ekstra), got ${refs.length}`);
+  assert.ok(Array.isArray(refSandbox.window.MNN_N4_REFERENSI) && refSandbox.window.MNN_N4_REFERENSI.length === 26);
   for (const keyId of [
+    "mnn2_toko_jasa_dan_kamar",
+    "mnn2_barang_hilang_dan_kerusakan",
+    "mnn2_bencana_dan_tas_darurat",
+    "mnn2_pendidikan_dan_kursus",
+    "mnn2_cuaca_dan_wisata",
+    "mnn2_memasak_dan_bumbu",
+    "mnn2_warisan_bahan_dan_sifat",
+    "mnn2_acara_tahunan_salon_berita",
+    "mnn2_ukuran_dan_satuan",
+    "mnn2_pasangan_jidoshi_tadoshi",
+    "mnn2_keigo_dan_memberi_menerima",
+    "mnn2_adverbia_dan_konjungsi",
     "rambu_publik_jepang",
     "baca_alamat_dan_pos_jepang",
     "baca_slip_gaji_pajak_bank",
@@ -653,16 +666,61 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
     "survive_sampah_apartemen_dan_etiket",
     "survive_kereta_konbini_dan_belanja",
     "klinik_apotek_dan_darurat_gempa",
-    "aisatsu_salam_dan_ucapan_wajib"
+    "aisatsu_salam_dan_ucapan_wajib",
+    "ekstra_onomatope_n4",
+    "ekstra_telepon_email_kerja",
+    "ekstra_kasir_kafe_restoran"
   ]) {
-    assert.ok(refs.some((r) => r.id === keyId), `Missing survival guide id: ${keyId}`);
+    assert.ok(refs.some((r) => r.id === keyId), `Missing reference id: ${keyId}`);
   }
   assert.deepEqual(
     [...new Set(refs.map((r) => r.category))].sort(),
-    ["administrasi", "komunikasi", "rambu", "survive"]
+    ["administrasi", "buku_hidup", "buku_lampiran", "komunikasi", "rambu", "survive"]
   );
   assert.ok(refs.every((r) => Array.isArray(r.items) && r.items.length >= 7));
-  assert.ok(refs.every((r) => !r.questions || r.questions.length === 0), "Referensi wajib bebas kuis (tanpa field questions)");
+  assert.ok(refs.every((r) => !r.questions || r.questions.length === 0), "Referensi data tetap tanpa field questions statis");
+  const assertNoBareKanji = (label, text) => {
+    const rest = String(text || "").replace(/[\u4e00-\u9faf々ヶ]+\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bad = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bad, `${label}: kanji tanpa furigana -> ${bad ? [...new Set(bad)].join(", ") : ""}`);
+  };
+  for (const r of refs.filter((x) => x.category.startsWith("buku_") || x.id.startsWith("ekstra_"))) {
+    assertNoBareKanji(`ref.${r.id}.title`, r.title);
+    assertNoBareKanji(`ref.${r.id}.subtitle`, r.subtitle);
+    assertNoBareKanji(`ref.${r.id}.summary`, r.summary);
+    for (const it of r.items) {
+      assertNoBareKanji(`ref.${r.id}.jp`, it.jp);
+      assertNoBareKanji(`ref.${r.id}.id`, it.id);
+      assertNoBareKanji(`ref.${r.id}.note`, it.note);
+    }
+  }
+  // Unit test buildN4RefQuizDeck (all, buku, topik tunggal)
+  const rngSeed = () => {
+    let s = 42;
+    return () => {
+      s = (s * 1664525 + 1013904223) % 4294967296;
+      return s / 4294967296;
+    };
+  };
+  const allDeck = buildN4RefQuizDeck(refs, { scope: "all", count: 20, direction: "mix", rng: rngSeed() });
+  assert.equal(allDeck.length, 20);
+  for (const q of allDeck) {
+    assert.equal(q.options.length, 4);
+    assert.equal(new Set(q.options.map((o) => o.label)).size, 4, `Opsi duplikat pada ${q.id}`);
+    assert.ok(q.correctIdx >= 0 && q.correctIdx < 4);
+    assert.ok(q.audio && q.explain);
+  }
+  const bukuIds = new Set(refs.filter((r) => r.category.startsWith("buku_")).map((r) => r.id));
+  const bukuDeck = buildN4RefQuizDeck(refs, { scope: "buku", count: 20, direction: "mix", rng: rngSeed() });
+  assert.equal(bukuDeck.length, 20);
+  assert.ok(bukuDeck.every((q) => bukuIds.has(q.refId)), "Deck buku wajib hanya dari modul buku_*");
+  const onoDeck = buildN4RefQuizDeck(refs, { scope: "ekstra_onomatope_n4", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(onoDeck.length, 10);
+  assert.ok(onoDeck.every((q) => q.refId === "ekstra_onomatope_n4" && q.options.length === 4));
+  const appSrc = fs.readFileSync(new URL("../web/app.js", import.meta.url), "utf8");
+  const mobSrc = fs.readFileSync(new URL("../web/mobile/mobile.js", import.meta.url), "utf8");
+  assert.match(appSrc, /data-ref-quiz-start=/);
+  assert.match(mobSrc, /data-mref-quiz-start=/);
 
   const casualPath = fileURLToPath(new URL("../web/data/kaiwa-casual-26-50.js", import.meta.url));
   const casualSandbox = { window: {} };
@@ -796,6 +854,18 @@ test("N4 Upgrade Engines: shuffle optionExplains lockstep, drill-engine, questio
   assert.doesNotMatch(brkNoId, /Arti X/);
   assert.match(brkNoId, /Alasan X/);
 
+  // Fallback alasan opsi salah harus tetap mempertahankan furigana <ruby>.
+  const brkFallback = renderOptionBreakdownHtml(
+    {
+      options: [{ jp: "食[た]べる" }, { jp: "飲[の]む" }],
+      answer: 1,
+      explain: "Minum yang tepat."
+    },
+    0,
+    { clsPrefix: "opt-exp" }
+  );
+  assert.match(brkFallback, /<ruby>飲<rt>の<\/rt><\/ruby>む/);
+
   // 4. store history cap & kanjiWrite progress + backward-compat import
   const p = createEmptyProfile({ id: "u_hist", name: "Tester" });
   recordKanjiWriteProgress(p, "漢", 2);
@@ -859,12 +929,33 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
   ]) {
     vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8"), sb);
   }
-  assert.equal(sb.window.MNN_N4_FONDASI.cards.length, 4);
-  for (const card of sb.window.MNN_N4_FONDASI.cards) {
+  const fd = sb.window.MNN_N4_FONDASI;
+  assert.equal(fd.categories.length, 4, "Fondasi N4 wajib memiliki 4 kategori tab");
+  const validFdCats = new Set(fd.categories.map((c) => c.id));
+  assert.equal(fd.cards.length, 8, "Fondasi N4 wajib memiliki 8 pilar");
+  const checkFdBareKanji = (label, text) => {
+    const rest = String(text || "").replace(/[\u4e00-\u9faf々ヶ]+\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bad = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bad, `${label}: kanji tanpa furigana -> ${bad ? [...new Set(bad)].join(", ") : ""}`);
+  };
+  for (const card of fd.cards) {
+    assert.ok(validFdCats.has(card.category), `Fondasi card ${card.id} category '${card.category}' tidak valid`);
     assert.ok(typeof card.why === "string" && card.why.trim().length > 0, `Fondasi card ${card.id} wajib punya why`);
     assert.ok(typeof card.analogy === "string" && card.analogy.trim().length > 0, `Fondasi card ${card.id} wajib punya analogy`);
     assert.ok(Array.isArray(card.nonExamples) && card.nonExamples.length >= 2, `Fondasi card ${card.id} wajib punya >= 2 nonExamples`);
     assert.ok(Array.isArray(card.miniCheck) && card.miniCheck.length >= 1, `Fondasi card ${card.id} wajib punya >= 1 miniCheck`);
+    checkFdBareKanji(`fd.${card.id}.title`, card.title);
+    checkFdBareKanji(`fd.${card.id}.summary`, card.summary);
+    for (const pt of card.points || []) checkFdBareKanji(`fd.${card.id}.pt.jp`, pt.jp);
+    for (const ex of card.examples || []) checkFdBareKanji(`fd.${card.id}.ex.jp`, ex.jp);
+    for (const ne of card.nonExamples || []) {
+      checkFdBareKanji(`fd.${card.id}.ne.rightJp`, ne.rightJp);
+      checkFdBareKanji(`fd.${card.id}.ne.wrongJp`, ne.wrongJp);
+    }
+    for (const mc of card.miniCheck || []) {
+      checkFdBareKanji(`fd.${card.id}.mc.promptJp`, mc.promptJp);
+      for (const opt of mc.options || []) checkFdBareKanji(`fd.${card.id}.mc.opt.jp`, opt.jp);
+    }
   }
   assert.equal(sb.window.MNN_N4_MENSETSU.questions.length, 20);
   assert.equal(sb.window.MNN_N4_KAIWA_SITUASI.length, 30);
@@ -1105,6 +1196,15 @@ test("N5 Parity Invariants: Round-Robin 0/N -> Ronde 2 (Kotoba & Bank), 8 Recall
     const deck = buildN4KanjiQuizDeck(catalog, catalog, mode, 4);
     assert.equal(deck.length, 4);
     assert.equal(deck.every((q) => q.options.length === 4 && q.answer >= 0 && q.answer < 4), true);
+    if (mode !== "mix") {
+      assert.equal(deck.every((q) => typeof q.explain === "string" && q.explain.length > 0), true);
+      if (mode === "jukugo") {
+        assert.ok(deck.some((q) => /\[[\u3040-\u309f]+\]/.test(q.explain) || /\([a-z\s-]+\)/i.test(q.explain)));
+      }
+      if (mode === "read" || mode === "meaning") {
+        assert.ok(deck.some((q) => q.explain.includes("Contoh:") || q.explain.includes("dibaca")));
+      }
+    }
   }
   recordKanjiReadProgress(prof, "見", true);
   assert.equal(prof.kanjiRead["見"].mastered, false);

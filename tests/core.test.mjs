@@ -25,6 +25,7 @@ import {
   buildKanjiQuizQuestions,
   buildKotobaHintState,
   buildKotobaKanaBlocks,
+  buildKotobaKanjiWriteWordGroups,
   buildKotobaMcqOptions,
   buildKotobaQuizQuestions,
   buildN4KanjiQuizDeck,
@@ -34,6 +35,8 @@ import {
   createFlashcardSession,
   createKotobaRetryRecord,
   evaluateKotobaAttempt,
+  extractKanjiAcceptedReadings,
+  extractUniqueWriteItemsFromWordGroups,
   filterN4KanjiQuizPool,
   getKotobaRecallBabStatus,
   getSkillSessions,
@@ -41,7 +44,10 @@ import {
   insertKotobaRetryOffset,
   isKotobaMcqOptionsValidForCard,
   isKotobaMeaningMatch,
+  isN4KanjiQuizInputCorrect,
   isRecallAnswerCorrect,
+  maskKanjiExampleForTest,
+  matchesN4KanjiCategory,
   norm,
   orderKotobaLeastSeen,
   orderSeenLeastFirst,
@@ -88,6 +94,7 @@ import {
   buildConjugationDrillQuestion,
   buildKanjiDrillQuestion,
   buildLoopedDeck,
+  evaluateMasteryRetry,
   filterKotobaPool,
   queueRequeueItem,
   sanitizeLoopTarget
@@ -100,6 +107,7 @@ import {
   detectN4Weaknesses,
   evaluateN4Achievements
 } from "../web/core/analytics-engine.js";
+import { MASTER_RUMUS_N4, filterMasterRumusTables } from "../web/core/master-rumus-n4.js";
 
 function createMemoryStorage() {
   const map = new Map();
@@ -636,13 +644,17 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
   assert.equal(sanitizePrefs({ kaiwaWithIntro: false }).kaiwaWithIntro, false);
   assert.equal(sanitizePrefs({}).kaiwaWithIntro, true);
 
-  // 4. Referensi: 12 Modul Resmi Buku Minna II + 11 Survive + 3 Ekstra N4/SSW + Kuis Interaktif
+  // 4. Referensi: 13 Modul Resmi Buku Minna II (incl. Tabel Sambung Kelas Kata) + 11 Survive + 3 Ekstra N4/SSW + Kuis Interaktif
   const refPath = fileURLToPath(new URL("../web/data/referensi-n4.js", import.meta.url));
   const refSandbox = { window: {} };
   vm.runInNewContext(fs.readFileSync(refPath, "utf8"), refSandbox);
   const refs = refSandbox.window.MNN_N4_REFERENCES;
-  assert.equal(refs.length, 26, `Expected 26 reference modules (12 Minna II + 11 survive + 3 ekstra), got ${refs.length}`);
-  assert.ok(Array.isArray(refSandbox.window.MNN_N4_REFERENSI) && refSandbox.window.MNN_N4_REFERENSI.length === 26);
+  assert.equal(refs.length, 27, `Expected 27 reference modules (13 Minna II + 11 survive + 3 ekstra), got ${refs.length}`);
+  assert.ok(Array.isArray(refSandbox.window.MNN_N4_REFERENSI) && refSandbox.window.MNN_N4_REFERENSI.length === 27);
+  assert.ok(refs.some((r) => r.id === "mnn2_tabel_sambung_kelas_kata"), "Wajib ada tabel sambungan kelas kata plain N4");
+  const keigoRef = refs.find((r) => r.id === "mnn2_keigo_dan_memberi_menerima");
+  const keigoBlob = (keigoRef?.items || []).map((i) => `${i.jp} ${i.read} ${i.note}`).join(" ");
+  assert.doesNotMatch(keigoBlob, /Vます|Vて/, "Rumus referensi keigo tidak boleh menyisakan singkatan Vます/Vて");
   for (const keyId of [
     "mnn2_toko_jasa_dan_kamar",
     "mnn2_barang_hilang_dan_kerusakan",
@@ -932,7 +944,8 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
   const fd = sb.window.MNN_N4_FONDASI;
   assert.equal(fd.categories.length, 4, "Fondasi N4 wajib memiliki 4 kategori tab");
   const validFdCats = new Set(fd.categories.map((c) => c.id));
-  assert.equal(fd.cards.length, 8, "Fondasi N4 wajib memiliki 8 pilar");
+  assert.equal(fd.cards.length, 9, "Fondasi N4 wajib memiliki 9 pilar (incl. Kelas Kata & Plain)");
+  assert.ok(fd.cards.some((c) => c.id === "kelas_kata_plain_n4"), "Wajib ada pilar kelas_kata_plain_n4");
   const checkFdBareKanji = (label, text) => {
     const rest = String(text || "").replace(/[\u4e00-\u9faf々ヶ]+\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
     const bad = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
@@ -1370,4 +1383,382 @@ test("Milestone A (v22 / N5 v65 Parity): Timer Stopwatch/Menit Bebas, Pembahasan
   const pickedTwo = [coreRaw[0].kanji, coreRaw[1].kanji];
   const quizCustom = filterN4KanjiQuizPool(combined, { scope: "custom", babFilter: "all", selectedChars: pickedTwo });
   assert.equal(quizCustom.length, 2);
+
+  // 5. Enriched 250 Core Kanji N4: cat valid, >= 2 contoh unik, & preservasi cat/coreBabCount di katalog gabungan
+  const validCats = new Set(["kerja", "benda", "sifat", "lain"]);
+  assert.equal(coreRaw.length, 250);
+  for (const k of coreRaw) {
+    assert.ok(validCats.has(k.cat), `${k.id} (${k.kanji}) wajib punya cat valid, dapat: ${k.cat}`);
+    assert.ok(Array.isArray(k.examples) && k.examples.length >= 2, `${k.id} (${k.kanji}) wajib punya >= 2 contoh`);
+    assert.equal(new Set(k.examples.map((e) => e.jp)).size, k.examples.length, `${k.id} (${k.kanji}) contoh duplikat`);
+  }
+  const coreCatalogItems = combined.filter((k) => k.isCore);
+  assert.ok(coreCatalogItems.every((k) => validCats.has(k.cat) && k.coreBabCount >= 1));
+  assert.ok(coreCatalogItems.some((k) => k.coreBabCount > 1), "Wajib ada kanji lintas-bab dengan coreBabCount > 1");
+  const todokuEntry = coreRaw.find((k) => k.id === "kn4_36_1");
+  assert.equal(todokuEntry?.on, "", "届 (Bab 36) tidak punya on'yomi Joyo umum (harus kosong seperti Bab 48)");
+});
+
+test("Angsuran #1: Keteraturan (ordered vs shuffle), Uji Tulis Terkunci anti-bocor, Mastered <=1 salah, & Core Only", () => {
+  // 1. buildLoopedDeck ordered vs shuffle
+  const seqItems = [{ id: 1 }, { id: 2 }, { id: 3 }, { id: 4 }];
+  const ordered2x = buildLoopedDeck(seqItems, 2, { order: "ordered" });
+  assert.deepEqual(
+    ordered2x.map((x) => x.id),
+    [1, 2, 3, 4, 1, 2, 3, 4],
+    "Mode ordered wajib menjaga urutan persis di setiap putaran"
+  );
+  assert.deepEqual(
+    ordered2x.map((x) => x._loopRound),
+    [1, 1, 1, 1, 2, 2, 2, 2]
+  );
+
+  // 2. maskKanjiExampleForTest bebas kanji target & bebas bracket markup
+  const masked1 = maskKanjiExampleForTest(
+    { jp: "届[とど]けます", romaji: "todokemasu", arti: "mengantarkan" },
+    "届"
+  );
+  assert.equal(masked1.maskedJp.includes("届"), false);
+  assert.equal(/\[|\]/.test(masked1.maskedJp), false);
+  assert.equal(masked1.maskedJp, "＿けます");
+  assert.equal(masked1.reading, "とどけます");
+  assert.equal(masked1.arti, "mengantarkan");
+
+  const masked2 = maskKanjiExampleForTest(
+    { jp: "{出発|しゅっぱつ}します", romaji: "shuppatsu shimasu", arti: "berangkat" },
+    "発"
+  );
+  assert.equal(masked2.maskedJp, "出＿します");
+  assert.equal(masked2.reading, "しゅっぱつします");
+
+  // 3. recordKanjiWriteProgress threshold ketat <= 1 salah (setara N5)
+  const prof = createEmptyProfile("p_kw_strict", "Tester", "teman");
+  const r2 = recordKanjiWriteProgress(prof, "届", 2);
+  assert.equal(r2.mastered, false, "Salah 2× belum dianggap mastered (wajib <=1)");
+  const r1 = recordKanjiWriteProgress(prof, "届", 1);
+  assert.equal(r1.mastered, true, "Salah 1× wajib dianggap mastered");
+  assert.equal(r1.bestMistakes, 1);
+
+  // 4. tagCoreN4KanjiEntries coreBabCount & matchesN4KanjiCategory
+  const tagged = tagCoreN4KanjiEntries([
+    { id: "t1", bab: 28, kanji: "届", on: "", kun: "とど(ける)", arti: "mengirim", cat: "kerja", examples: [{ jp: "届[とど]けます", arti: "mengirim" }] },
+    { id: "t2", bab: 26, kanji: "貯", on: "チョ", kun: "", arti: "menabung", cat: "kerja", examples: [{ jp: "貯金[ちょきん]", arti: "tabungan" }] },
+    { id: "t3", bab: 30, kanji: "具", on: "グ", kun: "", arti: "alat", cat: "benda", examples: [{ jp: "道具[どうぐ]", arti: "alat" }] },
+    { id: "t4", bab: 42, kanji: "具", on: "グ", kun: "", arti: "bahan/alat", cat: "benda", examples: [{ jp: "家具[かぐ]", arti: "perabot" }] },
+    { id: "t5", bab: 32, kanji: "熱", on: "ネツ", kun: "あつ(い)", arti: "panas", cat: "sifat", examples: [{ jp: "熱[あつ]い", arti: "panas" }] }
+  ]);
+  assert.equal(tagged.find((k) => k.id === "t3").coreBabCount, 2);
+  assert.equal(tagged.find((k) => k.id === "t1").coreBabCount, 1);
+  assert.equal(matchesN4KanjiCategory(tagged[0], "kerja"), true);
+  assert.equal(matchesN4KanjiCategory(tagged[0], "benda"), false);
+  assert.equal(matchesN4KanjiCategory(tagged[1], "on_only"), true);
+  assert.equal(matchesN4KanjiCategory(tagged[0], "on_only"), false);
+  assert.equal(matchesN4KanjiCategory(tagged[2], "lintas_bab"), true);
+  assert.equal(matchesN4KanjiCategory(tagged[0], "lintas_bab"), false);
+
+  // 5. buildN4KanjiQuizDeck ordered, pool_first, & locked mode
+  const quizDeck = buildN4KanjiQuizDeck(tagged, tagged, "mix", 5, {
+    order: "ordered",
+    distractorMode: "pool_first",
+    practiceMode: "locked"
+  });
+  assert.equal(quizDeck.length, 4);
+  assert.deepEqual(
+    quizDeck.map((q) => q.bab),
+    [26, 28, 30, 32],
+    "Mode ordered wajib mengurutkan soal unik Bab 26 -> 32"
+  );
+  for (const q of quizDeck) {
+    assert.equal(q.practiceMode, "locked");
+    assert.equal(q.options.length, 4);
+    assert.equal(new Set(q.options.map((o) => o.text)).size, 4);
+  }
+});
+
+test("Angsuran #2: Isian Murni/Campur, Mastery Retry 2x, Per-Word Kotoba Grouping, & Zero Duplikasi", () => {
+  // 1. evaluateMasteryRetry: salah -> wrong_retry -> 1/2 confirm_retry -> 2/2 graduated
+  const rMap = {};
+  const s0 = evaluateMasteryRetry(rMap, "届:read", true, { needClean: 2, maxRequeues: 5 });
+  assert.equal(s0.stage, "first_try_ok");
+  assert.equal(s0.shouldRequeue, false);
+
+  const s1 = evaluateMasteryRetry(rMap, "発:read", false, { needClean: 2, maxRequeues: 5 });
+  assert.equal(s1.stage, "wrong_retry");
+  assert.equal(s1.shouldRequeue, true);
+  assert.equal(s1.gap, 2);
+
+  const s2 = evaluateMasteryRetry(rMap, "発:read", true, { needClean: 2, maxRequeues: 5 });
+  assert.equal(s2.stage, "confirm_retry");
+  assert.equal(s2.shouldRequeue, true);
+  assert.equal(s2.cleanCount, 1);
+
+  const s3 = evaluateMasteryRetry(rMap, "発:read", true, { needClean: 2, maxRequeues: 5 });
+  assert.equal(s3.stage, "graduated");
+  assert.equal(s3.shouldRequeue, false);
+  assert.equal(rMap["発:read"].masteredAfterWrong, true);
+
+  // maxRequeues cap
+  const capMap = {};
+  for (let i = 0; i < 2; i++) evaluateMasteryRetry(capMap, "cap:1", false, { maxRequeues: 2 });
+  const capped = evaluateMasteryRetry(capMap, "cap:1", false, { maxRequeues: 2 });
+  assert.equal(capped.stage, "capped");
+  assert.equal(capped.shouldRequeue, false);
+
+  // 2. queueRequeueItem anti-duplikat
+  const qArr = [{ itemKey: "発:read" }, { itemKey: "出:read" }, { itemKey: "届:read" }];
+  queueRequeueItem(qArr, 0, { itemKey: "発:read" }, 2);
+  queueRequeueItem(qArr, 0, { itemKey: "発:read" }, 2);
+  assert.equal(qArr.filter((x) => x._requeued && x.itemKey === "発:read").length, 1, "Tidak boleh menumpuk duplikat _requeued");
+
+  // 3. extractKanjiAcceptedReadings & isN4KanjiQuizInputCorrect
+  const acc = extractKanjiAcceptedReadings({ on: "トド", kun: "とど(く)・とど(ける)", primaryReading: "とどく" });
+  assert.ok(acc.includes("とど") && acc.includes("とどく") && acc.includes("とどける"));
+  assert.equal(isN4KanjiQuizInputCorrect({ mode: "read", acceptedReadings: acc }, "todoku"), true);
+  assert.equal(isN4KanjiQuizInputCorrect({ mode: "read", acceptedReadings: acc }, "とどける"), true);
+  assert.equal(isN4KanjiQuizInputCorrect({ mode: "read", acceptedReadings: acc }, "トドク"), true);
+  assert.equal(isN4KanjiQuizInputCorrect({ mode: "read", acceptedReadings: acc }, "たべる"), false);
+  assert.equal(isN4KanjiQuizInputCorrect({ mode: "meaning", meaningRaw: "mengantarkan, melapor" }, "mengantarkan"), true);
+  assert.equal(isN4KanjiQuizInputCorrect({ mode: "meaning", meaningRaw: "mengantarkan, melapor" }, "tidur"), false);
+
+  // 4. buildN4KanjiQuizDeck zero-duplikasi karakter + answerFormat input/mix
+  const dupPool = [
+    { id: "d1", bab: 26, kanji: "具", on: "グ", kun: "", arti: "alat", examples: [{ jp: "道具[どうぐ]", arti: "alat" }] },
+    { id: "d2", bab: 42, kanji: "具", on: "グ", kun: "", arti: "perabot", examples: [{ jp: "家具[かぐ]", arti: "perabot" }] },
+    { id: "d3", bab: 28, kanji: "届", on: "", kun: "とど(ける)", arti: "mengantarkan", examples: [{ jp: "届[とど]けます", arti: "mengantarkan" }] },
+    { id: "d4", bab: 31, kanji: "発", on: "ハツ", kun: "", arti: "berangkat", examples: [{ jp: "出発[しゅっぱつ]", arti: "berangkat" }] },
+    { id: "d5", bab: 32, kanji: "熱", on: "ネツ", kun: "あつ(い)", arti: "panas", examples: [{ jp: "熱[あつ]い", arti: "panas" }] }
+  ];
+  const mixDeck = buildN4KanjiQuizDeck(dupPool, dupPool, "mix", "all", { order: "ordered", answerFormat: "mix" });
+  assert.equal(mixDeck.length, 4, "具 duplikat wajib dideduplikasi sehingga hanya 4 soal unik");
+  assert.equal(new Set(mixDeck.map((q) => q.kanji)).size, 4);
+  assert.deepEqual(mixDeck.map((q) => q.qFormat), ["mcq", "input", "mcq", "input"]);
+  assert.ok(mixDeck.every((q) => typeof q.itemKey === "string" && q.displayAnswer));
+
+  const inpDeck = buildN4KanjiQuizDeck(dupPool, dupPool, "read", 2, { answerFormat: "input" });
+  assert.ok(inpDeck.every((q) => q.qFormat === "input" && Array.isArray(q.acceptedReadings) && q.acceptedReadings.length > 0));
+
+  // 5. buildKotobaKanjiWriteWordGroups & extractUniqueWriteItemsFromWordGroups zero-duplikasi
+  const sampleWords = [
+    { id: "w1", bab: 31, kanji: "出発[しゅっぱつ]します", kana: "しゅっぱつします", romaji: "shuppatsu shimasu", arti: "berangkat" },
+    { id: "w1", bab: 31, kanji: "出発[しゅっぱつ]します", kana: "しゅっぱつします", romaji: "shuppatsu shimasu", arti: "berangkat" },
+    { id: "w2", bab: 31, kanji: "発表[はっぴょう]します", kana: "はっぴょうします", romaji: "happyou shimasu", arti: "mengumumkan" }
+  ];
+  const groups = buildKotobaKanjiWriteWordGroups(sampleWords);
+  assert.equal(groups.length, 2, "Kata duplikat wajib dideduplikasi");
+  const flatUnique = extractUniqueWriteItemsFromWordGroups(groups);
+  assert.deepEqual(flatUnique.map((x) => x.kanji), ["出", "発", "表"], "Karakter 発 tidak boleh duplikat di deck tulis");
+});
+
+test("Angsuran #3: Master Rumus Cepat N4 (6 tabel, 100% furigana, filter) & PWA/Apple Touch PNG Icons", async () => {
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+
+  // 1. MASTER_RUMUS_N4: 6 tabel, zero bare kanji, zero Vます/Vて
+  assert.equal(MASTER_RUMUS_N4.tables.length, 6);
+  const checkNoBare = (lbl, txt) => {
+    const rest = String(txt || "").replace(/[\u4e00-\u9faf々ヶ]+\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bad = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bad, `${lbl}: kanji tanpa furigana -> ${bad ? [...new Set(bad)].join(", ") : ""}`);
+    assert.doesNotMatch(String(txt || ""), /Vます|Vて/, `${lbl}: tidak boleh ada singkatan Vます/Vて`);
+  };
+  checkNoBare("takeaway", MASTER_RUMUS_N4.takeaway);
+  for (const [ti, tbl] of MASTER_RUMUS_N4.tables.entries()) {
+    checkNoBare(`tbl[${ti}].heading`, tbl.heading);
+    for (const [hi, h] of tbl.headers.entries()) checkNoBare(`tbl[${ti}].headers[${hi}]`, h);
+    for (const [ri, row] of tbl.rows.entries()) {
+      for (const [ci, cell] of row.entries()) checkNoBare(`tbl[${ti}].rows[${ri}][${ci}]`, cell);
+    }
+  }
+
+  // 2. filterMasterRumusTables
+  assert.equal(filterMasterRumusTables(MASTER_RUMUS_N4, { tableIdx: "all", query: "" }).length, 6);
+  const onlyKeigo = filterMasterRumusTables(MASTER_RUMUS_N4, { tableIdx: 1 });
+  assert.equal(onlyKeigo.length, 1);
+  assert.match(onlyKeigo[0].heading, /敬語/);
+  const byQuery = filterMasterRumusTables(MASTER_RUMUS_N4, { query: "ばかり" });
+  assert.ok(byQuery.length >= 1 && byQuery.every((t) => t.rows.length >= 1));
+
+  // 3. PNG icons header + exact IHDR dimensions
+  const expectedIcons = [
+    ["apple-touch-icon.png", 180, 180],
+    ["icon-192.png", 192, 192],
+    ["icon-512.png", 512, 512],
+    ["icon-maskable-512.png", 512, 512]
+  ];
+  const pngSig = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  for (const [name, w, h] of expectedIcons) {
+    const p = fileURLToPath(new URL(`../web/icons/${name}`, import.meta.url));
+    const buf = fs.readFileSync(p);
+    assert.ok(buf.subarray(0, 8).equals(pngSig), `${name} wajib PNG valid`);
+    assert.equal(buf.readUInt32BE(16), w, `${name} lebar wajib ${w}`);
+    assert.equal(buf.readUInt32BE(20), h, `${name} tinggi wajib ${h}`);
+  }
+
+  // 4. HTML apple-touch-icon, manifests, & sw.js precache
+  for (const rel of ["../web/index.html", "../web/mobile/index.html", "../web/mobile/ujian-akhir/index.html", "../web/jft/index.html"]) {
+    const html = fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+    assert.match(html, /apple-touch-icon\.png/, `${rel} wajib memuat apple-touch-icon.png`);
+  }
+  for (const rel of ["../web/manifest.webmanifest", "../web/mobile/manifest.webmanifest"]) {
+    const man = JSON.parse(fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8"));
+    const srcs = (man.icons || []).map((i) => i.src);
+    assert.ok(srcs.some((s) => s.includes("icon-192.png")));
+    assert.ok(srcs.some((s) => s.includes("icon-512.png")));
+    assert.ok(srcs.some((s) => s.includes("icon-maskable-512.png")));
+  }
+  const swSrc = fs.readFileSync(fileURLToPath(new URL("../web/sw.js", import.meta.url)), "utf8");
+  for (const token of ["apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "master-rumus-n4.js"]) {
+    assert.ok(swSrc.includes(token), `sw.js wajib precache ${token}`);
+  }
+});
+
+test("Kurasi Emoji Kotoba N4: 1.036 entri terisi semua & 0 duplikat emoji per bab (Bab 26–50)", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { fileURLToPath } = await import("node:url");
+
+  const files = [
+    "../web/data/kotoba-26-30.js",
+    "../web/data/kotoba-31-35.js",
+    "../web/data/kotoba-36-40.js",
+    "../web/data/kotoba-41-45.js",
+    "../web/data/kotoba-46-50.js",
+    "../web/data/kotoba-tambahan-42-46.js",
+    "../web/data/kotoba-tambahan-47-50.js"
+  ];
+  const sandbox = { window: {} };
+  for (const rel of files) {
+    const p = fileURLToPath(new URL(rel, import.meta.url));
+    vm.runInNewContext(fs.readFileSync(p, "utf8"), sandbox, { filename: rel });
+  }
+  const map = sandbox.window.MNN_N4_KOTOBA;
+  assert.ok(map && typeof map === "object", "MNN_N4_KOTOBA wajib tersedia");
+
+  let total = 0;
+  const missing = [];
+  const dupes = [];
+  for (let b = 26; b <= 50; b++) {
+    const list = map[String(b)] || [];
+    assert.ok(list.length > 0, `Kotoba Bab ${b} tidak boleh kosong`);
+    const seen = new Map();
+    for (const item of list) {
+      total += 1;
+      const em = typeof item.emoji === "string" ? item.emoji.trim() : "";
+      if (!em) {
+        missing.push(`${b}:${item.id}`);
+        continue;
+      }
+      if (seen.has(em)) {
+        dupes.push(`Bab ${b} ${em}: ${seen.get(em)} & ${item.id}`);
+      } else {
+        seen.set(em, item.id);
+      }
+    }
+  }
+  assert.equal(total, 1036, `Total entri kotoba N4 wajib 1036, dapat ${total}`);
+  assert.deepEqual(missing, [], `Entri tanpa emoji: ${missing.join(", ")}`);
+  assert.deepEqual(dupes, [], `Duplikat emoji dalam satu bab: ${dupes.join("; ")}`);
+});
+
+test("Lab Konjugasi N4 Upgrade: formulaTable tertata, 3 contoh/item, fix ukemi #0, furigana 100%, & bab valid", () => {
+  assert.equal(N4_CONJUGATION_LABS.length, 7);
+  const checkNoBareAndNoAbbr = (label, text) => {
+    const raw = String(text || "");
+    const rest = raw.replace(/[\u4e00-\u9faf々ヶ]+\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bad = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bad, `${label}: kanji tanpa furigana -> ${bad ? [...new Set(bad)].join(", ") : ""}`);
+    assert.doesNotMatch(raw, /Vます|V-ます|V-辞書形|Vて/, `${label}: tidak boleh ada singkatan Vます/V-ます/V-辞書形/Vて`);
+  };
+
+  for (const lab of N4_CONJUGATION_LABS) {
+    checkNoBareAndNoAbbr(`lab.${lab.id}.title`, lab.title);
+    checkNoBareAndNoAbbr(`lab.${lab.id}.badge`, lab.badge);
+    checkNoBareAndNoAbbr(`lab.${lab.id}.summary`, lab.summary);
+    assert.ok(Array.isArray(lab.formulaTable) && lab.formulaTable.length >= 4, `lab.${lab.id} wajib punya >=4 baris formulaTable`);
+    lab.formulaTable.forEach((row, ri) => {
+      assert.ok(row.group && row.rule && row.example, `lab.${lab.id}.formulaTable[${ri}] wajib lengkap`);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.formulaTable[${ri}].group`, row.group);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.formulaTable[${ri}].rule`, row.rule);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.formulaTable[${ri}].example`, row.example);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.formulaTable[${ri}].trap`, row.trap);
+    });
+    assert.equal(lab.items.length, 8, `lab.${lab.id} wajib punya 8 item`);
+    lab.items.forEach((item, ii) => {
+      checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].masu`, item.masu);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].targetForm`, item.targetForm);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].ruleNote`, item.ruleNote);
+      assert.ok(item.changeRule?.step && item.changeRule?.from && item.changeRule?.to, `lab.${lab.id}.items[${ii}].changeRule wajib lengkap`);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].changeRule.step`, item.changeRule.step);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].changeRule.from`, item.changeRule.from);
+      checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].changeRule.to`, item.changeRule.to);
+      assert.equal(item.derived.length, 3, `lab.${lab.id}.items[${ii}] wajib punya tepat 3 contoh derived`);
+      item.derived.forEach((ex, ei) => {
+        assert.ok(ex.label && ex.jp && ex.romaji && ex.id, `lab.${lab.id}.items[${ii}].derived[${ei}] wajib lengkap`);
+        checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].derived[${ei}].label`, ex.label);
+        checkNoBareAndNoAbbr(`lab.${lab.id}.items[${ii}].derived[${ei}].jp`, ex.jp);
+      });
+    });
+  }
+
+  const ukemi = N4_CONJUGATION_LABS.find((l) => l.id === "ukemi");
+  assert.equal(ukemi.items[0].masu, "踏[ふ]みます");
+
+  const pool = buildConjugationDrillPool([]);
+  assert.equal(pool.length, 56);
+  for (const entry of pool) {
+    assert.ok(Number.isInteger(entry.bab) && entry.bab >= 26 && entry.bab <= 50, `entry.bab invalid: ${entry.bab}`);
+    const q = buildConjugationDrillQuestion(entry, pool, { hideClue: true });
+    assert.doesNotMatch(`${q.prompt} ${q.sub} ${q.quickAnswer}`, /undefined/);
+  }
+});
+
+test("5 Fitur Umum Esensial N5 -> N4: theme-color, status bar, Exit Modal, shortcuts, Mobile Backup & Swipe", async () => {
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const desktopHtml = readRel("../web/index.html");
+  assert.match(desktopHtml, /apple-mobile-web-app-status-bar-style/);
+  assert.match(desktopHtml, /exitExamModalBackdrop/);
+
+  for (const rel of [
+    "../web/core/theme-boot.js",
+    "../web/app.js",
+    "../web/mobile/mobile.js",
+    "../web/jft/jft.js",
+    "../web/mobile/ujian-akhir/ujian-akhir.js"
+  ]) {
+    assert.match(readRel(rel), /meta\[name="theme-color"\]/, `${rel} wajib sinkronisasi meta[name="theme-color"]`);
+  }
+
+  const appSrc = readRel("../web/app.js");
+  assert.equal(appSrc.includes("window.confirm("), false, "app.js tidak boleh memakai window.confirm()");
+  assert.match(appSrc, /openExitExamModal/);
+  assert.match(appSrc, /e\.key === " "/);
+  assert.match(appSrc, /\["1", "2", "3", "4"\]\.includes\(e\.key\)/);
+  assert.match(appSrc, /btnNextLabDrill/);
+  assert.match(appSrc, /data-ref-quiz-next/);
+
+  const mobSrc = readRel("../web/mobile/mobile.js");
+  for (const token of [
+    "buildProfileBackupJson",
+    "validateImportPayload",
+    "btnMobExportJson",
+    "mImportJsonInput",
+    "attachMobileFlashSwipe",
+    "m-stamp-ok"
+  ]) {
+    assert.ok(mobSrc.includes(token), `mobile.js wajib memuat ${token}`);
+  }
+  assert.equal(mobSrc.includes("Situasi: ${sitDone}/10"), false, "mobile.js tidak boleh hardcode /10 untuk Situasi Kaiwa");
+  assert.match(readRel("../web/jft/index.html"), /apple-mobile-web-app-status-bar-style/);
+
+  const vm = await import("node:vm");
+  const refSb = { window: {} };
+  vm.runInNewContext(readRel("../web/data/referensi-n4.js"), refSb);
+  const konjMod = (refSb.window.MNN_N4_REFERENCES || []).find((r) => r.id === "mnn2_adverbia_dan_konjungsi");
+  assert.ok(konjMod && konjMod.items.length === 14);
+  konjMod.items.forEach((it, i) => {
+    assert.match(it.note || "", /「.+」/, `mnn2_adverbia_dan_konjungsi item #${i} (${it.jp}) wajib memuat contoh kalimat 「...」`);
+  });
 });

@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261221-n4-v27";
+const CACHE_VERSION = "20261221-n4-v28";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */
@@ -57,6 +57,11 @@ const PRECACHE_URLS = [
   `./app.js?v=${CACHE_VERSION}`,
   `./core/boot-watchdog.js?v=${CACHE_VERSION}`,
   `./icons/icon.svg?v=${CACHE_VERSION}`,
+  `./icons/icon-192.png?v=${CACHE_VERSION}`,
+  `./icons/icon-512.png?v=${CACHE_VERSION}`,
+  `./icons/icon-maskable-512.png?v=${CACHE_VERSION}`,
+  `./icons/apple-touch-icon.png?v=${CACHE_VERSION}`,
+  `./core/master-rumus-n4.js?v=${CACHE_VERSION}`,
   `./data/bootstrap.js?v=${CACHE_VERSION}`,
   `./data/modul-26-30.js?v=${CACHE_VERSION}`,
   `./data/modul-31-35.js?v=${CACHE_VERSION}`,

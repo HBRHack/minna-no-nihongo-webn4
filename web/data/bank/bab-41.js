@@ -170,7 +170,7 @@ window.MNN_N4_BANK[41] = [
       2
     ],
     "badge": "Bab 41 · Kosakata 下[さ]げます",
-    "prompt": "テレビの 音[おと]が 大[おお]きすぎますから、もう少し ＿＿＿＿ ください。",
+    "prompt": "テレビの 音[おと]が 大[おお]きすぎますから、もう少[すこ]し ＿＿＿＿ ください。",
     "promptRomaji": "Terebi no oto ga ookisugimasu kara, mou sukoshi ____ kudasai.",
     "sub": "Pilih kata kerja Bab 41 yang berarti 'menurunkan' atau mengecilkan volume.",
     "options": [
@@ -2370,7 +2370,7 @@ window.MNN_N4_BANK[41] = [
       2
     ],
     "badge": "Bab 41 · Bunpou V-て くださいませんか",
-    "prompt": "すみませんが、少し 寒[さむ]いので、冷房[れいぼう]の 温度[おんど]を 1度[いちど] 上[あ]げて ＿＿＿＿。",
+    "prompt": "すみませんが、少[すこ]し 寒[さむ]いので、冷房[れいぼう]の 温度[おんど]を 1度[いちど] 上[あ]げて ＿＿＿＿。",
     "promptRomaji": "Sumimasen ga, sukoshi samui node, reibou no ondo o ichido agete ____.",
     "sub": "Meminta tolong dengan sangat sopan kepada orang di ruangan agar menaikkan suhu AC.",
     "options": [

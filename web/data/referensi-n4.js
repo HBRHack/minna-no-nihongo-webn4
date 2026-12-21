@@ -210,8 +210,8 @@ window.MNN_N4_REFERENCES = [
       { jp: "知[し]っている → ご存[ぞん]じ （尊[そん]） ／ 存[ぞん]じております （謙[けん]）", read: "shitte iru -> gozonji (sonkeigo) / zonjite orimasu (kenjougo)", id: "Mengetahui / kenal", note: "Untuk menjawab 'tidak tahu' secara sopan: 「存[ぞん]じません」 (bukan 知[し]りません).", audio: "ごぞんじ。ぞんじております" },
       { jp: "聞[き]く・訪[たず]ねる → 伺[うかが]う （謙[けん]）", read: "kiku/tazuneru -> ukagau (kenjougo)", id: "Bertanya / mengunjungi (rumah atau kantor atasan/klien)", note: "Contoh: 「明日[あした] 10時[じ]に 伺[うかが]います」 (Besok jam 10 saya akan berkunjung).", audio: "うかがう" },
       { jp: "会[あ]う → お目[め]に かかる （謙[けん]）", read: "au -> ome ni kakaru (kenjougo)", id: "Bertemu (dengan atasan/klien)", note: "Contoh: 「お目[め]に かかれて うれしいです」 (Senang dapat bertemu dengan Anda).", audio: "おめにかかる" },
-      { jp: "Rumus Umum: お ＋ [Vます hapus ます] ＋ に なる （尊[そん]） ／ ＋ する （謙[けん]）", read: "o + [V-masu stem] + ni naru (sonkeigo) / + suru (kenjougo)", id: "Pola sopan otomatis untuk kata kerja reguler", note: "Contoh: お持[も]ちになる (sonkeigo) vs お持[も]ちする (kenjougo); お待[ま]ちになる (sonkeigo) vs お待[ま]ちする (kenjougo).", audio: "おもちになる。おもちする。おまちする" },
-      { jp: "Memberi (dari saya): やる [bawah] · あげる [setara] · 差[さ]し上[あ]げる [atas]", read: "yaru / ageru / sashiageru", id: "Memberi kepada: anak/hewan · teman · atasan/orang tua", note: "Hati-hati: jangan pakai 差[さ]し上[あ]げる terlalu sering langsung di depan atasan karena kadang terasa menggurui; cukup pakai Vてさしあげましょうか → お〜しましょうか.", audio: "やる。あげる。さしあげる" },
+      { jp: "Rumus Umum: お ＋ [Kata Kerja bentuk ます tanpa ます] ＋ に なる （尊[そん]） ／ ＋ する （謙[けん]）", read: "o + [Kata Kerja akar masu] + ni naru (sonkeigo) / + suru (kenjougo)", id: "Pola sopan otomatis untuk kata kerja reguler", note: "Contoh: お持[も]ちになる (sonkeigo) vs お持[も]ちする (kenjougo); お待[ま]ちになる (sonkeigo) vs お待[ま]ちする (kenjougo).", audio: "おもちになる。おもちする。おまちする" },
+      { jp: "Memberi (dari saya): やる [bawah] · あげる [setara] · 差[さ]し上[あ]げる [atas]", read: "yaru / ageru / sashiageru", id: "Memberi kepada: anak/hewan · teman · atasan/orang tua", note: "Hati-hati: jangan pakai 差[さ]し上[あ]げる terlalu sering langsung di depan atasan karena kadang terasa menggurui; cukup pakai [Kata Kerja bentuk て] さしあげましょうか → お ＋ [Kata Kerja bentuk ます tanpa ます] ＋ しましょうか.", audio: "やる。あげる。さしあげる" },
       { jp: "Menerima: もらう [biasa] · いただく [sopan/atasan]", read: "morau / itadaku", id: "Menerima dari orang lain (subjek = penerima + に/から)", note: "Bentuk jasa Bab 41: 「部長[ぶちょう]に 教[おし]えて いただきました」 (Diajari oleh Pak Manajer).", audio: "もらう。いただく" },
       { jp: "Memberi (ke saya): くれる [biasa] · くださる [sopan/atasan]", read: "kureru / kudasaru", id: "Orang lain memberi kepada saya/keluarga saya", note: "Contoh jasa Bab 41: 「先生[せんせい]が 説明[せつめい]して くださいました」. Bentuk sopan permintaan: ～て ください.", audio: "くれる。くださる" }
     ]
@@ -227,17 +227,35 @@ window.MNN_N4_REFERENCES = [
       { jp: "ずいぶん", read: "zuibun", id: "Cukup banyak / lumayan sekali (biasanya perasaan terkejut akan perubahan)", note: "Contoh: 「ずいぶん 暖[あたた]かく なりましたね」 (Sudah jadi cukup hangat ya!).", audio: "ずいぶん" },
       { jp: "はっきり", read: "hakkiri", id: "Dengan jelas & tegas (terlihat, terdengar, atau berbicara)", note: "Contoh: 「ここからは 富士山[ふじさん]が はっきり 見[み]えます」 (Bab 27).", audio: "はっきり" },
       { jp: "やっと", read: "yatto", id: "Akhirnya (setelah usaha/menunggu lama — bernuansa lega)", note: "Contoh: 「やっと 仕事[しごと]が 終[お]わりました」 (Akhirnya selesai juga!).", audio: "やっと" },
-      { jp: "かなり", read: "kanari", id: "Cukup / lumayan jauh di atas rata-rata", note: "Lebih kuat daripada 少[すこ]し, sedikit di bawah とても.", audio: "かなり" },
+      { jp: "かなり", read: "kanari", id: "Cukup / lumayan jauh di atas rata-rata", note: "Lebih kuat daripada 少[すこ]し, sedikit di bawah とても. Contoh: 「今日[きょう]は かなり 寒[さむ]いですね」 (Hari ini lumayan dingin ya!).", audio: "かなり" },
       { jp: "必[かなら]ず", read: "kanarazu", id: "Pasti / wajib tanpa gagal (aturan, janji, atau kejadian pasti)", note: "Contoh: 「明日[あした] 必[かなら]ず 連絡[れんらく]します」.", audio: "かならず" },
       { jp: "絶対[ぜったい]に", read: "zettai ni", id: "Mutlak / sama sekali tidak boleh (+ negatif / larangan / tekad kuat)", note: "Contoh: 「ここには 絶対[ぜったい]に 入[はい]らないで ください」.", audio: "ぜったいに" },
-      { jp: "ぜひ", read: "zehi", id: "Sangat ingin / pastikan datang (selalu diikuti ～たい / ～てください / ～ましょう)", note: "Tidak boleh dipakai untuk fakta masa lalu biasa — wajib nuansa ajakan/keinginan.", audio: "ぜひ" },
+      { jp: "ぜひ", read: "zehi", id: "Sangat ingin / pastikan datang (selalu diikuti ～たい / ～てください / ～ましょう)", note: "Tidak boleh dipakai untuk fakta masa lalu biasa — wajib nuansa ajakan/keinginan. Contoh: 「今度[こんど] ぜひ 遊[あそ]びに 来[き]て ください」 (Lain kali pastikan mampir main ya!).", audio: "ぜひ" },
       { jp: "急[きゅう]に", read: "kyuu ni", id: "Tiba-tiba / mendadak", note: "Contoh: 「急[きゅう]に 雨[あめ]が 降[ふ]り出[だ]しました」.", audio: "きゅうに" },
       { jp: "たいてい / ほとんど", read: "taitei / hotondo", id: "Biasanya (mayoritas) / Hampir seluruhnya (dengan negatif = hampir tidak)", note: "Contoh: 「週末[しゅうまつ]は たいてい 家[いえ]に います」 / 「ほとんど 残[のこ]って いません」.", audio: "たいてい。ほとんど" },
-      { jp: "たとえば", read: "tatoeba", id: "Sebagai contoh / misalnya", note: "Dipakai untuk memberi ilustrasi konkret setelah pernyataan umum.", audio: "たとえば" },
+      { jp: "たとえば", read: "tatoeba", id: "Sebagai contoh / misalnya", note: "Dipakai untuk memberi ilustrasi konkret setelah pernyataan umum. Contoh: 「日本[にほん]の 料理[りょうり]、たとえば すしや 天[てん]ぷらが 好[す]きです」.", audio: "たとえば" },
       { jp: "それに", read: "sore ni", id: "Lagipula / tambahan lagi (menambah alasan searah)", note: "Pasangan akrab pola ～し、～し (Bab 28): 「安[やす]いし、それに おいしいです」.", audio: "それに" },
       { jp: "それで", read: "sore de", id: "Karena itu / sehingga (akibat logis dari kalimat sebelumnya)", note: "Contoh: 「道[みち]が 混[こ]んで いました。それで 遅[おく]れました」.", audio: "それで" },
       { jp: "すると", read: "suru to", id: "Lalu / maka segera setelah itu (kejadian yang tak terduga)", note: "Sering muncul dalam bacaan cerita: 「窓[まど]を 開[あ]けました。すると 鳥[とり]が 入[はい]って 来[き]ました」.", audio: "すると" },
-      { jp: "ところが / しかし", read: "tokoro ga / shikashi", id: "Akan tetapi / namun ternyata (berlawanan dari dugaan)", note: "Penanda perubahan arah utama pada teks Dokkai N4 — baca kalimat sesudahnya dengan teliti!", audio: "ところが。しかし" }
+      { jp: "ところが / しかし", read: "tokoro ga / shikashi", id: "Akan tetapi / namun ternyata (berlawanan dari dugaan)", note: "Penanda perubahan arah utama pada teks Dokkai N4 — baca kalimat sesudahnya dengan teliti! Contoh: 「天気[てんき]が いいと 思[おも]いました。ところが、急[きゅう]に 雨[あめ]が 降[ふ]りました」.", audio: "ところが。しかし" }
+    ]
+  },
+  {
+    id: "mnn2_tabel_sambung_kelas_kata",
+    category: "buku_lampiran",
+    icon: "🧩",
+    title: "Tabel Sambungan Kelas Kata (Plain / Bentuk Biasa) N4",
+    subtitle: "Panduan anti-bingung cara menyambung Kata Kerja, Kata Benda (+ の / な / だ), Kata Sifat-い, Kata Sifat-な, & Kata Keterangan ke seluruh pola Bab 26–50.",
+    summary: "Bila rumus terasa singkat, gunakan tabel ini: cek jenis katanya dulu (Kata Kerja / Kata Benda / Kata Sifat-い / Kata Sifat-な / Kata Keterangan), lalu lihat apakah ia wajib memakai partikel の, な, だ, atau dipangkas い/ます.",
+    items: [
+      { jp: "Kata Kerja — Bentuk Biasa (Plain): 書[か]く / 書[か]かない / 書[か]いた / 書[か]かなかった", read: "kaku / kakanai / kaita / kakanakatta", id: "Positif kamus · Negatif ない · Lampau た · Negatif lampau なかった", note: "Dipakai langsung sebelum んだ/んです, と, らしい, そう (kabar), よう, はず, のに, ので, ために (khusus kamus), dan なら.", audio: "かく。かかない。かいた。かかなかった" },
+      { jp: "Kata Kerja — Akar ます & Bentuk て: 書[か]き(ます) / 書[か]いて", read: "kaki(masu) / kaite", id: "Akar ます (buang ます) & Bentuk て", note: "Akar ます dipakai untuk ～ながら, ～やすい/～にくい, ～すぎます, ～そう (visual), serta お～になります / お～します. Bentuk て dipakai untuk ～てみる/～ておく/～てしまう/～てあげる/～てくれる/～てもらう.", audio: "かき。かいて" },
+      { jp: "Kata Benda ＋ の: 日本[にほん]の / 休[やす]みの ために・ようです・はずです", read: "Nihon no / yasumi no tame ni, you desu, hazu desu", id: "Kata Benda wajib memakai の sebelum kata benda lain, ために, ようです, はずです, とおりに, dan あとで", note: "Jangan lupakan の! Salah: 休[やす]みようです / 健康[けんこう]ために → Benar: 休[やす]みのようです / 健康[けんこう]のために.", audio: "やすみの ために。やすみの ようです。やすみの はずです" },
+      { jp: "Kata Benda ＋ な vs ＋ だ vs langsung (tanpa だ/の)", read: "yasumi na noni / yasumi da sou desu / yasumi rashii desu", id: "＋ な (sebelum ので/のに/んです) · ＋ だ (sebelum そう kabar) · langsung (sebelum らしい/なら)", note: "Jebakan nomor 1 N4: 休[やす]みなので / 休[やす]みなのに / 休[やす]みなんだ (pakai な!), 休[やす]みだそうです (pakai だ!), 休[やす]みらしいです / 休[やす]みなら (tanpa な/だ!).", audio: "やすみなので。やすみなのに。やすみだそうです。やすみらしいです" },
+      { jp: "Kata Sifat-い (Bentuk Biasa): 高[たか]い / 高[たか]くない / 高[たか]かった / 高[たか]くなかった", read: "takai / takakunai / takakatta / takakunakatta", id: "Langsung tanpa だ sebelum んです, ので, のに, そう (kabar), よう, らしい, はず, なら", note: "Khusus ～そう (visual) & ～さ (ukuran): pangkas い! Contoh: おいしそう, 高[たか]さ. Pengecualian いい → よさそう (visual) & よければ (syarat ば), tetapi いいそうです (kabar).", audio: "たかい。たかくない。たかかった。たかくなかった" },
+      { jp: "Kata Sifat-な ＋ な vs ＋ だ vs pangkas な", read: "shizuka na / shizuka da sou / shizuka sou", id: "＋ な (sebelum Kata Benda/ので/のに/んです/よう/はず) · ＋ だ (sebelum そう kabar) · pangkas な (sebelum そう visual/らしい/なら)", note: "Bandingkan 静[しず]かそうです (kelihatannya tenang = visual, buang な) vs 静[しず]かだそうです (katanya tenang = kabar, tambah だ) vs 静[しず]かなのに (padahal tenang = tambah な).", audio: "しずかな。しずかだそうです。しずかそうです" },
+      { jp: "Kata Keterangan (副詞[ふくし]) & Pasangan Wajib Kalimat", read: "zenzen / amari / zehi / yatto / kanarazu / zettai ni", id: "Posisi umumnya sebelum Kata Kerja / Kata Sifat yang diterangkan (tanpa partikel の/な/だ)", note: "Hafalkan pasangannya: ぜんぜん・あまり・ほとんど (+ negatif), ぜひ (+ ～たい/～てください/～ましょう), 絶対[ぜったい]に (+ negatif/larangan/tekad), やっと (+ lampau lega).", audio: "ぜんぜん。あまり。ぜひ。やっと。かならず。ぜったいに" },
+      { jp: "Bonus: Mengubah Kata Sifat → Kata Keterangan (Cara Melakukan)", read: "hayai -> hayaku / shizuka -> shizuka ni", id: "Kata Sifat-い (い → く) · Kata Sifat-な (＋ に) ＋ Kata Kerja", note: "Contoh: 早[はや]く 走[はし]ります (berlari dengan cepat) · 静[しず]かに 話[はな]します (berbicara dengan tenang) · 丁寧[ていねい]に 書[か]きます (menulis dengan rapi).", audio: "はやく はしります。しずかに はなします。ていねいに かきます" }
     ]
   },
 

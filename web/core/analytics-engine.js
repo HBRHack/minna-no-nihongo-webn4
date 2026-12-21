@@ -82,7 +82,7 @@ export function computeN4SkillPillars(profile, totals = {}) {
   const dkAttempted = dkEntries.length > 0;
   const dkPct = dkAttempted ? Math.round(avg(dkEntries) * 0.7 + Math.round((dkEntries.length / BAB_RANGE.TOTAL) * 100) * 0.3) : 0;
 
-  // 5. Kaiwa (Buku Formal + Kasual + 10 Situasi Nyata)
+  // 5. Kaiwa (Buku Formal + Kasual + 30 Situasi Nyata)
   const kwQuizEntries = Object.values(p.kaiwaQuiz || {})
     .map((v) => Number(v?.bestPct))
     .filter((n) => Number.isFinite(n));

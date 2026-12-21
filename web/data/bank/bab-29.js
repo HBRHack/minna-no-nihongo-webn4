@@ -3878,7 +3878,7 @@ window.MNN_N4_BANK[29] = [
       2
     ],
     "badge": "Jebakan N4 · Bab 29",
-    "prompt": "Jebakan 割れます vs 折れます vs 破れます vs 壊れます! Manakah pasangan benda dan kata kerja yang SALAH?",
+    "prompt": "Jebakan 割[わ]れます vs 折[お]れます vs 破[やぶ]れます vs 壊[こわ]れます! Manakah pasangan benda dan kata kerja yang SALAH?",
     "promptRomaji": "Temukan satu kolokasi yang salah di antara keempat opsi.",
     "sub": "Cocokkan jenis kerusakan dengan sifat benda yang tepat.",
     "options": [

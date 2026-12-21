@@ -569,7 +569,7 @@ window.MNN_N4_BANK[33] = [
       2
     ],
     "badge": "Bab 33 · Kosakata ボール & 洗濯機[せんたくき]",
-    "prompt": "公園[こうえん]で 子どもたちが ＿＿＿＿を 投[な]げて 遊[あそ]んで います。",
+    "prompt": "公園[こうえん]で 子[こ]どもたちが ＿＿＿＿を 投[な]げて 遊[あそ]んで います。",
     "promptRomaji": "Kouen de kodomotachi ga ____ o nagete asonde imasu.",
     "sub": "Pilih kata benda yang tepat untuk objek kata kerja 投[な]げます di taman.",
     "options": [

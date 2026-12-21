@@ -1287,7 +1287,7 @@
       2
     ],
     "badge": "Bab 44 · Kosakata 美容院[びよういん] (Ed. 2)",
-    "prompt": "週末[しゅうまつ]に ＿＿＿＿ へ 行[い]って、髪[かみ]を 少[すこ]し 短[みじか]く 切って もらいます。",
+    "prompt": "週末[しゅうまつ]に ＿＿＿＿ へ 行[い]って、髪[かみ]を 少[すこ]し 短[みじか]く 切[き]って もらいます。",
     "promptRomaji": "Shuumatsu ni ____ e itte, kami o sukoshi mijikaku kitte moraimasu.",
     "sub": "Pilih kosakata Edisi 2 yang berarti 'salon kecantikan / salon rambut'.",
     "options": [
@@ -1886,7 +1886,7 @@
       2
     ],
     "badge": "Bab 44 · Bunpou KS-な + すぎます",
-    "prompt": "夜[よる]の 図書館[としょかん]は ＿＿＿＿、少し 寂[さび]しい 気[き]が しました。",
+    "prompt": "夜[よる]の 図書館[としょかん]は ＿＿＿＿、少[すこ]し 寂[さび]しい 気[き]が しました。",
     "promptRomaji": "Yoru no toshokan wa ____, sukoshi sabishii ki ga shimashita.",
     "sub": "Gabungkan KS-な 静[しず]か［な］ dengan すぎて.",
     "options": [
@@ -2606,7 +2606,7 @@
       2
     ],
     "badge": "Bab 44 · Bunpou KS-な + に します",
-    "prompt": "お客様[きゃくさま]が 来[く]る 前に、リビングを ＿＿＿＿ しました。",
+    "prompt": "お客様[きゃくさま]が 来[く]る 前[まえ]に、リビングを ＿＿＿＿ しました。",
     "promptRomaji": "O-kyakusama ga kuru mae ni, ribingu o ____ shimashita.",
     "sub": "Pilih perubahan KS-な きれい［な］ di depan しました.",
     "options": [
@@ -2646,7 +2646,7 @@
       2
     ],
     "badge": "Bab 44 · Bunpou KS-な + に します",
-    "prompt": "赤ちゃんが 寝[ね]て いますから、どうぞ ＿＿＿＿ して ください。",
+    "prompt": "赤[あか]ちゃんが 寝[ね]て いますから、どうぞ ＿＿＿＿ して ください。",
     "promptRomaji": "Akachan ga nete imasu kara, douzo ____ shite kudasai.",
     "sub": "Ubah KS-な 静[しず]か［な］ di depan して ください.",
     "options": [

@@ -3,8 +3,8 @@
  * Seluruh kanji pada field teks memakai format furigana ketat 漢字[かな]; field audio bersih untuk TTS.
  */
 window.MNN_N4_FONDASI = {
-  title: "Fondasi Lanjutan JLPT N4 — 8 Pilar Konjugasi, Keigo, Pengandaian & Konektor",
-  subtitle: "Rangkuman visual terstruktur Bab 26–50: 6 konjugasi inti + matriks 4 waktu (positif, negatif, lampau, negatif lampau), 尊敬語[そんけいご] vs 謙譲語[けんじょうご], memberi-menerima 3 level, 自動詞[じどうし] vs 他動詞[たどうし], 4 pengandaian, aspek/dugaan, & adverbia/penghubung.",
+  title: "Fondasi Lanjutan JLPT N4 — 9 Pilar Kelas Kata Plain, Konjugasi, Keigo, Pengandaian & Konektor",
+  subtitle: "Rangkuman visual terstruktur Bab 26–50: panduan sambungan Bentuk Biasa/Plain (Kata Kerja · Kata Benda + の/な/だ · Kata Sifat-い · Kata Sifat-な · Kata Keterangan), 6 konjugasi inti + matriks 4 waktu, 尊敬語[そんけいご] vs 謙譲語[けんじょうご], memberi-menerima 3 level, 自動詞[じどうし] vs 他動詞[たどうし], 4 pengandaian, aspek/dugaan, & adverbia/penghubung.",
   categories: [
     { id: "konjugasi", label: "⚙️ Konjugasi & Waktu", desc: "6 konjugasi inti N4 & matriks 4 waktu (positif, negatif, lampau, negatif lampau)." },
     { id: "pasangan_keigo", label: "🤝 自動詞[じどうし]・他動詞[たどうし] & Keigo", desc: "Pasangan otomatis vs sengaja, Keigo 4 lapis, dan memberi-menerima 3 level sosial." },
@@ -638,8 +638,8 @@ window.MNN_N4_FONDASI = {
       summary: "Banyak pelajar hafal bentuk dasar N4 (potensial, pasif, kausatif, ～てしまう, ～ておく, ～つもり, ～はず), tapi bingung saat diminta mengubahnya ke bentuk negatif lampau (～ませんでした / ～なかった).",
       why: "Di soal Dokkai dan Choukai N4, hampir separuh kalimat menguji perubahan waktu & penyangkalan ('tadi belum sempat saya siapkan', 'kemarin tidak jadi datang', 'tidak bolehnya dulu...'). Tanpa matriks 4 waktu yang jelas, telinga akan terkecoh oleh akhiran negatif lampau.",
       analogy: "Anggap setiap pola N4 memiliki 1 'buntut pengendali waktu'. Begitu bentuk N4 sudah terbentuk (seperti 書[か]ける atau 書[か]かれる), ia berubah persis seperti Kata Kerja Golongan II (る→ます/ません/ました/ませんでした). Untuk ～つもり dan ～はず, buntutnya adalah です/ではありません/でした/ではありませんでした.",
-      formula: "Verba N4 (～る): ～ます / ～ません / ～ました / ～ませんでした ｜ Nomina/Pola (～つもり・～はず): です / ではありません / でした / ではありませんでした",
-      formulaRomaji: "Verba N4 (-ru): -masu / -masen / -mashita / -masen deshita | Nomina/Pola (-tsumori/-hazu): desu / dewa arimasen / deshita / dewa arimasen deshita",
+      formula: "Kata Kerja N4 (～る): ～ます / ～ません / ～ました / ～ませんでした ｜ Kata Benda/Pola (～つもり・～はず): です / ではありません / でした / ではありませんでした",
+      formulaRomaji: "Kata Kerja N4 (-ru): -masu / -masen / -mashita / -masen deshita | Kata Benda/Pola (-tsumori/-hazu): desu / dewa arimasen / deshita / dewa arimasen deshita",
       formulaId: "Kunci semua bentuk N4: ubah ke bentuk baru dulu, lalu kendalikan 4 waktu (kini/negatif/lampau/negatif lampau) dari buntut terakhirnya.",
       subFormulas: [
         {
@@ -762,7 +762,7 @@ window.MNN_N4_FONDASI = {
       id: "memberi_menerima_3level",
       category: "pasangan_keigo",
       badge: "Pilar 6 · Memberi & Menerima 3 Level",
-      title: "Peta Memberi-Menerima 3 Level Sosial & Jasa (Vて〜 · Bab 41)",
+      title: "Peta Memberi-Menerima 3 Level Sosial & Jasa ([Kata Kerja Bentuk て]〜 · Bab 41)",
       summary: "Pengembangan dari N5 Bab 7 & 24 menuju 3 tingkat sosial (bawah / setara / atas) dan penerapannya untuk jasa (～て 差[さ]し上[あ]げます・～て いただきます・～て くださいます).",
       why: "Orang Jepang sangat sensitif pada arah pemberian dan status sosial. Mengatakan 「部長[ぶちょう]に あげました」 terdengar kurang sopan, sedangkan memakai くれる untuk aksi diri sendiri membuat kalimat jadi terbalik total.",
       analogy: "Bayangkan panah 3 warna: Panah KELUAR dari 'saya' (saya memberi → やる/あげる/差[さ]し上[あ]げる), Panah MASUK dari luar ke 'saya' (orang lain memberi → くれる/くださる), dan Panah TERIMA dengan 'saya' sebagai subjek yang mendapat untung (もらう/いただく).",
@@ -772,8 +772,8 @@ window.MNN_N4_FONDASI = {
       subFormulas: [
         {
           label: "Rumus Jasa 3 Arah (Bab 41)",
-          jp: "[Saya] は [Orang] に Vて あげます / 差[さ]し上[あ]げます ｜ [Orang] が [Saya] に Vて くれます / くださいます ｜ [Saya] は [Orang] に Vて もらいます / いただきます",
-          romaji: "[Saya] wa [Orang] ni V-te agemasu/sashiagemasu | [Orang] ga [Saya] ni V-te kuremasu/kudasaimasu | [Saya] wa [Orang] ni V-te moraimasu/itadakimasu",
+          jp: "[Saya] は [Orang] に [Kata Kerja Bentuk て] ＋ あげます / 差[さ]し上[あ]げます ｜ [Orang] が [Saya] に [Kata Kerja Bentuk て] ＋ くれます / くださいます ｜ [Saya] は [Orang] に [Kata Kerja Bentuk て] ＋ もらいます / いただきます",
+          romaji: "[Saya] wa [Orang] ni [Kata Kerja Bentuk te] + agemasu/sashiagemasu | [Orang] ga [Saya] ni [Kata Kerja Bentuk te] + kuremasu/kudasaimasu | [Saya] wa [Orang] ni [Kata Kerja Bentuk te] + moraimasu/itadakimasu",
           id: "Saat jasa dilakukan oleh atasan/guru/pelanggan, wajib naik level ke くださいます / いただきます."
         }
       ],
@@ -902,8 +902,8 @@ window.MNN_N4_FONDASI = {
         },
         {
           label: "2. ～ば (Syarat Logis Umum & Pola ～ば～ほど)",
-          jp: "Gol. I (-e＋ば) / Gol. II (＋れば) / Sifat-い (ければ) / いい→よければ ｜ 例[れい]: 安[やす]ければ 買[か]います。",
-          romaji: "Gol. I (-e+ba) / Gol. II (+reba) / i-adj (kereba) / ii->yokereba | Rei: Yasukereba kaimasu.",
+          jp: "Gol. I (-e＋ば) / Gol. II (＋れば) / Kata Sifat-い (ければ) / いい→よければ ｜ 例[れい]: 安[やす]ければ 買[か]います。",
+          romaji: "Gol. I (-e+ba) / Gol. II (+reba) / Kata Sifat-i (kereba) / ii->yokereba | Rei: Yasukereba kaimasu.",
           id: "Menekankan syarat yang harus dipenuhi agar hasil tercapai; juga dipakai untuk ～ば ～ほど ('makin... makin...').",
           note: "Bila subjek depan & belakang sama dan depan kata kerja aksi, belakang umumnya tidak boleh ajakan/perintah.",
           audio: "やすければ かいます。"
@@ -919,7 +919,7 @@ window.MNN_N4_FONDASI = {
         {
           label: "4. ～なら (Saran / Rekomendasi atas Topik Lawan Bicara)",
           jp: "[Kata Benda / Bentuk Biasa] ＋ なら ｜ 例[れい]: 温泉[おんせん]に 行[い]くなら、箱根[はこね]が いいですよ。",
-          romaji: "[Nomina / Biasa] + nara | Rei: Onsen ni iku nara, Hakone ga ii desu yo.",
+          romaji: "[Kata Benda / Bentuk Biasa] + nara | Rei: Onsen ni iku nara, Hakone ga ii desu yo.",
           id: "Dipakai saat merespons kata/rencana yang baru disebut lawan bicara untuk memberi saran.",
           note: "Bentuk urutan waktu A→B lebih wajar dengan ～たら, bukan ～なら.",
           audio: "おんせんに いくなら、はこねが いいですよ。"
@@ -1008,8 +1008,8 @@ window.MNN_N4_FONDASI = {
       subFormulas: [
         {
           label: "Aturan Sambung な / の pada ために vs のに",
-          jp: "ために: [V kamus] / [Kata Benda ＋ の] ＋ ために ｜ のに: [V biasa] / [Kata Sifat-な ＋ な] / [Kata Benda ＋ な] ＋ のに",
-          romaji: "tame ni: [V kamus] / [N + no] + tame ni | noni: [V biasa] / [na-adj + na] / [N + na] + noni",
+          jp: "ために: [Kata Kerja Bentuk Kamus] / [Kata Benda ＋ の] ＋ ために ｜ のに: [Kata Kerja Bentuk Biasa] / [Kata Sifat-な ＋ な] / [Kata Benda ＋ な] ＋ のに",
+          romaji: "tame ni: [Kata Kerja Kamus] / [Kata Benda + no] + tame ni | noni: [Kata Kerja Biasa] / [Kata Sifat-na + na] / [Kata Benda + na] + noni",
           id: "Jebakan wajib: Kata Benda & Kata Sifat-な memakai な sebelum のに (例[れい]: 雨[あめ]なのに, 静[しず]かなのに)."
         }
       ],
@@ -1113,6 +1113,134 @@ window.MNN_N4_FONDASI = {
           answer: 1,
           feedbackRight: "Benar! ぜひ berpasangan kuat dengan bentuk keinginan ～たいです.",
           feedbackWrong: "やっと artinya 'akhirnya' (setelah usaha/menunggu); ほとんど artinya 'hampir semua/tidak'."
+        }
+      ]
+    },
+    {
+      id: "kelas_kata_plain_n4",
+      category: "konjugasi",
+      badge: "Pilar 0 · Kelas Kata & Plain (Wajib Paham)",
+      title: "Panduan Jelas Kelas Kata & Bentuk Biasa (Plain): Kata Kerja · Kata Benda (+ の/な/だ) · Kata Sifat-い · Kata Sifat-な · Kata Keterangan",
+      summary: "Kalau rumus di bab 26–50 terasa terlalu singkat atau membingungkan, cek tabel ini dulu: kapan harus pakai Bentuk Biasa (plain), kapan wajib menempel の / な / だ, dan kapan akhiran い / ます / な harus dipangkas.",
+      why: "Di N4, hampir semua jebakan ujian bukan pada arti kata, melainkan pada huruf sambung kecil seperti の, な, だ, atau pemangkasan い/ます (例[れい]: 休[やす]みの ようです vs 休[やす]みだそうです vs 休[やす]みなので).",
+      analogy: "Bayangkan 5 jenis kata sebagai 5 jenis colokan listrik: Kata Kerja & Kata Sifat-い umumnya bisa langsung menempel; Kata Benda kadang butuh adaptor の (untuk benda/tujuan/よう/はず) atau な (untuk ので/のに/んです); Kata Sifat-な memakai adaptor な; dan Kata Keterangan langsung menjelaskan kata kerja/sifat tanpa adaptor.",
+      formula: "Kata Kerja: Bentuk Biasa / Akar ます / Bentuk て ｜ Kata Benda: ＋ の / ＋ な / ＋ だ ｜ Kata Sifat-い: utuh atau pangkas い ｜ Kata Sifat-な: ＋ な / ＋ だ / pangkas な ｜ Kata Keterangan: langsung ＋ Kata Kerja/Sifat",
+      formulaRomaji: "Kata Kerja: Bentuk Biasa / Akar masu / Bentuk te | Kata Benda: + no / + na / + da | Kata Sifat-i: utuh atau pangkas i | Kata Sifat-na: + na / + da / pangkas na | Kata Keterangan: langsung + Kata Kerja/Sifat",
+      formulaId: "Selalu tanya 2 hal sebelum menyambung rumus N4: (1) Ini kelas kata apa? (2) Pola di belakangnya butuh bentuk utuh, pangkas, の, な, atau だ?",
+      subFormulas: [
+        {
+          label: "Kata Benda (名詞[めいし]) — Kapan の, な, だ, atau Tanpa Apa Pun?",
+          jp: "＋ の: ために・ようです・はずです・とおりに ｜ ＋ な: んです・ので・のに ｜ ＋ だ: そうです (kabar) ｜ Langsung: らしいです・なら",
+          romaji: "+ no: tame ni / you desu / hazu desu / toori ni | + na: n desu / node / noni | + da: sou desu (kabar) | Langsung: rashii desu / nara",
+          id: "Cukup hafalkan 4 kotak ini agar tidak pernah salah partikel setelah Kata Benda."
+        },
+        {
+          label: "Kata Sifat-い vs Kata Sifat-な",
+          jp: "Sifat-い: 高[たか]い (utuh) / 高[たか]そう (pangkas い) / 高[たか]く ＋ Kata Kerja ｜ Sifat-な: 静[しず]かな ＋ Benda / 静[しず]かだそう (kabar) / 静[しず]かそう (visual) / 静[しず]かに ＋ Kata Kerja",
+          romaji: "Sifat-i: takai / takasou / takaku + Kata Kerja | Sifat-na: shizuka na / shizuka da sou / shizuka sou / shizuka ni + Kata Kerja",
+          id: "Sifat-い berubah jadi く untuk menjelaskan Kata Kerja; Sifat-な berubah jadi に."
+        }
+      ],
+      points: [
+        {
+          label: "1. Kata Kerja (動詞[どうし]) — Bentuk Biasa (Plain), Akar ます, & Bentuk て",
+          jp: "Plain: 書[か]く / 書[か]かない / 書[か]いた / 書[か]かなかった ｜ Akar ます: 書[か]き(ます) ｜ Bentuk て: 書[か]いて",
+          romaji: "Plain: kaku / kakanai / kaita / kakanakatta | Akar masu: kaki(masu) | Bentuk te: kaite",
+          id: "Plain dipakai sebelum んです・ので・のに・と・らしい・そう(kabar)・よう・はず. Akar ます dipakai untuk ～ながら・～やすい・～そう(visual)・お～になる/する. Bentuk て untuk ～てみる・～ておく・～てしまう・～てあげる.",
+          note: "Khusus ために (tujuan) hanya memakai Bentuk Kamus (Plain positif), bukan lampau atau negatif.",
+          audio: "かく。かかない。かいた。かかなかった。"
+        },
+        {
+          label: "2. Kata Benda (名詞[めいし]) — Sambungan の, な, だ, & Tanpa Partikel",
+          jp: "休[やす]みの ために / 休[やす]みの ようです / 休[やす]みの はずです ｜ 休[やす]みなので / 休[やす]みなのに / 休[やす]みなんです ｜ 休[やす]みだそうです ｜ 休[やす]みらしいです",
+          romaji: "yasumi no tame ni / yasumi no you desu / yasumi no hazu desu | yasumi na node / yasumi na noni / yasumi nan desu | yasumi da sou desu | yasumi rashii desu",
+          id: "Gunakan の untuk tujuan/indera/logika, な untuk ので/のに/んです, だ untuk kabar そうです, dan langsung (tanpa apa pun) untuk らしいです & なら.",
+          note: "Jebakan klasik: jangan tulis 休[やす]みので atau 休[やす]みようです.",
+          audio: "やすみの ようです。やすみなので。やすみだそうです。やすみらしいです。"
+        },
+        {
+          label: "3. Kata Sifat-い (い形容詞[けいようし]) & Kata Sifat-な (な形容詞[けいようし])",
+          jp: "Sifat-い: 高[たか]い / 高[たか]くない / 高[たか]かった / 高[たか]くなかった ｜ Sifat-な: 便利[べんり]だ / 便利[べんり]じゃない / 便利[べんり]だった / 便利[べんり]じゃなかった",
+          romaji: "Sifat-i: takai / takakunai / takakatta / takakunakatta | Sifat-na: benri da / benri ja nai / benri datta / benri ja nakatta",
+          id: "Pada Sifat-い, jangan pernah tambah だ (salah: 高[たか]いだ). Pada Sifat-な, pangkas な hanya saat ditambah ～そう (visual) atau らしい.",
+          note: "Pengecualian wajib: いい → よくない / よかった / よさそう / よければ (tapi tetap いいそうです untuk kabar).",
+          audio: "たかい。たかくない。べんりだ。べんりじゃない。"
+        },
+        {
+          label: "4. Kata Keterangan (副詞[ふくし]) & Cara Mengubah Kata Sifat → Keterangan",
+          jp: "早[はや]く 起[お]きます (Sifat-い→く) ｜ 静[しず]かに 歩[ある]きます (Sifat-な→に) ｜ ぜひ / やっと / ほとんど / ずいぶん",
+          romaji: "hayaku okimasu | shizuka ni arukimasu | zehi / yatto / hotondo / zuibun",
+          id: "Kata Keterangan tidak memakai partikel の/な/だ. Untuk menjelaskan cara melakukan Kata Kerja, ubah Kata Sifat-い menjadi く dan Kata Sifat-な menjadi に.",
+          note: "Pasangkan あまり・ぜんぜん・ほとんど dengan bentuk negatif, dan ぜひ dengan keinginan/ajakan/permintaan.",
+          audio: "はやく おきます。しずかに あるきます。"
+        }
+      ],
+      examples: [
+        {
+          jp: "健康[けんこう]の ために、毎朝[まいあさ] 早[はや]く 起[お]きて 走[はし]っています。",
+          romaji: "Kenkou no tame ni, maiasa hayaku okite hashitte imasu.",
+          id: "Demi kesehatan (Kata Benda＋の), setiap pagi saya bangun cepat (Kata Sifat-い→く) dan berlari.",
+          audio: "けんこうの ために、まいあさ はやく おきて はしっています。"
+        },
+        {
+          jp: "この 部屋[へや]は 静[しず]かなのに、駅[えき]に 近[ちか]くて 便利[べんり]そうです。",
+          romaji: "Kono heya wa shizuka na noni, eki ni chikakute benri sou desu.",
+          id: "Padahal kamar ini tenang (Kata Sifat-な＋な), dekat stasiun dan kelihatannya praktis (pangkas な＋そう).",
+          audio: "この へやは しずかなのに、えきに ちかくて べんりそうです。"
+        },
+        {
+          jp: "ニュースによると、明日[あした]は 休[やす]みだそうです。",
+          romaji: "Nyuusu ni yoru to, ashita wa yasumi da sou desu.",
+          id: "Menurut berita, katanya besok libur (Kata Benda＋だ＋そう kabar).",
+          audio: "ニュースによると、あしたは やすみだそうです。"
+        }
+      ],
+      nonExamples: [
+        {
+          rightJp: "明日[あした]は 休[やす]みなので、ゆっくり 休[やす]みます。",
+          rightRomaji: "Ashita wa yasumi na node, yukkuri yasumimasu.",
+          rightId: "Karena besok libur, saya akan beristirahat santai.",
+          wrongJp: "明日[あした]は 休[やす]みので、ゆっくり 休[やす]みます。",
+          wrongRomaji: "Ashita wa yasumi node, yukkuri yasumimasu.",
+          why: "Kata Benda & Kata Sifat-な wajib memakai な sebelum ので / のに / んです."
+        },
+        {
+          rightJp: "この テストは 簡単[かんたん]そうです。",
+          rightRomaji: "Kono tesuto wa kantan sou desu.",
+          rightId: "Ujian ini kelihatannya mudah (dugaan visual).",
+          wrongJp: "この テストは 簡単[かんたん]なそうです。",
+          wrongRomaji: "Kono tesuto wa kantan na sou desu.",
+          why: "Untuk dugaan visual ～そう, Kata Sifat-な wajib membuang な (bukan 簡単[かんたん]なそう). Untuk kabar baru ditambah だ (簡単[かんたん]だそう)."
+        }
+      ],
+      miniCheck: [
+        {
+          id: "mc_f0_1",
+          prompt: "Kalimat: 'Seharusnya hari ini Pak Tanaka sedang libur (休[やす]み).' Sambungan mana yang benar sebelum はずです?",
+          promptJp: "田中[たなか]さんは 今日[きょう]、休[やす]み（　　　）はずです。",
+          promptRomaji: "Tanaka-san wa kyou, yasumi (      ) hazu desu.",
+          options: [
+            { jp: "の", romaji: "no" },
+            { jp: "な", romaji: "na" },
+            { jp: "だ", romaji: "da" }
+          ],
+          answer: 0,
+          feedbackRight: "Tepat! Sebelum はずです dan ようです, Kata Benda wajib memakai partikel の.",
+          feedbackWrong: "な dipakai sebelum ので/のに/んです, sedangkan だ dipakai sebelum そう (kabar). Sebelum はずです pakai の."
+        },
+        {
+          id: "mc_f0_2",
+          prompt: "Ubah Kata Sifat-な 丁寧[ていねい] (sopan/teliti) agar bisa menjelaskan Kata Kerja 書[か]きます (menulis dengan teliti):",
+          promptJp: "名前[なまえ]を （　　　） 書[か]いて ください。",
+          promptRomaji: "Namae o (      ) kaite kudasai.",
+          options: [
+            { jp: "丁寧[ていねい]く", romaji: "teineiku" },
+            { jp: "丁寧[ていねい]に", romaji: "teinei ni" },
+            { jp: "丁寧[ていねい]な", romaji: "teinei na" }
+          ],
+          answer: 1,
+          feedbackRight: "Benar! Kata Sifat-な menjadi Kata Keterangan cara dengan menambahkan に → 丁寧[ていねい]に.",
+          feedbackWrong: "Akhiran く hanya untuk Kata Sifat-い, sedangkan な dipakai untuk menjelaskan Kata Benda."
         }
       ]
     }

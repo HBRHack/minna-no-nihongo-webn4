@@ -1647,7 +1647,7 @@ window.MNN_N4_BANK[35] = [
       2
     ],
     "badge": "Bab 35 · Bentuk Bersyarat ～ば (Grp II)",
-    "prompt": "インターネットで ＿＿＿＿、電車の 時間[じかん]が すぐ わかります。",
+    "prompt": "インターネットで ＿＿＿＿、電車[でんしゃ]の 時間[じかん]が すぐ わかります。",
     "promptRomaji": "Intaanetto de ____, densha no jikan ga sugu wakarimasu.",
     "sub": "Ubah kata kerja Golongan II 「調[しら]べます」 menjadi Bentuk Bersyarat (～ば).",
     "options": [

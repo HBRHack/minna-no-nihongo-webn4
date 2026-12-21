@@ -28,21 +28,25 @@ export function sanitizeLoopTarget(val) {
 }
 
 /**
- * Membangun deck acak berulang sesuai target loop (0 = 1 putaran acak yang di-recycle saat habis).
+ * Membangun deck berulang sesuai target loop (0 = 1 putaran yang di-recycle saat habis).
+ * `opts.order`: `"ordered"` (tetap berurutan) | `"shuffle"` (acak, default).
  * @template T
  * @param {T[]} items
  * @param {number|string} loopTarget
+ * @param {{ order?: "ordered" | "shuffle" }} [opts]
  */
-export function buildLoopedDeck(items, loopTarget) {
+export function buildLoopedDeck(items, loopTarget, opts = {}) {
   const base = Array.isArray(items) ? items.filter(Boolean) : [];
   if (!base.length) return [];
+  const isOrdered = opts?.order === "ordered";
+  const makeRound = () => (isOrdered ? [...base] : shuffleCopy(base));
   const loops = sanitizeLoopTarget(loopTarget);
   if (loops === 0) {
-    return shuffleCopy(base).map((it) => ({ ...it, _loopRound: 1 }));
+    return makeRound().map((it) => ({ ...it, _loopRound: 1 }));
   }
   const out = [];
   for (let r = 0; r < loops; r++) {
-    shuffleCopy(base).forEach((it) => {
+    makeRound().forEach((it) => {
       out.push({ ...it, _loopRound: r + 1 });
     });
   }
@@ -51,12 +55,75 @@ export function buildLoopedDeck(items, loopTarget) {
 
 /**
  * Menyisipkan ulang item yang salah beberapa langkah ke depan pada mode Hafalan (Loop).
+ * Anti-duplikat: jika item dengan kunci sama sudah antre sebagai `_requeued`, tidak ditambah dua kali.
  */
 export function queueRequeueItem(deck, curIdx, item, gap = 2) {
   if (!Array.isArray(deck) || !item) return deck;
-  const insertAt = Math.min(deck.length, Math.max(0, Number(curIdx) || 0) + 1 + Math.max(1, Number(gap) || 2));
+  const start = Math.max(0, Number(curIdx) || 0) + 1;
+  const key = String(item.itemKey || item.kanji || item.id || "").trim();
+  if (key) {
+    const alreadyQueued = deck.slice(start).some((x) => {
+      if (!x || !x._requeued) return false;
+      const xKey = String(x.itemKey || x.kanji || x.id || "").trim();
+      return xKey === key;
+    });
+    if (alreadyQueued) return deck;
+  }
+  const insertAt = Math.min(deck.length, start + Math.max(1, Number(gap) || 2));
   deck.splice(insertAt, 0, { ...item, _requeued: true });
   return deck;
+}
+
+/**
+ * Evaluasi antrean ulang penguasaan 2× benar beruntun (setara N5 `evaluateMasteryRetry`).
+ * @param {Record<string, { wrongs: number, cleanAfterWrong: number, requeues: number, masteredAfterWrong: boolean }>} retryMap
+ * @param {string} itemKey
+ * @param {boolean} isCorrect
+ * @param {{ needClean?: number, maxRequeues?: number }} [opts]
+ */
+export function evaluateMasteryRetry(retryMap, itemKey, isCorrect, opts = {}) {
+  const map = retryMap && typeof retryMap === "object" ? retryMap : {};
+  const key = String(itemKey || "").trim();
+  const needClean = Math.max(1, Number(opts.needClean) || 2);
+  const maxRequeues = Math.max(1, Number(opts.maxRequeues) || 5);
+  if (!key) {
+    return { shouldRequeue: false, gap: 2, stage: isCorrect ? "first_try_ok" : "capped", cleanCount: 0, needClean, requeues: 0 };
+  }
+  const prev =
+    map[key] && typeof map[key] === "object"
+      ? map[key]
+      : { wrongs: 0, cleanAfterWrong: 0, requeues: 0, masteredAfterWrong: false };
+  const rec = {
+    wrongs: Number(prev.wrongs) || 0,
+    cleanAfterWrong: Number(prev.cleanAfterWrong) || 0,
+    requeues: Number(prev.requeues) || 0,
+    masteredAfterWrong: Boolean(prev.masteredAfterWrong)
+  };
+  if (!isCorrect) {
+    rec.wrongs += 1;
+    rec.cleanAfterWrong = 0;
+    rec.masteredAfterWrong = false;
+    if (rec.requeues < maxRequeues) {
+      rec.requeues += 1;
+      map[key] = rec;
+      return { shouldRequeue: true, gap: 2, stage: "wrong_retry", cleanCount: 0, needClean, requeues: rec.requeues };
+    }
+    map[key] = rec;
+    return { shouldRequeue: false, gap: 2, stage: "capped", cleanCount: 0, needClean, requeues: rec.requeues };
+  }
+  if (rec.wrongs === 0) {
+    map[key] = rec;
+    return { shouldRequeue: false, gap: 2, stage: "first_try_ok", cleanCount: 0, needClean, requeues: 0 };
+  }
+  rec.cleanAfterWrong += 1;
+  if (rec.cleanAfterWrong < needClean && rec.requeues < maxRequeues) {
+    rec.requeues += 1;
+    map[key] = rec;
+    return { shouldRequeue: true, gap: 3, stage: "confirm_retry", cleanCount: rec.cleanAfterWrong, needClean, requeues: rec.requeues };
+  }
+  rec.masteredAfterWrong = true;
+  map[key] = rec;
+  return { shouldRequeue: false, gap: 3, stage: "graduated", cleanCount: rec.cleanAfterWrong, needClean, requeues: rec.requeues };
 }
 
 /**
@@ -185,7 +252,8 @@ export function buildConjugationDrillPool(selectedLabIds) {
         id: `${lab.id}_${it.id || idx}`,
         labId: lab.id,
         labTitle: lab.title,
-        bab: lab.bab
+        bab: Array.isArray(lab.babs) && lab.babs.length ? lab.babs[0] : (lab.bab || 27),
+        babsLabel: Array.isArray(lab.babs) && lab.babs.length ? lab.babs.join("–") : String(lab.bab || 27)
       });
     });
   }
@@ -214,8 +282,12 @@ export function buildConjugationDrillQuestion(entry, allPool, { hideClue = false
   const options = shuffleCopy([{ jp: correctJp, romaji: entry.targetRomaji || "", _src: entry }, ...distractors]);
   const answer = options.findIndex((o) => o.jp === correctJp);
 
+  const isKeigo = entry.labId === "keigo";
+  const ruleText = isKeigo
+    ? `${entry.changeRule?.from || ""} ｜ ${entry.changeRule?.to || ""}`
+    : entry.changeRule?.step || `${entry.changeRule?.from || ""} → ${entry.changeRule?.to || ""}`;
   const prompt = `Ubah ${entry.masu} (${entry.arti}) ke bentuk ${entry.labTitle.split("—")[0].trim()}!`;
-  const sub = hideClue ? `Bab ${entry.bab}` : `${entry.group} · Rumus: ${entry.changeRule?.from || ""} → ${entry.changeRule?.to || ""}`;
+  const sub = hideClue ? `Bab ${entry.babsLabel || entry.bab}` : `${entry.group} · ${ruleText}`;
   const explain = `${entry.masu} (${entry.group}) → ${entry.targetForm}: ${entry.ruleNote || ""}`;
 
   const optionExplains = options.map((o, idx) => {
@@ -232,7 +304,9 @@ export function buildConjugationDrillQuestion(entry, allPool, { hideClue = false
     sub,
     options: options.map(({ jp, romaji }) => ({ jp, romaji })),
     answer,
-    quickAnswer: `${entry.masu} → ${entry.targetForm} (${entry.changeRule?.from || ""}→${entry.changeRule?.to || ""}).`,
+    quickAnswer: isKeigo
+      ? `${entry.masu} → ${entry.targetForm} (${ruleText}).`
+      : `${entry.masu} → ${entry.targetForm} (${entry.changeRule?.from || ""}→${entry.changeRule?.to || ""}).`,
     explain,
     optionExplains
   };

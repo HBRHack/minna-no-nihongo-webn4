@@ -478,7 +478,7 @@ export function recordKanjiReadProgress(profile, kanjiChar, isCorrect) {
 }
 
 /**
- * Mencatat progres tulis Kanji N4 per karakter (`mastered` jika kesalahan <= 3).
+ * Mencatat progres tulis Kanji N4 per karakter (`mastered` jika kesalahan <= 1, setara N5).
  */
 export function recordKanjiWriteProgress(profile, char, mistakes = 0) {
   if (!profile || !char) return null;
@@ -486,7 +486,7 @@ export function recordKanjiWriteProgress(profile, char, mistakes = 0) {
   const m = Math.max(0, Math.floor(Number(mistakes) || 0));
   const prev = isPlainObject(profile.kanjiWrite[char]) ? profile.kanjiWrite[char] : null;
   const bestMistakes = prev && typeof prev.bestMistakes === "number" ? Math.min(prev.bestMistakes, m) : m;
-  const mastered = Boolean(prev?.mastered) || m <= 3;
+  const mastered = Boolean(prev?.mastered) || m <= 1;
   const next = {
     attempts: (prev?.attempts || 0) + 1,
     bestMistakes,

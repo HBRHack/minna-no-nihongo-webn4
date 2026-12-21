@@ -1126,8 +1126,10 @@ export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
     out.push({
       id: k.id || `kn4_core_${k.kanji}`,
       kanji: k.kanji,
+      cat: k.cat || "",
       bab: Number(k.bab) || 26,
       babs: Array.from(new Set([Number(k.bab) || 26, ...(coreBabsByChar[k.kanji] || []), ...(babsByChar[k.kanji] || [])])).sort((a, b) => a - b),
+      coreBabCount: (coreBabsByChar[k.kanji] || new Set()).size,
       on: k.on || "",
       kun: k.kun || "",
       arti: k.arti || "",
@@ -1176,17 +1178,55 @@ export function buildCombinedN4KanjiCatalog(coreKanji = [], kotobaByBab = {}) {
 
 /**
  * Menandai seluruh entri mentah 250 Dek Kanji Inti N4 (`MNN_N4_KANJI`) sebagai Core
- * tanpa mendeduplikasi 19 kanji lintas-bab.
+ * tanpa mendeduplikasi 19 kanji lintas-bab, serta menambahkan `coreBabCount`.
  */
 export function tagCoreN4KanjiEntries(coreKanji = []) {
-  return (Array.isArray(coreKanji) ? coreKanji : [])
-    .filter((k) => k && k.kanji)
-    .map((k) => ({
-      ...k,
-      bab: Number(k.bab) || 26,
-      isCore: true,
-      priority: "core"
-    }));
+  const list = (Array.isArray(coreKanji) ? coreKanji : []).filter((k) => k && k.kanji);
+  const counts = {};
+  for (const k of list) {
+    counts[k.kanji] = (counts[k.kanji] || 0) + 1;
+  }
+  return list.map((k) => ({
+    ...k,
+    bab: Number(k.bab) || 26,
+    isCore: true,
+    priority: "core",
+    coreBabCount: counts[k.kanji] || 1
+  }));
+}
+
+/**
+ * Mencocokkan item kanji dengan filter kategori N4 (`all | kerja | benda | sifat | lain | on_only | lintas_bab`).
+ */
+export function matchesN4KanjiCategory(item, catFilter = "all") {
+  if (!item) return false;
+  const c = String(catFilter || "all");
+  if (c === "all") return true;
+  if (c === "on_only") return Boolean(item.on && !item.kun);
+  if (c === "lintas_bab") return Number(item.coreBabCount) > 1;
+  return item.cat === c;
+}
+
+/**
+ * Menyembunyikan kanji target pada contoh kata/kalimat untuk Mode Uji Tulis Terkunci (anti-bocor).
+ * @param {{ jp?: string, kana?: string, romaji?: string, arti?: string }} example
+ * @param {string} targetKanji
+ */
+export function maskKanjiExampleForTest(example, targetKanji) {
+  if (!example || typeof example !== "object") {
+    return { maskedJp: "", reading: "", romaji: "", arti: "", speakText: "" };
+  }
+  const ch = String(targetKanji || "").trim();
+  const bareJp = stripKanjiBracketMarkup(example.jp || "");
+  const maskedJp = ch ? bareJp.split(ch).join("＿") : bareJp;
+  const reading = String(example.kana || extractKanjiBracketReading(example.jp || "") || "").trim();
+  return {
+    maskedJp,
+    reading,
+    romaji: String(example.romaji || ""),
+    arti: String(example.arti || ""),
+    speakText: reading || bareJp || ""
+  };
 }
 
 /**
@@ -1252,65 +1292,216 @@ export function filterN4KanjiQuizPool(catalog = [], opts = {}) {
   return base;
 }
 
-function pickDistinctStrings(correctStr, candidates, targetCount = 4) {
+function pickDistinctStrings(correctStr, candidates, targetCount = 4, fallbackCandidates = []) {
   const cleanCorrect = String(correctStr || "").trim();
   const out = [cleanCorrect];
   const seen = new Set([cleanCorrect.toLowerCase()]);
-  for (const cand of shuffleCopy(candidates)) {
-    const s = String(cand || "").trim();
-    if (!s || seen.has(s.toLowerCase())) continue;
-    seen.add(s.toLowerCase());
-    out.push(s);
-    if (out.length >= targetCount) break;
+  const fillFrom = (list) => {
+    for (const cand of shuffleCopy(list)) {
+      const s = String(cand || "").trim();
+      if (!s || seen.has(s.toLowerCase())) continue;
+      seen.add(s.toLowerCase());
+      out.push(s);
+      if (out.length >= targetCount) return true;
+    }
+    return false;
+  };
+  if (!fillFrom(candidates) && Array.isArray(fallbackCandidates) && fallbackCandidates.length > 0) {
+    fillFrom(fallbackCandidates);
+  }
+  return out;
+}
+
+/**
+ * Mengekstrak semua bacaan Hiragana ternormalisasi yang diterima untuk 1 item Kanji (on/kun/primary/extra).
+ * @param {object | null} item
+ * @param {string} [extraReading]
+ */
+export function extractKanjiAcceptedReadings(item, extraReading = "") {
+  const out = new Set();
+  const pushToken = (raw) => {
+    const cleaned = String(raw || "").trim();
+    if (!cleaned || cleaned === "—") return;
+    cleaned.split(/[・/／,、\s]+/).forEach((part) => {
+      const p = part.trim();
+      if (!p || p === "—") return;
+      const m = p.match(/^([^(（]+)[(（]([^)）]+)[)）]$/);
+      if (m) {
+        const stem = normalizeKanaCompare(m[1]);
+        const full = normalizeKanaCompare(m[1] + m[2]);
+        if (stem) out.add(stem);
+        if (full) out.add(full);
+      } else {
+        const normVal = normalizeKanaCompare(p.replace(/[()（）]/g, ""));
+        if (normVal) out.add(normVal);
+      }
+    });
+  };
+  if (item && typeof item === "object") {
+    pushToken(item.on);
+    pushToken(item.kun);
+    pushToken(item.primaryReading);
+    pushToken(item.readingSummary);
+  }
+  if (extraReading) pushToken(extraReading);
+  return Array.from(out);
+}
+
+/**
+ * Memeriksa jawaban ketik (Isian Murni) pada Kuis Kanji N4 (`meaning`, `read`, `jukugo`).
+ */
+export function isN4KanjiQuizInputCorrect(q, rawInput) {
+  const raw = String(rawInput == null ? "" : rawInput).trim();
+  if (!raw || !q) return false;
+  if (q.mode === "meaning") {
+    const targetText = String(q.meaningRaw || q.displayAnswer || "").trim();
+    if (!targetText) return false;
+    if (raw.toLowerCase() === targetText.toLowerCase()) return true;
+    return isKotobaMeaningMatch({ arti: targetText }, raw);
+  }
+  const accepted = Array.isArray(q.acceptedReadings) ? q.acceptedReadings : [];
+  const directNorm = normalizeKanaCompare(raw);
+  const convertedNorm = normalizeKanaCompare(convertMixedRomajiToKana(raw));
+  return (
+    (Boolean(directNorm) && accepted.includes(directNorm)) ||
+    (Boolean(convertedNorm) && accepted.includes(convertedNorm))
+  );
+}
+
+/**
+ * Mengelompokkan Kotoba berkanji per kata utuh tanpa duplikat kata (setara `kanji-word-grid` N5).
+ */
+export function buildKotobaKanjiWriteWordGroups(words = [], strokesMap = null) {
+  const list = Array.isArray(words) ? words : [];
+  const hasStrokes = strokesMap && typeof strokesMap === "object" && Object.keys(strokesMap).length > 0;
+  const seenWords = new Set();
+  const out = [];
+  for (const w of list) {
+    if (!w) continue;
+    const wKey = String(w.id || `${w.kanji || ""}|${w.kana || ""}`).trim();
+    if (!wKey || seenWords.has(wKey)) continue;
+    seenWords.add(wKey);
+    const rawChars = String(w.kanji || "").match(/[\u4e00-\u9faf\u3400-\u4dbf]/g) || [];
+    const uniqChars = [...new Set(rawChars)].filter((ch) => (hasStrokes ? Boolean(strokesMap[ch]) : true));
+    if (uniqChars.length === 0) continue;
+    out.push({
+      id: wKey,
+      bab: Number(w.bab) || 26,
+      kanji: String(w.kanji || ""),
+      kana: String(w.kana || ""),
+      romaji: String(w.romaji || ""),
+      arti: String(w.arti || ""),
+      chars: uniqChars
+    });
+  }
+  return out;
+}
+
+/**
+ * Meratakan kelompok kata berkanji menjadi daftar item tulis kanji yang 100% bebas duplikat karakter.
+ */
+export function extractUniqueWriteItemsFromWordGroups(wordGroups = [], selectedChars = [], strokesMap = null) {
+  const groups = Array.isArray(wordGroups) ? wordGroups : [];
+  const hasStrokes = strokesMap && typeof strokesMap === "object" && Object.keys(strokesMap).length > 0;
+  const selSet = new Set(Array.isArray(selectedChars) ? selectedChars : []);
+  const filterBySel = selSet.size > 0;
+  const seenChars = new Set();
+  const out = [];
+  for (const w of groups) {
+    if (!w || !Array.isArray(w.chars)) continue;
+    for (const ch of w.chars) {
+      if (!ch || seenChars.has(ch)) continue;
+      if (filterBySel && !selSet.has(ch)) continue;
+      if (hasStrokes && !strokesMap[ch]) continue;
+      seenChars.add(ch);
+      out.push({
+        id: `kw_${w.bab}_${ch}`,
+        kanji: ch,
+        bab: w.bab,
+        arti: w.arti || "",
+        on: "",
+        kun: w.kana || "",
+        examples: [{ jp: w.kanji || w.kana, romaji: w.romaji || "", arti: w.arti || "" }],
+        hasStroke: hasStrokes ? Boolean(strokesMap[ch]) : true
+      });
+    }
   }
   return out;
 }
 
 /**
  * Membangun dek Kuis Kanji N4 dalam 4 mode (`mix`, `read`, `meaning`, `jukugo`).
+ * Anti-duplikat: `poolItems` dideduplikasi per karakter `kanji` sebelum diacak/diurutkan.
+ * `opts`: `{ order?: "ordered" | "shuffle", distractorMode?: "pool_first" | "catalog", practiceMode?: "hafalan" | "locked", answerFormat?: "mcq" | "input" | "mix" }`.
  */
-export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mix", count = 15) {
-  const pool = (Array.isArray(poolItems) ? poolItems : []).filter((k) => k && k.kanji && k.arti);
+export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mix", count = 15, opts = {}) {
+  const seenKanji = new Set();
+  const pool = [];
+  for (const k of Array.isArray(poolItems) ? poolItems : []) {
+    if (!k || !k.kanji || !k.arti || seenKanji.has(k.kanji)) continue;
+    seenKanji.add(k.kanji);
+    pool.push(k);
+  }
   if (pool.length === 0) return [];
   const catalog = Array.isArray(fullCatalog) && fullCatalog.length > 0 ? fullCatalog : pool;
+  const cfg = opts && typeof opts === "object" ? opts : {};
+  const isOrdered = cfg.order === "ordered";
+  const isPoolFirst = cfg.distractorMode === "pool_first";
+  const practiceMode = cfg.practiceMode === "locked" ? "locked" : "hafalan";
+  const answerFormat = ["mcq", "input", "mix"].includes(cfg.answerFormat) ? cfg.answerFormat : "mcq";
 
   const limit =
     String(count ?? "").trim().toLowerCase() === "all"
       ? pool.length
       : Math.min(pool.length, Math.max(1, Math.floor(Number(count) || 15)));
-  const chosen = shuffleCopy(pool).slice(0, limit);
+  const baseOrder = isOrdered
+    ? [...pool].sort((a, b) => (Number(a.bab) || 99) - (Number(b.bab) || 99))
+    : shuffleCopy(pool);
+  const chosen = baseOrder.slice(0, limit);
   const modeCycle = ["meaning", "read", "jukugo"];
 
-  const allMeanings = catalog.map((it) => it.arti).filter(Boolean);
-  const allReadings = catalog
-    .map((it) => it.readingSummary || [it.on, it.kun].filter(Boolean).join(" · ") || it.primaryReading)
-    .filter(Boolean);
-  const allWordReadings = catalog
-    .flatMap((it) => {
-      const arr = [];
-      if (it.primaryReading) arr.push(it.primaryReading);
-      (it.examples || []).forEach((ex) => {
-        const r = ex.kana || extractKanjiBracketReading(ex.jp);
-        if (r) arr.push(r);
-      });
-      return arr;
-    })
-    .filter(Boolean);
+  const collectMeanings = (arr) => arr.map((it) => it.arti).filter(Boolean);
+  const collectReadings = (arr) =>
+    arr
+      .map((it) => it.readingSummary || [it.on, it.kun].filter(Boolean).join(" · ") || it.primaryReading)
+      .filter(Boolean);
+  const collectWordReadings = (arr) =>
+    arr
+      .flatMap((it) => {
+        const res = [];
+        if (it.primaryReading) res.push(it.primaryReading);
+        (it.examples || []).forEach((ex) => {
+          const r = ex.kana || extractKanjiBracketReading(ex.jp);
+          if (r) res.push(r);
+        });
+        return res;
+      })
+      .filter(Boolean);
+
+  const poolMeanings = collectMeanings(pool);
+  const allMeanings = collectMeanings(catalog);
+  const poolReadings = collectReadings(pool);
+  const allReadings = collectReadings(catalog);
+  const poolWordReadings = collectWordReadings(pool);
+  const allWordReadings = collectWordReadings(catalog);
 
   return chosen.map((item, idx) => {
     let qMode = ["mix", "read", "meaning", "jukugo"].includes(quizMode) ? quizMode : "mix";
     if (qMode === "mix") qMode = modeCycle[idx % modeCycle.length];
+    const qFormat = answerFormat === "mix" ? (idx % 2 === 0 ? "mcq" : "input") : answerFormat;
 
     const exList = Array.isArray(item.examples) ? item.examples : [];
-    const firstEx = exList[0] || null;
+    const firstEx = exList.length > 0 ? exList[Math.floor(Math.random() * exList.length)] : null;
     const exRom = firstEx ? (firstEx.romaji || jpFuriganaToRomaji(firstEx.jp || "")) : "";
     const exSuffix = firstEx ? ` · Contoh: ${firstEx.jp}${exRom ? ` (${exRom})` : ""} = ${firstEx.arti}` : "";
     let prompt = item.kanji;
     let sub = "";
     let speakText = item.primaryReading || item.kanji;
     let correctText = "";
-    let distPool = [];
+    let distPrimary = [];
+    let distFallback = [];
     let explain = "";
+    let acceptedReadings = [];
 
     if (qMode === "jukugo") {
       if (firstEx) {
@@ -1322,7 +1513,9 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
           sub = `Bab ${item.bab} · Apa cara baca kata/jukugo ini? (${firstEx.arti || item.arti})`;
           speakText = exRead;
           correctText = exRead;
-          distPool = allWordReadings;
+          distPrimary = isPoolFirst ? poolWordReadings : allWordReadings;
+          distFallback = allWordReadings;
+          acceptedReadings = extractKanjiAcceptedReadings(null, exRead);
           explain = `${firstEx.jp} dibaca 「${exRead}」${jRom ? ` (${jRom})` : ""} = ${firstEx.arti || item.arti}.`;
         } else {
           qMode = "meaning";
@@ -1336,18 +1529,22 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
       const coreRead = item.readingSummary || [item.on, item.kun].filter(Boolean).join(" · ");
       if (item.isCore !== false && coreRead) {
         prompt = item.kanji;
-        sub = `Inti N4 Bab ${item.bab} · Pilih bacaan On / Kun kanji ini`;
+        sub = `Inti N4 Bab ${item.bab} · ${qFormat === "input" ? "Ketik salah satu bacaan On / Kun kanji ini" : "Pilih bacaan On / Kun kanji ini"}`;
         speakText = item.primaryReading || item.kanji;
         correctText = coreRead;
-        distPool = allReadings;
+        distPrimary = isPoolFirst ? poolReadings : allReadings;
+        distFallback = allReadings;
+        acceptedReadings = extractKanjiAcceptedReadings(item);
         explain = `Kanji ${item.kanji} (${item.arti}): On [${item.on || "—"}] · Kun [${item.kun || "—"}]${exSuffix}.`;
       } else if (item.primaryWord && item.primaryReading) {
         const pRom = jpFuriganaToRomaji(item.primaryReading);
         prompt = item.primaryWord;
-        sub = `Kanji Kotoba Bab ${item.bab} (${item.kanji}) · Pilih cara baca kata ini`;
+        sub = `Kanji Kotoba Bab ${item.bab} (${item.kanji}) · ${qFormat === "input" ? "Ketik cara baca kata ini" : "Pilih cara baca kata ini"}`;
         speakText = item.primaryReading;
         correctText = item.primaryReading;
-        distPool = allWordReadings;
+        distPrimary = isPoolFirst ? poolWordReadings : allWordReadings;
+        distFallback = allWordReadings;
+        acceptedReadings = extractKanjiAcceptedReadings(null, item.primaryReading);
         explain = `${firstEx?.jp || item.primaryWord} (kanji ${item.kanji}) dibaca 「${item.primaryReading}」${pRom ? ` (${pRom})` : ""} = ${item.arti}.`;
       } else {
         qMode = "meaning";
@@ -1358,27 +1555,35 @@ export function buildN4KanjiQuizDeck(poolItems, fullCatalog = [], quizMode = "mi
       prompt = item.isCore === false && item.primaryWord && item.primaryWord !== item.kanji
         ? `${item.kanji} (${item.primaryWord})`
         : item.kanji;
-      sub = `Bab ${item.bab} · Pilih arti Kanji${item.isCore === false ? " (Kotoba N4)" : " (Inti N4)"}`;
+      sub = `Bab ${item.bab} · ${qFormat === "input" ? "Ketik arti Kanji" : "Pilih arti Kanji"}${item.isCore === false ? " (Kotoba N4)" : " (Inti N4)"}`;
       speakText = item.primaryReading || item.kanji;
       correctText = item.arti;
-      distPool = allMeanings;
+      distPrimary = isPoolFirst ? poolMeanings : allMeanings;
+      distFallback = allMeanings;
+      acceptedReadings = [];
       explain = `${item.kanji} = ${item.arti}${exSuffix}`;
     }
 
-    const rawOpts = pickDistinctStrings(correctText, distPool, 4);
+    const rawOpts = pickDistinctStrings(correctText, distPrimary, 4, distFallback);
     const mixedOpts = shuffleCopy(rawOpts);
     const answerIdx = mixedOpts.indexOf(correctText);
 
     return {
       id: `knq-${item.id}-${idx}`,
+      itemKey: `${item.kanji}:${qMode}`,
       bab: item.bab,
       kanjiObj: item,
       kanji: item.kanji,
       isCore: item.isCore !== false,
       mode: qMode,
+      qFormat,
+      practiceMode,
       prompt,
       sub,
       speakText,
+      displayAnswer: correctText,
+      meaningRaw: item.arti,
+      acceptedReadings,
       on: item.on || "",
       kun: item.kun || "",
       example: firstEx,

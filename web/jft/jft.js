@@ -550,6 +550,8 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
   function applyTheme(nextTheme) {
     state.theme = nextTheme === "light" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", state.theme);
+    const metaTheme = document.querySelector?.('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute("content", state.theme === "dark" ? "#141923" : "#f6f4ef");
     persistTheme(window.localStorage, state.theme);
     const btn = document.getElementById("btnJftTheme");
     if (btn) {

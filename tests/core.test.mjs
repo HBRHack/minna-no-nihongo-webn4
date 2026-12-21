@@ -1761,4 +1761,17 @@ test("5 Fitur Umum Esensial N5 -> N4: theme-color, status bar, Exit Modal, short
   konjMod.items.forEach((it, i) => {
     assert.match(it.note || "", /「.+」/, `mnn2_adverbia_dan_konjungsi item #${i} (${it.jp}) wajib memuat contoh kalimat 「...」`);
   });
+
+  // Hotfix v29 anti-regression: openView tidak boleh rekursi tak terbatas & sidebar desktop lebar + tidak memotong Bab 50
+  assert.equal(
+    appSrc.includes("if (!guardLeaveFinalExam(() => openView("),
+    false,
+    "openView tidak boleh memanggil guardLeaveFinalExam(() => openView(...)) saat !isFinalExamInProgress() (infinite recursion)"
+  );
+  assert.match(appSrc, /function openView[\s\S]{0,140}if \(isFinalExamInProgress\(\)\)/);
+  assert.match(appSrc, /function syncTopbarHeight\(/);
+  const cssSrc = readRel("../web/styles.css");
+  assert.match(cssSrc, /--sidebar-w:\s*352px/);
+  assert.match(cssSrc, /calc\(100dvh - var\(--topbar-h\)\)/);
+  assert.match(cssSrc, /padding:\s*16px 16px 88px/);
 });

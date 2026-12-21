@@ -1061,6 +1061,13 @@ function applyTheme(theme) {
   if (btn) btn.setAttribute("aria-pressed", String(state.theme === "dark"));
 }
 
+function syncTopbarHeight() {
+  const topbar = document.querySelector?.(".topbar");
+  if (topbar && topbar.offsetHeight > 0) {
+    document.documentElement.style.setProperty("--topbar-h", `${topbar.offsetHeight}px`);
+  }
+}
+
 function applyReadingAid(mode) {
   const safeMode = READING_AID_MODES.includes(mode) ? mode : "furigana";
   document.body.setAttribute("data-reading-aid", safeMode);
@@ -5950,7 +5957,10 @@ function renderWorkspace() {
 }
 
 function openView(view, bab = null, tab = null, opts = {}) {
-  if (!guardLeaveFinalExam(() => openView(view, bab, tab, opts))) return;
+  if (isFinalExamInProgress()) {
+    guardLeaveFinalExam(() => openView(view, bab, tab, opts));
+    return;
+  }
   stopSpeech();
   const nextBab = bab === null ? null : clampRouteBab(bab);
   // Saat Back/Forward ke bab yang sama, jangan hapus sesi kuis/flashcard yang
@@ -5984,6 +5994,7 @@ function openView(view, bab = null, tab = null, opts = {}) {
 }
 
 function bindEvents() {
+  window.addEventListener("resize", syncTopbarHeight);
   $("brandHome")?.addEventListener("click", () => openView("overview"));
   $("btnToggleSidebar")?.addEventListener("click", () => {
     const sidebar = $("sidebar");
@@ -8540,6 +8551,7 @@ function init() {
   applyTheme(state.theme);
   applyReadingAid(state.prefs.readingAid);
   applyLegacyEditionToggle(state.prefs.includeLegacyEdition);
+  syncTopbarHeight();
 
   bindEvents();
   initPwa();

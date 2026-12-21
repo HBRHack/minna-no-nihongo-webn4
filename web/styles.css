@@ -42,7 +42,7 @@
   --radius-md: 10px;
   --radius-lg: 14px;
   --topbar-h: 58px;
-  --sidebar-w: 312px;
+  --sidebar-w: 352px;
 }
 
 html[data-theme="dark"] {
@@ -233,6 +233,7 @@ rt {
 }
 
 @media (max-width: 1180px) {
+  :root { --sidebar-w: 316px; }
   .brand-sub { display: none; }
   .pill-btn { padding: 5px 10px; font-size: 12px; }
 }
@@ -306,9 +307,11 @@ rt {
     position: sticky;
     top: var(--topbar-h);
     height: calc(100vh - var(--topbar-h));
+    height: calc(100dvh - var(--topbar-h));
     overflow-y: auto;
     align-self: start;
     overscroll-behavior: contain;
+    padding: 16px 16px 88px;
   }
 }
 
@@ -392,6 +395,7 @@ rt {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  padding-bottom: 24px;
 }
 
 .chapter-nav-item {

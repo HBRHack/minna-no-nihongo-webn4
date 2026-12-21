@@ -7,7 +7,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 褒めます",
+    "badge": "Bab 37 · Kosakata 褒[ほ]めます",
     "prompt": "テストで 100点[てん]を 取[と]ったので、先生[せんせい]に ＿＿＿＿。",
     "promptRomaji": "Tesuto de hyakuten o totta node, sensei ni ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'dipuji'.",
@@ -47,7 +47,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 叱ります",
+    "badge": "Bab 37 · Kosakata 叱[しか]ります",
     "prompt": "宿題[しゅくだい]を 忘[わす]れて、先生[せんせい]に 厳[きび]しく ＿＿＿＿。",
     "promptRomaji": "Shukudai o wasurete, sensei ni kibishiku ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'dimarahi / ditegur keras'.",
@@ -87,7 +87,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 誘います",
+    "badge": "Bab 37 · Kosakata 誘[さそ]います",
     "prompt": "佐藤[さとう]さんを 映画[えいが]に ＿＿＿＿。",
     "promptRomaji": "Satou-san o eiga ni ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'mengajak'.",
@@ -127,7 +127,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 起こします",
+    "badge": "Bab 37 · Kosakata 起[お]こします",
     "prompt": "朝[あさ] 7時[じ]に 母[はは]に ＿＿＿＿。",
     "promptRomaji": "Asa shichiji ni haha ni ____.",
     "sub": "Pilih bentuk pasif dari 「起[お]こします」 ('membangunkan').",
@@ -167,7 +167,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 招待します",
+    "badge": "Bab 37 · Kosakata 招待[しょうたい]します",
     "prompt": "来月[らいげつ] 友[とも]だちの 結婚式[けっこんしき]に ＿＿＿＿。",
     "promptRomaji": "Raigetsu tomodachi no kekkonshiki ni ____.",
     "sub": "Pilih kosakata Bab 37 yang tepat untuk 'diundang (ke acara/pesta resmi)'.",
@@ -207,7 +207,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 頼みます",
+    "badge": "Bab 37 · Kosakata 頼[たの]みます",
     "prompt": "部長[ぶちょう]に 資料[しりょう]の コピーを ＿＿＿＿。",
     "promptRomaji": "Buchou ni shiryou no kopii o ____.",
     "sub": "Pilih bentuk pasif dari 「頼[たの]みます」 ('meminta tolong').",
@@ -247,7 +247,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 注意します",
+    "badge": "Bab 37 · Kosakata 注意[ちゅうい]します",
     "prompt": "図書館[としょかん]で 大[おお]きい 声[こえ]で 話[はな]して、係[かかり]の 人[ひと]に ＿＿＿＿。",
     "promptRomaji": "Toshokan de ookii koe de hanashite, kakari no hito ni ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'diperingatkan / ditegur'.",
@@ -287,7 +287,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 盗ります",
+    "badge": "Bab 37 · Kosakata 盗[ぬす]ります",
     "prompt": "電車[でんしゃ]の 中[なか]で さいふを ＿＿＿＿。",
     "promptRomaji": "Densha no naka de saifu o ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'dicuri'.",
@@ -327,7 +327,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 踏みます",
+    "badge": "Bab 37 · Kosakata 踏[ふ]みます",
     "prompt": "バスが 込[こ]んで いて、知[し]らない 人[ひと]に 足[あし]を ＿＿＿＿。",
     "promptRomaji": "Basu ga konde ite, shiranai hito ni ashi o ____.",
     "sub": "Pilih bentuk pasif yang berarti 'terinjak / diinjak'.",
@@ -367,7 +367,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 壊します",
+    "badge": "Bab 37 · Kosakata 壊[こわ]します",
     "prompt": "弟[おとうと]に 大切[たいせつ]な カメラを ＿＿＿＿。",
     "promptRomaji": "Otouto ni taisetsu na kamera o ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'dirusak'.",
@@ -407,7 +407,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 汚します",
+    "badge": "Bab 37 · Kosakata 汚[よご]します",
     "prompt": "犬[いぬ]に 新[あたら]しい 白[しろ]い シャツを ＿＿＿＿。",
     "promptRomaji": "Inu ni atarashii shiroi shatsu o ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'dikotori'.",
@@ -447,7 +447,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 行います",
+    "badge": "Bab 37 · Kosakata 行[おこな]います",
     "prompt": "4年[ねん]に 1度[ど]、オリンピックが ＿＿＿＿。",
     "promptRomaji": "Yonen ni ichido, Orinpikku ga ____.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'diselenggarakan / dilaksanakan'.",
@@ -487,7 +487,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 輸出します",
+    "badge": "Bab 37 · Kosakata 輸出[ゆしゅつ]します",
     "prompt": "日本[にほん]の 車[くるま]は 世界中[せかいじゅう]へ ＿＿＿＿ います。",
     "promptRomaji": "Nihon no kuruma wa sekaijuu e ____ imasu.",
     "sub": "Pilih kosakata yang tepat untuk 'diekspor'.",
@@ -527,7 +527,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 輸入します",
+    "badge": "Bab 37 · Kosakata 輸入[ゆにゅう]します",
     "prompt": "日本[にほん]は 石油[せきゆ]の ほとんどを 外国[がいこく]から ＿＿＿＿ います。",
     "promptRomaji": "Nihon wa sekiyu no hotondo o gaikoku kara ____ imasu.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'mengimpor'.",
@@ -567,7 +567,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 翻訳します",
+    "badge": "Bab 37 · Kosakata 翻訳[ほんやく]します",
     "prompt": "この 日本[にほん]の 漫画[まんが]は いろいろな 言葉[ことば]に ＿＿＿＿ います。",
     "promptRomaji": "Kono Nihon no manga wa iroiro na kotoba ni ____ imasu.",
     "sub": "Pilih kata kerja Bab 37 yang berarti 'diterjemahkan (buku/teks)'.",
@@ -607,7 +607,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 発明します",
+    "badge": "Bab 37 · Kosakata 発明[はつめい]します",
     "prompt": "電話[でんわ]は 1876年[ねん]に ベルによって ＿＿＿＿。",
     "promptRomaji": "Denwa wa senhappyaku-nanajuurokunen ni Beru ni yotte ____.",
     "sub": "Pilih kosakata Bab 37 untuk 'ditemukan / diciptakan (teknologi baru)'.",
@@ -647,7 +647,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 発見します",
+    "badge": "Bab 37 · Kosakata 発見[はっけん]します",
     "prompt": "この 古[ふる]い 町[まち]は 100年[ねん] 前[まえ]に 科学者[かがくしゃ]によって ＿＿＿＿。",
     "promptRomaji": "Kono furui machi wa hyakunen mae ni kagakusha ni yotte ____.",
     "sub": "Pilih kosakata Bab 37 untuk 'ditemukan (hal yang sudah ada di alam/sejarah)'.",
@@ -675,7 +675,7 @@
     "optionExplains": [
       "Benar: 発見[はっけん]します dipakai untuk penemuan sesuatu yang sudah eksis sebelumnya (kota kuno, planet, dsb.).",
       "Salah nuansa: 発明[はつめい] berarti menciptakan teknologi baru, bukan menemukan kota kuno bersejarah.",
-      "Salah konteks: 設計[せっけい]されました berarti dirancang, kurang tepat untuk ilmuwan (科学者) menemukan kota tua.",
+      "Salah konteks: 設計[せっけい]されました berarti dirancang, kurang tepat untuk ilmuwan (科学者[かがくしゃ]) menemukan kota tua.",
       "Salah arti: 翻訳[ほんやく]されました berarti diterjemahkan, tidak cocok dengan subjek kota tua."
     ]
   },
@@ -687,7 +687,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 設計します",
+    "badge": "Bab 37 · Kosakata 設計[せっけい]します",
     "prompt": "あの 美術館[びじゅつかん]は 有名[ゆうめい]な 建築家[けんちくか]によって ＿＿＿＿。",
     "promptRomaji": "Ano bijutsukan wa yuumei na kenchikuka ni yotte ____.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'dirancang / didesain (bangunan)'.",
@@ -713,7 +713,7 @@
     "explain": "設計[せっけい]します berarti 'merancang, mendesain' (bangunan, jembatan, bandara, mesin). Pasifnya 「設計[せっけい]されました」.",
     "quickAnswer": "Museum seni dirancang oleh arsitek terkenal → 「設計[せっけい]されました」.",
     "optionExplains": [
-      "Salah arti: 発見[はっけん]されました berarti ditemukan, tidak cocok dengan pelaku arsitek (建築家) terhadap gedung.",
+      "Salah arti: 発見[はっけん]されました berarti ditemukan, tidak cocok dengan pelaku arsitek (建築家[けんちくか]) terhadap gedung.",
       "Benar: 設計[せっけい]します berarti merancang/mendesain bangunan; berpasangan erat dengan 建築家[けんちくか].",
       "Salah arti: 発明[はつめい]されました berarti menemukan teknologi baru, bukan merancang gedung museum.",
       "Salah arti: 輸出[ゆしゅつ]されました berarti diekspor, tidak masuk akal untuk bangunan museum."
@@ -726,7 +726,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kosakata 埋め立てます (Ed. 2)",
+    "badge": "Bab 37 · Kosakata 埋[う]め立[た]てます (Ed. 2)",
     "prompt": "海[うみ]を ＿＿＿＿ 新[あたら]しい 島[しま]を 造[つく]りました。",
     "promptRomaji": "Umi o ____ atarashii shima o tsukurimashita.",
     "sub": "Pilih kata kerja Edisi 2 Bab 37 yang berarti 'menguruk / mereklamasi laut'.",
@@ -766,7 +766,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 造ります",
+    "badge": "Bab 37 · Kosakata 造[つく]ります",
     "prompt": "この 大[おお]きい 船[ふね]は 神戸[こうべ]の 工場[こうじょう]で ＿＿＿＿。",
     "promptRomaji": "Kono ookii fune wa Koube no koujou de ____.",
     "sub": "Pilih kata kerja untuk membangun/membuat struktur besar seperti kapal atau gedung.",
@@ -789,7 +789,7 @@
       }
     ],
     "answer": 3,
-    "explain": "造[つく]ります (Golongan I) memakai kanji 造 untuk pembuatan skala besar seperti kapal, bandara, pulau buatan, atau minuman fermentasi.",
+    "explain": "造[つく]ります (Golongan I) memakai kanji 造[つく] untuk pembuatan skala besar seperti kapal, bandara, pulau buatan, atau minuman fermentasi.",
     "quickAnswer": "Pembuatan struktur berskala besar seperti kapal memakai 「造[つく]られました」.",
     "optionExplains": [
       "Salah arti: 書[か]かれました berarti ditulis (buku/surat), tidak cocok dengan subjek kapal besar.",
@@ -806,7 +806,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 米",
+    "badge": "Bab 37 · Kosakata 米[こめ]",
     "prompt": "日本[にほん]の お酒[さけ]は おいしい ＿＿＿＿から 作[つく]られます。",
     "promptRomaji": "Nihon no osake wa oishii ____ kara tsukuraremasu.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'beras'.",
@@ -846,7 +846,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 麦",
+    "badge": "Bab 37 · Kosakata 麦[むぎ]",
     "prompt": "パンや ビールは 主[おも]に ＿＿＿＿から 作[つく]られます。",
     "promptRomaji": "Pan ya biiru wa omo ni ____ kara tsukuraremasu.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'gandum / jelai'.",
@@ -886,7 +886,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 石油",
+    "badge": "Bab 37 · Kosakata 石油[せきゆ]",
     "prompt": "プラスチックは ＿＿＿＿から 作[つく]られることが 多[おお]いです。",
     "promptRomaji": "Purasuchikku wa ____ kara tsukurareru koto ga ooi desu.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'minyak bumi'.",
@@ -926,7 +926,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 原料",
+    "badge": "Bab 37 · Kosakata 原料[げんりょう]",
     "prompt": "ワインの ＿＿＿＿は ぶどうです。",
     "promptRomaji": "Wain no ____ wa budou desu.",
     "sub": "Pilih kata Bab 37 yang berarti 'bahan baku' (yang mengalami proses/perubahan).",
@@ -1006,7 +1006,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 泥棒",
+    "badge": "Bab 37 · Kosakata 泥棒[どろぼう]",
     "prompt": "きのうの 夜[よる]、うちへ ＿＿＿＿に 入[はい]られて、お金[かね]を 盗[と]られました。",
     "promptRomaji": "Kinou no yoru, uchi e ____ ni hairarete, okane o toraremashita.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'pencuri / maling'.",
@@ -1046,7 +1046,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 警官",
+    "badge": "Bab 37 · Kosakata 警官[けいかん]",
     "prompt": "自転車[じてんしゃ]に 二人[ふたり]で 乗[の]って いたら、＿＿＿＿に 叱[しか]られました。",
     "promptRomaji": "Jitensha ni futari de notte itara, ____ ni shikararemashita.",
     "sub": "Pilih kosakata Bab 37 yang berarti 'petugas polisi'.",
@@ -1086,7 +1086,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 建築家",
+    "badge": "Bab 37 · Kosakata 建築家[けんちくか]",
     "prompt": "この 美[うつく]しい ホテルは 世界中[せかいじゅう]で 有名[ゆうめい]な ＿＿＿＿によって 設計[せっけい]されました。",
     "promptRomaji": "Kono utsukushii hoteru wa sekaijuu de yuumei na ____ ni yotte sekkei saremashita.",
     "sub": "Pilih profesi Bab 37 yang berarti 'arsitek'.",
@@ -1126,7 +1126,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 科学者",
+    "badge": "Bab 37 · Kosakata 科学者[かがくしゃ]",
     "prompt": "新[あたら]しい 薬[くすり]が 日本[にほん]の ＿＿＿＿によって 開発[かいはつ]・発見[はっけん]されました。",
     "promptRomaji": "Atarashii kusuri ga Nihon no ____ ni yotte kaihatsu / hakken saremashita.",
     "sub": "Pilih profesi Bab 37 yang berarti 'ilmuwan'.",
@@ -1166,7 +1166,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 漫画",
+    "badge": "Bab 37 · Kosakata 漫画[まんが]",
     "prompt": "日本[にほん]の ＿＿＿＿は 若[わか]い 人[ひと]だけでなく、世界[せかい]の いろいろな 人[ひと]に 読[よ]まれて います。",
     "promptRomaji": "Nihon no ____ wa wakai hito dake de naku, sekai no iroiro na hito ni yomarete imasu.",
     "sub": "Pilih kata benda Bab 37 yang berarti 'komik'.",
@@ -1206,7 +1206,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata 世界中",
+    "badge": "Bab 37 · Kosakata 世界中[せかいじゅう]",
     "prompt": "この アニメは ＿＿＿＿で 人気[にんき]が あります。",
     "promptRomaji": "Kono anime wa ____ de ninki ga arimasu.",
     "sub": "Pilih kata Bab 37 yang berarti 'di seluruh dunia'.",
@@ -1229,12 +1229,12 @@
       }
     ],
     "answer": 2,
-    "explain": "世界中[せかいじゅう] dibentuk dari 世界 (dunia) + 中[じゅう] (di seluruh), berarti 'di seluruh dunia'.",
+    "explain": "世界中[せかいじゅう] dibentuk dari 世界[せかい] (dunia) + 中[じゅう] (di seluruh), berarti 'di seluruh dunia'.",
     "quickAnswer": "Anime populer di seluruh dunia memakai 「世界中[せかいじゅう]で」.",
     "optionExplains": [
       "Salah konteks: 人工島[じんこうとう] berarti pulau buatan, terlalu sempit dan bukan ungkapan popularitas global.",
       "Salah konteks: 空港[くうこう] berarti bandara, tidak sesuai konteks popularitas anime secara luas.",
-      "Benar: 世界中[せかいじゅう] berarti di seluruh dunia (世界 + 中[じゅう]), cocok untuk popularitas anime.",
+      "Benar: 世界中[せかいじゅう] berarti di seluruh dunia (世界[せかい] + 中[じゅう]), cocok untuk popularitas anime.",
       "Salah arti: 原料[げんりょう] berarti bahan baku, bukan nama wilayah/tempat."
     ]
   },
@@ -1246,7 +1246,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kosakata ～中",
+    "badge": "Bab 37 · Kosakata ～中[なか]",
     "prompt": "あの ニュースは すぐ ＿＿＿＿に 広[ひろ]まりました。",
     "promptRomaji": "Ano nyuusu wa sugu ____ ni hiromarimashita.",
     "sub": "Pilih gabungan kata dengan akhiran 「～中[じゅう]」 yang berarti 'di seluruh Jepang'.",
@@ -1270,9 +1270,9 @@
     ],
     "answer": 3,
     "explain": "Akhiran 「～中[じゅう]」 dibaca じゅう ketika berarti 'di seluruh (area/waktu)', misalnya 「日本中[にほんじゅう]」 (di seluruh Jepang), bukan ちゅう.",
-    "quickAnswer": "Akhiran 「～中」 berarti 'di seluruh area' dibaca じゅう → 「日本中[にほんじゅう]」.",
+    "quickAnswer": "Akhiran 「～中[なか]」 berarti 'di seluruh area' dibaca じゅう → 「日本中[にほんじゅう]」.",
     "optionExplains": [
-      "Salah bacaan: 中 pada akhiran 'di seluruh...' tidak dibaca なか.",
+      "Salah bacaan: 中[なか] pada akhiran 'di seluruh...' tidak dibaca なか.",
       "Salah bacaan: ちゅう berarti 'sedang berlangsung', sedangkan 'di seluruh wilayah' dibaca じゅう.",
       "Salah partikel ganda: Sudah ada partikel に setelah celah, sehingga tambahan で menjadi ganda tidak gramatikal.",
       "Benar: 日本中[にほんじゅう] (dibaca nihonjuu) berarti di seluruh Jepang, menyambung tepat ke partikel に."
@@ -1285,7 +1285,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kosakata 空港 (Ed. 2)",
+    "badge": "Bab 37 · Kosakata 空港[くうこう] (Ed. 2)",
     "prompt": "海外[かいがい]へ 行[い]く とき、飛行機[ひこうき]に 乗[の]る ために ＿＿＿＿へ 行[い]きます。",
     "promptRomaji": "Kaigai e iku toki, hikouki ni noru tame ni ____ e ikimasu.",
     "sub": "Pilih kosakata tempat yang muncul di Kaiwa Edisi 2 Bab 37 ('bandara').",
@@ -1324,7 +1324,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kosakata 人工島 (Ed. 2)",
+    "badge": "Bab 37 · Kosakata 人工島[じんこうとう] (Ed. 2)",
     "prompt": "海[うみ]を 埋[う]め 立[た]てて 造[つく]った 島[しま]を ＿＿＿＿と 言[い]います。",
     "promptRomaji": "Umi o umetatete tsukutta shima o ____ to iimasu.",
     "sub": "Pilih istilah Edisi 2 Bab 37 untuk 'pulau buatan'.",
@@ -1347,13 +1347,13 @@
       }
     ],
     "answer": 1,
-    "explain": "人工島[じんこうとう] (人工 = buatan manusia + 島 = pulau) berarti 'pulau buatan' yang dibuat dengan mereklamasi laut.",
+    "explain": "人工島[じんこうとう] (人工[じんこう] = buatan manusia + 島[しま] = pulau) berarti 'pulau buatan' yang dibuat dengan mereklamasi laut.",
     "quickAnswer": "Pulau yang dibuat dengan menguruk laut disebut pulau buatan → 「人工島[じんこうとう]」 (Ed. 2).",
     "optionExplains": [
-      "Salah arti: 自然島 berarti pulau alami, kebalikan dari pulau hasil reklamasi laut.",
-      "Benar: 人工島[じんこうとう] berarti pulau buatan manusia (人工 = buatan + 島 = pulau).",
-      "Salah istilah: 工業島 tidak dipakai di kosakata Bab 37 untuk definisi pulau reklamasi.",
-      "Salah istilah: 観光島 berarti pulau wisata, tidak mendefinisikan pulau hasil pengurukan laut."
+      "Salah arti: 自然島[しぜんとう] berarti pulau alami, kebalikan dari pulau hasil reklamasi laut.",
+      "Benar: 人工島[じんこうとう] berarti pulau buatan manusia (人工[じんこう] = buatan + 島[しま] = pulau).",
+      "Salah istilah: 工業島[こうぎょうとう] tidak dipakai di kosakata Bab 37 untuk definisi pulau reklamasi.",
+      "Salah istilah: 観光島[かんこうとう] berarti pulau wisata, tidak mendefinisikan pulau hasil pengurukan laut."
     ]
   },
   {
@@ -1404,7 +1404,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「書[か]きます」の 受身形[うけみけい]（bentuk pasif）は どれですか。",
     "promptRomaji": "\"Kakimasu\" no ukemikei (bentuk pasif) wa dore desu ka.",
     "sub": "Ubah kata kerja Golongan I 「書[か]きます」 menjadi bentuk pasif.",
@@ -1444,7 +1444,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「踏[ふ]みます」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Fumimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「踏[ふ]みます」 ('menginjak') menjadi bentuk pasif.",
@@ -1472,7 +1472,7 @@
     "optionExplains": [
       "Benar: Golongan I akhiran -みます berubah menjadi -まれます → 踏[ふ]まれます ('diinjak').",
       "Salah konjugasi: Stem-ます + られます hanya untuk Golongan II, bukan Golongan I seperti 踏[ふ]みます.",
-      "Salah bentuk: 踏[ふ]められます tidak baku (mencampur potensial 踏める dengan られる).",
+      "Salah bentuk: 踏[ふ]められます tidak baku (mencampur potensial 踏[ふ]める dengan られる).",
       "Salah bentuk: 踏[ふ]みれます bukan bentuk pasif yang valid dalam bahasa Jepang."
     ]
   },
@@ -1484,7 +1484,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「叱[しか]ります」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Shikarimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「叱[しか]ります」 ('memarahi') ke bentuk pasif.",
@@ -1524,7 +1524,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「頼[たの]みます」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Tanomimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「頼[たの]みます」 ('meminta tolong') menjadi bentuk pasif.",
@@ -1564,7 +1564,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「壊[こわ]します」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Kowashimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「壊[こわ]します」 ('merusak') menjadi bentuk pasif.",
@@ -1604,7 +1604,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「汚[よご]します」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Yogoshimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「汚[よご]します」 ('mengotori') menjadi bentuk pasif.",
@@ -1644,10 +1644,10 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I -wa)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I -wa)",
     "prompt": "「誘[さそ]います」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Sasoimasu\" no ukemikei wa dore desu ka.",
-    "sub": "Perhatikan aturan khusus bunyi vokal `-i` tanpa konsonan pada Golongan I!",
+    "sub": "Perhatikan aturan khusus bunyi vokal -i tanpa konsonan pada Golongan I!",
     "options": [
       {
         "jp": "誘[さそ]あれます",
@@ -1684,7 +1684,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I -wa)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I -wa)",
     "prompt": "「行[おこな]います」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Okonaimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「行[おこな]います」 ('menyelenggarakan') ke bentuk pasif.",
@@ -1724,7 +1724,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I -wa)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I -wa)",
     "prompt": "「使[つか]います」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Tsukaimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「使[つか]います」 ('menggunakan') menjadi bentuk pasif ('digunakan').",
@@ -1764,7 +1764,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp I)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp I)",
     "prompt": "「盗[と]ります」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Torimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah 「盗[と]ります」 ('mencuri') menjadi bentuk pasif.",
@@ -1804,7 +1804,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp II)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp II)",
     "prompt": "「褒[ほ]めます」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Homemasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah kata kerja Golongan II 「褒[ほ]めます」 menjadi bentuk pasif.",
@@ -1832,7 +1832,7 @@
     "optionExplains": [
       "Salah konjugasi: Golongan II tidak mengubah vokal e menjadi a (褒[ほ]まられます salah).",
       "Benar: Semua kata kerja Golongan II membentuk pasif dengan mengganti ます menjadi られます → 褒[ほ]められます.",
-      "Salah bentuk: 褒[ほ]めれます adalah bentuk potensial ら抜き tidak baku, bukan pasif.",
+      "Salah bentuk: 褒[ほ]めれます adalah bentuk potensial ら抜[ぬ]き tidak baku, bukan pasif.",
       "Salah kata: 褒[ほ]まります bukan konjugasi baku untuk kata kerja transitif 褒[ほ]めます."
     ]
   },
@@ -1843,7 +1843,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp II · Ed. 2)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp II · Ed. 2)",
     "prompt": "「埋[う]め 立[た]てます」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Umetatemasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah kata kerja Golongan II 「埋[う]め 立[た]てます」 ke bentuk pasif.",
@@ -1870,7 +1870,7 @@
     "quickAnswer": "Pasif Gol. II 「埋[う]め 立[た]てます」: ganti ます dengan られます → 「埋[う]め 立[た]てられます」.",
     "optionExplains": [
       "Salah konjugasi: Kata kerja Golongan II tidak mengubah vokal e menjadi a.",
-      "Salah bentuk: 埋[う]め 立[た]てれます adalah bentuk ら抜き (potensial non-baku), bukan pasif.",
+      "Salah bentuk: 埋[う]め 立[た]てれます adalah bentuk ら抜[ぬ]き (potensial non-baku), bukan pasif.",
       "Benar: Golongan II mengganti ます dengan られます → 埋[う]め 立[た]てられます ('direklamasi').",
       "Salah bentuk: 埋[う]め 立[た]てさせます adalah bentuk kausatif ('menyuruh mereklamasi'), bukan pasif."
     ]
@@ -1883,7 +1883,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp II)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp II)",
     "prompt": "「見[み]ます」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Mimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah kata kerja 1-suku-kata Golongan II 「見[み]ます」 menjadi bentuk pasif.",
@@ -1909,7 +1909,7 @@
     "explain": "「見[み]ます」 termasuk Golongan II: ganti ます menjadi られます → 「見[み]られます」 ('dilihat / ketahuan').",
     "quickAnswer": "Pasif Gol. II 「見[み]ます」: ganti ます dengan られます → 「見[み]られます」.",
     "optionExplains": [
-      "Salah bentuk: 見[み]れます adalah bentuk potensial kasual (ら抜き), bukan pasif baku.",
+      "Salah bentuk: 見[み]れます adalah bentuk potensial kasual (ら抜[ぬ]き), bukan pasif baku.",
       "Salah konjugasi: Golongan II tidak menyisipkan わ (見[み]われます salah).",
       "Salah konjugasi: Golongan II tidak mengubah stem み menjadi ま (見[み]まられます salah).",
       "Benar: 見[み]ます adalah Golongan II sehingga bentuk pasifnya menjadi 見[み]られます ('dilihat/ketahuan')."
@@ -1923,7 +1923,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp III します)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp III します)",
     "prompt": "「招待[しょうたい]します」の 受身形[うけみけい]は どれですか。",
     "promptRomaji": "\"Shoutai shimasu\" no ukemikei wa dore desu ka.",
     "sub": "Ubah kata kerja Golongan III 「招待[しょうたい]します」 ke bentuk pasif.",
@@ -1963,7 +1963,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 受身形 (Grp III 来ます)",
+    "badge": "Bab 37 · 受身形[うけみけい] (Grp III 来[き]ます)",
     "prompt": "「来[き]ます」の 受身形[うけみけい]の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Kimasu\" no ukemikei no tadashii yomikata wa dore desu ka.",
     "sub": "Ingat pelafalan tidak beraturan Golongan III 「来[き]ます」 dalam bentuk pasif!",
@@ -1989,9 +1989,9 @@
     "explain": "Pada Golongan III, 「来[き]ます」 berubah bunyi menjadi 「来[こ]られます」 (koraremasu), bukan kiraremasu.",
     "quickAnswer": "Pasif Gol. III 「来[き]ます」 dibaca 「来[こ]られます」 (koraremasu).",
     "optionExplains": [
-      "Salah bacaan: Pada bentuk pasif, kanji 来 tidak dibaca き (きられます berasal dari 着[き]ます atau 切[き]ります).",
+      "Salah bacaan: Pada bentuk pasif, kanji 来[き] tidak dibaca き (きられます berasal dari 着[き]ます atau 切[き]ります).",
       "Salah bacaan: Bunyi く dipakai untuk bentuk kamus 来[く]る, bukan bentuk pasif.",
-      "Salah bacaan: Kanji 来 tidak pernah dibaca か pada konjugasi pasif.",
+      "Salah bacaan: Kanji 来[き] tidak pernah dibaca か pada konjugasi pasif.",
       "Benar: Golongan III 来[き]ます memiliki bacaan khusus bentuk pasif: 来[こ]られます (koraremasu)."
     ]
   },
@@ -2003,7 +2003,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Sifat Golongan II (受身形)",
+    "badge": "Bab 37 · Sifat Golongan II (受身形[うけみけい])",
     "prompt": "この 小説[しょうせつ]は 100年[ねん] 前[まえ]に 書[か]かれて、今[いま]も ＿＿＿＿ います。",
     "promptRomaji": "Kono shousetsu wa hyakunen mae ni kakarete, ima mo ____ imasu.",
     "sub": "Ingat bahwa semua kata kerja pasif berubah sifat menjadi Golongan II saat menjadi bentuk ～て!",
@@ -2031,7 +2031,7 @@
     "optionExplains": [
       "Benar: Karena bentuk pasif berperilaku sebagai Golongan II, stem 読[よ]まれ langsung ditambah て → 読[よ]まれて.",
       "Salah konjugasi: Golongan II tidak mengalami perubahan っ seperti Golongan I.",
-      "Salah suara: 読[よ]んで adalah bentuk-て aktif ('membaca'), tidak cocok dengan subjek buku (小説).",
+      "Salah suara: 読[よ]んで adalah bentuk-て aktif ('membaca'), tidak cocok dengan subjek buku (小説[しょうせつ]).",
       "Salah konjugasi: Golongan II tidak pernah menyisipkan っ sebelum て (読[よ]まれって salah)."
     ]
   },
@@ -2043,7 +2043,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Bentuk Biasa 受身形",
+    "badge": "Bab 37 · Bentuk Biasa 受身形[うけみけい]",
     "prompt": "この 部屋[へや]は だれにも ＿＿＿＿ ない ので、とても 静[しず]かです。",
     "promptRomaji": "Kono heya wa dare ni mo ____ nai node, totemo shizuka desu.",
     "sub": "Pilih bentuk ない（Golongan II） dari 「使[つか]われます」 ('digunakan').",
@@ -2106,11 +2106,11 @@
       }
     ],
     "answer": 1,
-    "explain": "Dalam pola pasif langsung 「〈Penerima〉 は 〈Pelaku〉 に 〈V-受身〉」, pelaku aksi (Ibu) ditandai oleh partikel 「に」.",
-    "quickAnswer": "Dalam pasif langsung, pelaku aksi (母) ditandai partikel 「に」 → 「母[はは]に 褒[ほ]められました」.",
+    "explain": "Dalam pola pasif langsung 「〈Penerima〉 は 〈Pelaku〉 に 〈V-受身[うけみ]〉」, pelaku aksi (Ibu) ditandai oleh partikel 「に」.",
+    "quickAnswer": "Dalam pasif langsung, pelaku aksi (母[はは]) ditandai partikel 「に」 → 「母[はは]に 褒[ほ]められました」.",
     "optionExplains": [
       "Salah partikel: を menandai objek penderita aktif, bukan pelaku pemberi aksi dalam kalimat pasif.",
-      "Benar: Pola pasif langsung 〈Penerima〉 は 〈Pelaku〉 に 〈V-pasif〉 menandai pelaku (母) dengan partikel に.",
+      "Benar: Pola pasif langsung 〈Penerima〉 は 〈Pelaku〉 に 〈V-pasif〉 menandai pelaku (母[はは]) dengan partikel に.",
       "Salah partikel: で menandai tempat/alat/cara, bukan pelaku orang dalam kalimat pasif langsung.",
       "Salah partikel: が menandai subjek utama kalimat, sedangkan subjek sudah diwakili 「わたしは」."
     ]
@@ -2363,10 +2363,10 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "わたしは 妹[いもうと]に パソコン＿＿ 壊[こわ]されて、とても 困[こま]りました。",
     "promptRomaji": "Watashi wa imouto ni pasokon ____ kowasarete, totemo komarimashita.",
-    "sub": "Pilih partikel yang tepat untuk objek barang milik korban dalam pola 迷惑の受身!",
+    "sub": "Pilih partikel yang tepat untuk objek barang milik korban dalam pola 迷惑[めいわく]の受身[うけみ]!",
     "options": [
       {
         "jp": "を",
@@ -2386,10 +2386,10 @@
       }
     ],
     "answer": 0,
-    "explain": "Dalam pola pasif dirugikan (迷惑の受身): 「〈Korban〉 は 〈Pelaku〉 に 〈Objek〉 を 〈V-受身〉」. Objek milik korban tetap memakai partikel 「を」!",
-    "quickAnswer": "Pada pola 迷惑の受身, objek milik korban (パソコン) tetap memakai partikel 「を」.",
+    "explain": "Dalam pola pasif dirugikan (迷惑[めいわく]の受身[うけみ]): 「〈Korban〉 は 〈Pelaku〉 に 〈Objek〉 を 〈V-受身[うけみ]〉」. Objek milik korban tetap memakai partikel 「を」!",
+    "quickAnswer": "Pada pola 迷惑[めいわく]の受身[うけみ], objek milik korban (パソコン) tetap memakai partikel 「を」.",
     "optionExplains": [
-      "Benar: Struktur 迷惑の受身 adalah 〈Korban〉 は 〈Pelaku〉 に 〈Milik〉 を 〈V-pasif〉 → パソコンを 壊[こわ]されて.",
+      "Benar: Struktur 迷惑[めいわく]の受身[うけみ] adalah 〈Korban〉 は 〈Pelaku〉 に 〈Milik〉 を 〈V-pasif〉 → パソコンを 壊[こわ]されて.",
       "Salah partikel: が mengubah komputer menjadi subjek utama, padahal subjek korbannya sudah 「わたしは」.",
       "Salah partikel: に sudah menandai pelaku (妹[いもうと]に); objek benda yang dirusak tetap memakai を.",
       "Salah partikel: で menandai tempat atau alat, bukan objek milik korban yang dirusak."
@@ -2403,7 +2403,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "昨日[きのう] 帰[かえ]りに 雨[あめ]＿＿ 降[ふ]られて、ぬれて しまいました。",
     "promptRomaji": "Kinou kaeri ni ame ____ furarete, nurete shimaimashita.",
     "sub": "Pilih partikel untuk pelaku kejadian alam ('kehujanan') dalam kalimat pasif.",
@@ -2443,7 +2443,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "朝[あさ] 満員[まんいん] 電車[でんしゃ]で、隣[となり]の 人[ひと]に ＿＿＿＿。",
     "promptRomaji": "Asa man'in densha de, tonari no hito ni ____.",
     "sub": "Pilih kalimat pasif dirugikan yang bermakna 'kaki saya terinjak'.",
@@ -2466,12 +2466,12 @@
       }
     ],
     "answer": 2,
-    "explain": "Struktur 迷惑の受身 untuk bagian tubuh adalah 「〈Pelaku〉 に 足[あし]を 踏[ふ]まれました」 (bagian tubuh ditandai を, bukan に atau が).",
+    "explain": "Struktur 迷惑[めいわく]の受身[うけみ] untuk bagian tubuh adalah 「〈Pelaku〉 に 足[あし]を 踏[ふ]まれました」 (bagian tubuh ditandai を, bukan に atau が).",
     "quickAnswer": "Pola pasif dirugikan bagian tubuh: 「〈Pelaku〉 に 足[あし]を 踏[ふ]まれました」.",
     "optionExplains": [
       "Salah partikel & suara: Kaki tidak menginjak (aktif), dan objek milik korban harus memakai を + pasif.",
       "Salah partikel: Bagian tubuh yang diinjak ditandai を, sedangkan に sudah menandai pelaku (隣[となり]の 人[ひと]に).",
-      "Benar: Struktur 迷惑の受身 yang tepat adalah 「隣[となり]の 人[ひと]に 足[あし]を 踏[ふ]まれました」.",
+      "Benar: Struktur 迷惑[めいわく]の受身[うけみ] yang tepat adalah 「隣[となり]の 人[ひと]に 足[あし]を 踏[ふ]まれました」.",
       "Salah suara: 踏[ふ]みました adalah aktif ('menginjak'), bertentangan dengan pelaku 「隣[となり]の 人[ひと]に」."
     ]
   },
@@ -2483,7 +2483,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "せっかく 作[つく]った ケーキを 兄[あに]に ＿＿＿＿。",
     "promptRomaji": "Sekkaku tsukutta keeki o ani ni ____.",
     "sub": "Lengkapi kalimat pasif dirugikan 'Kue yang susah-susah kubuat malah dimakan kakak'.",
@@ -2511,7 +2511,7 @@
     "optionExplains": [
       "Salah suara/peran: 食[た]べました aktif tidak cocok dengan pelaku 「兄[あに]に」 (oleh kakak).",
       "Salah bentuk: 食[た]べさせました adalah kausatif ('menyuruh makan'), bukan dirugikan karena dimakan kakak.",
-      "Salah bentuk: 食[た]べれました adalah bentuk ら抜き tidak baku dan bermakna potensial, bukan pasif.",
+      "Salah bentuk: 食[た]べれました adalah bentuk ら抜[ぬ]き tidak baku dan bermakna potensial, bukan pasif.",
       "Benar: Pasif Golongan II 食[た]べられました mengungkapkan rasa kecewa karena kue kita dimakan kakak."
     ]
   },
@@ -2523,7 +2523,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "大切[たいせつ]な 日記[にっき]を 弟[おとうと]に ＿＿＿＿ しまって、怒[おこ]りました。",
     "promptRomaji": "Taisetsu na nikki o otouto ni ____ shimatte, okorimashita.",
     "sub": "Pilih bentuk pasif-て dari 「読[よ]みます」 untuk menunjukkan kekesalan.",
@@ -2563,7 +2563,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身 (Intransitif)",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ] (Intransitif)",
     "prompt": "夜中[よなか]に 赤[あか]ちゃんに ＿＿＿＿、ぜんぜん 寝[ね]られませんでした。",
     "promptRomaji": "Yonaka ni akachan ni ____, zenzen neraremasen deshita.",
     "sub": "Kata kerja intransitif 「泣[な]きます」 juga bisa dibuat pasif untuk rasa terganggu!",
@@ -2586,8 +2586,8 @@
       }
     ],
     "answer": 1,
-    "explain": "「泣[な]きます」 (Golongan I) → 「泣[な]かれます」 → 「泣[な]かれて」. Dalam bahasa Jepang, kata kerja intransitif bisa menjadi 迷惑の受身 ketika aksi orang lain mengganggu kita.",
-    "quickAnswer": "Intransitif 「泣[な]きます」 dapat dibuat pasif dirugikan (迷惑の受身) → 「泣[な]かれて」.",
+    "explain": "「泣[な]きます」 (Golongan I) → 「泣[な]かれます」 → 「泣[な]かれて」. Dalam bahasa Jepang, kata kerja intransitif bisa menjadi 迷惑[めいわく]の受身[うけみ] ketika aksi orang lain mengganggu kita.",
+    "quickAnswer": "Intransitif 「泣[な]きます」 dapat dibuat pasif dirugikan (迷惑[めいわく]の受身[うけみ]) → 「泣[な]かれて」.",
     "optionExplains": [
       "Salah suara: 泣[な]いて adalah aktif ('menangis'), tidak bisa dipasangkan dengan pelaku 「赤[あか]ちゃんに」 sebagai gangguan.",
       "Benar: Golongan I 泣[な]きます → 泣[な]かれます → bentuk-て 泣[な]かれて ('terganggu oleh tangisan bayi').",
@@ -2603,7 +2603,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身 (Intransitif)",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ] (Intransitif)",
     "prompt": "勉強[べんきょう]して いた とき、友[とも]だちに ＿＿＿＿ 困[こま]りました。",
     "promptRomaji": "Benkyou shite ita toki, tomodachi ni ____ komarimashita.",
     "sub": "Pilih bentuk pasif dari 「来[き]ます」 untuk menyatakan 'kedatangan tamu saat sibuk sehingga kerepotan'.",
@@ -2643,7 +2643,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "旅行[りょこう] 中[ちゅう]に 電車[でんしゃ]の 中[なか]で かばんを ＿＿＿＿。",
     "promptRomaji": "Ryokou chuu ni densha no naka de kaban o ____.",
     "sub": "Pilih kata kerja pasif Bab 37 yang berarti 'tas saya dicuri'.",
@@ -2666,7 +2666,7 @@
       }
     ],
     "answer": 3,
-    "explain": "「かばんを 盗[と]られました」 adalah kalimat pasif dirugikan (迷惑の受身) untuk mengungkapkan barang milik kita dicuri.",
+    "explain": "「かばんを 盗[と]られました」 adalah kalimat pasif dirugikan (迷惑[めいわく]の受身[うけみ]) untuk mengungkapkan barang milik kita dicuri.",
     "quickAnswer": "Tas dicuri saat perjalanan memakai pasif dirugikan 「盗[と]られました」.",
     "optionExplains": [
       "Salah suara: 盗[と]りました adalah aktif ('saya mencuri tas'), berlawanan dengan maksud kalimat.",
@@ -2683,7 +2683,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · 迷惑の受身",
+    "badge": "Bab 37 · 迷惑[めいわく]の受身[うけみ]",
     "prompt": "仕事[しごと]で 大事[だいじ]な ノートを コーヒーで ＿＿＿＿ しまいました。",
     "promptRomaji": "Shigoto de daiji na nooto o koohii de ____ shimaimashita.",
     "sub": "Pilih bentuk pasif-て yang tepat untuk 'catatan penting saya jadi terkotori'.",
@@ -2746,11 +2746,11 @@
       }
     ],
     "answer": 1,
-    "explain": "Ketika subjeknya adalah benda/karya dan pelaku pencipta/penulisnya (紫式部) disebutkan, wajib memakai 「によって」, bukan 「に」.",
-    "quickAnswer": "Pelaku pencipta karya sastra (紫式部) dalam kalimat pasif wajib memakai 「によって」.",
+    "explain": "Ketika subjeknya adalah benda/karya dan pelaku pencipta/penulisnya (紫式部[むらさきしきぶ]) disebutkan, wajib memakai 「によって」, bukan 「に」.",
+    "quickAnswer": "Pelaku pencipta karya sastra (紫式部[むらさきしきぶ]) dalam kalimat pasif wajib memakai 「によって」.",
     "optionExplains": [
       "Salah partikel: Untuk pencipta karya seni/sastra/bangunan dengan subjek benda, tidak memakai に.",
-      "Benar: Karya sastra 『源氏物語』 ditulis oleh penciptanya sehingga wajib memakai penanda 「によって」.",
+      "Benar: Karya sastra 『源氏物語[げんじものがたり]』 ditulis oleh penciptanya sehingga wajib memakai penanda 「によって」.",
       "Salah partikel: で dipakai untuk alat, tempat, atau bahan baku terlihat, bukan penulis novel.",
       "Salah partikel: から dipakai untuk bahan baku yang berubah wujud atau asal pengiriman, bukan pencipta karya."
     ]
@@ -2787,7 +2787,7 @@
     ],
     "answer": 2,
     "explain": "Penemu alat/teknologi (発明[はつめい]されました) ditandai dengan 「によって」 meskipun posisinya di awal kalimat.",
-    "quickAnswer": "Penemu teknologi (ライト兄弟) dalam kalimat pasif ditandai dengan 「によって」.",
+    "quickAnswer": "Penemu teknologi (ライト兄弟[きょうだい]) dalam kalimat pasif ditandai dengan 「によって」.",
     "optionExplains": [
       "Salah partikel: Penemu teknologi/alat dalam pasif fakta umum tidak ditandai dengan に.",
       "Salah partikel: を menandai objek, bukan penemu pesawat dalam kalimat pasif.",
@@ -2826,8 +2826,8 @@
       }
     ],
     "answer": 3,
-    "explain": "Subjek kalimat adalah benda/acara (国際会議), sehingga predikatnya berbentuk pasif fakta umum: 「行[おこな]われます」 (akan dilaksanakan).",
-    "quickAnswer": "Subjek acara (国際会議) memakai predikat pasif fakta umum 「行[おこな]われます」.",
+    "explain": "Subjek kalimat adalah benda/acara (国際会議[こくさいかいぎ]), sehingga predikatnya berbentuk pasif fakta umum: 「行[おこな]われます」 (akan dilaksanakan).",
+    "quickAnswer": "Subjek acara (国際会議[こくさいかいぎ]) memakai predikat pasif fakta umum 「行[おこな]われます」.",
     "optionExplains": [
       "Salah suara: 行[おこな]います adalah aktif yang memerlukan pelaku manusia, tidak cocok untuk subjek konferensi.",
       "Salah bentuk: 行[おこな]えます adalah bentuk potensial ('bisa menyelenggarakan'), bukan pasif acara.",
@@ -2866,7 +2866,7 @@
       }
     ],
     "answer": 0,
-    "explain": "「辞書は ～で 使[つか]われて います」 menyatakan fakta umum bahwa kamus ini digunakan secara luas (subjek benda memakai pasif).",
+    "explain": "「辞書[じしょ]は ～で 使[つか]われて います」 menyatakan fakta umum bahwa kamus ini digunakan secara luas (subjek benda memakai pasif).",
     "quickAnswer": "Subjek benda (kamus kanji) yang dipakai secara luas memakai pasif 「使[つか]われて います」.",
     "optionExplains": [
       "Benar: Subjek benda 「この 漢字[かんじ] 辞典[じてん]は」 memakai pasif berlanjut 使[つか]われて います ('digunakan').",
@@ -2906,7 +2906,7 @@
       }
     ],
     "answer": 1,
-    "explain": "Karena subjeknya adalah benda (日本の自動車) dan tujuannya ke luar negeri (～へ), digunakan bentuk pasif 「輸出[ゆしゅつ]されて います」 ('diekspor').",
+    "explain": "Karena subjeknya adalah benda (日本[にほん]の自動車[じどうしゃ]) dan tujuannya ke luar negeri (～へ), digunakan bentuk pasif 「輸出[ゆしゅつ]されて います」 ('diekspor').",
     "quickAnswer": "Mobil Jepang diekspor ke Asia dan Amerika (～へ) → 「輸出[ゆしゅつ]されて います」.",
     "optionExplains": [
       "Salah suara: 輸出[ゆしゅつ]して います adalah aktif, padahal subjeknya benda 「日本[にほん]の 自動車[じどうしゃ]は」.",
@@ -2949,7 +2949,7 @@
     "explain": "Novel sebagai subjek benda membutuhkan bentuk pasif: 「翻訳[ほんやく]されました」 ('diterjemahkan').",
     "quickAnswer": "Novel Botchan juga diterjemahkan ke bahasa asing → pasif 「翻訳[ほんやく]されました」.",
     "optionExplains": [
-      "Salah suara: 翻訳[ほんやく]しました aktif tidak cocok dengan subjek novel 『坊ちゃん』.",
+      "Salah suara: 翻訳[ほんやく]しました aktif tidak cocok dengan subjek novel 『坊[ぼっ]ちゃん』.",
       "Salah arti: 発見[はっけん]されました berarti ditemukan, tidak cocok dengan tujuan 「外国語[がいこくご]にも」.",
       "Benar: Subjek buku/novel memakai bentuk pasif 翻訳[ほんやく]されました ('telah diterjemahkan ke bahasa asing').",
       "Salah arti: 設計[せっけい]されました berarti dirancang (gedung/mesin), bukan diterjemahkan ke bahasa asing."
@@ -3106,7 +3106,7 @@
       }
     ],
     "answer": 2,
-    "explain": "Berbeda dengan meja kayu (木で作られます), kertas diolah dari bubur kayu sehingga wujud kayunya tidak lagi tampak. Oleh karena itu kertas memakai 「から」!",
+    "explain": "Berbeda dengan meja kayu (木[き]で作[つく]られます), kertas diolah dari bubur kayu sehingga wujud kayunya tidak lagi tampak. Oleh karena itu kertas memakai 「から」!",
     "quickAnswer": "Kertas diolah dari bubur kayu hingga wujud kayunya tak tampak → partikel 「から」.",
     "optionExplains": [
       "Salah partikel: Pada selembar kertas, bentuk fisik batang kayu sudah tidak tampak sehingga tidak memakai で.",
@@ -3202,7 +3202,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "ミラーさん：「あっ、あれが 新[あたら]しい ＿＿＿＿ですか。大[おお]きいですね。」",
     "promptRomaji": "Miraa-san: \"A', are ga atarashii ____ desu ka. Ookii desu ne.\"",
     "sub": "Lengkapi kalimat pembuka Mike Miller dalam Kaiwa Bab 37 (Edisi 2).",
@@ -3241,7 +3241,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "佐藤[さとう]さん：「ええ。あの 空港[くうこう]は 海[うみ]を ＿＿＿＿ 造[つく]られました。」",
     "promptRomaji": "Satou-san: \"Ee. Ano kuukou wa umi o ____ tsukuraremashita.\"",
     "sub": "Lengkapi penjelasan Ibu Sato mengenai cara pembangunan bandara tersebut.",
@@ -3280,7 +3280,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "ミラーさん：「へえ、海[うみ]の 上[うえ]に ＿＿＿＿んですか。」",
     "promptRomaji": "Miraa-san: \"Hee, umi no ue ni ____ n desu ka.\"",
     "sub": "Lengkapi respons terkejut Miller dengan bentuk biasa pasif dari 「造[つく]ります」.",
@@ -3303,13 +3303,13 @@
       }
     ],
     "answer": 3,
-    "explain": "Sebelum 「んですか」, kata kerja wajib berbentuk biasa. Bentuk biasa lampau pasif dari 造ります adalah 「造[つく]られた」.",
+    "explain": "Sebelum 「んですか」, kata kerja wajib berbentuk biasa. Bentuk biasa lampau pasif dari 造[つく]ります adalah 「造[つく]られた」.",
     "quickAnswer": "Sebelum 「んですか」 memakai bentuk biasa pasif lampau → 「造[つく]られた」.",
     "optionExplains": [
       "Salah suara: 造[つく]った adalah aktif ('membangun'), padahal pembicaraan tentang bandara yang dibangun (pasif).",
       "Salah bentuk: 造[つく]れる adalah potensial aktif ('bisa membangun'), tidak sesuai fakta selesainya bandara.",
       "Salah sambungan: 造[つく]られたら adalah bentuk pengandaian ('jika dibangun'), tidak bisa langsung diikuti んですか.",
-      "Benar: Sebelum んですか wajib bentuk biasa; bentuk biasa lampau pasif dari 造ります adalah 造[つく]られた."
+      "Benar: Sebelum んですか wajib bentuk biasa; bentuk biasa lampau pasif dari 造[つく]ります adalah 造[つく]られた."
     ]
   },
   {
@@ -3319,7 +3319,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "佐藤[さとう]さんに よると、海[うみ]の 上[うえ]に 空港[くうこう]を 造[つく]った 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Satou-san ni yoru to, umi no ue ni kuukou o tsukutta riyuu wa nan desu ka.",
     "sub": "Ingat dua alasan utama yang disampaikan Sato dalam Kaiwa Bab 37!",
@@ -3358,7 +3358,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "ミラーさん：「なるほど。＿＿＿＿ 設計[せっけい]されたんですか。」",
     "promptRomaji": "Miraa-san: \"Naruhodo. ____ sekkei sareta n desu ka.\"",
     "sub": "Lengkapi pertanyaan Miller mengenai perancang bandara di Kaiwa Bab 37.",
@@ -3387,7 +3387,7 @@
       "Salah partikel: Perancang bangunan dalam kalimat pasif tidak memakai 「だれに」.",
       "Benar: Miller bertanya 「だれに よって 設計[せっけい]されたんですか」 untuk menanyakan arsitek bandara.",
       "Salah partikel: 「だれで」 tidak menandai arsitek/pencipta dalam kalimat pasif.",
-      "Salah partikel: 「だれが」 dipakai pada kalimat aktif (Siapa yang merancang?), bukan pasif 設計された."
+      "Salah partikel: 「だれが」 dipakai pada kalimat aktif (Siapa yang merancang?), bukan pasif 設計[せっけい]された."
     ]
   },
   {
@@ -3397,7 +3397,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "佐藤[さとう]さん：「有名[ゆうめい]な ＿＿＿＿の 建築家[けんちくか]によって 設計[せっけい]されました。」",
     "promptRomaji": "Satou-san: \"Yuumei na ____ no kenchikuka ni yotte sekkei saremashita.\"",
     "sub": "Ingat asal negara arsitek yang merancang bandara dalam dialog Bab 37.",
@@ -3436,7 +3436,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "ミラーさん：「そうですか。今[いま]、＿＿＿＿から たくさんの 人[ひと]が 利用[りよう]していますね。」",
     "promptRomaji": "Miraa-san: \"Sou desu ka. Ima, ____ kara takusan no hito ga riyou shite imasu ne.\"",
     "sub": "Lengkapi komentar Miller tentang siapa saja yang menggunakan bandara tersebut.",
@@ -3475,7 +3475,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "佐藤[さとう]さんによると、あそこに 置[お]いて ある 案内板[あんないばん]は どうして 新[あたら]しく 作[つく]られましたか。",
     "promptRomaji": "Satou-san ni yoru to, asoko ni oite aru annaiban wa doushite atarashiku tsukuraremashita ka.",
     "sub": "Pilih alasan dibuatnya papan petunjuk baru di bandara menurut dialog terakhir Sato.",
@@ -3514,7 +3514,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "会話[かいわ]の 内容[ないよう]と 合[あ]っている ものは どれですか。",
     "promptRomaji": "Kaiwa no naiyou to atte iru mono wa dore desu ka.",
     "sub": "Pilih pernyataan yang sesuai dengan keseluruhan isi Kaiwa Bab 37.",
@@ -3553,7 +3553,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kaiwa 海を 埋め立てて 造られました",
+    "badge": "Bab 37 · Kaiwa 海[うみ]を 埋[う]め立[た]てて 造[つく]られました",
     "prompt": "会話[かいわ]で 「みんなが 音[おと]で 困[こま]りませんからね」の 「音[おと]」は 何[なん]の 音[おと]ですか。",
     "promptRomaji": "Kaiwa de \"Minna ga oto de komarimasen kara ne\" no \"oto\" wa nan no oto desu ka.",
     "sub": "Pahami konteks kalimat Sato saat menjelaskan keuntungan membangun bandara di atas laut.",
@@ -3593,7 +3593,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kanji 翻訳",
+    "badge": "Bab 37 · Kanji 翻訳[ほんやく]",
     "prompt": "「翻訳」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"翻訳\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kosakata Bab 37 'terjemahan'.",
@@ -3616,13 +3616,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「翻訳」 dibaca ほんやく (翻 = ほん, 訳 = やく). Perhatikan bahwa bunyi ん diikuti や tetap terpisah menjadi hon'yaku, bukan honyaku (ほにゃく).",
-    "quickAnswer": "「翻訳」 (terjemahan) dibaca 「ほんやく」 (hon'yaku, bukan honyaku).",
+    "explain": "「翻訳[ほんやく]」 dibaca ほんやく (翻[ほん] = ほん, 訳[わけ] = やく). Perhatikan bahwa bunyi ん diikuti や tetap terpisah menjadi hon'yaku, bukan honyaku (ほにゃく).",
+    "quickAnswer": "「翻訳[ほんやく]」 (terjemahan) dibaca 「ほんやく」 (hon'yaku, bukan honyaku).",
     "optionExplains": [
-      "Salah bacaan: ん + や pada 翻訳 tetap terpisah sebagai ほん-やく, tidak melebur menjadi ほにゃく.",
-      "Salah dakuten: 翻 dibaca ほん tanpa tenten, bukan ぼん.",
-      "Salah bacaan: 訳 dalam 翻訳 dibaca やく, bukan えき (えき dipakai misalnya pada 駅 'stasiun').",
-      "Benar: 「翻訳」 dibaca ほんやく (翻 = ほん, 訳 = やく)."
+      "Salah bacaan: ん + や pada 翻訳[ほんやく] tetap terpisah sebagai ほん-やく, tidak melebur menjadi ほにゃく.",
+      "Salah dakuten: 翻[ほん] dibaca ほん tanpa tenten, bukan ぼん.",
+      "Salah bacaan: 訳[わけ] dalam 翻訳[ほんやく] dibaca やく, bukan えき (えき dipakai misalnya pada 駅[えき] 'stasiun').",
+      "Benar: 「翻訳[ほんやく]」 dibaca ほんやく (翻[ほん] = ほん, 訳[わけ] = やく)."
     ]
   },
   {
@@ -3633,7 +3633,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kanji 発明",
+    "badge": "Bab 37 · Kanji 発明[はつめい]",
     "prompt": "「発明」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"発明\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk 'penemuan teknologi / ciptaan'.",
@@ -3656,13 +3656,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「発明」 dibaca はつめい (発 = はつ, 明 = めい, tanpa sokuon っ sebelum ま行).",
-    "quickAnswer": "「発明」 (ciptaan teknologi) dibaca 「はつめい」 (tanpa konsonan ganda っ).",
+    "explain": "「発明[はつめい]」 dibaca はつめい (発[はつ] = はつ, 明[あか] = めい, tanpa sokuon っ sebelum ま行[い]).",
+    "quickAnswer": "「発明[はつめい]」 (ciptaan teknologi) dibaca 「はつめい」 (tanpa konsonan ganda っ).",
     "optionExplains": [
-      "Benar: 「発明」 dibaca はつめい (発 = はつ, 明 = めい; tidak berubah menjadi っ sebelum ま行).",
-      "Salah sokuon: つ pada 発 tidak berubah menjadi っ di depan huruf ま行 (めい).",
-      "Salah bacaan: 明 pada 発明 dibaca めい, bukan みょう.",
-      "Salah bacaan: 発 tidak boleh menghilangkan bunyi つ menjadi はめい."
+      "Benar: 「発明[はつめい]」 dibaca はつめい (発[はつ] = はつ, 明[あか] = めい; tidak berubah menjadi っ sebelum ま行[い]).",
+      "Salah sokuon: つ pada 発[はつ] tidak berubah menjadi っ di depan huruf ま行[い] (めい).",
+      "Salah bacaan: 明[あか] pada 発明[はつめい] dibaca めい, bukan みょう.",
+      "Salah bacaan: 発[はつ] tidak boleh menghilangkan bunyi つ menjadi はめい."
     ]
   },
   {
@@ -3673,10 +3673,10 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kanji 発見",
+    "badge": "Bab 37 · Kanji 発見[はっけん]",
     "prompt": "「発見」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"発見\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Bandingkan perubahan bunyi 発 pada 「発明」 vs 「発見」!",
+    "sub": "Bandingkan perubahan bunyi 発[はつ] pada 「発明[はつめい]」 vs 「発見[はっけん]」!",
     "options": [
       {
         "jp": "はつけん",
@@ -3696,13 +3696,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「発見」 dibaca はっけん (つ pada 発 berasimilasi menjadi っ di depan か行, berbeda dengan はつめい).",
-    "quickAnswer": "「発見」 (penemuan) dibaca 「はっけん」 (つ berubah menjadi っ sebelum か行).",
+    "explain": "「発見[はっけん]」 dibaca はっけん (つ pada 発[はつ] berasimilasi menjadi っ di depan か行[い], berbeda dengan はつめい).",
+    "quickAnswer": "「発見[はっけん]」 (penemuan) dibaca 「はっけん」 (つ berubah menjadi っ sebelum か行[い]).",
     "optionExplains": [
-      "Salah sokuon: Sebelum 見 (けん, baris か), 発 berubah menjadi はっ, bukan はつ.",
-      "Benar: 「発見」 dibaca はっけん karena bunyi つ pada 発 berasimilasi menjadi っ sebelum けん.",
-      "Salah sokuon & dakuten: 発 harus menjadi はっ, dan 見 dibaca けん tanpa tenten (bukan げん).",
-      "Salah dakuten: 見 pada 発見 dibaca けん tanpa tenten, bukan げん."
+      "Salah sokuon: Sebelum 見[み] (けん, baris か), 発[はつ] berubah menjadi はっ, bukan はつ.",
+      "Benar: 「発見[はっけん]」 dibaca はっけん karena bunyi つ pada 発[はつ] berasimilasi menjadi っ sebelum けん.",
+      "Salah sokuon & dakuten: 発[はつ] harus menjadi はっ, dan 見[み] dibaca けん tanpa tenten (bukan げん).",
+      "Salah dakuten: 見[み] pada 発見[はっけん] dibaca けん tanpa tenten, bukan げん."
     ]
   },
   {
@@ -3713,7 +3713,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kanji 設計",
+    "badge": "Bab 37 · Kanji 設計[せっけい]",
     "prompt": "「設計」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"設計\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk 'rancangan / desain'.",
@@ -3736,13 +3736,13 @@
       }
     ],
     "answer": 2,
-    "explain": "「設計」 dibaca せっけい (設 berubah menjadi せっ sebelum 計 = けい).",
-    "quickAnswer": "「設計」 (rancangan/desain) dibaca 「せっけい」.",
+    "explain": "「設計[せっけい]」 dibaca せっけい (設[せつ] berubah menjadi せっ sebelum 計[はか] = けい).",
+    "quickAnswer": "「設計[せっけい]」 (rancangan/desain) dibaca 「せっけい」.",
     "optionExplains": [
-      "Salah sokuon: つ pada 設 berasimilasi menjadi っ di depan けい, bukan せつけい.",
-      "Salah panjang vokal: 計 dibaca けい dengan vokal panjang, bukan け pendek.",
-      "Benar: 「設計」 dibaca せっけい (設 = せっ, 計 = けい).",
-      "Salah dakuten: 設 dibaca せっ tanpa tenten, bukan ぜっ."
+      "Salah sokuon: つ pada 設[せつ] berasimilasi menjadi っ di depan けい, bukan せつけい.",
+      "Salah panjang vokal: 計[はか] dibaca けい dengan vokal panjang, bukan け pendek.",
+      "Benar: 「設計[せっけい]」 dibaca せっけい (設[せつ] = せっ, 計[はか] = けい).",
+      "Salah dakuten: 設[せつ] dibaca せっ tanpa tenten, bukan ぜっ."
     ]
   },
   {
@@ -3753,7 +3753,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Kanji 建築家",
+    "badge": "Bab 37 · Kanji 建築家[けんちくか]",
     "prompt": "「建築家」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"建築家\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana untuk profesi Bab 37 'arsitek'.",
@@ -3776,13 +3776,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「建築家」 dibaca けんちくか (建 = けん, 築 = ちく, 家 = か).",
-    "quickAnswer": "「建築家」 (arsitek) dibaca 「けんちくか」.",
+    "explain": "「建築家[けんちくか]」 dibaca けんちくか (建[た] = けん, 築[ちく] = ちく, 家[いえ] = か).",
+    "quickAnswer": "「建築家[けんちくか]」 (arsitek) dibaca 「けんちくか」.",
     "optionExplains": [
-      "Salah dakuten: 築 dibaca ちく tanpa tenten, bukan じく.",
-      "Salah dakuten: 建 dibaca けん tanpa tenten, bukan げん.",
-      "Salah bacaan: Akhiran profesi 家 dibaca か (on'yomi), bukan や.",
-      "Benar: 「建築家」 dibaca けんちくか (建 = けん, 築 = ちく, 家 = か)."
+      "Salah dakuten: 築[ちく] dibaca ちく tanpa tenten, bukan じく.",
+      "Salah dakuten: 建[た] dibaca けん tanpa tenten, bukan げん.",
+      "Salah bacaan: Akhiran profesi 家[いえ] dibaca か (on'yomi), bukan や.",
+      "Benar: 「建築家[けんちくか]」 dibaca けんちくか (建[た] = けん, 築[ちく] = ちく, 家[いえ] = か)."
     ]
   },
   {
@@ -3792,7 +3792,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 37 · Kanji 人工島 (Ed. 2)",
+    "badge": "Bab 37 · Kanji 人工島[じんこうとう] (Ed. 2)",
     "prompt": "「人工島」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"人工島\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kosakata Edisi 2 Bab 37 ('pulau buatan').",
@@ -3815,13 +3815,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「人工島」 dibaca dengan on'yomi: じんこうとう (人 = じん, 工 = こう, 島 = とう).",
-    "quickAnswer": "「人工島」 (pulau buatan, Ed. 2) dibaca on'yomi: 「じんこうとう」.",
+    "explain": "「人工島[じんこうとう]」 dibaca dengan on'yomi: じんこうとう (人[ひと] = じん, 工[こう] = こう, 島[しま] = とう).",
+    "quickAnswer": "「人工島[じんこうとう]」 (pulau buatan, Ed. 2) dibaca on'yomi: 「じんこうとう」.",
     "optionExplains": [
-      "Benar: 「人工島」 memakai bacaan on'yomi seluruhnya: じんこうとう (人 = じん, 工 = こう, 島 = とう).",
-      "Salah bacaan: Dalam gabungan kata ini 人 dibaca じん (bukan にん) dan 島 dibaca とう (bukan しま).",
-      "Salah panjang vokal: 工 dibaca こう panjang, bukan く pendek.",
-      "Salah bacaan: 島 pada kata majemuk 人工島 dibaca on'yomi とう, bukan kun'yomi しま."
+      "Benar: 「人工島[じんこうとう]」 memakai bacaan on'yomi seluruhnya: じんこうとう (人[ひと] = じん, 工[こう] = こう, 島[しま] = とう).",
+      "Salah bacaan: Dalam gabungan kata ini 人[ひと] dibaca じん (bukan にん) dan 島[しま] dibaca とう (bukan しま).",
+      "Salah panjang vokal: 工[こう] dibaca こう panjang, bukan く pendek.",
+      "Salah bacaan: 島[しま] pada kata majemuk 人工島[じんこうとう] dibaca on'yomi とう, bukan kun'yomi しま."
     ]
   },
   {
@@ -3900,7 +3900,7 @@
     "optionExplains": [
       "Salah pilihan (kalimat benar): Pasif langsung subjek orang memakai pelaku + に (先生[せんせい]に) sudah benar.",
       "Salah pilihan (kalimat benar): Pencipta karya tulis (作家[さっか]) memakai によって sudah tepat.",
-      "Benar (kalimat yang SALAH): Subjek korban manusia + pelaku orang (弟) wajib memakai 「弟[おとうと]に」, bukan 「によって」.",
+      "Benar (kalimat yang SALAH): Subjek korban manusia + pelaku orang (弟[おとうと]) wajib memakai 「弟[おとうと]に」, bukan 「によって」.",
       "Salah pilihan (kalimat benar): Penemu teknologi (ベル) memakai によって sudah sesuai aturan Bab 37."
     ]
   },
@@ -3912,7 +3912,7 @@
       1,
       2
     ],
-    "badge": "Bab 37 · Jebakan N4 迷惑の受身",
+    "badge": "Bab 37 · Jebakan N4 迷惑[めいわく]の受身[うけみ]",
     "prompt": "Jebakan JLPT N4: Dalam bahasa Jepang yang natural saat barang kita dirusak orang lain, manakah susunan kalimat yang PALING TEPAT?",
     "promptRomaji": "Jebakan JLPT N4: Kalimat pasif dirugikan (meiwaku no ukemi) yang paling natural.",
     "sub": "Perhatikan posisi korban (わたしは) dan objek barang (パソコンを)!",
@@ -3935,13 +3935,13 @@
       }
     ],
     "answer": 3,
-    "explain": "Untuk menyatakan rasa dirugikan akibat ulah orang lain, bahasa Jepang memakai pola 「〈Korban〉 は 〈Pelaku〉 に 〈Objek〉 を 〈V-受身〉」: 「わたしは 弟[おとうと]に パソコンを 壊[こわ]されました」.",
-    "quickAnswer": "Pola baku 迷惑の受身: 「わたしは 弟[おとうと]に パソコンを 壊[こわ]されました」.",
+    "explain": "Untuk menyatakan rasa dirugikan akibat ulah orang lain, bahasa Jepang memakai pola 「〈Korban〉 は 〈Pelaku〉 に 〈Objek〉 を 〈V-受身[うけみ]〉」: 「わたしは 弟[おとうと]に パソコンを 壊[こわ]されました」.",
+    "quickAnswer": "Pola baku 迷惑[めいわく]の受身[うけみ]: 「わたしは 弟[おとうと]に パソコンを 壊[こわ]されました」.",
     "optionExplains": [
       "Salah nuansa/pola: Menjadikan benda sebagai subjek dengan によって tidak mengungkapkan nuansa pribadi dirugikan.",
       "Salah partikel: Pelaku harus ditandai に (bukan を), dan objek barang harus ditandai を (bukan に).",
       "Salah peran: Susunan ini berarti adik yang menjadi korban dan dirugikan oleh saya, terbalik maknanya.",
-      "Benar: Pola 迷惑の受身 yang tepat menempatkan korban di 「わたしは」, pelaku di 「弟[おとうと]に」, dan barang di 「パソコンを」."
+      "Benar: Pola 迷惑[めいわく]の受身[うけみ] yang tepat menempatkan korban di 「わたしは」, pelaku di 「弟[おとうと]に」, dan barang di 「パソコンを」."
     ]
   },
   {

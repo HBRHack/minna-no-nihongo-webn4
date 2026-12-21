@@ -7,7 +7,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 貼ります",
+    "badge": "Bab 30 · Kosakata 貼[は]ります",
     "prompt": "壁[かべ]に ポスターを ＿＿＿＿。",
     "promptRomaji": "Kabe ni posutaa o ____.",
     "sub": "Pilih kata kerja Bab 30 yang tepat untuk menempelkan poster di dinding.",
@@ -47,7 +47,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 掛けます",
+    "badge": "Bab 30 · Kosakata 掛[か]けます",
     "prompt": "部屋[へや]の 壁[かべ]に きれいな 絵[え]を ＿＿＿＿。",
     "promptRomaji": "Heya no kabe ni kirei na e o ____.",
     "sub": "Pilih kata kerja yang tepat untuk menggantungkan lukisan di dinding.",
@@ -87,7 +87,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 飾ります",
+    "badge": "Bab 30 · Kosakata 飾[かざ]ります",
     "prompt": "「飾[かざ]ります」の 意味[いみ]は どれですか。",
     "promptRomaji": "\"Kazarimasu\" no imi wa dore desu ka.",
     "sub": "Pilih arti kata kerja Bab 30 yang benar.",
@@ -127,7 +127,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 並べます",
+    "badge": "Bab 30 · Kosakata 並[なら]べます",
     "prompt": "テーブルの 上[うえ]に お 皿[さら]と コップを ＿＿＿＿。",
     "promptRomaji": "Teeburu no ue ni osara to koppu o ____.",
     "sub": "Pilih kata kerja untuk menata piring dan gelas berjajar rapi.",
@@ -167,7 +167,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 植えます",
+    "badge": "Bab 30 · Kosakata 植[う]えます",
     "prompt": "庭[にわ]の 池[いけ]の 周[まわ]りに 桜[さくら]の 木[き]を ＿＿＿＿。",
     "promptRomaji": "Niwa no ike no mawari ni sakura no ki o ____.",
     "sub": "Pilih kata kerja yang tepat untuk menanam pohon sakura.",
@@ -207,7 +207,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 戻します",
+    "badge": "Bab 30 · Kosakata 戻[もど]します",
     "prompt": "使[つか]った 道具[どうぐ]は 元[もと]の 所[ところ]に ＿＿＿＿。",
     "promptRomaji": "Tsukatta dougu wa moto no tokoro ni ____.",
     "sub": "Pilih kata kerja yang berarti mengembalikan ke tempat semula.",
@@ -286,7 +286,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kosakata 片付けます",
+    "badge": "Bab 30 · Kosakata 片付[かたづ]けます",
     "prompt": "お客[きゃく]さんが 来[く]る 前[まえ]に、部屋[へや]を きれいに ＿＿＿＿。",
     "promptRomaji": "Okyakusan ga kuru mae ni, heya o kirei ni ____.",
     "sub": "Pilih kata kerja transitif Edisi 2 Bab 30 untuk membereskan kamar.",
@@ -366,7 +366,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 決めます",
+    "badge": "Bab 30 · Kosakata 決[き]めます",
     "prompt": "みんなで 旅行[りょこう]の 日[ひ]と 場所[ばしょ]を ＿＿＿＿。",
     "promptRomaji": "Minna de ryokou no hi to basho o ____.",
     "sub": "Pilih kata kerja yang berarti memutuskan atau menetapkan.",
@@ -406,7 +406,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 知らせます",
+    "badge": "Bab 30 · Kosakata 知[し]らせます",
     "prompt": "会議[かいぎ]の 時間[じかん]が 変[か]わったら、メールで ＿＿＿＿。",
     "promptRomaji": "Kaigi no jikan ga kawattara, meeru de ____.",
     "sub": "Pilih kata kerja yang berarti memberitahukan atau mengabarkan.",
@@ -446,7 +446,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 相談します",
+    "badge": "Bab 30 · Kosakata 相談[そうだん]します",
     "prompt": "将来[しょうらい]の 仕事[しごと]に ついて、先生[せんせい]に ＿＿＿＿。",
     "promptRomaji": "Shourai no shigoto ni tsuite, sensei ni ____.",
     "sub": "Pilih kata kerja yang berarti berkonsultasi atau berdiskusi meminta pertimbangan.",
@@ -470,7 +470,7 @@
     ],
     "answer": 1,
     "explain": "相談[そうだん]します (Golongan III) berarti berkonsultasi atau berdiskusi. Lawan bicara yang dimintai nasihat ditandai partikel に (先生[せんせい]に 相談[そうだん]します).",
-    "quickAnswer": "相談[そうだん]します (Gol. III) berarti berkonsultasi atau berdiskusi meminta pertimbangan (～に 相談).",
+    "quickAnswer": "相談[そうだん]します (Gol. III) berarti berkonsultasi atau berdiskusi meminta pertimbangan (～に 相談[そうだん]).",
     "optionExplains": [
       "Salah: 予習[よしゅう]します berarti mempersiapkan pelajaran, tidak cocok dengan objek pembicaraan ke guru.",
       "Benar: 先生[せんせい]に 相談[そうだん]します berarti berkonsultasi kepada guru mengenai pekerjaan masa depan.",
@@ -486,7 +486,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 予習します",
+    "badge": "Bab 30 · Kosakata 予習[よしゅう]します",
     "prompt": "あしたの 授業[じゅぎょう]の ために、新[あたら]しい 言葉[ことば]を ＿＿＿＿。",
     "promptRomaji": "Ashita no jugyou no tame ni, atarashii kotoba o ____.",
     "sub": "Pilih kata kerja untuk belajar mempersiapkan materi sebelum kelas dimulai.",
@@ -526,7 +526,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 復習します",
+    "badge": "Bab 30 · Kosakata 復習[ふくしゅう]します",
     "prompt": "今日[きょう] 習[なら]った 文法[ぶんぽう]を 忘[わす]れないように、うちで ＿＿＿＿。",
     "promptRomaji": "Kyou naratta bunpou o wasurenai you ni, uchi de ____.",
     "sub": "Pilih kata kerja untuk mengulas kembali materi yang sudah dipelajari.",
@@ -606,7 +606,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata お子さん",
+    "badge": "Bab 30 · Kosakata お子[こ]さん",
     "prompt": "山田[やまだ]さんの ＿＿＿＿は 今[いま] 小学生[しょうがくせい]ですか。",
     "promptRomaji": "Yamada-san no ____ wa ima shougakusei desu ka.",
     "sub": "Pilih sebutan sopan untuk anak milik orang lain.",
@@ -646,7 +646,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 講義",
+    "badge": "Bab 30 · Kosakata 講義[こうぎ]",
     "prompt": "大学[だいがく]で 歴史[れきし]の ＿＿＿＿を 聞[き]きます。",
     "promptRomaji": "Daigaku de rekishi no ____ o kikimasu.",
     "sub": "Pilih kata benda Bab 30 yang berarti perkuliahan atau ceramah akademik.",
@@ -686,7 +686,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 予定表",
+    "badge": "Bab 30 · Kosakata 予定表[よていひょう]",
     "prompt": "今月[こんげつ]の ミーティングの 時間[じかん]は 壁[かべ]の ＿＿＿＿に 書[か]いて あります。",
     "promptRomaji": "Kongetsu no miitingu no jikan wa kabe no ____ ni kaite arimasu.",
     "sub": "Pilih kata benda yang berarti papan atau tabel jadwal.",
@@ -710,7 +710,7 @@
     ],
     "answer": 2,
     "explain": "予定表[よていひょう] berasal dari 予定[よてい] (rencana/jadwal) + 表[ひょう] (tabel/daftar), artinya papan atau daftar jadwal.",
-    "quickAnswer": "予定表[よていひょう] berarti papan/daftar jadwal (予定 = rencana/jadwal + 表 = tabel).",
+    "quickAnswer": "予定表[よていひょう] berarti papan/daftar jadwal (予定[よてい] = rencana/jadwal + 表[あらわ] = tabel).",
     "optionExplains": [
       "Salah: 案内書[あんないしょ] adalah buku panduan atau brosur, biasanya bukan jadwal rapat di dinding.",
       "Salah: ごみ 箱[ばこ] berarti tempat sampah, tidak ditulisi jadwal rapat.",
@@ -726,7 +726,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata お知らせ",
+    "badge": "Bab 30 · Kosakata お知[し]らせ",
     "prompt": "掲示板[けいじばん]に 休[やす]みの ＿＿＿＿が 貼[は]って あります。",
     "promptRomaji": "Keijiban ni yasumi no ____ ga hatte arimasu.",
     "sub": "Pilih kata benda Bab 30 yang berarti pengumuman atau pemberitahuan.",
@@ -766,7 +766,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 案内書",
+    "badge": "Bab 30 · Kosakata 案内書[あんないしょ]",
     "prompt": "旅行[りょこう]の 前[まえ]に、観光[かんこう]の ＿＿＿＿を 読[よ]んで おきます。",
     "promptRomaji": "Ryokou no mae ni, kankou no ____ o yonde okimasu.",
     "sub": "Pilih kata benda yang berarti buku panduan atau brosur informasi.",
@@ -806,7 +806,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 花瓶",
+    "badge": "Bab 30 · Kosakata 花瓶[かびん]",
     "prompt": "テーブルの 真[ま]ん中[なか]に ＿＿＿＿が 置[お]いて あります。中[なか]に 赤[あか]い バラが 飾[かざ]って あります。",
     "promptRomaji": "Teeburu no mannaka ni ____ ga oite arimasu. Naka ni akai bara ga kazatte arimasu.",
     "sub": "Pilih benda yang dipakai untuk menaruh bunga mawar merah.",
@@ -846,7 +846,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 鏡",
+    "badge": "Bab 30 · Kosakata 鏡[かがみ]",
     "prompt": "出[で]かける 前[まえ]に、玄関[げんかん]の ＿＿＿＿を 見[み]て 服[ふく]を 直[なお]します。",
     "promptRomaji": "Dekakeru mae ni, genkan no ____ o mite fuku o naoshimasu.",
     "sub": "Pilih kata benda Bab 30 yang berarti cermin.",
@@ -886,7 +886,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 引き出し",
+    "badge": "Bab 30 · Kosakata 引[ひ]き出[だ]し",
     "prompt": "はさみは 机[つくえ]の 一番[いちばん] 上[うえ]の ＿＿＿＿に しまって あります。",
     "promptRomaji": "Hasami wa tsukue no ichiban ue no ____ ni shimatte arimasu.",
     "sub": "Pilih kata benda Bab 30 yang berarti laci meja.",
@@ -926,7 +926,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 玄関",
+    "badge": "Bab 30 · Kosakata 玄関[げんかん]",
     "prompt": "日本[にほん]の 家[いえ]では、＿＿＿＿で 靴[くつ]を 脱[ぬ]ぎます。",
     "promptRomaji": "Nihon no ie de wa, ____ de kutsu o nugimasu.",
     "sub": "Pilih bagian rumah Jepang tempat melepas sepatu saat masuk.",
@@ -966,7 +966,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 廊下",
+    "badge": "Bab 30 · Kosakata 廊下[ろうか]",
     "prompt": "学校[がっこう]の ＿＿＿＿を 走[はし]らないで ください。",
     "promptRomaji": "Gakkou no ____ o hashiranaide kudasai.",
     "sub": "Pilih kata benda Bab 30 yang berarti koridor atau lorong.",
@@ -1006,7 +1006,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 壁",
+    "badge": "Bab 30 · Kosakata 壁[かべ]",
     "prompt": "白[しろ]い ＿＿＿＿に 来年[らいねん]の カレンダーが 掛[か]けて あります。",
     "promptRomaji": "Shiroi ____ ni rainen no karendaa ga kakete arimasu.",
     "sub": "Pilih kata benda Bab 30 yang berarti dinding atau tembok.",
@@ -1046,7 +1046,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 池",
+    "badge": "Bab 30 · Kosakata 池[いけ]",
     "prompt": "公園[こうえん]の ＿＿＿＿の 周[まわ]りに きれいな 花[はな]が 植[う]えて あります。",
     "promptRomaji": "Kouen no ____ no mawari ni kirei na hana ga uete arimasu.",
     "sub": "Pilih kata benda Bab 30 yang berarti kolam.",
@@ -1085,7 +1085,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kosakata 交番",
+    "badge": "Bab 30 · Kosakata 交番[こうばん]",
     "prompt": "道[みち]に 迷[まよ]ったら、駅前[えきまえ]の ＿＿＿＿で 聞[き]きましょう。",
     "promptRomaji": "Michi ni mayottara, ekimae no ____ de kikimashou.",
     "sub": "Pilih kata benda Edisi 2 Bab 30 yang berarti pos polisi.",
@@ -1125,7 +1125,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 元の所",
+    "badge": "Bab 30 · Kosakata 元[もと]の所[ところ]",
     "prompt": "辞書[じしょ]を 使[つか]い 終[お]わったら、＿＿＿＿へ 戻[もど]して おいて ください。",
     "promptRomaji": "Jisho o tsukaiowattara, ____ e modoshite oite kudasai.",
     "sub": "Pilih frasa Bab 30 yang berarti tempat semula.",
@@ -1165,7 +1165,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 真ん中",
+    "badge": "Bab 30 · Kosakata 真[ま]ん中[なか]",
     "prompt": "広[ひろ]い 部屋[へや]の ＿＿＿＿に 大[おお]きい テーブルが 置[お]いて あります。",
     "promptRomaji": "Hiroi heya no ____ ni ookii teeburu ga oite arimasu.",
     "sub": "Pilih kata posisi yang berarti tepat di tengah.",
@@ -1205,7 +1205,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata 隅",
+    "badge": "Bab 30 · Kosakata 隅[すみ]",
     "prompt": "教室[きょうしつ]の ＿＿＿＿に ごみ 箱[ばこ]が 置[お]いて あります。",
     "promptRomaji": "Kyoushitsu no ____ ni gomibako ga oite arimasu.",
     "sub": "Pilih kata posisi Bab 30 yang berarti sudut atau pojok ruangan.",
@@ -1244,7 +1244,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kosakata 非常袋・非常時",
+    "badge": "Bab 30 · Kosakata 非常袋[ひじょうぶくろ]・非常時[ひじょうじ]",
     "prompt": "地震[じしん]などの ＿＿＿＿の ために、＿＿＿＿を 準備[じゅんび]して おきます。",
     "promptRomaji": "Jishin nado no ____ no tame ni, ____ o junbi shite okimasu.",
     "sub": "Pilih pasangan kosakata Edisi 2 untuk 'keadaan darurat' dan 'tas siaga darurat'.",
@@ -1283,7 +1283,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kosakata 懐中電灯",
+    "badge": "Bab 30 · Kosakata 懐中電灯[かいちゅうでんとう]",
     "prompt": "夜[よる] 電気[でんき]が 消[き]えた とき 困[こま]らないように、＿＿＿＿を 入[い]れて あります。",
     "promptRomaji": "Yoru denki ga kieta toki komaranai you ni, ____ o irete arimasu.",
     "sub": "Pilih kosakata Edisi 2 Bab 30 yang berarti lampu senter.",
@@ -1362,7 +1362,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kosakata ご苦労様",
+    "badge": "Bab 30 · Kosakata ご苦労様[くろうさま]",
     "prompt": "「ご 苦労様[くろうさま]」は どんな 意味[いみ]ですか。",
     "promptRomaji": "\"Gokurousama\" wa donna imi desu ka.",
     "sub": "Pilih makna dan situasi penggunaan ungkapan Bab 30 ini.",
@@ -1466,7 +1466,7 @@
     ],
     "answer": 3,
     "explain": "Pada pola Bab 30 「(Tempat) に N が 他動詞[たどうし] てあります」, objek kata kerja transitif yang semula memakai を berubah menjadi partikel が.",
-    "quickAnswer": "Pada pola `(Tempat) に N が 他動詞 てあります`, objek semula を berubah menjadi partikel が.",
+    "quickAnswer": "Pada pola (Tempat) に N が 他動詞[たどうし] てあります, objek semula を berubah menjadi partikel が.",
     "optionExplains": [
       "Salah: Partikel へ menunjukkan arah tujuan tempat, bukan benda yang dipajang.",
       "Salah: Pada pola ～てあります, objek を wajib diganti menjadi が (atau は jika topik).",
@@ -1485,7 +1485,7 @@
     "badge": "Bab 30 · Tata Bahasa ～てあります",
     "prompt": "テーブルの 上[うえ]に 料理[りょうり]が たくさん ＿＿＿＿。",
     "promptRomaji": "Teeburu no ue ni ryouri ga takusan ____.",
-    "sub": "Gunakan bentuk 「他動詞 + てあります」 dari 並べます.",
+    "sub": "Gunakan bentuk 「他動詞[たどうし] + てあります」 dari 並[なら]べます.",
     "options": [
       {
         "jp": "並[なら]べて あります",
@@ -1509,9 +1509,9 @@
     "quickAnswer": "並[なら]べます (transitif Gol. II) bentuk-て menjadi 並[なら]べて → 並[なら]べて あります.",
     "optionExplains": [
       "Benar: 料理[りょうり]が 並[なら]べて あります menyatakan makanan sudah ditata berjajar dengan sengaja.",
-      "Salah: 並[なら]べます adalah Gol. II (べ), sehingga bukan 並びて.",
+      "Salah: 並[なら]べます adalah Gol. II (べ), sehingga bukan 並[なら]びて.",
       "Salah: 並[なら]んで berasal dari intransitif 並[なら]びます ('berbaris sendiri'), tidak boleh memakai てあります.",
-      "Salah: Kata kerja Gol. II membentuk て tanpa っ (並[なら]べて, bukan 並べって)."
+      "Salah: Kata kerja Gol. II membentuk て tanpa っ (並[なら]べて, bukan 並[なら]べって)."
     ]
   },
   {
@@ -1525,7 +1525,7 @@
     "badge": "Bab 30 · Tata Bahasa ～てあります",
     "prompt": "廊下[ろうか]の 壁[かべ]に 予定表[よていひょう]が ＿＿＿＿。",
     "promptRomaji": "Rouka no kabe ni yoteihyou ga ____.",
-    "sub": "Gunakan 「他動詞 + てあります」 dari 掛けます (menggantungkan).",
+    "sub": "Gunakan 「他動詞[たどうし] + てあります」 dari 掛[か]けます (menggantungkan).",
     "options": [
       {
         "jp": "掛[か]かって あります",
@@ -1565,7 +1565,7 @@
     "badge": "Bab 30 · Tata Bahasa ～てあります",
     "prompt": "池[いけ]の 周[まわ]りに いろいろな 花[はな]が ＿＿＿＿。",
     "promptRomaji": "Ike no mawari ni iroiro na hana ga ____.",
-    "sub": "Gunakan bentuk hasil tindakan disengaja dari 植えます.",
+    "sub": "Gunakan bentuk hasil tindakan disengaja dari 植[う]えます.",
     "options": [
       {
         "jp": "植[う]って あります",
@@ -1591,7 +1591,7 @@
       "Salah: 植[う]えます adalah Gol. II, tidak membentuk て dengan って.",
       "Benar: 花[はな]が 植[う]えて あります menyatakan bunga sudah ditanam dengan sengaja di sekitar kolam.",
       "Salah: 植[う]いて salah konjugasi karena akarnya adalah 植[う]え, bukan 植[う]き.",
-      "Salah: Gol. II tidak pernah memakai っ sebelum て (植[う]えて, bukan 植えって)."
+      "Salah: Gol. II tidak pernah memakai っ sebelum て (植[う]えて, bukan 植[う]えって)."
     ]
   },
   {
@@ -1645,7 +1645,7 @@
     "badge": "Bab 30 · Tata Bahasa ～てあります",
     "prompt": "冷蔵庫[れいぞうこ]に ビールが ＿＿＿＿から、どうぞ 飲[の]んで ください。",
     "promptRomaji": "Reizouko ni biiru ga ____ kara, douzo nonde kudasai.",
-    "sub": "Nyatakan bir sudah didinginkan sebelumnya di kulkas (冷やします).",
+    "sub": "Nyatakan bir sudah didinginkan sebelumnya di kulkas (冷[ひ]やします).",
     "options": [
       {
         "jp": "冷[ひ]えて あります",
@@ -1706,7 +1706,7 @@
     ],
     "answer": 3,
     "explain": "「N が 他動詞[たどうし] てあります」 juga dipakai untuk menyatakan persiapan yang sudah tuntas dan hasilnya berlaku sekarang: 「レストランが 予約[よやく]して あります」.",
-    "quickAnswer": "Persiapan yang sudah selesai dilakukan sebelumnya memakai `N が 他動詞-てあります` → 予約[よやく]して あります.",
+    "quickAnswer": "Persiapan yang sudah selesai dilakukan sebelumnya memakai N が 他動詞[たどうし]-てあります → 予約[よやく]して あります.",
     "optionExplains": [
       "Salah: 予約[よやく]して います berarti 'sedang memesan' (aksi berlangsung), bukan sudah beres dipesan.",
       "Salah: 予約[よやく]します (Gol. III) membentuk て dengan して, bukan しって.",
@@ -1804,7 +1804,7 @@
     "badge": "Bab 30 · Tata Bahasa ～てあります",
     "prompt": "会議室[かいぎしつ]は もう きれいに ＿＿＿＿から、すぐ 使[つか]えます。",
     "promptRomaji": "Kaigishitsu wa mou kirei ni ____ kara, sugu tsukaemasu.",
-    "sub": "Gunakan bentuk hasil disengaja dari 片付けます (Edisi 2 Bab 30).",
+    "sub": "Gunakan bentuk hasil disengaja dari 片付[かたづ]けます (Edisi 2 Bab 30).",
     "options": [
       {
         "jp": "片付[かたづ]いて あります",
@@ -1829,7 +1829,7 @@
     "optionExplains": [
       "Salah: 片付[かたづ]いて berasal dari intransitif 片付[かたづ]きます, tidak boleh memakai てあります.",
       "Salah: てあります harus menempel pada bentuk-て, bukan akar ます (片付[かたづ]き).",
-      "Salah: Gol. II membentuk て tanpa っ (片付[かたづ]けて, bukan 片付けて).",
+      "Salah: Gol. II membentuk て tanpa っ (片付[かたづ]けて, bukan 片付[かたづ]けて).",
       "Benar: 会議室[かいぎしつ]は 片付[かたづ]けて あります berarti ruang rapat sudah dibereskan sebelumnya."
     ]
   },
@@ -1905,7 +1905,7 @@
     ],
     "answer": 1,
     "explain": "Ketika benda yang dibicarakan sudah diketahui dan diangkat sebagai topik kalimat, partikel が diganti dengan は: 「N は ～てあります」.",
-    "quickAnswer": "Saat benda sudah diketahui dan menjadi topik kalimat, partikel が diganti dengan は: `N は ～てあります`.",
+    "quickAnswer": "Saat benda sudah diketahui dan menjadi topik kalimat, partikel が diganti dengan は: N は ～てあります.",
     "optionExplains": [
       "Salah: Partikel に menandai tempat/tujuan, bukan topik dokumen.",
       "Benar: あしたの 資料[しりょう]は もう コピーして あります menjadikan dokumen besok sebagai topik.",
@@ -1924,7 +1924,7 @@
     "badge": "Bab 30 · Topik N は ～てあります",
     "prompt": "A: 「会議[かいぎ]の 案内書[あんないしょ]は どこに 置[お]いて ありますか。」\nB: 「あの テーブルの 上[うえ]に ＿＿＿＿。」",
     "promptRomaji": "A: \"Kaigi no annaisho wa doko ni oite arimasu ka.\" B: \"Ano teeburu no ue ni ____.\"",
-    "sub": "Pilih balasan yang tepat menggunakan bentuk 「置いてあります」.",
+    "sub": "Pilih balasan yang tepat menggunakan bentuk 「置[お]いてあります」.",
     "options": [
       {
         "jp": "置[お]いて います",
@@ -2025,7 +2025,7 @@
     ],
     "answer": 1,
     "explain": "Karena membicarakan kondisi yang dilihat tadi (さっき ... 見[み]たら), akhiran あります diubah ke bentuk lampau ありました → 「並[なら]べて ありました」.",
-    "quickAnswer": "Keadaan yang tampak di masa lampau (`さっき ... 見[み]たら`) mengubah あります menjadi ありました.",
+    "quickAnswer": "Keadaan yang tampak di masa lampau (さっき ... 見[み]たら) mengubah あります menjadi ありました.",
     "optionExplains": [
       "Salah: あります adalah bentuk non-lampau, tidak selaras dengan cerita melihat tadi (さっき ... 見[み]たら).",
       "Benar: 並[なら]べて ありました menyatakan kursi sudah tampak tertata saat dilihat tadi.",
@@ -2044,7 +2044,7 @@
     "badge": "Bab 30 · Topik N は ～てあります",
     "prompt": "旅行[りょこう]の 切符[きっぷ]は もう ＿＿＿＿から、安心[あんしん]して ください。",
     "promptRomaji": "Ryokou no kippu wa mou ____ kara, anshin shite kudasai.",
-    "sub": "Nyatakan tiket perjalanan sudah terbeli sebelumnya (買います).",
+    "sub": "Nyatakan tiket perjalanan sudah terbeli sebelumnya (買[か]います).",
     "options": [
       {
         "jp": "買[か]って あります",
@@ -2107,7 +2107,7 @@
     "explain": "知[し]らせます (Golongan II: memberitahukan) → 「知[し]らせて あります」 berarti hal itu sudah dikabarkan sebelumnya sehingga tidak perlu khawatir.",
     "quickAnswer": "知[し]らせます (transitif Gol. II) → 知[し]らせて あります ('sudah diberitahukan sebelumnya').",
     "optionExplains": [
-      "Salah: Gol. II membentuk て tanpa っ (知[し]らせて, bukan お知らせって).",
+      "Salah: Gol. II membentuk て tanpa っ (知[し]らせて, bukan お知[し]らせって).",
       "Salah: Kata kerjanya adalah 知[し]らせます (Gol. II), bukan 知[し]らします.",
       "Salah: 知[し]って あります salah; 知[し]ります ('tahu') tidak dipakai dengan ～てあります untuk memberi kabar.",
       "Benar: 田中[たなか]さんには もう 知[し]らせて あります berarti perubahan jadwal sudah dikabarkan ke Tanaka."
@@ -2310,7 +2310,7 @@
       "Salah: 入[はい]って adalah intransitif, tidak boleh digabung dengan あります.",
       "Salah: 入[い]れて います berarti sedang memasukkan barang saat ini, kurang tepat untuk isi tas siaga yang sudah siap.",
       "Benar: 水[みず]や 薬[くすり]が 入[い]れて あります menekankan persiapan yang sengaja dimasukkan.",
-      "Salah: 入[はい]ります bentuk-て-nya 入[はい]って (bukan 入りて) dan tetap tidak bisa memakai てあります."
+      "Salah: 入[はい]ります bentuk-て-nya 入[はい]って (bukan 入[はい]りて) dan tetap tidak bisa memakai てあります."
     ]
   },
   {
@@ -2447,7 +2447,7 @@
     "sub": "Pahami perbedaan nuansa inti antara Bab 29 dan Bab 30.",
     "options": [
       {
-        "jp": "「掛けて あります」 dipakai jika lukisan jatuh sendiri",
+        "jp": "「掛[か]けて あります」 dipakai jika lukisan jatuh sendiri",
         "romaji": ""
       },
       {
@@ -2455,11 +2455,11 @@
         "romaji": ""
       },
       {
-        "jp": "「掛かって います」 hanya boleh dipakai untuk bentuk lampau",
+        "jp": "「掛[か]かって います」 hanya boleh dipakai untuk bentuk lampau",
         "romaji": ""
       },
       {
-        "jp": "「掛けて あります」 menyiratkan ada orang yang sengaja menggantungkannya",
+        "jp": "「掛[か]けて あります」 menyiratkan ada orang yang sengaja menggantungkannya",
         "romaji": ""
       }
     ],
@@ -2505,7 +2505,7 @@
     ],
     "answer": 1,
     "explain": "Pola 「～てあります」 HANYA boleh digabungkan dengan kata kerja transitif (他動詞[たどうし]) seperti 並[なら]べます. 閉[し]まります, 消[き]えます, dan 掛[か]かります adalah intransitif sehingga tidak bisa memakai てあります.",
-    "quickAnswer": "Pola ～てあります HANYA boleh memakai kata kerja transitif (他動詞) seperti 並[なら]べます.",
+    "quickAnswer": "Pola ～てあります HANYA boleh memakai kata kerja transitif (他動詞[たどうし]) seperti 並[なら]べます.",
     "optionExplains": [
       "Salah: 閉[し]まります adalah intransitif, tidak boleh digabung dengan てあります (seharusnya 閉[し]めて あります atau 閉[し]まって います).",
       "Benar: 並[なら]べます adalah transitif, sehingga テーブルに お 皿[さら]が 並[なら]べて あります 100% tepat.",
@@ -2944,7 +2944,7 @@
     ],
     "answer": 3,
     "explain": "Pola saran kuat 「V-た ほうが いいです」 digabung dengan 「～ておきます」 menjadi 「～て おいた ほうが いいです」 (sebaiknya sudah disiapkan dulu).",
-    "quickAnswer": "Pola saran kuat `V-た ほうが いいです` + `～ておきます` menjadi `～て おいた ほうが いいです`.",
+    "quickAnswer": "Pola saran kuat V-た ほうが いいです + ～ておきます menjadi ～て おいた ほうが いいです.",
     "optionExplains": [
       "Salah: Pola saran baku memakai bentuk lampau た (おいた), bukan bentuk kamus おく.",
       "Salah: Bentuk-て (おいて) tidak boleh langsung diikuti ほうが いいです.",
@@ -3024,7 +3024,7 @@
     ],
     "answer": 0,
     "explain": "Untuk menyatakan sesuatu 'belum dilakukan sampai sekarang', bahasa Jepang memakai 「まだ + V-て いません」 (「まだ 決[き]めて いません」), bukan bentuk lampau negatif.",
-    "quickAnswer": "Untuk menjawab 'belum' atas pertanyaan もう V-ましたか, wajib memakai `まだ V-て いません`.",
+    "quickAnswer": "Untuk menjawab 'belum' atas pertanyaan もう V-ましたか, wajib memakai まだ V-て いません.",
     "optionExplains": [
       "Benar: まだ 決[き]めて いません adalah jawaban baku untuk 'belum memutuskan'.",
       "Salah: まだ 決[き]めて ありません tidak lazim; bentuk negatif belum selesai selalu pakai いません bukan ありません.",
@@ -3197,7 +3197,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "会話[かいわ]で ミラーさんが 「山[やま]へ 行[い]くんですか」と 聞[き]いた 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Kaiwa de Miraa-san ga \"Yama e iku n desu ka\" to kiita riyuu wa nan desu ka.",
     "sub": "Berdasarkan Kaiwa Bab 30 Edisi 2 antara Miller dan Suzuki.",
@@ -3236,7 +3236,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "鈴木[すずき]さんの 大[おお]きい リュックは、実[じつ]は 何[なん]でしたか。",
     "promptRomaji": "Suzuki-san no ookii ryukku wa, jitsu wa nan deshita ka.",
     "sub": "Pahami penjelasan Suzuki dalam Kaiwa Bab 30 Edisi 2.",
@@ -3275,7 +3275,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "会話[かいわ]で ミラーさんは 非常袋[ひじょうぶくろ]の 中身[なかみ]を どう 質問[しつもん]しましたか。\n「なるほど。中[なか]に 何[なに]が ＿＿＿＿んですか。」",
     "promptRomaji": "Kaiwa de Miraa-san wa hijoubukuro no nakami o dou shitsumon shimashita ka. \"Naruhodo. Naka ni nani ga ____ n desu ka.\"",
     "sub": "Lengkapi pertanyaan Miller dengan pola Bab 30 yang tepat.",
@@ -3314,7 +3314,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "会話[かいわ]で 鈴木[すずき]さんが 非常袋[ひじょうぶくろ]に 入[い]れて あると 言[い]った ものは どれですか。",
     "promptRomaji": "Kaiwa de Suzuki-san ga hijoubukuro ni irete aru to itta mono wa dore desu ka.",
     "sub": "Pilih kombinasi isi tas siaga bencana yang disebut Suzuki di Kaiwa Bab 30.",
@@ -3338,7 +3338,7 @@
     ],
     "answer": 2,
     "explain": "Suzuki menyebutkan: 「水[みず]とか 非常食[ひじょうしょく]とか 懐中電灯[かいちゅうでんとう]とか いろいろ 入[い]れて あります。」",
-    "quickAnswer": "Di Kaiwa Bab 30, Suzuki menyebut isi tas daruratnya: air (水), makanan darurat (非常食), dan senter (懐中電灯).",
+    "quickAnswer": "Di Kaiwa Bab 30, Suzuki menyebut isi tas daruratnya: air (水[みず]), makanan darurat (非常食[ひじょうしょく]), dan senter (懐中電灯[かいちゅうでんとう]).",
     "optionExplains": [
       "Salah: Vas bunga, cermin, dan boneka bukan isi tas darurat.",
       "Salah: Poster, kalender, dan brosur bukan perlengkapan darurat bencana.",
@@ -3353,7 +3353,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "鈴木[すずき]さんの 非常袋[ひじょうぶくろ]は、電気[でんき]や ガスが 止[と]まっても、どのぐらい 生活[せいかつ]できるように して ありますか。",
     "promptRomaji": "Suzuki-san no hijoubukuro wa, denki ya gasu ga tomatte mo, donogurai seikatsu dekiru you ni shite arimasu ka.",
     "sub": "Ingat detail durasi bertahan hidup pada Kaiwa Bab 30 Edisi 2.",
@@ -3392,7 +3392,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "ミラーさん：「わたしも うちへ 帰[かえ]ったら、非常袋[ひじょうぶくろ]を ＿＿＿＿……。」",
     "promptRomaji": "Miraa-san: \"Watashi mo uchi e kaettara, hijoubukuro o ____......\"",
     "sub": "Lengkapi judul & kalimat inti Kaiwa Bab 30 ('harus mempersiapkan terlebih dahulu').",
@@ -3431,7 +3431,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "会話[かいわ]の 最後[さいご]に、鈴木[すずき]さんは ミラーさんに 何[なに]も して おいた ほうが いいと アドバイスしましたか。",
     "promptRomaji": "Kaiwa no saigo ni, Suzuki-san wa Miraa-san ni nani mo shite oita hou ga ii to adobaisu shimashita ka.",
     "sub": "Ingat saran tambahan Suzuki di akhir dialog Bab 30.",
@@ -3470,7 +3470,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "鈴木[すずき]さん：「地震[じしん]などの 非常時[ひじょうじ]の ために ＿＿＿＿んです。」",
     "promptRomaji": "Suzuki-san: \"Jishin nado no hijouji no tame ni ____ n desu.\"",
     "sub": "Lengkapi bentuk biasa 「～てあります」 sebelum んです sesuai naskah Kaiwa.",
@@ -3509,7 +3509,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa 非常袋",
+    "badge": "Bab 30 · Kaiwa 非常袋[ひじょうぶくろ]",
     "prompt": "鈴木[すずき]さん：「水[みず]とか 非常食[ひじょうしょく]とか 懐中電灯[かいちゅうでんとう]とか いろいろ ＿＿＿＿。」",
     "promptRomaji": "Suzuki-san: \"Mizu toka hijoushoku toka kaichuudentou toka iroiro ____.\"",
     "sub": "Lengkapi kalimat Suzuki dalam Kaiwa Bab 30.",
@@ -3537,7 +3537,7 @@
     "optionExplains": [
       "Salah: おります adalah kata kerja merendah untuk makhluk hidup (います), bukan あります.",
       "Salah: 入[はい]って adalah intransitif dan tidak boleh digabung dengan あります.",
-      "Salah: Gol. II 入[い]れます membentuk て tanpa っ (入[い]れて, bukan 入れって).",
+      "Salah: Gol. II 入[い]れます membentuk て tanpa っ (入[い]れて, bukan 入[い]れって).",
       "Benar: 入[い]れて あります tepat menekankan barang sengaja dimasukkan sebelumnya."
     ]
   },
@@ -3548,7 +3548,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kaiwa & Konteks 玄関の隅",
+    "badge": "Bab 30 · Kaiwa & Konteks 玄関[げんかん]の隅[すみ]",
     "prompt": "地震[じしん]の とき すぐ 持[も]ち 出[だ]せるように、非常袋[ひじょうぶくろ]は ＿＿＿＿ 置[お]いて おくと 便利[べんり]です。",
     "promptRomaji": "Jishin no toki sugu mochidaseru you ni, hijoubukuro wa ____ oite oku to benri desu.",
     "sub": "Pilih lokasi paling praktis (memakai kosakata Bab 30) agar tas darurat mudah dibawa keluar saat gempa.",
@@ -3587,7 +3587,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kanji 懐中電灯",
+    "badge": "Bab 30 · Kanji 懐中電灯[かいちゅうでんとう]",
     "prompt": "「懐中電灯」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"懐中電灯\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kosakata Edisi 2 Bab 30.",
@@ -3610,13 +3610,13 @@
       }
     ],
     "answer": 2,
-    "explain": "懐中電灯 dibaca かいちゅうでんとう (perhatikan vokal panjang ちゅう dan とう, serta かい tanpa tenten). Artinya lampu senter.",
-    "quickAnswer": "懐中電灯 dibaca かいちゅうでんとう (vokal panjang ちゅう dan とう, tanpa tenten di かい).",
+    "explain": "懐中電灯[かいちゅうでんとう] dibaca かいちゅうでんとう (perhatikan vokal panjang ちゅう dan とう, serta かい tanpa tenten). Artinya lampu senter.",
+    "quickAnswer": "懐中電灯[かいちゅうでんとう] dibaca かいちゅうでんとう (vokal panjang ちゅう dan とう, tanpa tenten di かい).",
     "optionExplains": [
-      "Salah: 懐 pada kata ini dibaca かい tanpa dakuten, bukan がい.",
-      "Salah: 中 wajib panjang ちゅう, bukan pendek ちゅ.",
-      "Benar: 懐中電灯 dibaca tepat sebagai かいちゅうでんとう.",
-      "Salah: 中 pada 懐中電灯 dibaca ちゅう tanpa dakuten, bukan じゅう."
+      "Salah: 懐[なつ] pada kata ini dibaca かい tanpa dakuten, bukan がい.",
+      "Salah: 中[なか] wajib panjang ちゅう, bukan pendek ちゅ.",
+      "Benar: 懐中電灯[かいちゅうでんとう] dibaca tepat sebagai かいちゅうでんとう.",
+      "Salah: 中[なか] pada 懐中電灯[かいちゅうでんとう] dibaca ちゅう tanpa dakuten, bukan じゅう."
     ]
   },
   {
@@ -3626,10 +3626,10 @@
     "ed": [
       2
     ],
-    "badge": "Bab 30 · Kanji 非常袋",
+    "badge": "Bab 30 · Kanji 非常袋[ひじょうぶくろ]",
     "prompt": "「非常袋」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"非常袋\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Hati-hati dengan perubahan bunyi (rendaku) pada kanji 袋!",
+    "sub": "Hati-hati dengan perubahan bunyi (rendaku) pada kanji 袋[ふくろ]!",
     "options": [
       {
         "jp": "ひじょうふくろ",
@@ -3649,13 +3649,13 @@
       }
     ],
     "answer": 3,
-    "explain": "非常袋 dibaca ひじょうぶくろ. Ketika 袋 (ふくろ) menjadi unsur belakang kata majemuk, bunyi ふ mengalami rendaku menjadi ぶ (ぶくろ).",
-    "quickAnswer": "非常袋 dibaca ひじょうぶくろ (袋 mengalami rendaku menjadi ぶくろ di akhir kata majemuk).",
+    "explain": "非常袋[ひじょうぶくろ] dibaca ひじょうぶくろ. Ketika 袋[ふくろ] (ふくろ) menjadi unsur belakang kata majemuk, bunyi ふ mengalami rendaku menjadi ぶ (ぶくろ).",
+    "quickAnswer": "非常袋[ひじょうぶくろ] dibaca ひじょうぶくろ (袋[ふくろ] mengalami rendaku menjadi ぶくろ di akhir kata majemuk).",
     "optionExplains": [
-      "Salah: 袋 mengalami rendaku menjadi ぶくろ, bukan ふくろ.",
-      "Salah: 非 dibaca ひ tanpa dakuten, bukan び.",
-      "Salah: 常 wajib vokal panjang じょう, bukan pendek じょ.",
-      "Benar: 非常袋 dibaca tepat sebagai ひじょうぶくろ."
+      "Salah: 袋[ふくろ] mengalami rendaku menjadi ぶくろ, bukan ふくろ.",
+      "Salah: 非[ひ] dibaca ひ tanpa dakuten, bukan び.",
+      "Salah: 常[じょう] wajib vokal panjang じょう, bukan pendek じょ.",
+      "Benar: 非常袋[ひじょうぶくろ] dibaca tepat sebagai ひじょうぶくろ."
     ]
   },
   {
@@ -3666,7 +3666,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kanji 花瓶",
+    "badge": "Bab 30 · Kanji 花瓶[かびん]",
     "prompt": "「花瓶」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"花瓶\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk kata 'vas bunga'.",
@@ -3689,12 +3689,12 @@
       }
     ],
     "answer": 0,
-    "explain": "花瓶 dibaca かびん (bukan はなびん). Kanji 花 memakai on'yomi か, dan 瓶 dibaca びん.",
-    "quickAnswer": "花瓶 dibaca かびん (bukan はなびん; memakai on'yomi か + びん).",
+    "explain": "花瓶[かびん] dibaca かびん (bukan はなびん). Kanji 花[はな] memakai on'yomi か, dan 瓶[びん] dibaca びん.",
+    "quickAnswer": "花瓶[かびん] dibaca かびん (bukan はなびん; memakai on'yomi か + びん).",
     "optionExplains": [
-      "Benar: 花瓶 dibaca tepat sebagai かびん.",
-      "Salah: 花 dalam 花瓶 memakai on'yomi か, bukan kun'yomi はな.",
-      "Salah: 瓶 dalam 花瓶 dibaca びん (dengan dakuten dan ん), bukan へい.",
+      "Benar: 花瓶[かびん] dibaca tepat sebagai かびん.",
+      "Salah: 花[はな] dalam 花瓶[かびん] memakai on'yomi か, bukan kun'yomi はな.",
+      "Salah: 瓶[びん] dalam 花瓶[かびん] dibaca びん (dengan dakuten dan ん), bukan へい.",
       "Salah: Kedua huruf tidak dibaca はなへい pada kata benda ini."
     ]
   },
@@ -3706,7 +3706,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kanji 玄関",
+    "badge": "Bab 30 · Kanji 玄関[げんかん]",
     "prompt": "「玄関」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"玄関\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan yang tepat untuk 'pintu masuk rumah'.",
@@ -3729,12 +3729,12 @@
       }
     ],
     "answer": 1,
-    "explain": "玄関 dibaca げんかん (suku pertama memakai tenten げん, suku kedua tanpa tenten かん).",
-    "quickAnswer": "玄関 dibaca げんかん (suku pertama memakai dakuten げん, suku kedua tanpa dakuten かん).",
+    "explain": "玄関[げんかん] dibaca げんかん (suku pertama memakai tenten げん, suku kedua tanpa tenten かん).",
+    "quickAnswer": "玄関[げんかん] dibaca げんかん (suku pertama memakai dakuten げん, suku kedua tanpa dakuten かん).",
     "optionExplains": [
-      "Salah: 玄 pada 玄関 dibaca げん dengan dakuten, bukan けん.",
-      "Benar: 玄関 dibaca tepat sebagai げんかん.",
-      "Salah: 関 pada 玄関 dibaca かん tanpa dakuten, bukan がん.",
+      "Salah: 玄[げん] pada 玄関[げんかん] dibaca げん dengan dakuten, bukan けん.",
+      "Benar: 玄関[げんかん] dibaca tepat sebagai げんかん.",
+      "Salah: 関[かん] pada 玄関[げんかん] dibaca かん tanpa dakuten, bukan がん.",
       "Salah: Kedua suku kata tertukar dakutennya (yang benar げん + かん)."
     ]
   },
@@ -3746,7 +3746,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Kanji 案内書",
+    "badge": "Bab 30 · Kanji 案内書[あんないしょ]",
     "prompt": "「案内書」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"案内書\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk 'buku panduan / brosur'.",
@@ -3769,13 +3769,13 @@
       }
     ],
     "answer": 2,
-    "explain": "案内書 dibaca あんないしょ (書 = しょ, berarti buku/dokumen). Jangan tertukar dengan 案内所[あんないじょ] (所 = じょ, berarti loket/pusat informasi).",
-    "quickAnswer": "案内書 dibaca あんないしょ (書 = しょ 'buku/panduan'), bukan 案内所[あんないじょ] ('loket informasi').",
+    "explain": "案内書[あんないしょ] dibaca あんないしょ (書[か] = しょ, berarti buku/dokumen). Jangan tertukar dengan 案内所[あんないじょ] (所[ところ] = じょ, berarti loket/pusat informasi).",
+    "quickAnswer": "案内書[あんないしょ] dibaca あんないしょ (書[か] = しょ 'buku/panduan'), bukan 案内所[あんないじょ] ('loket informasi').",
     "optionExplains": [
-      "Salah: 内 dibaca ない (panjang), bukan な.",
-      "Salah: あんないじょ adalah bacaan untuk 案内所 (pusat/loket informasi), bukan 案内書.",
-      "Benar: 案内書 dibaca tepat sebagai あんないしょ.",
-      "Salah: 書 pada akhir kata ini dibaca しょ, bukan ぞ."
+      "Salah: 内[うち] dibaca ない (panjang), bukan な.",
+      "Salah: あんないじょ adalah bacaan untuk 案内所[あんないじょ] (pusat/loket informasi), bukan 案内書[あんないしょ].",
+      "Benar: 案内書[あんないしょ] dibaca tepat sebagai あんないしょ.",
+      "Salah: 書[か] pada akhir kata ini dibaca しょ, bukan ぞ."
     ]
   },
   {
@@ -3810,7 +3810,7 @@
     ],
     "answer": 0,
     "explain": "Kaidah baku Minna no Nihongo Bab 30 adalah 「(Tempat) に N が 他動詞[たどうし] てあります」: tempat wajib に (bukan で) dan objek berubah dari を menjadi が.",
-    "quickAnswer": "Kaidah baku Bab 30: `(Tempat) に N が 他動詞-てあります` (tempat wajib に, objek berubah ke が).",
+    "quickAnswer": "Kaidah baku Bab 30: (Tempat) に N が 他動詞[たどうし]-てあります (tempat wajib に, objek berubah ke が).",
     "optionExplains": [
       "Benar: 壁[かべ]に 地図[ちず]が 貼[は]って あります tepat memakai に untuk tempat dan が untuk objek.",
       "Salah: Partikel を dan います menyatakan pelaku sedang menempelkan peta sekarang, bukan keadaan sudah ditempel.",
@@ -3829,7 +3829,7 @@
     "badge": "Bab 30 · Jebakan N4 ～てあります",
     "prompt": "Jebakan JLPT N4: Mengapa kalimat 「コップが 割[わ]って あります」 terdengar janggal dalam percakapan normal?",
     "promptRomaji": "Jebakan JLPT N4: Mengapa \"Koppu ga watte arimasu\" terdengar janggal?",
-    "sub": "Analisis makna dasar pola 「他動詞 + てあります」.",
+    "sub": "Analisis makna dasar pola 「他動詞[たどうし] + てあります」.",
     "options": [
       {
         "jp": "Karena bentuk て dari 割[わ]ります seharusnya 割[わ]れて",
@@ -3946,7 +3946,7 @@
       1,
       2
     ],
-    "badge": "Bab 30 · Jebakan N4 Etika ご苦労様",
+    "badge": "Bab 30 · Jebakan N4 Etika ご苦労様[くろうさま]",
     "prompt": "Jebakan JLPT N4: Mengapa pegawai baru sebaiknya TIDAK mengucapkan 「ご 苦労様[くろうさま]でした」 kepada direktur/atasannya?",
     "promptRomaji": "Jebakan JLPT N4: Etika penggunaan \"Gokurousama deshita\".",
     "sub": "Pahami nuansa hierarki sosial ungkapan Bab 30 ini.",

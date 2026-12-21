@@ -1628,7 +1628,7 @@ window.MNN_N4_MODULES.push(
             "label": "Dengan Bentuk Lampau atau Negatif",
             "jp": "[Kata Tanya] ＋ [Bentuk た / Bentuk ない / だった / じゃない] ＋ か ＋ [Kata Kerja Utama]",
             "romaji": "[Kata Tanya] + [Bentuk ta / Bentuk nai / datta / ja nai] + ka + [Kata Kerja Utama]",
-            "id": "だれが 忘年会[ぼうねんかい]に 来[き]なかった ＋ か ＋ 覚[おぼ]えて いますか。"
+            "id": "だれが 忘年会[ぼうねんかい]に 来[こ]なかった ＋ か ＋ 覚[おぼ]えて いますか。"
           }
         ],
         "explain": "Langkah pertama, ambil kalimat tanya asli yang mengandung kata tanya (いつ, どこ, だれ, 何[なに], なぜ, どうして, どのぐらい, どんな), lalu ubah predikatnya ke Bentuk Biasa. Ingat aturan wajib Bab 40: jika predikat positif non-lampau berupa Kata Sifat な atau Kata Benda, hilangkan だ di depan か (jadi bukan いつ 休[やす]みだか, melainkan いつ 休[やす]みか). Langkah kedua, tempelkan partikel tanya か tepat di akhir anak kalimat tersebut—koma kecil boleh ditaruh setelah か agar mudah dibaca. Langkah ketiga, lanjutkan dengan predikat kalimat utama seperti 知[し]っていますか (apakah Anda tahu), わかりません (saya tidak tahu), 調[しら]べます (saya cek), 確[たし]かめます (memastikan), atau 忘[わす]れました (saya lupa). Dalam bentuk lampau atau negatif, bentuk だった dan じゃない tetap dipakai penuh di depan か.",

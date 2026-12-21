@@ -7,7 +7,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 育てます",
+    "badge": "Bab 38 · Kosakata 育[そだ]てます",
     "prompt": "母[はは]は 庭[にわ]で いろいろな 花[はな]を ＿＿＿＿ います。",
     "promptRomaji": "Haha wa niwa de iroiro na hana o ____ imasu.",
     "sub": "Pilih kata kerja Bab 38 yang berarti 'membesarkan / merawat (anak/tanaman)'.",
@@ -47,7 +47,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 運びます",
+    "badge": "Bab 38 · Kosakata 運[はこ]びます",
     "prompt": "重[おも]い 荷物[にもつ]を 2階[かい]の 部屋[へや]まで ＿＿＿＿。",
     "promptRomaji": "Omoi nimotsu o ni-kai no heya made ____.",
     "sub": "Pilih kata kerja Bab 38 yang berarti 'mengangkut / membawa'.",
@@ -87,7 +87,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 亡くなります",
+    "badge": "Bab 38 · Kosakata 亡[な]くなります",
     "prompt": "去年[きょねん]、90歳[さい]の 祖父[そふ]が 静[しず]かに ＿＿＿＿。",
     "promptRomaji": "Kyonen, kyuujussai no sofu ga shizuka ni ____.",
     "sub": "Pilih ungkapan sopan Bab 38 yang berarti 'meninggal dunia'.",
@@ -127,7 +127,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 入院します",
+    "badge": "Bab 38 · Kosakata 入院[にゅういん]します",
     "prompt": "父[ちち]は 病気[びょうき]が 重[おも]くて、あしたから 病院[びょういん]に ＿＿＿＿ ことになりました。",
     "promptRomaji": "Chichi wa byouki ga omokute, ashita kara byouin ni ____ koto ni narimashita.",
     "sub": "Pilih kata kerja Bab 38 yang berarti 'masuk rumah sakit (opname)'.",
@@ -167,7 +167,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 退院します",
+    "badge": "Bab 38 · Kosakata 退院[たいいん]します",
     "prompt": "体[からだ]が もう すっかり 元気[げんき]に なったので、来週[らいしゅう] ＿＿＿＿ できます。",
     "promptRomaji": "Karada ga mou sukkari genki ni natta node, raishuu ____ dekimasu.",
     "sub": "Pilih kata benda/kerja Bab 38 yang berarti 'keluar dari rumah sakit'.",
@@ -207,7 +207,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 電源を入れます",
+    "badge": "Bab 38 · Kosakata 電源[でんげん]を入[い]れます",
     "prompt": "パソコンを 使[つか]う 前[まえ]に、まず 電源[でんげん]を ＿＿＿＿ ください。",
     "promptRomaji": "Pasokon o tsukau mae ni, mazu dengen o ____ kudasai.",
     "sub": "Pilih kata kerja kolokasi untuk 'menyalakan (daya/sakelar)'.",
@@ -234,8 +234,8 @@
     "quickAnswer": "Menyalakan daya/sakelar perangkat memakai kolokasi 「電源[でんげん]を 入[い]れます」.",
     "optionExplains": [
       "Benar: Kolokasi baku untuk menyalakan aliran listrik/daya perangkat adalah 電源[でんげん]を 入[い]れます.",
-      "Salah kolokasi: 掛[か]けます berpasangan dengan かぎ (mengunci), telepon, atau kacamata, bukan 電源.",
-      "Salah kolokasi: 押[お]します berpasangan dengan はんこ atau ボタン (tombol), bukan 電源 secara baku di Bab 38.",
+      "Salah kolokasi: 掛[か]けます berpasangan dengan かぎ (mengunci), telepon, atau kacamata, bukan 電源[でんげん].",
+      "Salah kolokasi: 押[お]します berpasangan dengan はんこ atau ボタン (tombol), bukan 電源[でんげん] secara baku di Bab 38.",
       "Salah konteks: 切[き]って berarti mematikan daya, berlawanan dengan persiapan sebelum memakai PC."
     ]
   },
@@ -247,7 +247,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 電源を切ります",
+    "badge": "Bab 38 · Kosakata 電源[でんげん]を切[き]ります",
     "prompt": "夜[よる] 寝[ね]る 前[まえ]に、テレビの 電源[でんげん]を ＿＿＿＿。",
     "promptRomaji": "Yoru neru mae ni, terebi no dengen o ____.",
     "sub": "Pilih kata kerja kolokasi untuk 'mematikan (daya/sakelar)'.",
@@ -287,7 +287,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata かぎを掛けます",
+    "badge": "Bab 38 · Kosakata かぎを掛[か]けます",
     "prompt": "出[で]かける ときは、必[かなら]ず 玄関[げんかん]の かぎを ＿＿＿＿ ください。",
     "promptRomaji": "Dekakeru toki wa, kanarazu genkan no kagi o ____ kudasai.",
     "sub": "Pilih kata kerja yang berpasangan dengan 「かぎを」 ('mengunci pintu').",
@@ -315,8 +315,8 @@
     "optionExplains": [
       "Salah kolokasi: 押[お]して dipakai untuk stempel (はんこ) atau tombol, bukan mengunci pintu.",
       "Benar: Ungkapan baku Bab 38 untuk mengunci pintu/jendela adalah かぎを 掛[か]けます.",
-      "Salah kolokasi: 入[い]れて dipakai untuk menyalakan daya (電源) atau memasukkan kunci, bukan mengunci pintu.",
-      "Salah kolokasi: 切[き]って dipakai untuk memutus/mematikan daya (電源), bukan mengunci pintu."
+      "Salah kolokasi: 入[い]れて dipakai untuk menyalakan daya (電源[でんげん]) atau memasukkan kunci, bukan mengunci pintu.",
+      "Salah kolokasi: 切[き]って dipakai untuk memutus/mematikan daya (電源[でんげん]), bukan mengunci pintu."
     ]
   },
   {
@@ -327,7 +327,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 気持ちがいい",
+    "badge": "Bab 38 · Kosakata 気持[きも]ちがいい",
     "prompt": "朝[あさ] 早[はや]く 海岸[かいがん]を 散歩[さんぽ]すると、風[かぜ]が 涼[すず]しくて ＿＿＿＿です。",
     "promptRomaji": "Asa hayaku kaigan o sanpo suru to, kaze ga suzushikute ____ desu.",
     "sub": "Pilih ungkapan Bab 38 yang berarti 'terasa nyaman / segar'.",
@@ -367,7 +367,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 気持ちが悪い",
+    "badge": "Bab 38 · Kosakata 気持[きも]ちが悪[わる]い",
     "prompt": "バスに 乗[の]って 本[ほん]を 読[よ]んで いたら、少[すこ]し ＿＿＿＿ なりました。",
     "promptRomaji": "Basu ni notte hon o yonde itara, sukoshi ____ narimashita.",
     "sub": "Pilih ungkapan Bab 38 yang berarti 'terasa tidak nyaman / mual'.",
@@ -390,7 +390,7 @@
       }
     ],
     "answer": 3,
-    "explain": "「気持[きも]ちが 悪[わる]い」 berarti terasa tidak enak badan, mual, atau tidak nyaman. Sebelum なります, 悪い berubah menjadi 悪く.",
+    "explain": "「気持[きも]ちが 悪[わる]い」 berarti terasa tidak enak badan, mual, atau tidak nyaman. Sebelum なります, 悪[わる]い berubah menjadi 悪[わる]く.",
     "quickAnswer": "Membaca buku di bus membuat terasa mual/tidak enak badan → 「気持[きも]ちが 悪[わる]く なりました」.",
     "optionExplains": [
       "Salah logika: 気持[きも]ちが よく berarti menjadi nyaman, berlawanan dengan gejala mabuk perjalanan saat membaca di bus.",
@@ -407,7 +407,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 大きな",
+    "badge": "Bab 38 · Kosakata 大[おお]きな",
     "prompt": "駅前[えきまえ]に とても ＿＿＿＿ スーパーが できました。",
     "promptRomaji": "Ekimae ni totemo ____ suupaa ga dekimashita.",
     "sub": "Pilih bentuk kata sifat penjelas langsung sebelum kata benda ('yang besar').",
@@ -434,7 +434,7 @@
     "quickAnswer": "Penjelas langsung di depan kata benda 「スーパー」 adalah 「大[おお]きな」.",
     "optionExplains": [
       "Salah bentuk: 「大[おお]き」 bukan bentuk kata sifat yang berdiri sendiri sebelum kata benda.",
-      "Benar: 大[おお]きな adalah kata penjelas langsung (連体詞) yang tepat berada di depan kata benda スーパー.",
+      "Benar: 大[おお]きな adalah kata penjelas langsung (連体詞[れんたいし]) yang tepat berada di depan kata benda スーパー.",
       "Salah bentuk: 大[おお]きく adalah bentuk adverbia untuk menerangkan kata kerja/sifat, bukan kata benda.",
       "Salah bentuk: 「大[おお]きいの」 hanya dipakai bila kata bendanya dihilangkan, bukan di depan スーパー."
     ]
@@ -447,10 +447,10 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 小さな",
+    "badge": "Bab 38 · Kosakata 小[ちい]さな",
     "prompt": "わたしが 生[う]まれたのは、海[うみ]の 近[ちか]くの ＿＿＿＿ 村[むら]です。",
     "promptRomaji": "Watashi ga umareta no wa, umi no chikaku no ____ mura desu.",
-    "sub": "Pilih bentuk penjelas langsung di depan kata benda 「村」 ('desa yang kecil').",
+    "sub": "Pilih bentuk penjelas langsung di depan kata benda 「村[むら]」 ('desa yang kecil').",
     "options": [
       {
         "jp": "小[ちい]さ",
@@ -487,7 +487,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 赤ちゃん",
+    "badge": "Bab 38 · Kosakata 赤[あか]ちゃん",
     "prompt": "泣[な]いて いる ＿＿＿＿を だっこして、ミルクを あげました。",
     "promptRomaji": "Naite iru ____ o dakko shite, miruku o agemashita.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'bayi'.",
@@ -527,7 +527,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 小学校",
+    "badge": "Bab 38 · Kosakata 小学校[しょうがっこう]",
     "prompt": "妹[いもうと]は 今年[ことし] 7歳[さい]に なったので、4月[がつ]から ＿＿＿＿に 通[かよ]います。",
     "promptRomaji": "Imouto wa kotoshi nanasai ni natta node, shigatsu kara ____ ni kayoimasu.",
     "sub": "Pilih nama jenjang sekolah untuk anak usia 7 tahun ('SD').",
@@ -567,7 +567,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 中学校",
+    "badge": "Bab 38 · Kosakata 中学校[ちゅうがっこう]",
     "prompt": "小学校[しょうがっこう]を 卒業[そつぎょう]したら、来年[らいねん]の 春[はる]から ＿＿＿＿へ 入[はい]ります。",
     "promptRomaji": "Shougakkou o sotsugyou shitara, rainen no haru kara ____ e hairimasu.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'SMP'.",
@@ -607,7 +607,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 駅前",
+    "badge": "Bab 38 · Kosakata 駅前[えきまえ]",
     "prompt": "駅[えき]を 出[で]て すぐの ＿＿＿＿に 新[あたら]しい カフェが できました。",
     "promptRomaji": "Eki o dete sugu no ____ ni atarashii kafe ga dekimashita.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'depan stasiun'.",
@@ -647,7 +647,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 海岸",
+    "badge": "Bab 38 · Kosakata 海岸[かいがん]",
     "prompt": "夏休[なつやす]みに 家族[かぞく]で ＿＿＿＿へ 行[い]って、海[うみ]で 泳[およ]ぎました。",
     "promptRomaji": "Natsuyasumi ni kazoku de ____ e itte, umi de oyogimashita.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'pantai / tepi laut'.",
@@ -687,7 +687,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 嘘",
+    "badge": "Bab 38 · Kosakata 嘘[うそ]",
     "prompt": "本当[ほんとう]の ことを 言[い]わないで、友[とも]だちに ＿＿＿＿を ついて しまいました。",
     "promptRomaji": "Hontou no koto o iwanaide, tomodachi ni ____ o tsuite shimaimashita.",
     "sub": "Pilih kata benda Bab 38 yang berarti 'kebohongan'.",
@@ -727,7 +727,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 書類",
+    "badge": "Bab 38 · Kosakata 書類[しょるい]",
     "prompt": "会議[かいぎ]に 必要[ひつよう]な ＿＿＿＿を コピーして、みんなに 配[くば]りました。",
     "promptRomaji": "Kaigi ni hitsuyou na ____ o kopii shite, minna ni kubarimashita.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'dokumen / berkas'.",
@@ -767,7 +767,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 電源",
+    "badge": "Bab 38 · Kosakata 電源[でんげん]",
     "prompt": "エアコンが 動[うご]かないので、まず コンセントや ＿＿＿＿を 確[たし]かめました。",
     "promptRomaji": "Eakon ga ugokanai node, mazu konsento ya ____ o tashikamemashita.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'sumber daya / tombol power'.",
@@ -807,7 +807,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata ～製",
+    "badge": "Bab 38 · Kosakata ～製[せい]",
     "prompt": "この カメラは 高[たか]いですが、日本[にほん]＿＿＿＿なので とても 丈夫[じょうぶ]です。",
     "promptRomaji": "Kono kamera wa takai desu ga, Nihon-____ na node totemo joubu desu.",
     "sub": "Pilih akhiran Bab 38 yang berarti 'buatan ～'.",
@@ -847,7 +847,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 回覧",
+    "badge": "Bab 38 · Kosakata 回覧[かいらん]",
     "prompt": "町内[ちょうない]の お知らせの ＿＿＿＿を 読[よ]んだら、次[つぎ]の 家[いえ]へ 回[まわ]して ください。",
     "promptRomaji": "Chounai no oshirase no ____ o yondara, tsugi no ie e mawashite kudasai.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'edaran / memo bergilir'.",
@@ -887,7 +887,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 研究室",
+    "badge": "Bab 38 · Kosakata 研究室[けんきゅうしつ]",
     "prompt": "田中[たなか] 先生[せんせい]に レポートを 見[み]て もらうため、先生[せんせい]の ＿＿＿＿へ 行[い]きました。",
     "promptRomaji": "Tanaka sensei ni repooto o mite morau tame, sensei no ____ e ikimashita.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'ruang penelitian / ruang kerja dosen / lab'.",
@@ -967,7 +967,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 整理します",
+    "badge": "Bab 38 · Kosakata 整理[せいり]します",
     "prompt": "引[ひ]っ越[こ]しの 前[まえ]に、古[ふる]い 本[ほん]や 服[ふく]を ＿＿＿＿。",
     "promptRomaji": "Hikkoshi no mae ni, furui hon ya fuku o ____.",
     "sub": "Pilih kata kerja Bab 38 yang berarti 'membereskan / menyortir'.",
@@ -1047,7 +1047,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata はんこを押します",
+    "badge": "Bab 38 · Kosakata はんこを押[お]します",
     "prompt": "この 書類[しょるい]を 読[よ]んで 確認[かくにん]したら、ここに はんこを ＿＿＿＿ ください。",
     "promptRomaji": "Kono shorui o yonde kakunin shitara, koko ni hanko o ____ kudasai.",
     "sub": "Pilih kata kerja kolokasi untuk 'mengecap (stempel)'.",
@@ -1073,9 +1073,9 @@
     "explain": "Kolokasi baku untuk membubuhkan stempel adalah 「はんこを 押[お]します」.",
     "quickAnswer": "Membubuhkan stempel memakai kolokasi 「はんこを 押[お]します」 (押[お]して ください).",
     "optionExplains": [
-      "Salah kolokasi: 入[い]れて berpasangan dengan 電源 (menyalakan), bukan mengecap stempel.",
+      "Salah kolokasi: 入[い]れて berpasangan dengan 電源[でんげん] (menyalakan), bukan mengecap stempel.",
       "Salah kolokasi: 掛[か]けて berpasangan dengan かぎ (mengunci), bukan stempel pada dokumen.",
-      "Salah kolokasi: 切[き]って dipakai untuk memutus/mematikan daya (電源), bukan mengecap stempel.",
+      "Salah kolokasi: 切[き]って dipakai untuk memutus/mematikan daya (電源[でんげん]), bukan mengecap stempel.",
       "Benar: Kolokasi baku untuk membubuhkan stempel di dokumen adalah はんこを 押[お]します."
     ]
   },
@@ -1087,7 +1087,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 双子",
+    "badge": "Bab 38 · Kosakata 双子[ふたご]",
     "prompt": "あそこの 兄弟[きょうだい]は 同[おな]じ 日[ひ]に 生[う]まれた ＿＿＿＿なので、顔[かお]が そっくりです。",
     "promptRomaji": "Asoko no kyoudai wa onaji hi ni umareta ____ na node, kao ga sokkuri desu.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'anak kembar'.",
@@ -1127,7 +1127,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 姉妹",
+    "badge": "Bab 38 · Kosakata 姉妹[しまい]",
     "prompt": "わたしには 姉[あね]と 妹[いもうと]が いて、とても 仲[なか]が いい 3人[さんにん]の ＿＿＿＿です。",
     "promptRomaji": "Watashi ni wa ane to imouto ga ite, totemo naka ga ii sannin no ____ desu.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'saudara perempuan'.",
@@ -1153,7 +1153,7 @@
     "explain": "姉妹[しまい] berarti saudara perempuan (kakak dan adik perempuan).",
     "quickAnswer": "Kakak perempuan, adik perempuan, dan pembicara (3 bersaudari) disebut 「姉妹[しまい]」.",
     "optionExplains": [
-      "Salah jumlah/arti: 双子[ふたご] berarti kembar dua, sedangkan di kalimat ada tiga bersaudari (姉, 妹, わたし).",
+      "Salah jumlah/arti: 双子[ふたご] berarti kembar dua, sedangkan di kalimat ada tiga bersaudari (姉[あね], 妹[いもうと], わたし).",
       "Salah arti: 両親[りょうしん] berarti kedua orang tua, bukan tiga bersaudari.",
       "Salah arti: 性格[せいかく] berarti karakter/watak, bukan sebutan hubungan persaudaraan.",
       "Benar: 姉妹[しまい] berarti saudara perempuan (saudari), sesuai jumlah 3 orang bersama kakak dan adik perempuan."
@@ -1167,7 +1167,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 似ています",
+    "badge": "Bab 38 · Kosakata 似[に]ています",
     "prompt": "あの 姉妹[しまい]は 目[め]も 声[こえ]も よく ＿＿＿＿ いますね。",
     "promptRomaji": "Ano shimai wa me mo koe mo yoku ____ imasu ne.",
     "sub": "Pilih kata kerja Bab 38 yang berarti 'mirip'.",
@@ -1207,7 +1207,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 性格",
+    "badge": "Bab 38 · Kosakata 性格[せいかく]",
     "prompt": "双子[ふたご]でも、兄[あに]は 明[あか]るくて 弟[おとうと]は 静[しず]かで、＿＿＿＿は 全然[ぜんぜん] 違[ちが]います。",
     "promptRomaji": "Futago demo, ani wa akarukute otouto wa shizuka de, ____ wa zenzen chigaimasu.",
     "sub": "Pilih kosakata Bab 38 yang berarti 'karakter / sifat'.",
@@ -1287,7 +1287,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata 世話をします",
+    "badge": "Bab 38 · Kosakata 世話[せわ]をします",
     "prompt": "姉[あね]が 入院[にゅういん]した とき、わたしは 姉[あね]の 子[こ]どもの ＿＿＿＿。",
     "promptRomaji": "Ane ga nyuuin shita toki, watashi wa ane no kodomo no ____.",
     "sub": "Pilih ungkapan Bab 38 yang berarti 'merawat / menjaga'.",
@@ -1327,7 +1327,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kolokasi 嘘をつきます",
+    "badge": "Bab 38 · Kolokasi 嘘[うそ]をつきます",
     "prompt": "「嘘[うそ]」と いっしょに 使[つか]う 正[ただ]しい 動詞[どうし]は どれですか。",
     "promptRomaji": "\"Uso\" to issho ni tsukau tadashii doushi wa dore desu ka.",
     "sub": "Pilih kolokasi kata kerja yang tepat untuk 'berbohong'.",
@@ -1354,9 +1354,9 @@
     "quickAnswer": "Kolokasi baku untuk 'berbohong' adalah 「嘘[うそ]を つきます」.",
     "optionExplains": [
       "Salah kolokasi: 押[お]します berpasangan dengan はんこ atau ボタン, bukan 嘘[うそ].",
-      "Salah kolokasi: 掛[か]けます berpasangan dengan かぎ, 電話, atau めがね, bukan 嘘[うそ].",
+      "Salah kolokasi: 掛[か]けます berpasangan dengan かぎ, 電話[でんわ], atau めがね, bukan 嘘[うそ].",
       "Benar: Kata kerja baku untuk berbohong adalah つきます → 嘘[うそ]を つきます.",
-      "Salah kolokasi: 入[い]れます berpasangan dengan 電源 atau sesuatu ke dalam wadah, bukan 嘘[うそ]."
+      "Salah kolokasi: 入[い]れます berpasangan dengan 電源[でんげん] atau sesuatu ke dalam wadah, bukan 嘘[うそ]."
     ]
   },
   {
@@ -1367,7 +1367,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kosakata ～製",
+    "badge": "Bab 38 · Kosakata ～製[せい]",
     "prompt": "この 時計[とけい]は スイス＿＿＿＿で、100年[ねん] 前[まえ]に 作[つく]られました。",
     "promptRomaji": "Kono tokei wa Suisu-____ de, hyakunen mae ni tsukuraremashita.",
     "sub": "Pilih akhiran Bab 38 untuk menyatakan negara pembuat ('buatan Swiss').",
@@ -1393,7 +1393,7 @@
     "explain": "「スイス製[せい]」 berarti buatan Swiss. Akhiran 「～製[せい]」 ditempelkan di belakang nama negara atau bahan.",
     "quickAnswer": "Jam tangan buatan Swiss memakai akhiran 「～製[せい]」 → 「スイス製[せい]」.",
     "optionExplains": [
-      "Salah arti: スイス中 berarti di seluruh Swiss atau sedang di Swiss, bukan buatan negara tersebut.",
+      "Salah arti: スイス中[なか] berarti di seluruh Swiss atau sedang di Swiss, bukan buatan negara tersebut.",
       "Benar: Akhiran ～製[せい] menempel pada nama negara pembuat barang → スイス製[せい] (buatan Swiss).",
       "Salah arti: ～代[だい] berarti biaya/ongkos atau generasi, bukan negara pembuat jam.",
       "Salah arti: ～番[ばん] berarti nomor urut, tidak bermakna 'buatan Swiss'."
@@ -1430,13 +1430,13 @@
       }
     ],
     "answer": 3,
-    "explain": "Sebelum pembenda 「の」 pada pola 「V-辞書形 + のは (KS)」, kata kerja harus berbentuk kamus (辞書形): 「作[つく]るのは 楽[たの]しいです」.",
+    "explain": "Sebelum pembenda 「の」 pada pola 「V-辞書形[じしょけい] + のは (KS)」, kata kerja harus berbentuk kamus (辞書形[じしょけい]): 「作[つく]るのは 楽[たの]しいです」.",
     "quickAnswer": "Sebelum pembenda 「のは」, kata kerja wajib berbentuk kamus → 「作[つく]る」.",
     "optionExplains": [
       "Salah bentuk: 作[つく]り adalah stem-ます, tidak boleh langsung ditempelkan ke pembenda のは.",
       "Salah bentuk: Bentuk-て (作[つく]って) tidak dapat langsung diikuti pembenda のは.",
       "Salah bentuk: Bentuk sopan ます (作[つく]ります) tidak boleh berada sebelum のは.",
-      "Benar: Pola nominalisasi 「V-辞書形 + のは (KS)」 wajib memakai bentuk kamus 作[つく]る."
+      "Benar: Pola nominalisasi 「V-辞書形[じしょけい] + のは (KS)」 wajib memakai bentuk kamus 作[つく]る."
     ]
   },
   {
@@ -1450,7 +1450,7 @@
     "badge": "Bab 38 · Nominalisasi ～のは [KS]",
     "prompt": "小[ちい]さな 赤[あか]ちゃんを ＿＿＿＿ のは 大変[たいへん]ですが、うれしさも あります。",
     "promptRomaji": "Chiisana akachan o ____ no wa taihen desu ga, ureshisa mo arimasu.",
-    "sub": "Lengkapi pola 「V-辞書形 + のは 大変[たいへん]です」.",
+    "sub": "Lengkapi pola 「V-辞書形[じしょけい] + のは 大変[たいへん]です」.",
     "options": [
       {
         "jp": "育[そだ]てます",
@@ -1647,7 +1647,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Nominalisasi ～のは 時間がかかります",
+    "badge": "Bab 38 · Nominalisasi ～のは 時間[じかん]がかかります",
     "prompt": "自転車[じてんしゃ]で 駅[えき]まで 行[い]く＿＿＿＿ 15分[ふん] ぐらい かかります。",
     "promptRomaji": "Jitensha de eki made iku ____ juugofun gurai kakarimasu.",
     "sub": "Pilih pembenda + partikel topik yang tepat untuk menyatakan durasi suatu kegiatan.",
@@ -1710,10 +1710,10 @@
       }
     ],
     "answer": 0,
-    "explain": "Untuk mengevaluasi aktivitas ('membaca di kamar gelap itu buruk bagi mata'), pakai 「V-辞書形 + のは (KS) です」.",
+    "explain": "Untuk mengevaluasi aktivitas ('membaca di kamar gelap itu buruk bagi mata'), pakai 「V-辞書形[じしょけい] + のは (KS) です」.",
     "quickAnswer": "Mengevaluasi suatu kebiasaan ('membaca di tempat gelap itu buruk bagi mata') memakai 「のは」.",
     "optionExplains": [
-      "Benar: Pola evaluasi kebiasaan 「V-辞書形 + のは (KS) です」 memakai topik 「のは」.",
+      "Benar: Pola evaluasi kebiasaan 「V-辞書形[じしょけい] + のは (KS) です」 memakai topik 「のは」.",
       "Salah partikel: のを dipakai sebagai objek kata kerja (seperti 忘[わす]れる), bukan topik evaluasi.",
       "Salah partikel: のが dipakai khusus dengan kata sifat perasaan/kemampuan (好[す]き/上手[じょうず]/速[はや]い), bukan 悪[わる]い.",
       "Salah partikel: のに berarti 'padahal' atau 'untuk', tidak menandai topik evaluasi sifat."
@@ -1770,7 +1770,7 @@
     "badge": "Bab 38 · Nominalisasi Bentuk Negatif",
     "prompt": "毎日[まいにち] 朝[あさ]ごはんを ＿＿＿＿ のは 体[からだ]に よく ないですよ。",
     "promptRomaji": "Mainichi asagohan o ____ no wa karada ni yoku nai desu yo.",
-    "sub": "Pilih bentuk negatif biasa (ない形) yang tepat sebelum 「のは」.",
+    "sub": "Pilih bentuk negatif biasa (ない形[けい]) yang tepat sebelum 「のは」.",
     "options": [
       {
         "jp": "食[た]べない",
@@ -1807,7 +1807,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "わたしは 海岸[かいがん]を 散歩[さんぽ]する＿＿＿＿ 好[す]きです。",
     "promptRomaji": "Watashi wa kaigan o sanpo suru ____ suki desu.",
     "sub": "Pilih pembenda + partikel yang wajib dipakai di depan 「好[す]きです」.",
@@ -1847,7 +1847,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "ミラーさんは 日本語[にほんご]で スピーチを ＿＿＿＿ のが とても 上手[じょうず]です。",
     "promptRomaji": "Miraa-san wa Nihongo de supiichi o ____ no ga totemo jouzu desu.",
     "sub": "Pilih bentuk kata kerja sebelum 「のが 上手[じょうず]です」.",
@@ -1887,7 +1887,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "わたしは 絵[え]を 描[か]く＿＿＿＿ とても 下手[へた]なんです。",
     "promptRomaji": "Watashi wa e o kaku ____ totemo heta na n desu.",
     "sub": "Pilih pembenda + partikel yang tepat di depan 「下手[へた]」.",
@@ -1927,7 +1927,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 速い・遅い",
+    "badge": "Bab 38 · ～のが 速[はや]い・遅[おそ]い",
     "prompt": "山本[やまもと]さんは 走[はし]る＿＿＿＿ とても 速[はや]いです。",
     "promptRomaji": "Yamamoto-san wa hashiru ____ totemo hayai desu.",
     "sub": "Pilih pembenda + partikel di depan kata sifat 「速[はや]いです」 ('cepat dalam melakukan').",
@@ -1950,8 +1950,8 @@
       }
     ],
     "answer": 3,
-    "explain": "Untuk menyatakan cepat/lambatnya seseorang melakukan tindakan (速[はや]い / 遅[おそ]い), gunakan pola 「V-辞書形 + のが 速[はや]い／遅[おそ]い」.",
-    "quickAnswer": "Menyatakan kecepatan melakukan aksi (速[はや]い) memakai pola 「V-辞書形 + のが 速[はや]い」.",
+    "explain": "Untuk menyatakan cepat/lambatnya seseorang melakukan tindakan (速[はや]い / 遅[おそ]い), gunakan pola 「V-辞書形[じしょけい] + のが 速[はや]い／遅[おそ]い」.",
+    "quickAnswer": "Menyatakan kecepatan melakukan aksi (速[はや]い) memakai pola 「V-辞書形[じしょけい] + のが 速[はや]い」.",
     "optionExplains": [
       "Salah partikel: のを tidak dipakai di depan kata sifat 速[はや]いです.",
       "Salah partikel: Pola Bab 38 untuk cepat/lambat melakukan suatu aksi memakai のが, bukan のは.",
@@ -1967,7 +1967,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 速い・遅い",
+    "badge": "Bab 38 · ～のが 速[はや]い・遅[おそ]い",
     "prompt": "佐藤[さとう]さんは 書類[しょるい]を 書[か]く＿＿＿＿ いつも 遅[おそ]いです。",
     "promptRomaji": "Satou-san wa shorui o kaku ____ itsumo osoi desu.",
     "sub": "Pilih pembenda + partikel sebelum 「遅[おそ]いです」.",
@@ -1991,11 +1991,11 @@
     ],
     "answer": 2,
     "explain": "「書類[しょるい]を 書[か]くのが 遅[おそ]い」 berarti lambat dalam menulis dokumen.",
-    "quickAnswer": "Lambat dalam melakukan aksi (遅[おそ]い) memakai pola 「V-辞書形 + のが 遅[おそ]い」.",
+    "quickAnswer": "Lambat dalam melakukan aksi (遅[おそ]い) memakai pola 「V-辞書形[じしょけい] + のが 遅[おそ]い」.",
     "optionExplains": [
       "Salah partikel: のを tidak dipakai sebelum kata sifat 遅[おそ]いです.",
       "Salah partikel: のに tidak menandai aktivitas yang lambat dilakukan.",
-      "Benar: Pola 「V-辞書形 + のが 遅[おそ]いです」 menyatakan lambat dalam menulis dokumen.",
+      "Benar: Pola 「V-辞書形[じしょけい] + のが 遅[おそ]いです」 menyatakan lambat dalam menulis dokumen.",
       "Salah sambungan: ので menyatakan alasan ('karena'), tidak cocok sebelum kata sifat 遅[おそ]いです."
     ]
   },
@@ -2007,7 +2007,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "兄[あに]は 動物[どうぶつ]や 小[ちい]さな 子[こ]どもの 世話[せわ]を ＿＿＿＿ のが 上手[じょうず]です。",
     "promptRomaji": "Ani wa doubutsu ya chiisana kodomo no sewa o ____ no ga jouzu desu.",
     "sub": "Pilih bentuk kata kerja sebelum 「のが 上手[じょうず]です」.",
@@ -2047,7 +2047,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "わたしは 人前[ひとまえ]で 歌[うた]を ＿＿＿＿ のが 嫌[きら]いではありません。",
     "promptRomaji": "Watashi wa hitomae de uta o ____ no ga kirai dewa arimasen.",
     "sub": "Pilih bentuk kamus 「歌[うた]います」 sebelum 「のが 嫌[きら]い」.",
@@ -2087,7 +2087,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 速い・遅い",
+    "badge": "Bab 38 · ～のが 速[はや]い・遅[おそ]い",
     "prompt": "キムさんは パソコンで 日本語[にほんご]を 打[う]つ＿＿＿＿ すごく 速[はや]いですね。",
     "promptRomaji": "Kimu-san wa pasokon de Nihongo o utsu ____ sugoku hayai desu ne.",
     "sub": "Pilih pembenda + partikel sebelum 「速[はや]いですね」.",
@@ -2111,7 +2111,7 @@
     ],
     "answer": 2,
     "explain": "「打[う]つのが 速[はや]い」 berarti cepat dalam mengetik.",
-    "quickAnswer": "Cepat dalam mengetik memakai pola 「V-辞書形 + のが 速[はや]い」 → 「のが」.",
+    "quickAnswer": "Cepat dalam mengetik memakai pola 「V-辞書形[じしょけい] + のが 速[はや]い」 → 「のが」.",
     "optionExplains": [
       "Salah partikel: Pola kecepatan tindakan memakai のが, bukan のは.",
       "Salah partikel: のを dipakai sebagai objek kata kerja, bukan di depan kata sifat 速[はや]い.",
@@ -2127,7 +2127,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "カリナさんは 机[つくえ]の 上[うえ]を ＿＿＿＿ のが 好[す]きなんです。",
     "promptRomaji": "Karina-san wa tsukue no ue o ____ no ga suki na n desu.",
     "sub": "Pilih bentuk kamus 「片[かた]づけます」 sebelum 「のが 好[す]き」.",
@@ -2167,7 +2167,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のが 好き・上手・下手",
+    "badge": "Bab 38 · ～のが 好[す]き・上手[じょうず]・下手[へた]",
     "prompt": "弟[おとうと]は 野菜[やさい]を ＿＿＿＿ のが 大嫌[だいきら]いです。",
     "promptRomaji": "Otouto wa yasai o ____ no ga daikirai desu.",
     "sub": "Pilih bentuk kamus 「食[た]べます」 sebelum 「のが 大嫌[だいきら]い」.",
@@ -2207,7 +2207,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 忘れました",
+    "badge": "Bab 38 · ～のを 忘[わす]れました",
     "prompt": "家[いえ]を 出[で]る とき、かぎを 掛[か]ける＿＿＿＿ 忘[わす]れて しまいました。",
     "promptRomaji": "Ie o deru toki, kagi o kakeru ____ wasurete shimaimashita.",
     "sub": "Pilih pembenda + partikel sebelum 「忘[わす]れました」.",
@@ -2234,7 +2234,7 @@
     "quickAnswer": "Di depan 「忘[わす]れました」 ('lupa melakukan') pembenda wajib memakai 「のを」.",
     "optionExplains": [
       "Salah partikel: 忘[わす]れました mengambil objek langsung dengan を, bukan topik は.",
-      "Benar: Pola Bab 38 「V-辞書形 + のを 忘[わす]れました」 wajib memakai のを.",
+      "Benar: Pola Bab 38 「V-辞書形[じしょけい] + のを 忘[わす]れました」 wajib memakai のを.",
       "Salah partikel: 忘[わす]れます adalah kata kerja transitif sehingga tidak memakai のが.",
       "Salah partikel: のに berarti 'untuk/padahal', tidak bisa menjadi objek kata kerja 忘[わす]れました."
     ]
@@ -2247,7 +2247,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 忘れました",
+    "badge": "Bab 38 · ～のを 忘[わす]れました",
     "prompt": "あ、しまった！ 書類[しょるい]に はんこを ＿＿＿＿ のを 忘[わす]れました。",
     "promptRomaji": "A, shimatta! Shorui ni hanko o ____ no o wasuremashita.",
     "sub": "Pilih bentuk kata kerja sebelum 「のを 忘[わす]れました」 ('lupa mengecap stempel').",
@@ -2270,7 +2270,7 @@
       }
     ],
     "answer": 0,
-    "explain": "Untuk menyatakan 'lupa melakukan tindakan yang seharusnya dilakukan' (belum dilakukan), sebelum 「のを 忘[わす]れました」 memakai bentuk kamus (辞書形): 「押[お]すのを 忘[わす]れました」.",
+    "explain": "Untuk menyatakan 'lupa melakukan tindakan yang seharusnya dilakukan' (belum dilakukan), sebelum 「のを 忘[わす]れました」 memakai bentuk kamus (辞書形[じしょけい]): 「押[お]すのを 忘[わす]れました」.",
     "quickAnswer": "Lupa melakukan aksi (belum sempat dilakukan) memakai bentuk kamus + のを 忘[わす]れました → 「押[お]す」.",
     "optionExplains": [
       "Benar: Sebelum 「のを 忘[わす]れました」 memakai bentuk kamus 押[お]す untuk tindakan yang terlewat belum dilakukan.",
@@ -2287,7 +2287,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 忘れました",
+    "badge": "Bab 38 · ～のを 忘[わす]れました",
     "prompt": "帰[かえ]る とき、コピー機[き]の 電源[でんげん]を ＿＿＿＿ のを 忘[わす]れないで ください。",
     "promptRomaji": "Kaeru toki, kopiiki no dengen o ____ no o wasurenaide kudasai.",
     "sub": "Lengkapi larangan 「～のを 忘[わす]れないで ください」.",
@@ -2310,8 +2310,8 @@
       }
     ],
     "answer": 3,
-    "explain": "Pola 「V-辞書形 + のを 忘[わす]れないで ください」 berarti 'jangan lupa melakukan V'.",
-    "quickAnswer": "Larangan 'jangan lupa mematikan daya' memakai V-辞書形 + のを 忘[わす]れないで → 「切[き]る」.",
+    "explain": "Pola 「V-辞書形[じしょけい] + のを 忘[わす]れないで ください」 berarti 'jangan lupa melakukan V'.",
+    "quickAnswer": "Larangan 'jangan lupa mematikan daya' memakai V-辞書形[じしょけい] + のを 忘[わす]れないで → 「切[き]る」.",
     "optionExplains": [
       "Salah bentuk: Bentuk lampau 切[き]った tidak dipakai sebelum 「のを 忘[わす]れないで ください」.",
       "Salah bentuk: Bentuk-て (切[き]って) tidak dapat langsung diikuti pembenda のを.",
@@ -2327,7 +2327,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 知っていますか",
+    "badge": "Bab 38 · ～のを 知[し]っていますか",
     "prompt": "部長[ぶちょう]が きのう 病院[びょういん]を 退院[たいいん]した＿＿＿＿ 知[し]って いますか。",
     "promptRomaji": "Buchou ga kinou byouin o taiin shita ____ shitte imasu ka.",
     "sub": "Pilih pembenda + partikel sebelum 「知[し]って いますか」.",
@@ -2367,7 +2367,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 知っていますか",
+    "badge": "Bab 38 · ～のを 知[し]っていますか",
     "prompt": "姉[あね]に 双子[ふたご]の 赤[あか]ちゃんが ＿＿＿＿ のを 知[し]って いますか。",
     "promptRomaji": "Ane ni futago no akachan ga ____ no o shitte imasu ka.",
     "sub": "Pilih bentuk kata kerja lampau biasa untuk kejadian yang sudah terjadi ('sudah lahir').",
@@ -2390,8 +2390,8 @@
       }
     ],
     "answer": 2,
-    "explain": "Kejadian yang sudah terjadi memakai bentuk biasa lampau (V-た形) sebelum 「のを 知[し]って いますか」.",
-    "quickAnswer": "Kabar peristiwa yang sudah terjadi memakai bentuk biasa lampau (V-た形) → 「生[う]まれた」.",
+    "explain": "Kejadian yang sudah terjadi memakai bentuk biasa lampau (V-た形[けい]) sebelum 「のを 知[し]って いますか」.",
+    "quickAnswer": "Kabar peristiwa yang sudah terjadi memakai bentuk biasa lampau (V-た形[けい]) → 「生[う]まれた」.",
     "optionExplains": [
       "Salah bentuk: 生[う]まれ adalah stem-ます, tidak dapat langsung diikuti pembenda のを.",
       "Salah bentuk: Bentuk-て (生[う]まれて) tidak bisa langsung menyambung ke のを.",
@@ -2407,7 +2407,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 知っていますか",
+    "badge": "Bab 38 · ～のを 知[し]っていますか",
     "prompt": "林[はやし]さんが 来月[らいげつ] 結婚[けっこん]＿＿＿＿ のを 知[し]って いますか。",
     "promptRomaji": "Hayashi-san ga raigetsu kekkon ____ no o shitte imasu ka.",
     "sub": "Pilih bentuk kata kerja untuk rencana yang akan datang sebelum 「のを 知[し]って いますか」.",
@@ -2447,10 +2447,10 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 知っていますか (N/KS-な)",
+    "badge": "Bab 38 · ～のを 知[し]っていますか (N/KS-な)",
     "prompt": "田中[たなか]さんが とても おとなしい 性格[せいかく]＿＿＿＿ のを 知[し]って いますか。",
     "promptRomaji": "Tanaka-san ga totemo otonashii seikaku ____ no o shitte imasu ka.",
-    "sub": "Perhatikan kata sambung Kata Benda 「性格」 sebelum 「のを 知[し]って いますか」.",
+    "sub": "Perhatikan kata sambung Kata Benda 「性格[せいかく]」 sebelum 「のを 知[し]って いますか」.",
     "options": [
       {
         "jp": "だ",
@@ -2487,7 +2487,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 知っていますか (N/KS-な)",
+    "badge": "Bab 38 · ～のを 知[し]っていますか (N/KS-な)",
     "prompt": "この 申請[しんせい]の やり方[かた]が ちょっと 複雑[ふくざつ]＿＿＿＿ のを 知[し]って いますか。",
     "promptRomaji": "Kono shinsei no yarikata ga chotto fukuzatsu ____ no o shitte imasu ka.",
     "sub": "Pilih kata sambung KS-な 「複雑[ふくざつ]」 sebelum 「のを 知[し]って いますか」.",
@@ -2527,7 +2527,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 忘れました",
+    "badge": "Bab 38 · ～のを 忘[わす]れました",
     "prompt": "郵便局[ゆうびんきょく]へ 手紙[てがみ]を ＿＿＿＿ のを うっかり 忘[わす]れて いました。",
     "promptRomaji": "Yuubinkyoku e tegami o ____ no o ukkari wasurete imashita.",
     "sub": "Pilih bentuk kata kerja sebelum 「のを 忘[わす]れて いました」 ('kelupaan mengirim surat').",
@@ -2567,7 +2567,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · ～のを 知っていますか (N/KS-な)",
+    "badge": "Bab 38 · ～のを 知[し]っていますか (N/KS-な)",
     "prompt": "来週[らいしゅう]の 月曜日[げつようび]が 祝日[しゅくじつ]で、会社[かいしゃ]が 休[やす]み＿＿＿＿ のを 知[し]って いますか。",
     "promptRomaji": "Raishuu no getsuyoubi ga shukujitsu de, kaisha ga yasumi ____ no o shitte imasu ka.",
     "sub": "Pilih penyambung Kata Benda 「休[やす]み」 sebelum 「のを 知[し]って いますか」.",
@@ -2914,7 +2914,7 @@
     "quickAnswer": "Sebelum 「忘[わす]れないで ください」 wajib memakai pembenda 「のを」, bukan こと.",
     "optionExplains": [
       "Salah pembenda: Kata kerja 忘[わす]れます menolak こと dan wajib memakai の (のを 忘[わす]れないで).",
-      "Benar: Pola 「V-辞書形 + のを 忘[わす]れないで ください」 wajib memakai のを.",
+      "Benar: Pola 「V-辞書形[じしょけい] + のを 忘[わす]れないで ください」 wajib memakai のを.",
       "Salah partikel: 忘[わす]れます adalah kata kerja transitif sehingga objeknya memakai を, bukan が.",
       "Salah pembenda & partikel: Selain bukan こと, partikel untuk 忘[わす]れます juga harus を, bukan が."
     ]
@@ -2990,13 +2990,13 @@
       }
     ],
     "answer": 3,
-    "explain": "Pola kemampuan 「V-辞書形 + ことが できます」 wajib menggunakan 「こと」 dan tidak bisa diganti dengan 「の」.",
-    "quickAnswer": "Pola kemampuan 「V-辞書形 + ことが できます」 wajib memakai 「ことが」, bukan の.",
+    "explain": "Pola kemampuan 「V-辞書形[じしょけい] + ことが できます」 wajib menggunakan 「こと」 dan tidak bisa diganti dengan 「の」.",
+    "quickAnswer": "Pola kemampuan 「V-辞書形[じしょけい] + ことが できます」 wajib memakai 「ことが」, bukan の.",
     "optionExplains": [
       "Salah pembenda: Pola kemampuan ～できます tidak dapat mengganti こと dengan の (のが できません salah).",
       "Salah pembenda & partikel: Selain harus こと, kata kerja できます mengambil partikel が, bukan を.",
       "Salah partikel: Dengan pola dasar できません (kalimat negatif biasa di sini), penanda objek kemampuan adalah が.",
-      "Benar: Pola Bab 18 「V-辞書形 + ことが できます」 wajib memakai ことが."
+      "Benar: Pola Bab 18 「V-辞書形[じしょけい] + ことが できます」 wajib memakai ことが."
     ]
   },
   {
@@ -3030,8 +3030,8 @@
       }
     ],
     "answer": 2,
-    "explain": "Pada pola 「わたしの 趣味[しゅみ]は V-辞書形 + ことです」 ('Hobi saya adalah...'), wajib memakai 「こと」, bukan 「の」.",
-    "quickAnswer": "Pola hobi 「わたしの 趣味[しゅみ]は V-辞書形 + ことです」 wajib memakai 「ことです」.",
+    "explain": "Pada pola 「わたしの 趣味[しゅみ]は V-辞書形[じしょけい] + ことです」 ('Hobi saya adalah...'), wajib memakai 「こと」, bukan 「の」.",
+    "quickAnswer": "Pola hobi 「わたしの 趣味[しゅみ]は V-辞書形[じしょけい] + ことです」 wajib memakai 「ことです」.",
     "optionExplains": [
       "Salah pembenda: Untuk mendefinisikan hobi dengan predikat kata benda/nominal, dipakai こと, bukan のです.",
       "Salah partikel: Di posisi predikat setelah 集[あつ]める, tidak ada kata kerja 忘[わす]れる/知[し]る yang memerlukan の.",
@@ -3076,7 +3076,7 @@
       "Salah pembenda: Kata sifat 好[す]き/上手[じょうず]/下手[へた] memakai のが, bukan ことが.",
       "Salah partikel: 上手[じょうず]です menggunakan partikel が, bukan を.",
       "Salah pembenda & partikel: Tidak memakai こと maupun partikel を sebelum 上手[じょうず]です.",
-      "Benar: Pola Bab 38 「V-辞書形 + のが 上手[じょうず]です」 wajib menggunakan のが."
+      "Benar: Pola Bab 38 「V-辞書形[じしょけい] + のが 上手[じょうず]です」 wajib menggunakan のが."
     ]
   },
   {
@@ -3087,7 +3087,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · 大きな vs 大きい",
+    "badge": "Bab 38 · 大[おお]きな vs 大[おお]きい",
     "prompt": "「あの 建物[たてもの]は どうですか。」「とても ＿＿＿＿ですよ。」",
     "promptRomaji": "\"Ano tatemono wa dou desu ka.\" \"Totemo ____ desu yo.\"",
     "sub": "Pilih bentuk kata sifat yang benar ketika diletakkan di akhir kalimat (predikat).",
@@ -3127,7 +3127,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · 小さな vs 小さい",
+    "badge": "Bab 38 · 小[ちい]さな vs 小[ちい]さい",
     "prompt": "弟[おとうと]の カバンは ＿＿＿＿ので、パソコンが 入[はい]りません。",
     "promptRomaji": "Otouto no kaban wa ____ node, pasokon ga hairimasen.",
     "sub": "Pilih bentuk yang tepat sebelum 「ので」 ('karena kecil').",
@@ -3167,7 +3167,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · 大きな vs 大きい",
+    "badge": "Bab 38 · 大[おお]きな vs 大[おお]きい",
     "prompt": "きのう 海岸[かいがん]で ＿＿＿＿ 貝[かい]を 拾[ひろ]いました。",
     "promptRomaji": "Kinou kaigan de ____ kai o hiroimashita.",
     "sub": "Pilih bentuk Bab 38 yang tepat langsung di depan kata benda 「貝[かい]」 ('kerang yang besar').",
@@ -3193,8 +3193,8 @@
     "explain": "「大[おお]きな」 diletakkan langsung di depan kata benda: 「大[おお]きな 貝[かい]」.",
     "quickAnswer": "Penjelas langsung di depan kata benda 「貝[かい]」 pada Bab 38 adalah 「大[おお]きな」.",
     "optionExplains": [
-      "Salah sambungan: Bentuk-て (大[おお]きくて) dipakai untuk menyambung predikat/sifat berurutan, bukan langsung di depan kata benda 貝.",
-      "Salah bentuk: 大[おお]きく adalah adverbia untuk menerangkan kata kerja, bukan kata benda 貝.",
+      "Salah sambungan: Bentuk-て (大[おお]きくて) dipakai untuk menyambung predikat/sifat berurutan, bukan langsung di depan kata benda 貝[かい].",
+      "Salah bentuk: 大[おお]きく adalah adverbia untuk menerangkan kata kerja, bukan kata benda 貝[かい].",
       "Benar: 大[おお]きな diletakkan langsung di depan kata benda (大[おお]きな 貝[かい]).",
       "Salah bentuk: Kata sifat-い tidak pernah ditambah だ (大[おお]きいだ salah)."
     ]
@@ -3206,7 +3206,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "会話[かいわ]で、小川[おがわ]さんは カリナさんの 机[つくえ]を 見[み]て 何[なん]と 言[い]いましたか。",
     "promptRomaji": "Kaiwa de, Ogawa-san wa Karina-san no tsukue o mite nan to iimashita ka.",
     "sub": "Ingat kalimat pembuka Pak Ogawa dalam Kaiwa Bab 38.",
@@ -3245,7 +3245,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "カリナさん：「ええ、わたしは 部屋[へや]や 机[つくえ]を ＿＿＿＿ 好[す]きなんです。」",
     "promptRomaji": "Karina-san: \"Ee, watashi wa heya ya tsukue o ____ suki na n desu.\"",
     "sub": "Lengkapi jawaban Karina sesuai judul Kaiwa Bab 38.",
@@ -3284,7 +3284,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "小川[おがわ]さんは どうして よく 大切[たいせつ]な 紙[かみ]を なくすんですか。",
     "promptRomaji": "Ogawa-san wa doushite yoku taisetsu na kami o nakusu n desu ka.",
     "sub": "Pilih alasan yang diucapkan Pak Ogawa dalam Kaiwa Bab 38.",
@@ -3313,7 +3313,7 @@
       "Salah fakta dialog: Pak Ogawa tidak mengeluhkan ukuran mejanya kecil.",
       "Benar: Pak Ogawa mengaku 「書類[しょるい]を 整理[せいり]するのが 下手[へた]で、よく 大切[たいせつ]な 紙[かみ]を なくすんです」.",
       "Salah fakta dialog: Ia tidak mengatakan pekerjaannya selalu lambat.",
-      "Salah fakta dialog: Ia menyebut dirinya 'payah' (下手), bukan membenci (嫌い) merapikan kamar."
+      "Salah fakta dialog: Ia menyebut dirinya 'payah' (下手[へた]), bukan membenci (嫌[きら]い) merapikan kamar."
     ]
   },
   {
@@ -3323,10 +3323,10 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "カリナさん：「使[つか]った あとで、すぐ 決[き]めた 場所[ばしょ]に ＿＿＿＿ 大切[たいせつ]ですよ。」",
     "promptRomaji": "Karina-san: \"Tsukatta ato de, sugu kimeta basho ni ____ taisetsu desu yo.\"",
-    "sub": "Lengkapi saran kerapian Karina menggunakan pola 「V-辞書形 + のは (KS)」.",
+    "sub": "Lengkapi saran kerapian Karina menggunakan pola 「V-辞書形[じしょけい] + のは (KS)」.",
     "options": [
       {
         "jp": "戻[もど]すのが",
@@ -3351,7 +3351,7 @@
     "optionExplains": [
       "Salah partikel: Evaluasi umum dengan 大切[たいせつ]です memakai topik のは, bukan のが.",
       "Salah partikel: のを tidak dipakai sebagai topik di depan kata sifat 大切[たいせつ].",
-      "Benar: Karina memberi saran memakai pola 「V-辞書形 + のは (KS)」: 戻[もど]すのは 大切[たいせつ]ですよ.",
+      "Benar: Karina memberi saran memakai pola 「V-辞書形[じしょけい] + のは (KS)」: 戻[もど]すのは 大切[たいせつ]ですよ.",
       "Salah bentuk: Saran kebiasaan umum memakai bentuk kamus 戻[もど]す, bukan bentuk lampau 戻[もど]した."
     ]
   },
@@ -3362,7 +3362,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "会話[かいわ]の 中[なか]で、小川[おがわ]さんと カリナさんが 帰[かえ]ろうと した 時刻[じこく]は 何時[なんじ]ですか。",
     "promptRomaji": "Kaiwa no naka de, Ogawa-san to Karina-san ga kaerou to shita jikoku wa nanji desu ka.",
     "sub": "Ingat jam yang disebutkan Pak Ogawa sebelum bersiap pulang.",
@@ -3401,7 +3401,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "カリナさん：「あっ、小川[おがわ]さん、エアコンの 電源[でんげん]を 切[き]る＿＿＿＿ 忘[わす]れないで くださいね。」",
     "promptRomaji": "Karina-san: \"A', Ogawa-san, eakon no dengen o kiru ____ wasurenaide kudasai ne.\"",
     "sub": "Lengkapi pengingat Karina sebelum meninggalkan ruangan.",
@@ -3425,7 +3425,7 @@
     ],
     "answer": 0,
     "explain": "Karina mengingatkan: 「エアコンの 電源[でんげん]を 切[き]るのを 忘[わす]れないで くださいね。」",
-    "quickAnswer": "Pengingat Karina memakai 「V-辞書形 + のを 忘[わす]れないで」 → 「電源[でんげん]を 切[き]るのを」.",
+    "quickAnswer": "Pengingat Karina memakai 「V-辞書形[じしょけい] + のを 忘[わす]れないで」 → 「電源[でんげん]を 切[き]るのを」.",
     "optionExplains": [
       "Benar: Karina mengingatkan dengan pola Bab 38: 「電源[でんげん]を 切[き]るのを 忘[わす]れないで くださいね。」",
       "Salah partikel: Kata kerja 忘[わす]れないで mengambil objek dengan を, bukan が.",
@@ -3440,7 +3440,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "カリナさんに 注意[ちゅうい]された あと、小川[おがわ]さんは ほかに 何[なに]を 忘[わす]れないように すると 言[い]いましたか。",
     "promptRomaji": "Karina-san ni chuui sareta ato, Ogawa-san wa hoka ni nani o wasurenai you ni suru to iimashita ka.",
     "sub": "Ingat balasan Pak Ogawa mengenai hal lain yang tidak boleh lupa dilakukan.",
@@ -3469,7 +3469,7 @@
       "Salah fakta dialog: Pak Ogawa tidak menyebut mengecap stempel saat hendak pulang.",
       "Salah fakta dialog: Merapikan dokumen sudah dibahas di awal, bukan pengingat saat pulang.",
       "Benar: Pak Ogawa menjawab 「ありがとう。かぎを 掛[か]けるのも 忘[わす]れないように します。」",
-      "Salah fakta dialog: Surat edaran (回覧) tidak disebutkan pada bagian akhir dialog pulang."
+      "Salah fakta dialog: Surat edaran (回覧[かいらん]) tidak disebutkan pada bagian akhir dialog pulang."
     ]
   },
   {
@@ -3479,7 +3479,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "カリナさん：「ところで、来週[らいしゅう] 部長[ぶちょう]が 退院[たいいん]される＿＿＿＿ 知[し]って いますか。」",
     "promptRomaji": "Karina-san: \"Tokorode, raishuu buchou ga taiin sareru ____ shitte imasu ka.\"",
     "sub": "Lengkapi pertanyaan Karina tentang kabar Kepala Bagian.",
@@ -3518,7 +3518,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "会話[かいわ]で、みんなと 部長[ぶちょう]の お 祝[いわ]いに 行[い]くのは いつですか。",
     "promptRomaji": "Kaiwa de, minna to buchou no oiwai ni iku no wa itsu desu ka.",
     "sub": "Pilih hari perayaan keluarnya Kepala Bagian dari rumah sakit.",
@@ -3546,7 +3546,7 @@
     "optionExplains": [
       "Benar: Karina menyebut waktu perayaan di akhir dialog: 「来週[らいしゅう]の 金曜日[きんようび]ですよ。」",
       "Salah fakta dialog: Bukan Jumat minggu ini, melainkan minggu depan.",
-      "Salah fakta dialog: Hari yang disebut Karina adalah Jumat (金曜日), bukan Senin.",
+      "Salah fakta dialog: Hari yang disebut Karina adalah Jumat (金曜日[きんようび]), bukan Senin.",
       "Salah fakta dialog: Bukan bulan depan, melainkan minggu depan."
     ]
   },
@@ -3557,7 +3557,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 38 · Kaiwa 片づけるのが 好きなんです",
+    "badge": "Bab 38 · Kaiwa 片[かた]づけるのが 好[す]きなんです",
     "prompt": "カリナさん：「みんなと お 祝[いわ]いに 行[い]く＿＿＿＿ 来週[らいしゅう]の 金曜日[きんようび]ですよ。」",
     "promptRomaji": "Karina-san: \"Minna to oiwai ni iku ____ raishuu no kinyoubi desu yo.\"",
     "sub": "Lengkapi kalimat penegas penutup dialog Karina di Kaiwa Bab 38.",
@@ -3597,7 +3597,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kanji 育てます",
+    "badge": "Bab 38 · Kanji 育[そだ]てます",
     "prompt": "「育てます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"育てます\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 38 ini ('membesarkan').",
@@ -3620,13 +3620,13 @@
       }
     ],
     "answer": 2,
-    "explain": "Kanji 「育てます」 dibaca そだてます (membesarkan anak atau merawat tanaman).",
-    "quickAnswer": "Kanji 「育てます」 (membesarkan/merawat) dibaca 「そだてます」.",
+    "explain": "Kanji 「育[そだ]てます」 dibaca そだてます (membesarkan anak atau merawat tanaman).",
+    "quickAnswer": "Kanji 「育[そだ]てます」 (membesarkan/merawat) dibaca 「そだてます」.",
     "optionExplains": [
-      "Salah bacaan: はこびます adalah bacaan untuk 運[はこ]びます (mengangkut), bukan 育てます.",
-      "Salah bacaan: おします adalah bacaan untuk 押[お]します (menekan/mengecap), bukan 育てます.",
-      "Benar: 「育てます」 dibaca そだてます (kun'yomi 育 adalah そだ-てる).",
-      "Salah bacaan: かけます adalah bacaan untuk 掛[か]けます (mengunci/menggantung), bukan 育てます."
+      "Salah bacaan: はこびます adalah bacaan untuk 運[はこ]びます (mengangkut), bukan 育[そだ]てます.",
+      "Salah bacaan: おします adalah bacaan untuk 押[お]します (menekan/mengecap), bukan 育[そだ]てます.",
+      "Benar: 「育[そだ]てます」 dibaca そだてます (kun'yomi 育[そだ] adalah そだ-てる).",
+      "Salah bacaan: かけます adalah bacaan untuk 掛[か]けます (mengunci/menggantung), bukan 育[そだ]てます."
     ]
   },
   {
@@ -3637,7 +3637,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kanji 運びます",
+    "badge": "Bab 38 · Kanji 運[はこ]びます",
     "prompt": "「運びます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"運びます\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 38 ini ('mengangkut').",
@@ -3660,13 +3660,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「運びます」 dibaca はこびます (mengangkut, membawa barang).",
-    "quickAnswer": "Kanji 「運びます」 (mengangkut) dibaca 「はこびます」.",
+    "explain": "「運[はこ]びます」 dibaca はこびます (mengangkut, membawa barang).",
+    "quickAnswer": "Kanji 「運[はこ]びます」 (mengangkut) dibaca 「はこびます」.",
     "optionExplains": [
-      "Salah bacaan: えらびます adalah bacaan untuk 選[えら]びます (memilih), bukan 運びます.",
-      "Benar: 「運びます」 dibaca はこびます (mengangkut/membawa barang).",
-      "Salah bacaan: ならびます adalah bacaan untuk 並[なら]びます (berbaris), bukan 運びます.",
-      "Salah bacaan: あそびます adalah bacaan untuk 遊[あそ]びます (bermain), bukan 運びます."
+      "Salah bacaan: えらびます adalah bacaan untuk 選[えら]びます (memilih), bukan 運[はこ]びます.",
+      "Benar: 「運[はこ]びます」 dibaca はこびます (mengangkut/membawa barang).",
+      "Salah bacaan: ならびます adalah bacaan untuk 並[なら]びます (berbaris), bukan 運[はこ]びます.",
+      "Salah bacaan: あそびます adalah bacaan untuk 遊[あそ]びます (bermain), bukan 運[はこ]びます."
     ]
   },
   {
@@ -3677,7 +3677,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kanji 退院",
+    "badge": "Bab 38 · Kanji 退院[たいいん]",
     "prompt": "「退院」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"退院\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk 'keluar dari rumah sakit'.",
@@ -3700,13 +3700,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「退院」 dibaca たいいん (退 = たい tanpa tenten, 院 = いん).",
-    "quickAnswer": "「退院」 (keluar rumah sakit) dibaca 「たいいん」 (退 tanpa tenten).",
+    "explain": "「退院[たいいん]」 dibaca たいいん (退[たい] = たい tanpa tenten, 院[いん] = いん).",
+    "quickAnswer": "「退院[たいいん]」 (keluar rumah sakit) dibaca 「たいいん」 (退[たい] tanpa tenten).",
     "optionExplains": [
-      "Salah arti/kanji: にゅういん adalah bacaan untuk 入院[にゅういん] (masuk rumah sakit), lawan dari 退院.",
-      "Salah dakuten: 退 dibaca たい tanpa tenten, bukan だ.",
-      "Salah vokal: 退 dibaca たい, bukan てい.",
-      "Benar: 「退院」 dibaca たいいん (退 = たい, 院 = いん)."
+      "Salah arti/kanji: にゅういん adalah bacaan untuk 入院[にゅういん] (masuk rumah sakit), lawan dari 退院[たいいん].",
+      "Salah dakuten: 退[たい] dibaca たい tanpa tenten, bukan だ.",
+      "Salah vokal: 退[たい] dibaca たい, bukan てい.",
+      "Benar: 「退院[たいいん]」 dibaca たいいん (退[たい] = たい, 院[いん] = いん)."
     ]
   },
   {
@@ -3717,7 +3717,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kanji 書類",
+    "badge": "Bab 38 · Kanji 書類[しょるい]",
     "prompt": "「書類」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"書類\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan panjang-pendek vokal pada bacaan 'dokumen'.",
@@ -3740,13 +3740,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「書類」 dibaca しょるい (vokal しょ pendek, bukan しょうるい). Jangan tertukar dengan 種類[しゅるい] (jenis).",
-    "quickAnswer": "「書類」 (dokumen) dibaca 「しょるい」 (しょ pendek, bukan しょうるい).",
+    "explain": "「書類[しょるい]」 dibaca しょるい (vokal しょ pendek, bukan しょうるい). Jangan tertukar dengan 種類[しゅるい] (jenis).",
+    "quickAnswer": "「書類[しょるい]」 (dokumen) dibaca 「しょるい」 (しょ pendek, bukan しょうるい).",
     "optionExplains": [
-      "Benar: 「書類」 dibaca しょるい (書 = しょ vokal pendek, 類 = るい).",
-      "Salah panjang vokal: 書 dalam 書類 dibaca しょ pendek, tidak dipanjangkan menjadi しょう.",
-      "Salah bacaan: 書 tidak dibaca かい (かい biasanya 回/会/海).",
-      "Salah vokal: Jangan tertukar dengan 種類[しゅるい] (jenis); 書類 dibaca しょるい."
+      "Benar: 「書類[しょるい]」 dibaca しょるい (書[か] = しょ vokal pendek, 類[るい] = るい).",
+      "Salah panjang vokal: 書[か] dalam 書類[しょるい] dibaca しょ pendek, tidak dipanjangkan menjadi しょう.",
+      "Salah bacaan: 書[か] tidak dibaca かい (かい biasanya 回[まわ]/会[かい]/海[うみ]).",
+      "Salah vokal: Jangan tertukar dengan 種類[しゅるい] (jenis); 書類[しょるい] dibaca しょるい."
     ]
   },
   {
@@ -3757,7 +3757,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kanji 性格",
+    "badge": "Bab 38 · Kanji 性格[せいかく]",
     "prompt": "「性格」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"性格\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk 'karakter / sifat'.",
@@ -3780,13 +3780,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「性格」 dibaca せいかく (性 = せい, 格 = かく). Jangan tertukar dengan 生活[せいかつ] (kehidupan).",
-    "quickAnswer": "「性格」 (karakter/sifat) dibaca 「せいかく」.",
+    "explain": "「性格[せいかく]」 dibaca せいかく (性[せい] = せい, 格[かく] = かく). Jangan tertukar dengan 生活[せいかつ] (kehidupan).",
+    "quickAnswer": "「性格[せいかく]」 (karakter/sifat) dibaca 「せいかく」.",
     "optionExplains": [
-      "Salah kata: せいり adalah bacaan untuk 整理[せいり] (merapikan/menyortir), bukan 性格.",
-      "Benar: 「性格」 dibaca せいかく (性 = せい, 格 = かく).",
-      "Salah kata: せいかつ adalah bacaan untuk 生活[せいかつ] (kehidupan), bukan 性格.",
-      "Salah bacaan: 格 dalam 性格 dibaca かく, bukan ぎ (せいぎ = 正義 'keadilan')."
+      "Salah kata: せいり adalah bacaan untuk 整理[せいり] (merapikan/menyortir), bukan 性格[せいかく].",
+      "Benar: 「性格[せいかく]」 dibaca せいかく (性[せい] = せい, 格[かく] = かく).",
+      "Salah kata: せいかつ adalah bacaan untuk 生活[せいかつ] (kehidupan), bukan 性格[せいかく].",
+      "Salah bacaan: 格[かく] dalam 性格[せいかく] dibaca かく, bukan ぎ (せいぎ = 正義[せいぎ] 'keadilan')."
     ]
   },
   {
@@ -3797,7 +3797,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Kanji 海岸",
+    "badge": "Bab 38 · Kanji 海岸[かいがん]",
     "prompt": "「海岸」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"海岸\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk 'pantai / tepi laut'.",
@@ -3820,13 +3820,13 @@
       }
     ],
     "answer": 2,
-    "explain": "「海岸」 dibaca かいがん (海 = かい, 岸 = がん dengan tenten). Jangan tertukar dengan 海外[かいがい] (luar negeri).",
-    "quickAnswer": "「海岸」 (pantai) dibaca 「かいがん」 (岸 memakai tenten がん).",
+    "explain": "「海岸[かいがん]」 dibaca かいがん (海[うみ] = かい, 岸[がん] = がん dengan tenten). Jangan tertukar dengan 海外[かいがい] (luar negeri).",
+    "quickAnswer": "「海岸[かいがん]」 (pantai) dibaca 「かいがん」 (岸[がん] memakai tenten がん).",
     "optionExplains": [
-      "Salah dakuten: 岸 dalam 海岸 dibaca がん dengan tenten, bukan かん.",
-      "Salah kata: かいがい adalah bacaan untuk 海外[かいがい] (luar negeri), bukan 海岸.",
-      "Benar: 「海岸」 dibaca かいがん (海 = かい, 岸 = がん).",
-      "Salah dakuten: 海 dibaca かい tanpa tenten, bukan がい."
+      "Salah dakuten: 岸[がん] dalam 海岸[かいがん] dibaca がん dengan tenten, bukan かん.",
+      "Salah kata: かいがい adalah bacaan untuk 海外[かいがい] (luar negeri), bukan 海岸[かいがん].",
+      "Benar: 「海岸[かいがん]」 dibaca かいがん (海[うみ] = かい, 岸[がん] = がん).",
+      "Salah dakuten: 海[うみ] dibaca かい tanpa tenten, bukan がい."
     ]
   },
   {
@@ -3837,7 +3837,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Jebakan N4 の vs こと (忘れます)",
+    "badge": "Bab 38 · Jebakan N4 の vs こと (忘[わす]れます)",
     "prompt": "Jebakan JLPT N4: Manakah kalimat yang SALAH secara tata bahasa saat memakai nominalisasi?",
     "promptRomaji": "Jebakan JLPT N4: Kalimat mana yang salah saat memakai nominalisasi no dan koto?",
     "sub": "Ingat kata kerja tertentu di Bab 38 yang menolak 「こと」 dan wajib memakai 「の」.",
@@ -3864,7 +3864,7 @@
     "quickAnswer": "Kata kerja 「忘[わす]れました」 menolak 「こと」 dan wajib memakai 「の」 → 「切[き]ることを 忘[わす]れました」 SALAH.",
     "optionExplains": [
       "Benar (kalimat yang SALAH): Di depan 忘[わす]れました wajib memakai の (切[き]るのを 忘[わす]れました), tidak boleh こと.",
-      "Salah pilihan (kalimat benar): Pola 「V-辞書形 + のが 上手[じょうず]」 sudah tepat memakai のが.",
+      "Salah pilihan (kalimat benar): Pola 「V-辞書形[じしょけい] + のが 上手[じょうず]」 sudah tepat memakai のが.",
       "Salah pilihan (kalimat benar): Di depan 知[し]って いますか wajib memakai のを, sehingga sudah benar.",
       "Salah pilihan (kalimat benar): Kalimat penegas 「生[う]まれたのは 小[ちい]さな 村[むら]です」 sudah tepat."
     ]
@@ -3877,7 +3877,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Jebakan N4 こと vs の (できます・趣味)",
+    "badge": "Bab 38 · Jebakan N4 こと vs の (できます・趣味[しゅみ])",
     "prompt": "Jebakan JLPT N4: Manakah kalimat yang BENAR dalam membedakan penggunaan 「の」 dan 「こと」?",
     "promptRomaji": "Jebakan JLPT N4: Kalimat mana yang benar dalam membedakan penggunaan no dan koto?",
     "sub": "Periksa mana pola yang wajib memakai 「こと」 (Bab 18) dan mana yang wajib memakai 「の」 (Bab 38).",
@@ -3917,7 +3917,7 @@
       1,
       2
     ],
-    "badge": "Bab 38 · Jebakan N4 大きな・小さな",
+    "badge": "Bab 38 · Jebakan N4 大[おお]きな・小[ちい]さな",
     "prompt": "Jebakan JLPT N4: Manakah kalimat yang SALAH dalam penggunaan 「大[おお]きな／小[ちい]さな」?",
     "promptRomaji": "Jebakan JLPT N4: Kalimat mana yang salah dalam penggunaan ookina dan chiisana?",
     "sub": "Ingat posisi wajib 「大[おお]きな」 dan 「小[ちい]さな」 terhadap kata benda.",

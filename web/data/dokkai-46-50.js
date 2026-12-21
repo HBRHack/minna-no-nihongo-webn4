@@ -47,19 +47,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Pukul sembilan"
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: pesawat Lin mendarat pada pukul sembilan sesuai kalimat ke-4 (九時に 着いた).",
-        explain: "Kalimat 4: 飛行機は 九時に 着いた.",
+        quickAnswer: "Jawaban D: pesawat Lin mendarat pada pukul sembilan sesuai kalimat ke-4 (九時[くじ]に 着[つ]いた).",
+        explain: "Kalimat 4: 飛行機[ひこうき]は 九時[くじ]に 着[つ]いた.",
         optionExplains: [
           "Salah: Pukul delapan tidak disebutkan dalam teks; pesawat tiba pukul sembilan.",
           "Salah: Pukul sepuluh tidak disebutkan dalam teks.",
           "Salah: Pukul sebelas tidak disebutkan dalam teks.",
-          "Benar: Kalimat 4 secara eksplisit menyatakan bahwa pesawat tiba pada pukul sembilan (飛行機は 九時に 着いたので)."
+          "Benar: Kalimat 4 secara eksplisit menyatakan bahwa pesawat tiba pada pukul sembilan (飛行機[ひこうき]は 九時[くじ]に 着[つ]いたので)."
         ]
       },
       {
         id: "d46_3",
         prompt: "「電車[でんしゃ]を 降[お]りた ところ」は どんな 意味[いみ]ですか。",
-        promptId: "Apa arti 「電車を 降りた ところ」?",
+        promptId: "Apa arti 「電車[でんしゃ]を 降[お]りた ところ」?",
         options: ["これから 電車[でんしゃ]に 乗[の]る", "電車[でんしゃ]に 乗[の]って いる", "今[いま]、電車[でんしゃ]を 降[お]りた 直後[ちょくご]だ", "電車[でんしゃ]が きらいだ"],
         optionsId: [
           "Sebentar lagi akan naik kereta",
@@ -71,16 +71,16 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban C: pola 「〜た ところ」 berarti baru saja selesai melakukan suatu tindakan, yakni baru saja turun dari kereta.",
         explain: "Kalimat 5: ～た ところ berarti baru saja selesai melakukan sesuatu.",
         optionExplains: [
-          "Salah: Makna 'akan melakukan sesuatu' dinyatakan oleh pola bentuk kamus + ところです (misalnya 出る ところ), bukan bentuk lampau 〜た ところ.",
+          "Salah: Makna 'akan melakukan sesuatu' dinyatakan oleh pola bentuk kamus + ところです (misalnya 出[で]る ところ), bukan bentuk lampau 〜た ところ.",
           "Salah: Makna 'sedang berlangsung' dinyatakan oleh pola 〜て いる ところです, sedangkan di kalimat 5 digunakan bentuk 〜た ところ.",
-          "Benar: Dalam kalimat 5, 「今 電車を 降りた ところだ」 memakai pola V-た ところ untuk menyatakan tindakan yang baru saja selesai dilakukan.",
+          "Benar: Dalam kalimat 5, 「今[いま] 電車[でんしゃ]を 降[お]りた ところだ」 memakai pola V-た ところ untuk menyatakan tindakan yang baru saja selesai dilakukan.",
           "Salah: Pola 〜た ところ tidak menyatakan rasa suka atau tidak suka terhadap kereta."
         ]
       },
       {
         id: "d46_4",
         prompt: "どうして 「道[みち]が わからない はずです」と 言[い]いましたか。",
-        promptId: "Mengapa penulis bilang 「道が わからない はずです」?",
+        promptId: "Mengapa penulis bilang 「道[みち]が わからない はずです」?",
         options: ["リンさんは 地図[ちず]を 持[も]って いないから", "リンさんは 日本[にほん]に 来[き]た ばかりだから", "駅[えき]が 遠[とお]いから", "電話[でんわ]が なかったから"],
         optionsId: [
           "Karena Lin tidak membawa peta",
@@ -89,11 +89,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena tidak ada telepon"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: penulis menduga Lin tidak tahu jalan karena Lin baru saja datang ke Jepang (日本に 来た ばかりですから).",
-        explain: "Kalimat 6: 日本に 来た ばかりですから, jadi belum tahu jalan.",
+        quickAnswer: "Jawaban B: penulis menduga Lin tidak tahu jalan karena Lin baru saja datang ke Jepang (日本[にほん]に 来[き]た ばかりですから).",
+        explain: "Kalimat 6: 日本[にほん]に 来[き]た ばかりですから, jadi belum tahu jalan.",
         optionExplains: [
           "Salah: Teks sama sekali tidak menyinggung apakah Lin membawa peta atau tidak.",
-          "Benar: Kalimat 6 menyebutkan langsung alasannya: 「日本に 来た ばかりですから、道が わからない はずです」.",
+          "Benar: Kalimat 6 menyebutkan langsung alasannya: 「日本[にほん]に 来[き]た ばかりですから、道[みち]が わからない はずです」.",
           "Salah: Jarak stasiun tidak disebutkan sebagai alasan Lin tidak tahu jalan.",
           "Salah: Bertentangan dengan kalimat 5 yang menyatakan bahwa tadi justru ada telepon dari Lin."
         ]
@@ -393,9 +393,9 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 0,
         quickAnswer: "Jawaban A: anak Bu Yamada tidak masuk sekolah karena sakit seperti tertulis pada kalimat ke-6.",
-        explain: "Kalimat 6: 病気で 学校を 休んだ そうです.",
+        explain: "Kalimat 6: 病気[びょうき]で 学校[がっこう]を 休[やす]んだ そうです.",
         optionExplains: [
-          "Benar: Kalimat 6 menyebutkan 「子どもさんも 病気で 学校を 休んだ そうです」 (katanya anaknya juga sakit dan absen sekolah).",
+          "Benar: Kalimat 6 menyebutkan 「子[こ]どもさんも 病気[びょうき]で 学校[がっこう]を 休[やす]んだ そうです」 (katanya anaknya juga sakit dan absen sekolah).",
           "Salah: Radio disebut dalam konteks informasi cuaca (kalimat 3), bukan aktivitas anak Bu Yamada.",
           "Salah: Penulis yang membawa payung saat pergi (kalimat 7), bukan anak Bu Yamada membeli payung.",
           "Salah: Bertentangan dengan kalimat 6 yang menyatakan anaknya libur/tidak masuk sekolah karena sakit."
@@ -404,7 +404,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d47_3",
         prompt: "「雨[あめ]が 降[ふ]りそうです」は どんな 意味[いみ]ですか。",
-        promptId: "Apa arti 「雨が 降りそうです」?",
+        promptId: "Apa arti 「雨[あめ]が 降[ふ]りそうです」?",
         options: ["人[ひと]から 聞[き]いた", "雨[あめ]が 降[ふ]って いる", "雨[あめ]が やんだ", "見[み]た 様子[ようす]で、雨[あめ]が 降[ふ]りそうだ"],
         optionsId: [
           "Mendengar kabar dari orang lain",
@@ -413,13 +413,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Dari penampakan yang dilihat, sepertinya akan turun hujan"
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: pola V-ます + そうです pada 「雨が 降りそうです」 menyatakan dugaan berdasarkan penampakan visual langit yang gelap.",
+        quickAnswer: "Jawaban D: pola V-ます + そうです pada 「雨[あめ]が 降[ふ]りそうです」 menyatakan dugaan berdasarkan penampakan visual langit yang gelap.",
         explain: "Kalimat 4: berdasarkan penampakan langit; bukan kabar yang didengar.",
         optionExplains: [
-          "Salah: Makna kabar yang didengar dari orang lain (hearsay) memakai bentuk biasa + そうです seperti 「降る そうです」 di kalimat 2, bukan 「降りそうです」.",
+          "Salah: Makna kabar yang didengar dari orang lain (hearsay) memakai bentuk biasa + そうです seperti 「降[ふ]る そうです」 di kalimat 2, bukan 「降[ふ]りそうです」.",
           "Salah: Hujan belum turun; penulis memperkirakan hujan baru akan turun berdasarkan langit yang gelap (kalimat 4).",
           "Salah: Teks tidak menyatakan hujan sudah berhenti; hujan bahkan belum turun saat penulis keluar.",
-          "Benar: Kalimat 4 menunjukkan penulis melihat langit yang gelap (空を 見ると、確かに 暗くて) lalu menyimpulkan tampaknya akan hujan dengan pola V-ます + そうです."
+          "Benar: Kalimat 4 menunjukkan penulis melihat langit yang gelap (空[す]を 見[み]ると、確[たし]かに 暗[くら]くて) lalu menyimpulkan tampaknya akan hujan dengan pola V-ます + そうです."
         ]
       },
       {
@@ -434,11 +434,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena kehilangan payungnya"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Bu Yamada tampak kurang bersemangat karena kelihatannya ia sedang masuk angin (風邪を ひいた ようで).",
-        explain: "Kalimat 5: 風邪を ひいた ようで.",
+        quickAnswer: "Jawaban B: Bu Yamada tampak kurang bersemangat karena kelihatannya ia sedang masuk angin (風邪[かぜ]を ひいた ようで).",
+        explain: "Kalimat 5: 風邪[かぜ]を ひいた ようで.",
         optionExplains: [
           "Salah: Teks tidak pernah menyebutkan bahwa Bu Yamada tidak menyukai hujan.",
-          "Benar: Kalimat 5 menyebutkan langsung 「山田さんは 風邪を ひいた ようで、少し 元気が ありませんでした」.",
+          "Benar: Kalimat 5 menyebutkan langsung 「山田[やまだ]さんは 風邪[かぜ]を ひいた ようで、少[すこ]し 元気[げんき]が ありませんでした」.",
           "Salah: Radio berfungsi normal dan menyiarkan kabar hujan di kalimat 3.",
           "Salah: Penulis membawa payung di kalimat 7, tidak ada cerita payung Bu Yamada hilang."
         ]
@@ -693,7 +693,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
   "48": {
     bab: 48,
     title: "Ibu yang membiarkan dan menyuruh anak",
-    grammarFocus: "使役形 (させます) / 〜させてください",
+    grammarFocus: "使役形[しえきけい] (させます) / 〜させてください",
     passage: [
       { jp: "わたしの 母[はは]は 子[こ]どもの とき、わたしに いろいろな ことを させました。", id: "Waktu aku kecil, ibuku menyuruhku melakukan berbagai hal." },
       { jp: "毎朝[まいあさ]、早[はや]く 起[お]きさせて、犬[いぬ]の 散歩[さんぽ]に 行[い]かせました。", id: "Tiap pagi ia menyuruhku bangun pagi dan mengajak anjing jalan-jalan." },
@@ -738,9 +738,9 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 0,
         quickAnswer: "Jawaban A: ibu membiarkan penulis membaca buku kesukaannya dengan bebas sesuai kalimat ke-3.",
-        explain: "Kalimat 3: 自由に 読ませて くれました.",
+        explain: "Kalimat 3: 自由[じゆう]に 読[よ]ませて くれました.",
         optionExplains: [
-          "Benar: Kalimat 3 berbunyi 「好きな 本は 自由に 読ませて くれました」, yang berarti ibu mengizinkan membacanya dengan bebas.",
+          "Benar: Kalimat 3 berbunyi 「好[す]きな 本[ほん]は 自由[じゆう]に 読[よ]ませて くれました」, yang berarti ibu mengizinkan membacanya dengan bebas.",
           "Salah: Bertentangan dengan kalimat 3; ibu justru mengizinkan, bukan melarang membaca.",
           "Salah: Teks tidak menyebut buku tersebut diberikan kepada adik.",
           "Salah: Teks tidak membahas soal membeli atau tidak membelikan buku."
@@ -762,7 +762,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         explain: "Kalimat 5: bentuk causative + ください = mohon izin untuk melakukan.",
         optionExplains: [
           "Salah: Jika meminta lawan bicara yang mengerjakan, bentuknya 「やって ください」, bukan kausatif 「やらせて ください」.",
-          "Benar: Dalam kalimat 5, 「私に やらせて ください」 menggunakan pola V-させて ください untuk memohon izin agar penulis diizinkan mengerjakan tugas itu.",
+          "Benar: Dalam kalimat 5, 「私[わたし]に やらせて ください」 menggunakan pola V-させて ください untuk memohon izin agar penulis diizinkan mengerjakan tugas itu.",
           "Salah: Larangan halus menggunakan 「やらないで ください」, berkebalikan dengan makna meminta izin melakukan.",
           "Salah: Kalimat tersebut bermakna memohon izin mengerjakan, tidak ada kaitannya dengan tidak mengajarkan cara."
         ]
@@ -1038,7 +1038,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
   "49": {
     bab: 49,
     title: "Email kepada Pak Direktur Tanaka",
-    grammarFocus: "尊敬語 (おV-になります / V-れます・られます / いらっしゃいます / ご覧になります)",
+    grammarFocus: "尊敬語[そんけいご] (おV-になります / V-れます・られます / いらっしゃいます / ご覧[らん]になります)",
     passage: [
       { jp: "田中[たなか]部長[ぶちょう]へ", id: "Kepada Kepala Bagian Tanaka," },
       { jp: "お疲[つか]れ様[さま]です。来週[らいしゅう]の 会議[かいぎ]に ついて ご連絡[れんらく]します。", id: "Terima kasih atas kerja kerasnya. Saya menghubungi Anda mengenai rapat minggu depan." },
@@ -1065,9 +1065,9 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban A: email ini dikirim Yamamoto untuk mengonfirmasi dan menanyakan jadwal Kepala Bagian Tanaka terkait rapat minggu depan.",
         explain: "Kalimat 2 dan 8: menanyakan jadwal terkait rapat minggu depan.",
         optionExplains: [
-          "Benar: Kalimat 2 membuka dengan topik rapat minggu depan (来週の 会議に ついて ご連絡します) dan kalimat 3, 6, serta 8 menanyakan keberadaan serta waktu luang kepala bagian.",
+          "Benar: Kalimat 2 membuka dengan topik rapat minggu depan (来週[らいしゅう]の 会議[かいぎ]に ついて ご連絡[れんらく]します) dan kalimat 3, 6, serta 8 menanyakan keberadaan serta waktu luang kepala bagian.",
           "Salah: Isi email membahas urusan rapat dan tamu kantor, bukan ajakan berwisata.",
-          "Salah: Ungkapan 「お疲れ様です」 adalah salam pembuka standar kerja, bukan tujuan utama ucapan terima kasih.",
+          "Salah: Ungkapan 「お疲[つか]れ様[さま]です」 adalah salam pembuka standar kerja, bukan tujuan utama ucapan terima kasih.",
           "Salah: Kalimat 4 hanya menanyakan apakah dokumen sudah dilihat, bukan tentang membeli dokumen."
         ]
       },
@@ -1083,11 +1083,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Pukul satu"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: direktur utama akan pulang pada pukul sepuluh sesuai kalimat ke-5 (社長は 十時に お帰りに なります).",
-        explain: "Kalimat 5: 十時に お帰りに なります.",
+        quickAnswer: "Jawaban B: direktur utama akan pulang pada pukul sepuluh sesuai kalimat ke-5 (社長[しゃちょう]は 十時[じゅうじ]に お帰[かえ]りに なります).",
+        explain: "Kalimat 5: 十時[じゅうじ]に お帰[かえ]りに なります.",
         optionExplains: [
           "Salah: Pukul sembilan tidak disebutkan dalam email.",
-          "Benar: Kalimat 5 secara langsung menyebutkan 「社長は 十時に お帰りに なります」 (Direktur utama pulang pukul sepuluh).",
+          "Benar: Kalimat 5 secara langsung menyebutkan 「社長[しゃちょう]は 十時[じゅうじ]に お帰[かえ]りに なります」 (Direktur utama pulang pukul sepuluh).",
           "Salah: Pukul sebelas tidak disebutkan dalam email.",
           "Salah: Pukul satu tidak disebutkan dalam email."
         ]
@@ -1095,7 +1095,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d49_3",
         prompt: "「ご覧[らん]に なりましたか」は だれの 動作[どうさ]ですか。",
-        promptId: "Tindakan siapa yang diungkap 「ご覧に なりましたか」?",
+        promptId: "Tindakan siapa yang diungkap 「ご覧[らん]に なりましたか」?",
         options: ["山本[やまもと]さん", "お客[きゃく]様[さま]", "部長[ぶちょう]", "わたしの 家族[かぞく]"],
         optionsId: [
           "Yamamoto",
@@ -1104,12 +1104,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Keluarga saya"
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: 「ご覧に なりましたか」 adalah bentuk sonkeigo (meninggikan lawan bicara) yang merujuk pada tindakan Kepala Bagian Tanaka.",
-        explain: "Kalimat 4: sonkeigo untuk tindakan lawan bicara (部長).",
+        quickAnswer: "Jawaban C: 「ご覧[らん]に なりましたか」 adalah bentuk sonkeigo (meninggikan lawan bicara) yang merujuk pada tindakan Kepala Bagian Tanaka.",
+        explain: "Kalimat 4: sonkeigo untuk tindakan lawan bicara (部長[ぶちょう]).",
         optionExplains: [
           "Salah: Yamamoto adalah pengirim email; sonkeigo tidak pernah dipakai untuk tindakan diri sendiri.",
           "Salah: Email ditujukan kepada Kepala Bagian Tanaka dan kalimat 4 menanyakan apakah beliau sudah melihat dokumennya, bukan tamu.",
-          "Benar: Kalimat 4 menanyakan langsung kepada Kepala Bagian Tanaka memakai sonkeigo 「ご覧に なりましたか」 ('apakah Bapak sudah melihat').",
+          "Benar: Kalimat 4 menanyakan langsung kepada Kepala Bagian Tanaka memakai sonkeigo 「ご覧[らん]に なりましたか」 ('apakah Bapak sudah melihat').",
           "Salah: Keluarga pengirim tidak disebut sama sekali dalam email ini."
         ]
       },
@@ -1125,13 +1125,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Memberi tahu waktu yang cocok"
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: melalui 「ご都合を お聞かせ ください」 di kalimat terakhir, Yamamoto meminta kepala bagian memberi tahu jadwal yang sesuai.",
-        explain: "Kalimat 8: ご都合を お聞かせ ください = mohon beri tahu waktu yang cocok.",
+        quickAnswer: "Jawaban D: melalui 「ご都合[つごう]を お聞[き]かせ ください」 di kalimat terakhir, Yamamoto meminta kepala bagian memberi tahu jadwal yang sesuai.",
+        explain: "Kalimat 8: ご都合[つごう]を お聞[き]かせ ください = mohon beri tahu waktu yang cocok.",
         optionExplains: [
           "Salah: Yamamoto hanya menanyakan apakah kepala bagian sudah melihat dokumen (kalimat 4), bukan meminta beliau membuatnya.",
           "Salah: Pada kalimat 7, Yamamoto justru berkata akan memberi tahu jika tamu datang, bukan meminta kepala bagian menemui tamu.",
           "Salah: Tidak ada permintaan untuk absen dari rapat; Yamamoto menanyakan pukul berapa kepala bagian ke ruang rapat.",
-          "Benar: Kalimat 8 menutup email dengan 「ご都合を お聞かせ ください」, yang berarti mohon beri tahu waktu atau jadwal Anda."
+          "Benar: Kalimat 8 menutup email dengan 「ご都合[つごう]を お聞[き]かせ ください」, yang berarti mohon beri tahu waktu atau jadwal Anda."
         ]
       }
     ],
@@ -1384,7 +1384,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
   "50": {
     bab: 50,
     title: "Surat ucapan terima kasih kepada guru",
-    grammarFocus: "謙譲語 (お/ご V-します / まいります / いただきます / 申します)",
+    grammarFocus: "謙譲語[けんじょうご] (お/ご V-します / まいります / いただきます / 申[もう]します)",
     passage: [
       { jp: "山田[やまだ]先生[せんせい]へ", id: "Kepada Guru Yamada," },
       { jp: "先日[せんじつ]は お忙[いそが]しい 中[なか]、わたしの 相談[そうだん]を 聞[き]いて いただいて、ありがとうございました。", id: "Terima kasih karena tempo hari, di tengah kesibukan, Bapak mendengarkan konsultasi saya." },
@@ -1413,8 +1413,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
         optionExplains: [
           "Salah: Surat ini ditujukan kepada Guru Yamada (kalimat 1), bukan surat pertanyaan ke perusahaan.",
           "Benar: Kalimat 2 menyampaikan rasa terima kasih atas kesediaan guru mendengarkan konsultasi, dan kalimat 6 menyebut rencana berkunjung untuk berterima kasih.",
-          "Salah: Penerima surat adalah guru (先生) dengan bahasa hormat kenjougo, bukan ajakan santai kepada teman.",
-          "Salah: Kata 「お借りした」 pada kalimat 3 merujuk pada buku yang dipinjam dari guru, bukan menyewa rumah."
+          "Salah: Penerima surat adalah guru (先生[せんせい]) dengan bahasa hormat kenjougo, bukan ajakan santai kepada teman.",
+          "Salah: Kata 「お借[か]りした」 pada kalimat 3 merujuk pada buku yang dipinjam dari guru, bukan menyewa rumah."
         ]
       },
       {
@@ -1429,19 +1429,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Bulan April"
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Yamamoto akan mengembalikan buku yang dipinjamnya pada minggu depan sesuai kalimat ke-3 (来週 お返しします).",
-        explain: "Kalimat 3: 来週 お返しします.",
+        quickAnswer: "Jawaban C: Yamamoto akan mengembalikan buku yang dipinjamnya pada minggu depan sesuai kalimat ke-3 (来週[らいしゅう] お返[かえ]しします).",
+        explain: "Kalimat 3: 来週[らいしゅう] お返[かえ]しします.",
         optionExplains: [
-          "Salah: Minggu lalu tidak disebut; kalimat 2 hanya menyebut 'tempo hari' (先日) saat berkonsultasi.",
-          "Salah: Bulan depan (来月) adalah rencana Yamamoto berkunjung ke rumah guru untuk berterima kasih (kalimat 6), bukan waktu mengembalikan buku.",
-          "Benar: Kalimat 3 menyatakan langsung 「先生に お借りした 本を、来週 お返しします」 (akan saya kembalikan minggu depan).",
-          "Salah: Bulan April (四月) adalah waktu Yamamoto mulai bekerja di perusahaan di Tokyo (kalimat 4)."
+          "Salah: Minggu lalu tidak disebut; kalimat 2 hanya menyebut 'tempo hari' (先日[せんじつ]) saat berkonsultasi.",
+          "Salah: Bulan depan (来月[らいげつ]) adalah rencana Yamamoto berkunjung ke rumah guru untuk berterima kasih (kalimat 6), bukan waktu mengembalikan buku.",
+          "Benar: Kalimat 3 menyatakan langsung 「先生[せんせい]に お借[か]りした 本[ほん]を、来週[らいしゅう] お返[かえ]しします」 (akan saya kembalikan minggu depan).",
+          "Salah: Bulan April (四月[しがつ]) adalah waktu Yamamoto mulai bekerja di perusahaan di Tokyo (kalimat 4)."
         ]
       },
       {
         id: "d50_3",
         prompt: "「山本[やまもと]と 申[もう]します」は どんな ときに 使[つか]いますか。",
-        promptId: "Kapan 「山本と 申します」 dipakai?",
+        promptId: "Kapan 「山本[やまもと]と 申[もう]します」 dipakai?",
         options: ["本[ほん]を 返[かえ]す とき", "先生[せんせい]に 手紙[てがみ]を 書[か]く とき", "病気[びょうき]の とき", "初[はじ]めて 会[あ]う 人[ひと]に 自己紹介[じこしょうかい]する とき"],
         optionsId: [
           "Saat mengembalikan buku",
@@ -1450,13 +1450,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Saat memperkenalkan diri kepada orang yang baru pertama kali ditemui"
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: ungkapan kenjougo 「〜と 申します」 dipakai saat memperkenalkan diri kepada orang yang baru pertama kali ditemui.",
+        quickAnswer: "Jawaban D: ungkapan kenjougo 「〜と 申[もう]します」 dipakai saat memperkenalkan diri kepada orang yang baru pertama kali ditemui.",
         explain: "Kalimat 5: kenjougo untuk memperkenalkan diri.",
         optionExplains: [
-          "Salah: Saat mengembalikan buku kepada guru pada kalimat 3 digunakan bentuk 「お返しします」, bukan 「申します」.",
-          "Salah: Di bagian penutup surat cukup ditulis nama pengirim, sedangkan 「と 申します」 dipakai secara khusus untuk perkenalan diri.",
+          "Salah: Saat mengembalikan buku kepada guru pada kalimat 3 digunakan bentuk 「お返[かえ]しします」, bukan 「申[もう]します」.",
+          "Salah: Di bagian penutup surat cukup ditulis nama pengirim, sedangkan 「と 申[もう]します」 dipakai secara khusus untuk perkenalan diri.",
           "Salah: Teks tidak membahas keadaan sakit; kalimat 8 hanya mendoakan agar guru menjaga kesehatan.",
-          "Benar: Kalimat 5 menyebutkan langsung 「初めて 会う 人には 『山本と 申します』と 自己紹介する つもりです」."
+          "Benar: Kalimat 5 menyebutkan langsung 「初[はじ]めて 会[あ]う 人[ひと]には 『山本[やまもと]と 申[もう]します』と 自己紹介[じこしょうかい]する つもりです」."
         ]
       },
       {
@@ -1472,10 +1472,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 1,
         quickAnswer: "Jawaban B: mulai April, Yamamoto akan bekerja di sebuah perusahaan di Tokyo sesuai kalimat ke-4.",
-        explain: "Kalimat 4: 四月から 東京の 会社で 働きます.",
+        explain: "Kalimat 4: 四月[しがつ]から 東京[とうきょう]の 会社[かいしゃ]で 働[はたら]きます.",
         optionExplains: [
           "Salah: Teks tidak menyebut Yamamoto melanjutkan studi di universitas mulai April.",
-          "Benar: Kalimat 4 berbunyi 「わたしは 四月から 東京の 会社で 働きます」.",
+          "Benar: Kalimat 4 berbunyi 「わたしは 四月[しがつ]から 東京[とうきょう]の 会社[かいしゃ]で 働[はたら]きます」.",
           "Salah: Yamamoto hanya berencana berkunjung sebentar ke rumah guru bulan depan untuk berterima kasih (kalimat 6), bukan tinggal di sana.",
           "Salah: Yamamoto justru akan mulai bekerja di Tokyo, bukan pulang ke negara asal."
         ]

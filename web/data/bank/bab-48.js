@@ -9,7 +9,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 降ろします",
+    "badge": "Bab 48 · Kosakata 降[ふ]ろします",
     "prompt": "すみません、次[つぎ]の 駅[えき]の 前[まえ]で 私[わたし]を ＿＿＿＿ ください。",
     "promptRomaji": "Sumimasen, tsugi no eki no mae de watashi o ____ kudasai.",
     "sub": "Pilih kata kerja Bab 48 yang berarti 'menurunkan' penumpang dari mobil atau taksi.",
@@ -33,12 +33,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "降[お]ろします (Golongan I) berarti 'menurunkan' penumpang atau barang dari kendaraan.",
-    "quickAnswer": "「降ろします」 = menurunkan penumpang/barang dari kendaraan.",
+    "quickAnswer": "「降[ふ]ろします」 = menurunkan penumpang/barang dari kendaraan.",
     "optionExplains": [
-      "Benar: 降ろして (dari 降ろします) berarti menurunkan penumpang di depan stasiun berikutnya.",
-      "Salah: 届けて berarti mengantarkan barang atau melaporkan ke instansi.",
-      "Salah: 戻して berarti mengembalikan benda ke tempat asal.",
-      "Salah: 世話して berarti merawat atau mengurus anak/hewan."
+      "Benar: 降[ふ]ろして (dari 降[ふ]ろします) berarti menurunkan penumpang di depan stasiun berikutnya.",
+      "Salah: 届[とど]けて berarti mengantarkan barang atau melaporkan ke instansi.",
+      "Salah: 戻[もど]して berarti mengembalikan benda ke tempat asal.",
+      "Salah: 世話[せわ]して berarti merawat atau mengurus anak/hewan."
     ]
   },
   {
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 下ろします",
+    "badge": "Bab 48 · Kosakata 下[さ]ろします",
     "prompt": "車[くるま]の トランクから 重[おも]い スーツケースを ＿＿＿＿。",
     "promptRomaji": "Kuruma no toranku kara omoi suutsukeesu o ____.",
     "sub": "Pilih kata kerja Bab 48 untuk menurunkan barang berat dari bagasi mobil.",
@@ -73,11 +73,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "下[お]ろします dipakai untuk menurunkan barang dari tempat tinggi atau bagasi kendaraan (sedangkan 降[お]ろします sering untuk penumpang).",
-    "quickAnswer": "「下ろします」 = menurunkan barang berat dari bagasi/tempat tinggi.",
+    "quickAnswer": "「下[さ]ろします」 = menurunkan barang berat dari bagasi/tempat tinggi.",
     "optionExplains": [
-      "Salah: 楽しみました berarti menikmati sesuatu (acara/musik).",
+      "Salah: 楽[たの]しみました berarti menikmati sesuatu (acara/musik).",
       "Salah: とらえました berarti menangkap atau memikat (hati).",
-      "Benar: 下ろしました berarti menurunkan koper berat dari bagasi mobil.",
+      "Benar: 下[さ]ろしました berarti menurunkan koper berat dari bagasi mobil.",
       "Salah: かまいました tidak lazim dalam bentuk positif di konteks menurunkan barang."
     ]
   },
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 届けます",
+    "badge": "Bab 48 · Kosakata 届[とど]けます",
     "prompt": "大切[たいせつ]な 書類[しょるい]を 今[いま]すぐ 営業部[えいぎょうぶ]へ ＿＿＿＿ 来[き]ます。",
     "promptRomaji": "Taisetsu na shorui o imasugu eigyoubu e ____ kimasu.",
     "sub": "Pilih kata kerja transitif Bab 48 yang berarti 'mengantarkan' barang atau dokumen.",
@@ -113,12 +113,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "届[とど]けます (Golongan II, transitif) berarti 'mengantarkan' sesuatu kepada penerima. Jangan tertukar dengan 届[とど]きます (intransitif: sampai/terkirim).",
-    "quickAnswer": "Transitif 「届けます」 = mengantarkan dokumen/barang (objek を).",
+    "quickAnswer": "Transitif 「届[とど]けます」 = mengantarkan dokumen/barang (objek を).",
     "optionExplains": [
-      "Salah: 降ろして berarti menurunkan dari kendaraan.",
-      "Benar: 届けて (transitif 届けます) berarti mengantarkan dokumen ke bagian penjualan.",
-      "Salah: 届いて (intransitif 届きます) berarti 'sampai/tiba', tidak mengambil objek 書類を.",
-      "Salah: 代わって berarti menggantikan posisi seseorang."
+      "Salah: 降[ふ]ろして berarti menurunkan dari kendaraan.",
+      "Benar: 届[とど]けて (transitif 届[とど]けます) berarti mengantarkan dokumen ke bagian penjualan.",
+      "Salah: 届[とど]いて (intransitif 届[とど]きます) berarti 'sampai/tiba', tidak mengambil objek 書類[しょるい]を.",
+      "Salah: 代[だい]わって berarti menggantikan posisi seseorang."
     ]
   },
   {
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 届けます (Melapor)",
+    "badge": "Bab 48 · Kosakata 届[とど]けます (Melapor)",
     "prompt": "道[みち]で 拾[ひろ]った 財布[さいふ]を すぐ 交番[こうばん]に ＿＿＿＿。",
     "promptRomaji": "Michi de hirotta saifu o sugu kouban ni ____.",
     "sub": "Pilih kata kerja yang tepat untuk 'melaporkan/menyerahkan' barang temuan ke pos polisi.",
@@ -153,12 +153,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "Selain mengantarkan barang, 届[とど]けます juga berarti 'melaporkan/menyerahkan' secara resmi (seperti barang temuan ke pos polisi atau surat izin ke kantor).",
-    "quickAnswer": "「交番に 届けます」 = melaporkan/menyerahkan barang temuan ke pos polisi.",
+    "quickAnswer": "「交番[こうばん]に 届[とど]けます」 = melaporkan/menyerahkan barang temuan ke pos polisi.",
     "optionExplains": [
-      "Salah: 楽しみました berarti menikmati.",
-      "Salah: 下ろしました berarti menurunkan barang dari atas/kendaraan.",
-      "Salah: 世話をしました berarti merawat/mengurus.",
-      "Benar: 届けました juga berarti melaporkan/menyerahkan barang temuan secara resmi ke pos polisi."
+      "Salah: 楽[たの]しみました berarti menikmati.",
+      "Salah: 下[さ]ろしました berarti menurunkan barang dari atas/kendaraan.",
+      "Salah: 世話[せわ]をしました berarti merawat/mengurus.",
+      "Benar: 届[とど]けました juga berarti melaporkan/menyerahkan barang temuan secara resmi ke pos polisi."
     ]
   },
   {
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 世話を します",
+    "badge": "Bab 48 · Kosakata 世話[せわ]を します",
     "prompt": "旅行[りょこう]で 留守[るす]の 間[あいだ]、隣[となり]の 人[ひと]に ペットの 犬[いぬ]の ＿＿＿＿ を お 願[ねが]いしました。",
     "promptRomaji": "Ryokou de rusu no aida, tonari no hito ni petto no inu no ____ o onegaishimashita.",
     "sub": "Pilih ungkapan Bab 48 yang berarti 'perawatan / pengurusan' terhadap hewan atau anak.",
@@ -193,12 +193,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "世話[せわ]を します berarti 'mengurus / merawat' (anak, hewan peliharaan, orang sakit, atau tanaman).",
-    "quickAnswer": "「世話を します」 = merawat / mengurus (hewan peliharaan, anak, tanaman).",
+    "quickAnswer": "「世話[せわ]を します」 = merawat / mengurus (hewan peliharaan, anak, tanaman).",
     "optionExplains": [
-      "Benar: 犬の 世話 berarti perawatan/pengurusan anjing peliharaan saat pemilik bepergian.",
-      "Salah: 芸 berarti atraksi seni atau trik pertunjukan.",
-      "Salah: 競走 berarti lomba balap / adu cepat.",
-      "Salah: 営業 berarti kegiatan penjualan/sales."
+      "Benar: 犬[いぬ]の 世話[せわ] berarti perawatan/pengurusan anjing peliharaan saat pemilik bepergian.",
+      "Salah: 芸[げい] berarti atraksi seni atau trik pertunjukan.",
+      "Salah: 競走[きょうそう] berarti lomba balap / adu cepat.",
+      "Salah: 営業[えいぎょう] berarti kegiatan penjualan/sales."
     ]
   },
   {
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 世話を します",
+    "badge": "Bab 48 · Kosakata 世話[せわ]を します",
     "prompt": "忙[いそが]しい 姉[あね]の 代[か]わりに、週末[しゅうまつ]は 赤[あか]ちゃんの ＿＿＿＿。",
     "promptRomaji": "Isogashii ane no kawari ni, shuumatsu wa akachan no ____.",
     "sub": "Pilih frasa kata kerja yang tepat untuk 'merawat/mengasuh' bayi.",
@@ -233,11 +233,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "「赤[あか]ちゃんの 世話[せわ]を します」 berarti mengasuh atau merawat bayi.",
-    "quickAnswer": "「赤ちゃんの 世話を しました」 = mengasuh / merawat bayi.",
+    "quickAnswer": "「赤[あか]ちゃんの 世話[せわ]を しました」 = mengasuh / merawat bayi.",
     "optionExplains": [
-      "Salah: 代わりをしました memakai pola ～の代わりをします ('menggantikan kakak'), bukan 世話を.",
-      "Salah: 競走をしました berarti melakukan lomba balap.",
-      "Benar: 赤ちゃんの 世話を しました berarti mengasuh/merawat bayi sebagai pengganti kakak.",
+      "Salah: 代[だい]わりをしました memakai pola ～の代[だい]わりをします ('menggantikan kakak'), bukan 世話[せわ]を.",
+      "Salah: 競走[きょうそう]をしました berarti melakukan lomba balap.",
+      "Benar: 赤[あか]ちゃんの 世話[せわ]を しました berarti mengasuh/merawat bayi sebagai pengganti kakak.",
       "Salah: スケジュールをしました bukan kolokasi yang tepat untuk mengasuh bayi."
     ]
   },
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 嫌［な］",
+    "badge": "Bab 48 · Kosakata 嫌[いや]［な］",
     "prompt": "朝[あさ] 早[はや]く 起[お]きるのは ＿＿＿＿ ですが、仕事[しごと]だから 仕方[しかた]が ありません。",
     "promptRomaji": "Asa hayaku okiru no wa ____ desu ga, shigoto dakara shikata ga arimasen.",
     "sub": "Pilih kata sifat-な Bab 48 yang berarti 'enggan / tidak suka / menyebalkan'.",
@@ -273,12 +273,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "嫌[いや]［な］ adalah kata sifat-な yang menyatakan rasa enggan, tidak suka, atau tidak menyenangkan.",
-    "quickAnswer": "「嫌［な］」 (KS-な) = enggan / tidak suka / menyebalkan.",
+    "quickAnswer": "「嫌[いや]［な］」 (KS-な) = enggan / tidak suka / menyebalkan.",
     "optionExplains": [
-      "Salah: 自由 berarti bebas/leluasa, bertentangan dengan 'karena pekerjaan, mau bagaimana lagi'.",
-      "Benar: 嫌 (KS-な) berarti enggan/tidak suka bangun pagi-pagi.",
-      "Salah: 美しい berarti indah/elok.",
-      "Salah: 厳しい berarti ketat/tegas, tidak cocok dengan rasa enggan bangun pagi."
+      "Salah: 自由[じゆう] berarti bebas/leluasa, bertentangan dengan 'karena pekerjaan, mau bagaimana lagi'.",
+      "Benar: 嫌[いや] (KS-な) berarti enggan/tidak suka bangun pagi-pagi.",
+      "Salah: 美[うつく]しい berarti indah/elok.",
+      "Salah: 厳[きび]しい berarti ketat/tegas, tidak cocok dengan rasa enggan bangun pagi."
     ]
   },
   {
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 嫌な",
+    "badge": "Bab 48 · Kosakata 嫌[いや]な",
     "prompt": "いくら ＿＿＿＿ 仕事[しごと]でも、自分[じぶん]で 引[ひ]き受[う]けた 以上[いじょう]は 最後[さいご]まで やります。",
     "promptRomaji": "Ikura ____ shigoto demo, jibun de hikiuketa ijou wa saigo made yarimasu.",
     "sub": "Lengkapi frasa kata benda dengan bentuk kata sifat-な yang tepat untuk 'pekerjaan yang tidak disukai'.",
@@ -313,12 +313,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "嫌[いや]［な］ adalah kata sifat-な, sehingga saat menerangkan kata benda (仕事[しごと]) harus memakai 「な」 → 嫌[いや]な 仕事[しごと].",
-    "quickAnswer": "KS-な 「嫌」 sebelum Kata Benda wajib memakai 「な」 → 嫌な 仕事.",
+    "quickAnswer": "KS-な 「嫌[いや]」 sebelum Kata Benda wajib memakai 「な」 → 嫌[いや]な 仕事[しごと].",
     "optionExplains": [
-      "Salah: Partikel の dipakai untuk Kata Benda, sedangkan 嫌 adalah KS-な.",
-      "Salah: 嫌に berfungsi sebagai kata keterangan/adverbia, bukan pewatas nomina 仕事.",
-      "Salah: 嫌だ adalah bentuk predikat, tidak bisa diletakkan langsung di depan kata benda 仕事.",
-      "Benar: KS-な 嫌 menerangkan kata benda 仕事 dengan penghubung な → 嫌な 仕事."
+      "Salah: Partikel の dipakai untuk Kata Benda, sedangkan 嫌[いや] adalah KS-な.",
+      "Salah: 嫌[いや]に berfungsi sebagai kata keterangan/adverbia, bukan pewatas nomina 仕事[しごと].",
+      "Salah: 嫌[いや]だ adalah bentuk predikat, tidak bisa diletakkan langsung di depan kata benda 仕事[しごと].",
+      "Benar: KS-な 嫌[いや] menerangkan kata benda 仕事[しごと] dengan penghubung な → 嫌[いや]な 仕事[しごと]."
     ]
   },
   {
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 厳しい",
+    "badge": "Bab 48 · Kosakata 厳[きび]しい",
     "prompt": "新[あたら]しい 部長[ぶちょう]は 時間[じかん]に とても ＿＿＿＿ ので、1分[ぷん]でも 遅[おく]れると 怒[おこ]られます。",
     "promptRomaji": "Atarashii buchou wa jikan ni totemo ____ node, ippun demo okureru to okoraremasu.",
     "sub": "Pilih kata sifat-い Bab 48 yang berarti 'tegas / ketat / disiplin keras'.",
@@ -353,12 +353,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "厳[きび]しい berarti 'ketat, tegas, keras' (dalam aturan, waktu, atau latihan).",
-    "quickAnswer": "「時間に 厳しい」 = sangat ketat/disiplin terhadap waktu.",
+    "quickAnswer": "「時間[じかん]に 厳[きび]しい」 = sangat ketat/disiplin terhadap waktu.",
     "optionExplains": [
-      "Salah: 美しい berarti indah/elok.",
-      "Salah: お忙しい berarti sibuk (hormat), tidak menyebabkan marah jika terlambat 1 menit.",
-      "Benar: 厳しい berarti ketat/keras/tegas terhadap ketepatan waktu.",
-      "Salah: 久しぶり berarti sudah lama tidak bertemu."
+      "Salah: 美[うつく]しい berarti indah/elok.",
+      "Salah: お忙[いそが]しい berarti sibuk (hormat), tidak menyebabkan marah jika terlambat 1 menit.",
+      "Benar: 厳[きび]しい berarti ketat/keras/tegas terhadap ketepatan waktu.",
+      "Salah: 久[ひさ]しぶり berarti sudah lama tidak bertemu."
     ]
   },
   {
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 厳しい",
+    "badge": "Bab 48 · Kosakata 厳[きび]しい",
     "prompt": "選手[せんしゅ]たちは 毎日[まいにち] ＿＿＿＿ 練習[れんしゅう]を 続[つづ]けて、やっと 優勝[ゆうしょう]しました。",
     "promptRomaji": "Senshutachi wa mainichi ____ renshuu o tsuzukete, yatto yuushoushimashita.",
     "sub": "Pilih kata sifat yang menggambarkan latihan yang berat dan ketat.",
@@ -393,12 +393,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "「厳[きび]しい 練習[れんしゅう]」 berarti latihan yang keras dan ketat.",
-    "quickAnswer": "「厳しい 練習」 = latihan yang keras dan ketat.",
+    "quickAnswer": "「厳[きび]しい 練習[れんしゅう]」 = latihan yang keras dan ketat.",
     "optionExplains": [
-      "Benar: 厳しい 練習 berarti latihan berat dan disiplin hingga akhirnya juara.",
-      "Salah: 自由な berarti bebas, kurang sesuai dengan gambaran latihan berat atlet.",
-      "Salah: 嫌な berarti menyebalkan/enggan.",
-      "Salah: 美しい berarti indah/elok."
+      "Benar: 厳[きび]しい 練習[れんしゅう] berarti latihan berat dan disiplin hingga akhirnya juara.",
+      "Salah: 自由[じゆう]な berarti bebas, kurang sesuai dengan gambaran latihan berat atlet.",
+      "Salah: 嫌[いや]な berarti menyebalkan/enggan.",
+      "Salah: 美[うつく]しい berarti indah/elok."
     ]
   },
   {
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 塾",
+    "badge": "Bab 48 · Kosakata 塾[じゅく]",
     "prompt": "日本[にほん]の 中学生[ちゅうがくせい]は 学校[がっこう]が 終[お]わった あと、夜[よる]おそくまで ＿＿＿＿ に 通[かよ]う 人[ひと]も 多[おお]いです。",
     "promptRomaji": "Nihon no chuugakusei wa gakkou ga owatta ato, yoru osoku made ____ ni kayou hito mo ooi desu.",
     "sub": "Pilih kata benda Bab 48 yang berarti 'tempat les / bimbingan belajar'.",
@@ -433,12 +433,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "塾[じゅく] adalah lembaga bimbingan belajar atau tempat les sepulang sekolah di Jepang.",
-    "quickAnswer": "「塾」 = lembaga bimbingan belajar / tempat les sepulang sekolah.",
+    "quickAnswer": "「塾[じゅく]」 = lembaga bimbingan belajar / tempat les sepulang sekolah.",
     "optionExplains": [
-      "Salah: 入管 adalah kantor imigrasi.",
-      "Salah: 営業 adalah divisi penjualan/bisnis.",
+      "Salah: 入管[にゅうかん] adalah kantor imigrasi.",
+      "Salah: 営業[えいぎょう] adalah divisi penjualan/bisnis.",
       "Salah: サーカス adalah pertunjukan sirkus.",
-      "Benar: 塾 adalah tempat les/bimbel tempat siswa SMP belajar hingga malam."
+      "Benar: 塾[じゅく] adalah tempat les/bimbel tempat siswa SMP belajar hingga malam."
     ]
   },
   {
@@ -476,7 +476,7 @@ window.MNN_N4_BANK[48] = [
     "quickAnswer": "「スケジュール」 = jadwal kegiatan atau rencana dinas.",
     "optionExplains": [
       "Salah: スピード berarti kecepatan.",
-      "Benar: 出張の スケジュール berarti jadwal perjalanan dinas minggu depan.",
+      "Benar: 出張[しゅっちょう]の スケジュール berarti jadwal perjalanan dinas minggu depan.",
       "Salah: サーカス berarti sirkus.",
       "Salah: ビザ berarti visa."
     ]
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 生徒",
+    "badge": "Bab 48 · Kosakata 生徒[せいと]",
     "prompt": "この 教室[きょうしつ]では、先生[せんせい]が 20人[にん]の ＿＿＿＿ に 英語[えいご]を 教[おし]えて います。",
     "promptRomaji": "Kono kyoushitsu de wa, sensei ga nijuunin no ____ ni eigo o oshiete imasu.",
     "sub": "Pilih kata benda Bab 48 yang berarti 'murid / siswa'.",
@@ -513,12 +513,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "生徒[せいと] berarti murid atau siswa (biasanya siswa SMP/SMA atau murid kursus/les).",
-    "quickAnswer": "「生徒」 = murid / siswa (SMP/SMA/kursus).",
+    "quickAnswer": "「生徒[せいと]」 = murid / siswa (SMP/SMA/kursus).",
     "optionExplains": [
-      "Benar: 20人の 生徒 berarti 20 orang murid yang diajar guru di kelas.",
-      "Salah: 営業 berarti bagian penjualan/sales.",
-      "Salah: 者 merujuk orang pihak sendiri secara merendah kepada pihak luar.",
-      "Salah: 姿 berarti sosok atau penampilan."
+      "Benar: 20人[ひと]の 生徒[せいと] berarti 20 orang murid yang diajar guru di kelas.",
+      "Salah: 営業[えいぎょう] berarti bagian penjualan/sales.",
+      "Salah: 者[もの] merujuk orang pihak sendiri secara merendah kepada pihak luar.",
+      "Salah: 姿[すがた] berarti sosok atau penampilan."
     ]
   },
   {
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 者",
+    "badge": "Bab 48 · Kosakata 者[もの]",
     "prompt": "「すみません、後[あと]で 担当[たんとう]の ＿＿＿＿ から お 電話[でんわ] させます。」",
     "promptRomaji": "\"Sumimasen, ato de tantou no ____ kara o-denwa sasemasu.\"",
     "sub": "Pilih kata yang tepat untuk merujuk staf/pihak sendiri secara merendah kepada tamu atau klien.",
@@ -553,12 +553,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "者[もの] dipakai untuk menyebut orang dari pihak sendiri (bawahan, staf, atau keluarga) secara sopan/merendah di hadapan pihak luar.",
-    "quickAnswer": "「担当の 者」 = staf/pihak sendiri secara merendah di depan klien.",
+    "quickAnswer": "「担当[たんとう]の 者[もの]」 = staf/pihak sendiri secara merendah di depan klien.",
     "optionExplains": [
-      "Salah: 生徒 berarti murid/siswa sekolah.",
-      "Salah: 姿 berarti sosok/postur tubuh.",
-      "Salah: 芸 berarti atraksi atau keahlian seni.",
-      "Benar: 者 adalah sebutan merendah untuk pihak sendiri ('staf kami yang bertugas')."
+      "Salah: 生徒[せいと] berarti murid/siswa sekolah.",
+      "Salah: 姿[すがた] berarti sosok/postur tubuh.",
+      "Salah: 芸[げい] berarti atraksi atau keahlian seni.",
+      "Benar: 者[もの] adalah sebutan merendah untuk pihak sendiri ('staf kami yang bertugas')."
     ]
   },
   {
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 入管",
+    "badge": "Bab 48 · Kosakata 入管[にゅうかん]",
     "prompt": "留学[りゅうがく]ビザの 期限[きげん]が 来月[らいげつ] 切[き]れるので、延長[えんちょう]の 手続[てつづ]きに ＿＿＿＿ へ 行[い]きます。",
     "promptRomaji": "Ryuugaku biza no kigen ga raigetsu kireru node, enchou no tetsuzuki ni ____ e ikimasu.",
     "sub": "Pilih tempat yang mengurus perpanjangan izin tinggal dan visa di Jepang.",
@@ -592,13 +592,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "入管[にゅうかん] (singkatan dari 出入国在留管理局) adalah kantor imigrasi tempat mengurus visa dan izin tinggal.",
-    "quickAnswer": "「入管」 = kantor imigrasi (pengurusan perpanjangan visa).",
+    "explain": "入管[にゅうかん] (singkatan dari 出入国在留管理局[しゅつにゅうこくざいりゅうかんりきょく]) adalah kantor imigrasi tempat mengurus visa dan izin tinggal.",
+    "quickAnswer": "「入管[にゅうかん]」 = kantor imigrasi (pengurusan perpanjangan visa).",
     "optionExplains": [
-      "Salah: 塾 adalah tempat les/bimbel.",
-      "Benar: 入管 adalah kantor imigrasi tempat mengurus perpanjangan visa pelajar.",
+      "Salah: 塾[じゅく] adalah tempat les/bimbel.",
+      "Benar: 入管[にゅうかん] adalah kantor imigrasi tempat mengurus perpanjangan visa pelajar.",
       "Salah: サーカス adalah pertunjukan sirkus.",
-      "Salah: 営業 adalah bagian penjualan."
+      "Salah: 営業[えいぎょう] adalah bagian penjualan."
     ]
   },
   {
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 再入国ビザ",
+    "badge": "Bab 48 · Kosakata 再入国[さいにゅうこく]ビザ",
     "prompt": "日本[にほん]から 一時[いちじ] 帰国[きこく]して また 戻[もど]って 来[く]る ときは、空港[くうこう]を 出[で]る 前[まえ]に ＿＿＿＿ を 確認[かくにん]します。",
     "promptRomaji": "Nihon kara ichiji kikoku shite mata modotte kuru toki wa, kuukou o deru mae ni ____ o kakuninshimasu.",
     "sub": "Pilih istilah Bab 48 yang berarti 'visa masuk ulang (re-entry)'.",
@@ -633,12 +633,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "再入国[さいにゅうこく]ビザ berarti 'visa masuk ulang' agar penduduk asing yang pulang sementara dapat kembali masuk ke Jepang.",
-    "quickAnswer": "「再入国ビザ」 = visa masuk ulang (re-entry) ke Jepang.",
+    "quickAnswer": "「再入国[さいにゅうこく]ビザ」 = visa masuk ulang (re-entry) ke Jepang.",
     "optionExplains": [
       "Salah: スケジュール berarti jadwal.",
-      "Salah: 営業 berarti divisi penjualan.",
-      "Benar: 再入国ビザ adalah izin masuk ulang agar dapat kembali ke Jepang setelah pulang sementara.",
-      "Salah: 生徒 berarti murid."
+      "Salah: 営業[えいぎょう] berarti divisi penjualan.",
+      "Benar: 再入国[さいにゅうこく]ビザ adalah izin masuk ulang agar dapat kembali ke Jepang setelah pulang sementara.",
+      "Salah: 生徒[せいと] berarti murid."
     ]
   },
   {
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 自由に",
+    "badge": "Bab 48 · Kosakata 自由[じゆう]に",
     "prompt": "試験[しけん]が 終[お]わった ので、今日[きょう]は 家[いえ]で ＿＿＿＿ 過[す]ごして いいですよ。",
     "promptRomaji": "Shiken ga owatta node, kyou wa ie de ____ sugoshite ii desu yo.",
     "sub": "Pilih kata keterangan Bab 48 yang berarti 'dengan bebas / sesuka hati'.",
@@ -673,12 +673,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "自由[じゆう]に berarti 'dengan bebas / secara leluasa'.",
-    "quickAnswer": "「自由に」 = dengan bebas / secara leluasa.",
+    "quickAnswer": "「自由[じゆう]に」 = dengan bebas / secara leluasa.",
     "optionExplains": [
       "Salah: もともと berarti sejak semula/aslinya.",
       "Salah: それまでに berarti sebelum waktu itu tiba.",
-      "Salah: 久しぶりに berarti setelah sekian lama.",
-      "Benar: 自由に 過ごして いいですよ berarti boleh menghabiskan waktu dengan bebas setelah ujian."
+      "Salah: 久[ひさ]しぶりに berarti setelah sekian lama.",
+      "Benar: 自由[じゆう]に 過[す]ごして いいですよ berarti boleh menghabiskan waktu dengan bebas setelah ujian."
     ]
   },
   {
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata ～間",
+    "badge": "Bab 48 · Kosakata ～間[ま]",
     "prompt": "大学[だいがく]で 4年[ねん]＿＿＿＿ 経済[けいざい]を 勉強[べんきょう]しました。",
     "promptRomaji": "Daigaku de yonen ____ keizai o benkyoushimashita.",
     "sub": "Pilih akhiran Bab 48 yang menyatakan durasi lamanya waktu ('selama ~').",
@@ -713,12 +713,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "Akhiran ～間[かん] ditempelkan setelah satuan waktu (4年間[ねんかん], 2週間[しゅうかん], 3日間[かかん]) untuk menyatakan durasi 'selama ~'.",
-    "quickAnswer": "Akhiran 「～間」 setelah durasi waktu menyatakan 'selama ~' (4年間).",
+    "quickAnswer": "Akhiran 「～間[ま]」 setelah durasi waktu menyatakan 'selama ~' (4年間[ねんかん]).",
     "optionExplains": [
-      "Benar: 4年間 berarti selama 4 tahun belajar ekonomi di universitas.",
-      "Salah: 者 berarti orang (pihak sendiri).",
-      "Salah: 姿 berarti sosok/penampilan.",
-      "Salah: 芸 berarti atraksi seni."
+      "Benar: 4年間[ねんかん] berarti selama 4 tahun belajar ekonomi di universitas.",
+      "Salah: 者[もの] berarti orang (pihak sendiri).",
+      "Salah: 姿[すがた] berarti sosok/penampilan.",
+      "Salah: 芸[げい] berarti atraksi seni."
     ]
   },
   {
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata ～間 (Durasi)",
+    "badge": "Bab 48 · Kosakata ～間[ま] (Durasi)",
     "prompt": "夏休[なつやす]みに 2週間[しゅうかん] ぐらい 国[くに]へ 帰[かえ]ります。ここでの 「2週間[しゅうかん]」 の 「間[かん]」 の 意味[いみ]は どれですか。",
     "promptRomaji": "Natsuyasumi ni nishuukan gurai kuni e kaerimasu. Koko de no \"nishuukan\" no \"kan\" no imi wa dore desu ka.",
     "sub": "Pahami fungsi penanda durasi 「～間[かん]」 pada satuan minggu.",
@@ -753,12 +753,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "2週間[しゅうかん] menggabungkan 2週[しゅう] + 間[かん] yang bermakna durasi 'selama 2 minggu'.",
-    "quickAnswer": "「2週間」 (2週 + 間) bermakna durasi 'selama 2 minggu'.",
+    "quickAnswer": "「2週間[しゅうかん]」 (2週[しゅう] + 間[ま]) bermakna durasi 'selama 2 minggu'.",
     "optionExplains": [
-      "Salah: 'Minggu ke-2' tidak memakai akhiran durasi 間 (2週目).",
-      "Salah: 'Pada hari Minggu' adalah 日曜日に.",
-      "Benar: Akhiran 間 pada 2週間 menyatakan durasi waktu 'selama 2 minggu'.",
-      "Salah: 'Sebelum 2 minggu' memakai 2週間前に."
+      "Salah: 'Minggu ke-2' tidak memakai akhiran durasi 間[ま] (2週目[しゅうめ]).",
+      "Salah: 'Pada hari Minggu' adalah 日曜日[にちようび]に.",
+      "Benar: Akhiran 間[ま] pada 2週間[しゅうかん] menyatakan durasi waktu 'selama 2 minggu'.",
+      "Salah: 'Sebelum 2 minggu' memakai 2週間前[しゅうかんまえ]に."
     ]
   },
   {
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata お 忙しいですか",
+    "badge": "Bab 48 · Kosakata お 忙[いそが]しいですか",
     "prompt": "課長[かちょう]、今[いま] ＿＿＿＿ か。ちょっと お 話[はなし]したい ことが あるんですが。",
     "promptRomaji": "Kachou, ima ____ ka. Chotto o-hanashishitai koto ga aru n desu ga.",
     "sub": "Pilih sapaan sopan kepada atasan untuk menanyakan apakah beliau sedang sibuk.",
@@ -793,12 +793,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "「お 忙[いそが]しいですか」 adalah ungkapan sopan untuk menanyakan kesibukan atasan/lawan bicara sebelum menyampaikan urusan.",
-    "quickAnswer": "「お 忙しいですか」 = sapaan sopan menanyakan apakah atasan sedang sibuk.",
+    "quickAnswer": "「お 忙[いそが]しいですか」 = sapaan sopan menanyakan apakah atasan sedang sibuk.",
     "optionExplains": [
-      "Salah: 久しぶりです berarti sudah lama tidak bertemu, tidak pas sebelum berbicara urusan kantor.",
-      "Benar: 今 お忙しいですか menanyakan kesibukan atasan dengan sopan sebelum mengajak bicara.",
+      "Salah: 久[ひさ]しぶりです berarti sudah lama tidak bertemu, tidak pas sebelum berbicara urusan kantor.",
+      "Benar: 今[いま] お忙[いそが]しいですか menanyakan kesibukan atasan dengan sopan sebelum mengajak bicara.",
       "Salah: かまいません berarti 'tidak apa-apa' (jawaban mengizinkan), bukan pertanyaan kesibukan.",
-      "Salah: 美しいです berarti 'indah/cantik', tidak cocok untuk menanyakan kondisi atasan."
+      "Salah: 美[うつく]しいです berarti 'indah/cantik', tidak cocok untuk menanyakan kondisi atasan."
     ]
   },
   {
@@ -809,7 +809,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 久しぶりですね",
+    "badge": "Bab 48 · Kosakata 久[ひさ]しぶりですね",
     "prompt": "駅[えき]で 5年[ねん]ぶりに 大学[だいがく]の 先輩[せんぱい]に 会[あ]いました。「あ、先輩[せんぱい]、＿＿＿＿。」",
     "promptRomaji": "Eki de gonenburi ni daigaku no senpai ni aimashita. \"A, senpai, ____.\"",
     "sub": "Pilih ungkapan salam Bab 48 ketika bertemu orang yang sudah lama tidak berjumpa.",
@@ -833,11 +833,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "「久[ひさ]しぶりですね」 (atau lebih sopan: 「お 久[ひさ]しぶりですね」) berarti 'Sudah lama tidak bertemu ya!'.",
-    "quickAnswer": "「久しぶりですね」 = sudah lama tidak bertemu ya! (setelah 5 tahun).",
+    "quickAnswer": "「久[ひさ]しぶりですね」 = sudah lama tidak bertemu ya! (setelah 5 tahun).",
     "optionExplains": [
       "Salah: もともとですね berarti 'memang aslinya ya', bukan salam pertemuan.",
       "Salah: かまいませんね berarti 'tidak masalah ya'.",
-      "Benar: 久しぶりですね dipakai saat berjumpa lagi setelah 5 tahun tidak bertemu.",
+      "Benar: 久[ひさ]しぶりですね dipakai saat berjumpa lagi setelah 5 tahun tidak bertemu.",
       "Salah: それまでにですね berarti 'sebelum saat itu ya'."
     ]
   },
@@ -849,7 +849,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 営業",
+    "badge": "Bab 48 · Kosakata 営業[えいぎょう]",
     "prompt": "兄[あに]は 会社[かいしゃ]で ＿＿＿＿ の 仕事[しごと]を して いて、毎日[まいにち] お 客[きゃく]さんの ところへ 行[い]きます。",
     "promptRomaji": "Ani wa kaisha de ____ no shigoto o shite ite, mainichi okyakusan no tokoro e ikimasu.",
     "sub": "Pilih kata benda Bab 48 yang berarti 'divisi penjualan / sales'.",
@@ -873,12 +873,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "営業[えいぎょう] berarti 'penjualan, bisnis, atau bagian sales' yang bertemu klien untuk menawarkan produk/jasa.",
-    "quickAnswer": "「営業」 = divisi penjualan / bisnis / sales.",
+    "quickAnswer": "「営業[えいぎょう]」 = divisi penjualan / bisnis / sales.",
     "optionExplains": [
-      "Benar: 営業の 仕事 berarti pekerjaan bagian penjualan yang mengunjungi klien setiap hari.",
-      "Salah: 競走 berarti lomba balap.",
-      "Salah: 入管 adalah kantor imigrasi.",
-      "Salah: 生徒 berarti murid/siswa."
+      "Benar: 営業[えいぎょう]の 仕事[しごと] berarti pekerjaan bagian penjualan yang mengunjungi klien setiap hari.",
+      "Salah: 競走[きょうそう] berarti lomba balap.",
+      "Salah: 入管[にゅうかん] adalah kantor imigrasi.",
+      "Salah: 生徒[せいと] berarti murid/siswa."
     ]
   },
   {
@@ -916,8 +916,8 @@ window.MNN_N4_BANK[48] = [
     "quickAnswer": "「それまでに」 = sebelum waktu itu tiba (batas waktu sebelum rapat).",
     "optionExplains": [
       "Salah: もともと berarti sejak semula/aslinya.",
-      "Salah: 自由に berarti dengan bebas.",
-      "Salah: 久しぶりに berarti setelah lama tidak bertemu.",
+      "Salah: 自由[じゆう]に berarti dengan bebas.",
+      "Salah: 久[ひさ]しぶりに berarti setelah lama tidak bertemu.",
       "Benar: それまでに berarti paling lambat sebelum hari Rabu (rapat) tiba."
     ]
   },
@@ -957,8 +957,8 @@ window.MNN_N4_BANK[48] = [
     "optionExplains": [
       "Salah: とらえません berarti tidak menangkap/memikat.",
       "Benar: ええ、かまいませんよ berarti 'ya, tidak masalah silakan' untuk menyetujui izin.",
-      "Salah: 届けません berarti tidak mengantarkan/melaporkan.",
-      "Salah: 降ろしません berarti tidak menurunkan."
+      "Salah: 届[とど]けません berarti tidak mengantarkan/melaporkan.",
+      "Salah: 降[ふ]ろしません berarti tidak menurunkan."
     ]
   },
   {
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 楽しみます",
+    "badge": "Bab 48 · Kosakata 楽[たの]しみます",
     "prompt": "春[はる]には 公園[こうえん]で 桜[さくら]を 見[み]ながら、みんなで お 花見[はなみ]を ＿＿＿＿。",
     "promptRomaji": "Haru ni wa kouen de sakura o minagara, minna de ohanami o ____.",
     "sub": "Pilih kata kerja Bab 48 yang berarti 'menikmati' (acara, musik, perjalanan).",
@@ -993,11 +993,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "楽[たの]しみます (Golongan I) adalah kata kerja transitif yang berarti 'menikmati' suatu kegiatan atau suasana.",
-    "quickAnswer": "「お 花見を 楽しみます」 = menikmati acara melihat bunga sakura.",
+    "quickAnswer": "「お 花見[はなみ]を 楽[たの]しみます」 = menikmati acara melihat bunga sakura.",
     "optionExplains": [
-      "Salah: 届けます berarti mengantarkan/melaporkan.",
-      "Salah: 降ろします berarti menurunkan dari kendaraan.",
-      "Benar: 楽しみます (Gol. I) berarti menikmati acara atau suasana melihat bunga sakura.",
+      "Salah: 届[とど]けます berarti mengantarkan/melaporkan.",
+      "Salah: 降[ふ]ろします berarti menurunkan dari kendaraan.",
+      "Benar: 楽[たの]しみます (Gol. I) berarti menikmati acara atau suasana melihat bunga sakura.",
       "Salah: かまいます dalam bentuk positif tidak bermakna menikmati (hanya umum di negatif かまいません)."
     ]
   },
@@ -1036,8 +1036,8 @@ window.MNN_N4_BANK[48] = [
     "quickAnswer": "「もともと」 = sejak semula / pada awalnya / dulunya.",
     "optionExplains": [
       "Salah: それまでに berarti sebelum waktu tersebut.",
-      "Salah: 自由に berarti dengan bebas.",
-      "Salah: 久しぶりに berarti setelah sekian lama.",
+      "Salah: 自由[じゆう]に berarti dengan bebas.",
+      "Salah: 久[ひさ]しぶりに berarti setelah sekian lama.",
       "Benar: もともと berarti aslinya/dulunya gedung museum ini adalah sekolah era Meiji."
     ]
   },
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 代わりを します",
+    "badge": "Bab 48 · Kosakata 代[だい]わりを します",
     "prompt": "田中[たなか]さんが 風邪[かぜ]で 休[やす]んだので、今日[きょう]は 私[わたし]が 田中[たなか]さんの ＿＿＿＿。",
     "promptRomaji": "Tanaka-san ga kaze de yasunda node, kyou wa watashi ga Tanaka-san no ____.",
     "sub": "Pilih frasa Bab 48 yang berarti 'menggantikan peran/tugas seseorang'.",
@@ -1073,12 +1073,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "「人[ひと]の 代[か]わりを します」 berarti menggantikan tugas atau peran orang tersebut.",
-    "quickAnswer": "「人の 代わりを します」 = menggantikan tugas/peran seseorang.",
+    "quickAnswer": "「人[ひと]の 代[だい]わりを します」 = menggantikan tugas/peran seseorang.",
     "optionExplains": [
-      "Benar: 田中さんの 代わりを します berarti menggantikan tugas Tanaka yang absen sakit.",
-      "Salah: 世話をします berarti merawat/mengurus, bukan menggantikan peran kerja.",
-      "Salah: 競走をします berarti berlomba lari/balapan.",
-      "Salah: 芸をします berarti melakukan trik/atraksi pertunjukan."
+      "Benar: 田中[たなか]さんの 代[だい]わりを します berarti menggantikan tugas Tanaka yang absen sakit.",
+      "Salah: 世話[せわ]をします berarti merawat/mengurus, bukan menggantikan peran kerja.",
+      "Salah: 競走[きょうそう]をします berarti berlomba lari/balapan.",
+      "Salah: 芸[げい]をします berarti melakukan trik/atraksi pertunjukan."
     ]
   },
   {
@@ -1113,10 +1113,10 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "スピード berarti 'kecepatan' (「スピードを 落[お]とす」 = mengurangi kecepatan).",
-    "quickAnswer": "「スピードを 落とす」 = mengurangi kecepatan berkendara saat hujan.",
+    "quickAnswer": "「スピードを 落[お]とす」 = mengurangi kecepatan berkendara saat hujan.",
     "optionExplains": [
       "Salah: サーカス berarti sirkus.",
-      "Benar: スピードを 落として berarti mengurangi kecepatan mobil ketika hari hujan.",
+      "Benar: スピードを 落[お]として berarti mengurangi kecepatan mobil ketika hari hujan.",
       "Salah: スケジュール berarti jadwal.",
       "Salah: ビザ berarti visa."
     ]
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 競走",
+    "badge": "Bab 48 · Kosakata 競走[きょうそう]",
     "prompt": "動物[どうぶつ]の 中[なか]で 馬[うま]は 速[はや]く 走[はし]る ことが できるので、よく ＿＿＿＿ に 使[つか]われました。",
     "promptRomaji": "Doubutsu no naka de uma wa hayaku hashiru koto ga dekiru node, yoku ____ ni tsukawaremashita.",
     "sub": "Pilih kata benda Bab 48 yang berarti 'lomba balap / adu kecepatan'.",
@@ -1153,12 +1153,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "競走[きょうそう] berarti 'lomba balap / adu cepat' (misalnya lomba lari atau balap kuda).",
-    "quickAnswer": "「競走」 = lomba balap / adu kecepatan (seperti balap kuda).",
+    "quickAnswer": "「競走[きょうそう]」 = lomba balap / adu kecepatan (seperti balap kuda).",
     "optionExplains": [
-      "Salah: 営業 berarti bagian penjualan/sales.",
-      "Salah: 入管 berarti kantor imigrasi.",
-      "Salah: 塾 berarti tempat les/bimbel.",
-      "Benar: 競走 berarti lomba balap/adu cepat karena kuda bisa berlari kencang."
+      "Salah: 営業[えいぎょう] berarti bagian penjualan/sales.",
+      "Salah: 入管[にゅうかん] berarti kantor imigrasi.",
+      "Salah: 塾[じゅく] berarti tempat les/bimbel.",
+      "Benar: 競走[きょうそう] berarti lomba balap/adu cepat karena kuda bisa berlari kencang."
     ]
   },
   {
@@ -1209,7 +1209,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 芸",
+    "badge": "Bab 48 · Kosakata 芸[げい]",
     "prompt": "サーカスの 馬[うま]や 犬[いぬ]は、お客[きゃく]さんの 前[まえ]で すばらしい ＿＿＿＿ を 見[み]せます。",
     "promptRomaji": "Saakasu no uma ya inu wa, okyakusan no mae de subarashii ____ o misemasu.",
     "sub": "Pilih kata benda Bab 48 yang berarti 'atraksi keahlian / trik pertunjukan'.",
@@ -1233,12 +1233,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "芸[げい] berarti keahlian seni atau trik atraksi yang dipertunjukkan di hadapan penonton.",
-    "quickAnswer": "「芸」 = trik pertunjukan / atraksi keahlian di sirkus.",
+    "quickAnswer": "「芸[げい]」 = trik pertunjukan / atraksi keahlian di sirkus.",
     "optionExplains": [
-      "Benar: すばらしい 芸を 見せます berarti mempertunjukkan atraksi keahlian yang hebat.",
-      "Salah: 塾 berarti lembaga bimbingan belajar.",
-      "Salah: 者 berarti orang (pihak sendiri).",
-      "Salah: 入管 adalah kantor imigrasi."
+      "Benar: すばらしい 芸[げい]を 見[み]せます berarti mempertunjukkan atraksi keahlian yang hebat.",
+      "Salah: 塾[じゅく] berarti lembaga bimbingan belajar.",
+      "Salah: 者[もの] berarti orang (pihak sendiri).",
+      "Salah: 入管[にゅうかん] adalah kantor imigrasi."
     ]
   },
   {
@@ -1249,7 +1249,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 美しい",
+    "badge": "Bab 48 · Kosakata 美[うつく]しい",
     "prompt": "雪[ゆき]が 積[つ]もった 朝[あさ]の 富士山[ふじさん]は、ことばに できないほど ＿＿＿＿ です。",
     "promptRomaji": "Yuki ga tsumotta asa no Fujisan wa, kotoba ni dekinai hodo ____ desu.",
     "sub": "Pilih kata sifat-い Bab 48 yang berarti 'indah / elok'.",
@@ -1273,12 +1273,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "美[うつく]しい berarti 'indah, cantik, atau elok' (lebih puitis/estetis daripada きれい).",
-    "quickAnswer": "「美しい」 = indah / elok (keindahan Gunung Fuji bersalju).",
+    "quickAnswer": "「美[うつく]しい」 = indah / elok (keindahan Gunung Fuji bersalju).",
     "optionExplains": [
-      "Salah: 厳しい berarti tegas/ketat.",
-      "Salah: 嫌 berarti tidak suka/enggan.",
-      "Benar: 美しい berarti indah/elok tak terkatakan (lebih estetis untuk pemandangan alam).",
-      "Salah: お忙しい berarti sibuk (untuk orang)."
+      "Salah: 厳[きび]しい berarti tegas/ketat.",
+      "Salah: 嫌[いや] berarti tidak suka/enggan.",
+      "Benar: 美[うつく]しい berarti indah/elok tak terkatakan (lebih estetis untuk pemandangan alam).",
+      "Salah: お忙[いそが]しい berarti sibuk (untuk orang)."
     ]
   },
   {
@@ -1289,7 +1289,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 姿",
+    "badge": "Bab 48 · Kosakata 姿[すがた]",
     "prompt": "草原[そうげん]を 走[はし]る 馬[うま]の ＿＿＿＿ は 力強[ちからづよ]くて 美[うつく]しいです。",
     "promptRomaji": "Sougen o hashiru uma no ____ wa chikarazuyokute utsukushii desu.",
     "sub": "Pilih kata benda Bab 48 yang berarti 'sosok / rupa / penampilan'.",
@@ -1313,12 +1313,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "姿[すがた] berarti 'sosok, postur, atau wujud penampilan' seseorang atau hewan yang tampak.",
-    "quickAnswer": "「走る 馬の 姿」 = sosok / rupa penampilan kuda yang berlari.",
+    "quickAnswer": "「走[はし]る 馬[うま]の 姿[すがた]」 = sosok / rupa penampilan kuda yang berlari.",
     "optionExplains": [
-      "Salah: 心 berarti hati/perasaan.",
-      "Benar: 馬の 姿 berarti sosok/postur kuda yang berlari di padang rumput.",
-      "Salah: 世話 berarti perawatan/pengurusan.",
-      "Salah: 営業 berarti bagian penjualan."
+      "Salah: 心[こころ] berarti hati/perasaan.",
+      "Benar: 馬[うま]の 姿[すがた] berarti sosok/postur kuda yang berlari di padang rumput.",
+      "Salah: 世話[せわ] berarti perawatan/pengurusan.",
+      "Salah: 営業[えいぎょう] berarti bagian penjualan."
     ]
   },
   {
@@ -1329,7 +1329,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kosakata 心・とらえます",
+    "badge": "Bab 48 · Kosakata 心[こころ]・とらえます",
     "prompt": "その 映画[えいが]の 音楽[おんがく]は、世界中[せかいじゅう]の 多[おお]くの 人[ひと]の ＿＿＿＿ を とらえました。",
     "promptRomaji": "Sono eiga no ongaku wa, sekaijuu no ooku no hito no ____ o toraemashita.",
     "sub": "Pilih kata benda Bab 48 yang berpasangan dengan 「とらえます」 ('memikat hati').",
@@ -1353,11 +1353,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "「心[こころ]を とらえます」 adalah kolokasi khas Bab 48 yang berarti 'memikat / menawan hati' orang.",
-    "quickAnswer": "「心を とらえました」 = memikat / menawan hati banyak orang.",
+    "quickAnswer": "「心[こころ]を とらえました」 = memikat / menawan hati banyak orang.",
     "optionExplains": [
-      "Benar: 多くの 人の 心を とらえました berarti musik film itu memikat hati banyak orang.",
-      "Salah: 塾 berarti tempat bimbel.",
-      "Salah: 入管 adalah kantor imigrasi.",
+      "Benar: 多[おお]くの 人[ひと]の 心[こころ]を とらえました berarti musik film itu memikat hati banyak orang.",
+      "Salah: 塾[じゅく] berarti tempat bimbel.",
+      "Salah: 入管[にゅうかん] adalah kantor imigrasi.",
       "Salah: スケジュール berarti jadwal."
     ]
   },
@@ -1396,9 +1396,9 @@ window.MNN_N4_BANK[48] = [
     "quickAnswer": "「N にとって」 = bagi N (menurut sudut pandang/penilaian N).",
     "optionExplains": [
       "Salah: のせいで berarti 'akibat/gara-gara' (penyebab hal negatif).",
-      "Salah: の代わりに berarti 'sebagai pengganti ~'.",
-      "Salah: の場合は berarti 'dalam kasus / apabila ~'.",
-      "Benar: 外国人 にとって berarti 'bagi orang asing' (sudut pandang dalam menilai keigo sulit)."
+      "Salah: の代[だい]わりに berarti 'sebagai pengganti ~'.",
+      "Salah: の場合[ばあい]は berarti 'dalam kasus / apabila ~'.",
+      "Benar: 外国人[がいこくじん] にとって berarti 'bagi orang asing' (sudut pandang dalam menilai keigo sulit)."
     ]
   },
   {
@@ -1409,7 +1409,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Jebakan -u → -waseru)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Jebakan -u → -waseru)",
     "prompt": "先生[せんせい]は 生徒[せいと]に 自分[じぶん]の 意見[いけん]を ＿＿＿＿。",
     "promptRomaji": "Sensei wa seito ni jibun no iken o ____.",
     "sub": "Ubah 「言[い]います」 (Golongan I berakhiran -い) ke bentuk kausatif yang benar.",
@@ -1432,13 +1432,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "Jebakan Golongan I akhiran -い (bentuk kamus -う): 「い」 berubah menjadi **「わ」** + せます, BUKAN 「あ」! Jadi 言[い]います → 言[い]わせます.",
-    "quickAnswer": "Gol. I akhiran -い: ubah ke 「わ + せます」 → 言います → 言わせます.",
+    "explain": "Jebakan Golongan I akhiran -い (bentuk kamus -う): 「い」 berubah menjadi 「わ」 + せます, BUKAN 「あ」! Jadi 言[い]います → 言[い]わせます.",
+    "quickAnswer": "Gol. I akhiran -い: ubah ke 「わ + せます」 → 言[い]います → 言[い]わせます.",
     "optionExplains": [
-      "Salah: Akhiran -い pada Gol. I tidak berubah menjadi あ (言あせました salah).",
-      "Salah: させました dipakai untuk Gol. II/III, bukan Gol. I 言います.",
-      "Benar: 言います (Gol. I -い) berubah ke baris-わ + せます → 言わせました.",
-      "Salah: 言われました adalah bentuk pasif ('dikatakan oleh...'), bukan kausatif ('menyuruh bicara')."
+      "Salah: Akhiran -い pada Gol. I tidak berubah menjadi あ (言[い]あせました salah).",
+      "Salah: させました dipakai untuk Gol. II/III, bukan Gol. I 言[い]います.",
+      "Benar: 言[い]います (Gol. I -い) berubah ke baris-わ + せます → 言[い]わせました.",
+      "Salah: 言[い]われました adalah bentuk pasif ('dikatakan oleh...'), bukan kausatif ('menyuruh bicara')."
     ]
   },
   {
@@ -1449,7 +1449,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Jebakan -u → -waseru)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Jebakan -u → -waseru)",
     "prompt": "母[はは]は 弟[おとうと]に 近[ちか]くの スーパーで 牛乳[ぎゅうにゅう]を ＿＿＿＿。",
     "promptRomaji": "Haha wa otouto ni chikaku no suupaa de gyuunyuu o ____.",
     "sub": "Ubah 「買[か]います」 (Golongan I berakhiran -い) ke bentuk kausatif lampau.",
@@ -1473,12 +1473,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "買[か]います berakhiran -い, sehingga berubah ke deret-わ: 買[か]います → 買[か]わせます → 買[か]わせました.",
-    "quickAnswer": "Gol. I akhiran -い: 買います → 「買わせます」 (bukan 買あせます).",
+    "quickAnswer": "Gol. I akhiran -い: 買[か]います → 「買[か]わせます」 (bukan 買[か]あせます).",
     "optionExplains": [
-      "Benar: 買います (-い) berubah menjadi わ + せます → 買わせました ('menyuruh membeli').",
-      "Salah: 買あせました keliru karena -い berubah menjadi わ, bukan あ.",
-      "Salah: 買させました adalah pola Gol. II, sedangkan 買います adalah Gol. I.",
-      "Salah: 買われました adalah bentuk pasif ('dibeli oleh...'), bukan kausatif."
+      "Benar: 買[か]います (-い) berubah menjadi わ + せます → 買[か]わせました ('menyuruh membeli').",
+      "Salah: 買[か]あせました keliru karena -い berubah menjadi わ, bukan あ.",
+      "Salah: 買[か]させました adalah pola Gol. II, sedangkan 買[か]います adalah Gol. I.",
+      "Salah: 買[か]われました adalah bentuk pasif ('dibeli oleh...'), bukan kausatif."
     ]
   },
   {
@@ -1489,7 +1489,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Jebakan -u → -waseru)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Jebakan -u → -waseru)",
     "prompt": "その コメディアンは おもしろい 話[はなし]で みんなを ＿＿＿＿。",
     "promptRomaji": "Sono komedian wa omoshiroi hanashi de minna o ____.",
     "sub": "Ubah 「笑[わら]います」 ke bentuk kausatif ('membuat tertawa').",
@@ -1513,12 +1513,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "笑[わら]います (Golongan I akhiran -い) menjadi 笑[わら]わせました ('membuat semua orang tertawa').",
-    "quickAnswer": "Gol. I akhiran -い: 笑います → 「笑わせました」 ('membuat tertawa').",
+    "quickAnswer": "Gol. I akhiran -い: 笑[わら]います → 「笑[わら]わせました」 ('membuat tertawa').",
     "optionExplains": [
-      "Salah: 笑あせました keliru karena akhiran -い menjadi わ, bukan あ.",
-      "Salah: 笑させました keliru memakai pola Gol. II.",
-      "Salah: 笑われました adalah bentuk pasif ('ditertawakan oleh orang'), bukan membuat tertawa.",
-      "Benar: 笑います (-い) berubah ke わ + せます → 笑わせました ('membuat semua tertawa')."
+      "Salah: 笑[わら]あせました keliru karena akhiran -い menjadi わ, bukan あ.",
+      "Salah: 笑[わら]させました keliru memakai pola Gol. II.",
+      "Salah: 笑[わら]われました adalah bentuk pasif ('ditertawakan oleh orang'), bukan membuat tertawa.",
+      "Benar: 笑[わら]います (-い) berubah ke わ + せます → 笑[わら]わせました ('membuat semua tertawa')."
     ]
   },
   {
@@ -1529,7 +1529,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Jebakan -u → -waseru)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Jebakan -u → -waseru)",
     "prompt": "父[ちち]は 休[やす]みの 日[ひ]に 息子[むすこ]に 庭[にわ]の 掃除[そうじ]を ＿＿＿＿。",
     "promptRomaji": "Chichi wa yasumi no hi ni musuko ni niwa no souji o ____.",
     "sub": "Ubah 「手伝[てつだ]います」 ke bentuk kausatif yang tepat.",
@@ -1553,12 +1553,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "手伝[てつだ]います berakhiran -い → 手伝[てつだ]わせます ('menyuruh membantu').",
-    "quickAnswer": "Gol. I akhiran -い: 手伝います → 「手伝わせました」 ('menyuruh membantu').",
+    "quickAnswer": "Gol. I akhiran -い: 手伝[てつだ]います → 「手伝[てつだ]わせました」 ('menyuruh membantu').",
     "optionExplains": [
-      "Salah: 手伝させました keliru memakai akhiran Gol. II させます.",
-      "Benar: 手伝います (-い) berubah ke わ + せます → 手伝わせました.",
-      "Salah: 手伝あせました keliru karena -い berubah menjadi わ, bukan あ.",
-      "Salah: 手伝われました adalah bentuk pasif ('dibantu'), bukan kausatif."
+      "Salah: 手伝[てつだ]させました keliru memakai akhiran Gol. II させます.",
+      "Benar: 手伝[てつだ]います (-い) berubah ke わ + せます → 手伝[てつだ]わせました.",
+      "Salah: 手伝[てつだ]あせました keliru karena -い berubah menjadi わ, bukan あ.",
+      "Salah: 手伝[てつだ]われました adalah bentuk pasif ('dibantu'), bukan kausatif."
     ]
   },
   {
@@ -1569,7 +1569,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan I)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan I)",
     "prompt": "先生[せんせい]は 毎週[まいしゅう] 生徒[せいと]に 漢字[かんじ]を 50字[じ] ＿＿＿＿。",
     "promptRomaji": "Sensei wa maishuu seito ni kanji o gojuuji ____.",
     "sub": "Ubah 「書[か]きます」 (Golongan I) ke bentuk kausatif.",
@@ -1593,12 +1593,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "Golongan I: 書[か]きます (-ki) → bunyi vokal -i berubah menjadi -a + せます → 書[か]かせます. 書[か]かれます adalah bentuk pasif.",
-    "quickAnswer": "Gol. I: -i → 「-a + せます」 (書きます → 書かせます).",
+    "quickAnswer": "Gol. I: -i → 「-a + せます」 (書[か]きます → 書[か]かせます).",
     "optionExplains": [
-      "Salah: Gol. I tidak disambung dari bentuk-ます + させます (書きさせます salah).",
-      "Salah: 書かれます adalah bentuk pasif ('ditulis'), bukan kausatif ('menyuruh menulis').",
-      "Benar: 書きます (-ki) berubah ke vokal -a + せます → 書かせます.",
-      "Salah: 書けます adalah bentuk potensial ('bisa menulis')."
+      "Salah: Gol. I tidak disambung dari bentuk-ます + させます (書[か]きさせます salah).",
+      "Salah: 書[か]かれます adalah bentuk pasif ('ditulis'), bukan kausatif ('menyuruh menulis').",
+      "Benar: 書[か]きます (-ki) berubah ke vokal -a + せます → 書[か]かせます.",
+      "Salah: 書[か]けます adalah bentuk potensial ('bisa menulis')."
     ]
   },
   {
@@ -1609,7 +1609,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan I)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan I)",
     "prompt": "熱[ねつ]が あるので、母[はは]は 妹[いもうと]に 苦[にが]い 薬[くすり]を ＿＿＿＿。",
     "promptRomaji": "Netsu ga aru node, haha wa imouto ni nigai kusuri o ____.",
     "sub": "Ubah 「飲[の]みます」 (Golongan I) ke bentuk kausatif lampau.",
@@ -1633,12 +1633,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "飲[の]みます (-mi) → -ma + せます = 飲[の]ませます ('menyuruh/meminumkan obat').",
-    "quickAnswer": "Gol. I: 飲みます (-mi) → -ma + せます → 「飲ませました」.",
+    "quickAnswer": "Gol. I: 飲[の]みます (-mi) → -ma + せます → 「飲[の]ませました」.",
     "optionExplains": [
-      "Salah: Gol. I tidak disambung 飲み + させます.",
-      "Benar: 飲みます (-mi) berubah menjadi ま + せます → 飲ませました ('menyuruh minum').",
-      "Salah: 飲まれました adalah bentuk pasif ('diminum').",
-      "Salah: 飲めました adalah bentuk potensial ('bisa minum')."
+      "Salah: Gol. I tidak disambung 飲[の]み + させます.",
+      "Benar: 飲[の]みます (-mi) berubah menjadi ま + せます → 飲[の]ませました ('menyuruh minum').",
+      "Salah: 飲[の]まれました adalah bentuk pasif ('diminum').",
+      "Salah: 飲[の]めました adalah bentuk potensial ('bisa minum')."
     ]
   },
   {
@@ -1649,7 +1649,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan I)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan I)",
     "prompt": "電車[でんしゃ]が 遅[おく]れて、約束[やくそく]の 時間[じかん]に 遅[おく]れました。友達[ともだち]を 30分[ぷん]も ＿＿＿＿ しまいました。",
     "promptRomaji": "Densha ga okurete, yakusoku no jikan ni okuremashita. Tomodachi o sanjuppun mo ____ shimaimashita.",
     "sub": "Ubah 「待[ま]ちます」 (Golongan I) ke bentuk 「て」 kausatif.",
@@ -1673,12 +1673,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "待[ま]ちます (-chi) berubah ke baris-ta: 待[ま]たせます → bentuk て menjadi 待[ま]たせて ('membuat menunggu').",
-    "quickAnswer": "Gol. I: 待ちます (-chi) → 待たせます → bentuk-て 「待たせて」.",
+    "quickAnswer": "Gol. I: 待[ま]ちます (-chi) → 待[ま]たせます → bentuk-て 「待[ま]たせて」.",
     "optionExplains": [
-      "Salah: Gol. I tidak membentuk kausatif dengan 待ち + させて.",
-      "Salah: 待たれて adalah bentuk-て pasif ('ditunggu'), bukan kausatif ('membuat menunggu').",
-      "Salah: 待てて adalah bentuk-て potensial ('bisa menunggu').",
-      "Benar: 待ちます (-chi) → 待たせます (Gol. II) → bentuk-て 待たせて ('membuat menunggu')."
+      "Salah: Gol. I tidak membentuk kausatif dengan 待[ま]ち + させて.",
+      "Salah: 待[ま]たれて adalah bentuk-て pasif ('ditunggu'), bukan kausatif ('membuat menunggu').",
+      "Salah: 待[ま]てて adalah bentuk-て potensial ('bisa menunggu').",
+      "Benar: 待[ま]ちます (-chi) → 待[ま]たせます (Gol. II) → bentuk-て 待[ま]たせて ('membuat menunggu')."
     ]
   },
   {
@@ -1689,7 +1689,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Jebakan 帰ります)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Jebakan 帰[かえ]ります)",
     "prompt": "鈴木[すずき]さんは 気分[きぶん]が 悪[わる]そうだったので、課長[かちょう]は 鈴木[すずき]さんを 早[はや]く ＿＿＿＿。",
     "promptRomaji": "Suzuki-san wa kibun ga warusou datta node, kachou wa Suzuki-san o hayaku ____.",
     "sub": "Waspadai jebakan golongan pada kata kerja 「帰[かえ]ります」!",
@@ -1712,13 +1712,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "帰[かえ]ります (帰る) termasuk **Golongan I**, bukan Golongan II! Maka bentuk kausatifnya adalah 帰[かえ]らせます → 帰[かえ]らせました.",
-    "quickAnswer": "「帰ります」 adalah Gol. I (bukan Gol. II) → 「帰らせました」.",
+    "explain": "帰[かえ]ります (帰[かえ]る) termasuk Golongan I, bukan Golongan II! Maka bentuk kausatifnya adalah 帰[かえ]らせます → 帰[かえ]らせました.",
+    "quickAnswer": "「帰[かえ]ります」 adalah Gol. I (bukan Gol. II) → 「帰[かえ]らせました」.",
     "optionExplains": [
-      "Benar: 帰ります termasuk Gol. I (-ri → -ra + せます) → 帰らせました.",
-      "Salah: 帰させました keliru menganggap 帰る sebagai Gol. II.",
-      "Salah: 帰られました adalah bentuk pasif/hormat (Sonkeigo), bukan kausatif.",
-      "Salah: 帰りさせました keliru menyambung bentuk-ます dengan させます."
+      "Benar: 帰[かえ]ります termasuk Gol. I (-ri → -ra + せます) → 帰[かえ]らせました.",
+      "Salah: 帰[かえ]させました keliru menganggap 帰[かえ]る sebagai Gol. II.",
+      "Salah: 帰[かえ]られました adalah bentuk pasif/hormat (Sonkeigo), bukan kausatif.",
+      "Salah: 帰[かえ]りさせました keliru menyambung bentuk-ます dengan させます."
     ]
   },
   {
@@ -1729,7 +1729,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan II)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan II)",
     "prompt": "健康[けんこう]の ために、親[おや]は 子[こ]どもに 毎日[まいにち] 野菜[やさい]を ＿＿＿＿。",
     "promptRomaji": "Kenkou no tame ni, oya wa kodomo ni mainichi yasai o ____.",
     "sub": "Ubah 「食[た]べます」 (Golongan II) ke bentuk kausatif.",
@@ -1752,13 +1752,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "Kata kerja Golongan II membuang ます lalu menambah **させます**: 食[た]べます → 食[た]べさせます.",
-    "quickAnswer": "Gol. II: buang ます + 「させます」 → 食べます → 食べさせます.",
+    "explain": "Kata kerja Golongan II membuang ます lalu menambah させます: 食[た]べます → 食[た]べさせます.",
+    "quickAnswer": "Gol. II: buang ます + 「させます」 → 食[た]べます → 食[た]べさせます.",
     "optionExplains": [
-      "Salah: 食べらせます keliru memakai aturan Gol. I (-らせます) pada kata kerja Gol. II.",
-      "Salah: 食ばせます adalah konjugasi yang tidak ada untuk kata kerja Gol. II 食べます.",
-      "Benar: 食べます (Gol. II) membuang ます + させます → 食べさせます.",
-      "Salah: 食べられます adalah bentuk pasif/potensial, bukan kausatif."
+      "Salah: 食[た]べらせます keliru memakai aturan Gol. I (-らせます) pada kata kerja Gol. II.",
+      "Salah: 食[た]ばせます adalah konjugasi yang tidak ada untuk kata kerja Gol. II 食[た]べます.",
+      "Benar: 食[た]べます (Gol. II) membuang ます + させます → 食[た]べさせます.",
+      "Salah: 食[た]べられます adalah bentuk pasif/potensial, bukan kausatif."
     ]
   },
   {
@@ -1769,7 +1769,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan II)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan II)",
     "prompt": "夜[よる]おそいので、両親[りょうしん]は 弟[おとうと]に あまり テレビを ＿＿＿＿。",
     "promptRomaji": "Yoru osoi node, ryoushin wa otouto ni amari terebi o ____.",
     "sub": "Ubah 「見[み]ます」 (Golongan II) ke bentuk kausatif negatif.",
@@ -1793,12 +1793,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "見[み]ます adalah Golongan II: buang ます + させます → 見[み]させます (negatif: 見[み]させません = tidak mengizinkan menonton). Hati-hati, 見[み]せます berarti 'memperlihatkan'.",
-    "quickAnswer": "Gol. II: 見ます → 「見させません」 ('tidak mengizinkan menonton').",
+    "quickAnswer": "Gol. II: 見[み]ます → 「見[み]させません」 ('tidak mengizinkan menonton').",
     "optionExplains": [
-      "Salah: 見らせません keliru memakai pola Gol. I pada Gol. II 見ます.",
-      "Benar: 見ます (Gol. II) menjadi 見させます, bentuk negatifnya 見させません.",
-      "Salah: 見られません adalah bentuk pasif/potensial ('tidak bisa/tidak dilihat').",
-      "Salah: 見せません berasal dari kata kerja lain 見せます ('memperlihatkan'), bukan kausatif 見ます."
+      "Salah: 見[み]らせません keliru memakai pola Gol. I pada Gol. II 見[み]ます.",
+      "Benar: 見[み]ます (Gol. II) menjadi 見[み]させます, bentuk negatifnya 見[み]させません.",
+      "Salah: 見[み]られません adalah bentuk pasif/potensial ('tidak bisa/tidak dilihat').",
+      "Salah: 見[み]せません berasal dari kata kerja lain 見[み]せます ('memperlihatkan'), bukan kausatif 見[み]ます."
     ]
   },
   {
@@ -1809,7 +1809,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan II)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan II)",
     "prompt": "テストの 前[まえ]に、先生[せんせい]は 生徒[せいと]に 大切[たいせつ]な 単語[たんご]を 全部[ぜんぶ] ＿＿＿＿。",
     "promptRomaji": "Tesuto no mae ni, sensei wa seito ni taisetsu na tango o zenbu ____.",
     "sub": "Ubah 「覚[おぼ]えます」 (Golongan II) ke bentuk kausatif lampau.",
@@ -1833,12 +1833,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "覚[おぼ]えます adalah Golongan II, sehingga bentuk kausatifnya adalah 覚[おぼ]えさせます → 覚[おぼ]えさせました.",
-    "quickAnswer": "Gol. II: 覚えます → buang ます + させます → 「覚えさせました」.",
+    "quickAnswer": "Gol. II: 覚[さ]えます → buang ます + させます → 「覚[さ]えさせました」.",
     "optionExplains": [
-      "Benar: 覚えます (Gol. II) menjadi 覚えさせました ('menyuruh menghafal').",
-      "Salah: 覚えらせました keliru memakai sisipan ら dari Gol. I.",
-      "Salah: 覚あせました adalah perubahan vokal yang tidak ada pada Gol. II.",
-      "Salah: 覚えられました adalah bentuk pasif/potensial ('dihafal/bisa menghafal')."
+      "Benar: 覚[さ]えます (Gol. II) menjadi 覚[さ]えさせました ('menyuruh menghafal').",
+      "Salah: 覚[さ]えらせました keliru memakai sisipan ら dari Gol. I.",
+      "Salah: 覚[さ]あせました adalah perubahan vokal yang tidak ada pada Gol. II.",
+      "Salah: 覚[さ]えられました adalah bentuk pasif/potensial ('dihafal/bisa menghafal')."
     ]
   },
   {
@@ -1849,7 +1849,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan II)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan II)",
     "prompt": "部長[ぶちょう]は 佐藤[さとう]さんに 新[あたら]しい お 客[きゃく]さんの 会社[かいしゃ]を ＿＿＿＿。",
     "promptRomaji": "Buchou wa Satou-san ni atarashii okyakusan no kaisha o ____.",
     "sub": "Ubah 「調[しら]べます」 (Golongan II) ke bentuk kausatif lampau.",
@@ -1873,12 +1873,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "調[しら]べます adalah Golongan II: buang ます + させます → 調[しら]べさせました ('menyuruh menyelidiki/mengecek').",
-    "quickAnswer": "Gol. II: 調べます → buang ます + させます → 「調べさせました」.",
+    "quickAnswer": "Gol. II: 調[しら]べます → buang ます + させます → 「調[しら]べさせました」.",
     "optionExplains": [
-      "Salah: 調ばせました keliru memperlakukan 調べます sebagai Gol. I.",
-      "Salah: 調べらせました keliru memakai pola Gol. I pada kata kerja Gol. II.",
-      "Salah: 調べられました adalah bentuk pasif/potensial ('diselidiki/bisa menyelidiki').",
-      "Benar: 調べます (Gol. II) menjadi 調べさせました ('menyuruh menyelidiki')."
+      "Salah: 調[しら]ばせました keliru memperlakukan 調[しら]べます sebagai Gol. I.",
+      "Salah: 調[しら]べらせました keliru memakai pola Gol. I pada kata kerja Gol. II.",
+      "Salah: 調[しら]べられました adalah bentuk pasif/potensial ('diselidiki/bisa menyelidiki').",
+      "Benar: 調[しら]べます (Gol. II) menjadi 調[しら]べさせました ('menyuruh menyelidiki')."
     ]
   },
   {
@@ -1889,7 +1889,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan III します)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan III します)",
     "prompt": "社長[しゃちょう]は 若[わか]い 社員[しゃいん]を 来月[らいげつ] 1か月[げつ] 東京[とうきょう]へ ＿＿＿＿ ことに しました。",
     "promptRomaji": "Shachou wa wakai shain o raigetsu ikkagetsu Toukyou e ____ koto ni shimashita.",
     "sub": "Ubah 「出張[しゅっちょう]します」 (Golongan III) ke bentuk kamus kausatif.",
@@ -1912,13 +1912,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "Kata kerja Golongan III 「します」 berubah menjadi **「させます」** (bentuk kamus: 「させる」). Jadi 出張[しゅっちょう]します → 出張[しゅっちょう]させる.",
-    "quickAnswer": "Gol. III 「します」 menjadi 「させます」 → 出張させる.",
+    "explain": "Kata kerja Golongan III 「します」 berubah menjadi 「させます」 (bentuk kamus: 「させる」). Jadi 出張[しゅっちょう]します → 出張[しゅっちょう]させる.",
+    "quickAnswer": "Gol. III 「します」 menjadi 「させます」 → 出張[しゅっちょう]させる.",
     "optionExplains": [
-      "Salah: Tidak ada sisipan し pada kausatif します (出張しさせる salah).",
-      "Salah: 出張される adalah bentuk pasif/hormat, bukan kausatif.",
-      "Benar: Gol. III します berubah langsung menjadi させる → 出張させる.",
-      "Salah: 出張できる adalah bentuk potensial ('bisa dinas')."
+      "Salah: Tidak ada sisipan し pada kausatif します (出張[しゅっちょう]しさせる salah).",
+      "Salah: 出張[しゅっちょう]される adalah bentuk pasif/hormat, bukan kausatif.",
+      "Benar: Gol. III します berubah langsung menjadi させる → 出張[しゅっちょう]させる.",
+      "Salah: 出張[しゅっちょう]できる adalah bentuk potensial ('bisa dinas')."
     ]
   },
   {
@@ -1929,7 +1929,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 使役形 (Golongan III 来ます)",
+    "badge": "Bab 48 · Bunpou 使役形[しえきけい] (Golongan III 来[き]ます)",
     "prompt": "大切[たいせつ]な 会議[かいぎ]が あるので、部長[ぶちょう]は 出張中[しゅっちょうちゅう]の ミラーさんを すぐ 本社[ほんしゃ]へ ＿＿＿＿。",
     "promptRomaji": "Taisetsu na kaigi ga aru node, buchou wa shucchouchuu no Miraa-san o sugu honsha e ____.",
     "sub": "Ubah 「来[き]ます」 (Golongan III) ke bentuk kausatif lampau.",
@@ -1952,11 +1952,11 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "Kata kerja Golongan III 「来[き]ます」 dibaca **「来[こ]させます」** (ko-sasemasu) pada bentuk kausatif, bukan ki-sasemasu.",
-    "quickAnswer": "Gol. III 「来ます」 dalam kausatif dibaca 「来[こ]させます」 (bukan ki/ku).",
+    "explain": "Kata kerja Golongan III 「来[き]ます」 dibaca 「来[こ]させます」 (ko-sasemasu) pada bentuk kausatif, bukan ki-sasemasu.",
+    "quickAnswer": "Gol. III 「来[き]ます」 dalam kausatif dibaca 「来[こ]させます」 (bukan ki/ku).",
     "optionExplains": [
-      "Benar: 来ます (Gol. III) berubah menjadi 来[こ]させます → 来[こ]させました.",
-      "Salah: Bacaan き (来[き]させました) salah karena kata kerja 来ます menjadi こ- pada bentuk kausatif.",
+      "Benar: 来[き]ます (Gol. III) berubah menjadi 来[こ]させます → 来[こ]させました.",
+      "Salah: Bacaan き (来[き]させました) salah karena kata kerja 来[き]ます menjadi こ- pada bentuk kausatif.",
       "Salah: Bacaan く (来[く]させました) adalah bacaan bentuk kamus, bukan kausatif.",
       "Salah: 来[こ]られました adalah bentuk pasif/potensial/hormat, bukan kausatif."
     ]
@@ -1969,7 +1969,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou Golongan 使役形",
+    "badge": "Bab 48 · Bunpou Golongan 使役形[しえきけい]",
     "prompt": "形[かたち]を 変[か]えた 「使役形[しえきけい]」 (misalnya 書[か]かせる・行[い]かせる) 自体[じたい]は 何[なに]グループ (Golongan) の 動詞[どうし]に なりますか。",
     "promptRomaji": "Katachi o kaeta \"shiekikei\" (misalnya kakaseru / ikaseru) jitai wa nan guruupu no doushi ni narimasu ka.",
     "sub": "Pahami sifat golongan kata kerja setelah diubah menjadi bentuk kausatif.",
@@ -1992,13 +1992,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "Semua kata kerja yang sudah diubah ke bentuk 使役形 (～せます／～させます) otomatis masuk **Golongan II**, sehingga bentuk て-nya selalu ～せて／～させて.",
-    "quickAnswer": "Semua kata kerja bentuk 使役形 (～せます／～させます) masuk Golongan II (一段).",
+    "explain": "Semua kata kerja yang sudah diubah ke bentuk 使役形[しえきけい] (～せます／～させます) otomatis masuk Golongan II, sehingga bentuk て-nya selalu ～せて／～させて.",
+    "quickAnswer": "Semua kata kerja bentuk 使役形[しえきけい] (～せます／～させます) masuk Golongan II (一段[いちだん]).",
     "optionExplains": [
-      "Salah: Bentuk 使役形 berakhiran -せる/-させる sehingga bukan lagi Golongan I.",
-      "Salah: Bentuk 使役形 mengikuti pola teratur Golongan II, bukan tidak beraturan.",
-      "Salah: 使役形 tetap merupakan kata kerja, bukan kata sifat-な.",
-      "Benar: Setiap kata kerja yang sudah diubah ke 使役形 otomatis menjadi Golongan II (bentuk-て: ～せて／～させて)."
+      "Salah: Bentuk 使役形[しえきけい] berakhiran -せる/-させる sehingga bukan lagi Golongan I.",
+      "Salah: Bentuk 使役形[しえきけい] mengikuti pola teratur Golongan II, bukan tidak beraturan.",
+      "Salah: 使役形[しえきけい] tetap merupakan kata kerja, bukan kata sifat-な.",
+      "Benar: Setiap kata kerja yang sudah diubah ke 使役形[しえきけい] otomatis menjadi Golongan II (bentuk-て: ～せて／～させて)."
     ]
   },
   {
@@ -2032,13 +2032,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "Kata kerja dasar 「行[い]きます」 bersifat intransitif (tidak memiliki objek 「を」 lain). Dalam Pola Bab 48, orang yang disuruh/diizinkan ditandai partikel **「を」**.",
+    "explain": "Kata kerja dasar 「行[い]きます」 bersifat intransitif (tidak memiliki objek 「を」 lain). Dalam Pola Bab 48, orang yang disuruh/diizinkan ditandai partikel 「を」.",
     "quickAnswer": "Verba intransitif (tanpa objek を lain): pelaku suruhan memakai 「を」.",
     "optionExplains": [
-      "Salah: Partikel が menandai subjek penyuruh (山田さんは), bukan anak yang disuruh.",
+      "Salah: Partikel が menandai subjek penyuruh (山田[やまだ]さんは), bukan anak yang disuruh.",
       "Salah: Partikel で menandai tempat atau alat, bukan pelaku kausatif.",
-      "Benar: 行きます intransitif tanpa objek を lain, sehingga pelaku (娘) ditandai partikel を.",
-      "Salah: Partikel へ sudah menandai arah tujuan (塾へ), tidak dipakai untuk 娘."
+      "Benar: 行[い]きます intransitif tanpa objek を lain, sehingga pelaku (娘[むすめ]) ditandai partikel を.",
+      "Salah: Partikel へ sudah menandai arah tujuan (塾[じゅく]へ), tidak dipakai untuk 娘[むすめ]."
     ]
   },
   {
@@ -2072,13 +2072,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "出張[しゅっちょう]します tidak memiliki objek 「を」 di dalam kalimat, sehingga orang yang ditugaskan (田中[たなか]さん) ditandai partikel **「を」**.",
-    "quickAnswer": "「出張します」 tanpa objek を lain → orang yang ditugaskan memakai 「を」.",
+    "explain": "出張[しゅっちょう]します tidak memiliki objek 「を」 di dalam kalimat, sehingga orang yang ditugaskan (田中[たなか]さん) ditandai partikel 「を」.",
+    "quickAnswer": "「出張[しゅっちょう]します」 tanpa objek を lain → orang yang ditugaskan memakai 「を」.",
     "optionExplains": [
       "Salah: Partikel で tidak menandai orang yang ditugaskan dalam kalimat kausatif.",
-      "Benar: Karena 出張します intransitif tanpa objek を, orang yang disuruh memakai partikel を.",
+      "Benar: Karena 出張[しゅっちょう]します intransitif tanpa objek を, orang yang disuruh memakai partikel を.",
       "Salah: Partikel から berarti 'dari', tidak cocok untuk menandai Tanaka sebagai objek kausatif.",
-      "Salah: Partikel へ menandai tempat tujuan (大阪支店へ), bukan orangnya."
+      "Salah: Partikel へ menandai tempat tujuan (大阪支店[おおさかしてん]へ), bukan orangnya."
     ]
   },
   {
@@ -2112,13 +2112,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "遊[あそ]びます adalah kata kerja intransitif (tidak ada objek 「を」 lain), maka anak yang dibiarkan bermain ditandai partikel **「を」**.",
-    "quickAnswer": "Verba intransitif 「遊びます」 → anak yang diizinkan bermain memakai 「を」.",
+    "explain": "遊[あそ]びます adalah kata kerja intransitif (tidak ada objek 「を」 lain), maka anak yang dibiarkan bermain ditandai partikel 「を」.",
+    "quickAnswer": "Verba intransitif 「遊[あそ]びます」 → anak yang diizinkan bermain memakai 「を」.",
     "optionExplains": [
       "Salah: Partikel が menandai subjek utama kalimat, bukan anak yang diizinkan bermain.",
-      "Salah: Partikel で sudah dipakai untuk lokasi bermain (公園で).",
+      "Salah: Partikel で sudah dipakai untuk lokasi bermain (公園[こうえん]で).",
       "Salah: Partikel と berarti 'bersama', mengubah makna menjadi bermain bersama anak.",
-      "Benar: 遊びます intransitif (tidak ada objek を), sehingga 子ども ditandai partikel を."
+      "Benar: 遊[あそ]びます intransitif (tidak ada objek を), sehingga 子[こ]ども ditandai partikel を."
     ]
   },
   {
@@ -2132,7 +2132,7 @@ window.MNN_N4_BANK[48] = [
     "badge": "Bab 48 · Bunpou Partikel を (Intransitif)",
     "prompt": "コーチは 試合[しあい]の 前[まえ]に 選手[せんしゅ] ＿＿＿＿ グラウンドの 周[まわ]りを 10周[しゅう] 走[はし]らせました。",
     "promptRomaji": "Koochi wa shiai no mae ni senshu ____ guraundo no mawari o jusshuu hashirasemashita.",
-    "sub": "Pilih partikel untuk 「選手」 saat disuruh berlari? Tunggu—perhatikan 「周りを」 di kalimat ini!",
+    "sub": "Pilih partikel untuk 「選手[せんしゅ]」 saat disuruh berlari? Tunggu—perhatikan 「周[まわ]りを」 di kalimat ini!",
     "options": [
       {
         "jp": "に",
@@ -2152,10 +2152,10 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "Jebakan tingkat tinggi! Meskipun 「走[はし]ります」 kata kerja gerak, kalimat ini SUDAH memiliki 「グラウンドの 周[まわ]り **を**」! Karena 「を」 tidak boleh muncul dua kali dalam satu klausa, pelaku suruhan (選手[せんしゅ]) WAJIB memakai **「に」**!",
-    "quickAnswer": "Sudah ada 「周りを」 dalam klausa → hindari を ganda dengan memakai 「に」!",
+    "explain": "Jebakan tingkat tinggi! Meskipun 「走[はし]ります」 kata kerja gerak, kalimat ini SUDAH memiliki 「グラウンドの 周[まわ]り を」! Karena 「を」 tidak boleh muncul dua kali dalam satu klausa, pelaku suruhan (選手[せんしゅ]) WAJIB memakai 「に」!",
+    "quickAnswer": "Sudah ada 「周[まわ]りを」 dalam klausa → hindari を ganda dengan memakai 「に」!",
     "optionExplains": [
-      "Benar: Karena sudah ada 「グラウンドの 周りを」, pelaku (選手) wajib memakai に agar tidak double を.",
+      "Benar: Karena sudah ada 「グラウンドの 周[まわ]りを」, pelaku (選手[せんしゅ]) wajib memakai に agar tidak double を.",
       "Salah: Partikel で tidak menandai pelaku yang disuruh berlari.",
       "Salah: Partikel が menandai subjek penyuruh (コーチ), bukan para atlet.",
       "Salah: Partikel へ menandai arah tempat, bukan pelaku kausatif."
@@ -2172,7 +2172,7 @@ window.MNN_N4_BANK[48] = [
     "badge": "Bab 48 · Bunpou Partikel を (Intransitif)",
     "prompt": "おもしろい お じいさんの 話[はなし]は、いつも 家族[かぞく]みんな ＿＿＿＿ 笑[わら]わせます。",
     "promptRomaji": "Omoshiroi ojiisan no hanashi wa, itsumo kazoku minna ____ warawasemasu.",
-    "sub": "Pilih partikel yang tepat untuk 「家族みんな」 pada kata kerja intransitif 「笑[わら]わせます」.",
+    "sub": "Pilih partikel yang tepat untuk 「家族[かぞく]みんな」 pada kata kerja intransitif 「笑[わら]わせます」.",
     "options": [
       {
         "jp": "が",
@@ -2192,11 +2192,11 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "笑[わら]います adalah kata kerja intransitif tanpa objek 「を」 lain, sehingga 「家族[かぞく]みんな **を** 笑[わら]わせます」.",
-    "quickAnswer": "Intransitif 「笑います」 tanpa objek を → 「家族みんなを 笑わせます」.",
+    "explain": "笑[わら]います adalah kata kerja intransitif tanpa objek 「を」 lain, sehingga 「家族[かぞく]みんな を 笑[わら]わせます」.",
+    "quickAnswer": "Intransitif 「笑[わら]います」 tanpa objek を → 「家族[かぞく]みんなを 笑[わら]わせます」.",
     "optionExplains": [
-      "Salah: Partikel が menandai subjek penyebab tawa (おもしろい話), bukan keluarga yang tertawa.",
-      "Benar: 笑います intransitif tanpa objek を lain → 家族みんなを 笑わせます.",
+      "Salah: Partikel が menandai subjek penyebab tawa (おもしろい話[はなし]), bukan keluarga yang tertawa.",
+      "Benar: 笑[わら]います intransitif tanpa objek を lain → 家族[かぞく]みんなを 笑[わら]わせます.",
       "Salah: Partikel で tidak menandai orang yang dibuat tertawa.",
       "Salah: Partikel から berarti 'dari', tidak sesuai struktur kausatif."
     ]
@@ -2212,7 +2212,7 @@ window.MNN_N4_BANK[48] = [
     "badge": "Bab 48 · Bunpou Partikel に (Transitif)",
     "prompt": "先生[せんせい]は 生徒[せいと] ＿＿＿＿ 黒板[こくばん]に 漢字[かんじ]を 書[か]かせました。",
     "promptRomaji": "Sensei wa seito ____ kokuban ni kanji o kakasemashita.",
-    "sub": "Pilih partikel untuk pelaku suruhan karena sudah ada objek 「漢字を」.",
+    "sub": "Pilih partikel untuk pelaku suruhan karena sudah ada objek 「漢字[かんじ]を」.",
     "options": [
       {
         "jp": "を",
@@ -2232,13 +2232,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "Karena 「漢字[かんじ] **を**」 sudah menjadi objek 「を」 dari 「書[か]きます」, orang yang disuruh (生徒[せいと]) wajib ditandai partikel **「に」** (bukan 「を」 ganda).",
-    "quickAnswer": "Transitif dengan 「漢字を」 → pelaku suruhan (生徒) wajib memakai 「に」.",
+    "explain": "Karena 「漢字[かんじ] を」 sudah menjadi objek 「を」 dari 「書[か]きます」, orang yang disuruh (生徒[せいと]) wajib ditandai partikel 「に」 (bukan 「を」 ganda).",
+    "quickAnswer": "Transitif dengan 「漢字[かんじ]を」 → pelaku suruhan (生徒[せいと]) wajib memakai 「に」.",
     "optionExplains": [
-      "Salah: Memakai を akan menyebabkan partikel を ganda bersama 漢字を.",
+      "Salah: Memakai を akan menyebabkan partikel を ganda bersama 漢字[かんじ]を.",
       "Salah: Partikel で tidak menandai pelaku yang disuruh menulis.",
-      "Benar: Karena 漢字を sudah memakai を, pelaku suruhan (生徒) wajib memakai に.",
-      "Salah: Partikel が menandai subjek penyuruh (先生), bukan murid."
+      "Benar: Karena 漢字[かんじ]を sudah memakai を, pelaku suruhan (生徒[せいと]) wajib memakai に.",
+      "Salah: Partikel が menandai subjek penyuruh (先生[せんせい]), bukan murid."
     ]
   },
   {
@@ -2252,7 +2252,7 @@ window.MNN_N4_BANK[48] = [
     "badge": "Bab 48 · Bunpou Partikel に (Transitif)",
     "prompt": "医者[いしゃ]は 患者[かんじゃ] ＿＿＿＿ 毎日[まいにち] 温[あたた]かい お 湯[ゆ]を 飲[の]ませました。",
     "promptRomaji": "Isha wa kanja ____ mainichi atatakai oyu o nomasemashita.",
-    "sub": "Pilih partikel yang benar untuk 「患者」 dalam kalimat kausatif transitif.",
+    "sub": "Pilih partikel yang benar untuk 「患者[かんじゃ]」 dalam kalimat kausatif transitif.",
     "options": [
       {
         "jp": "に",
@@ -2272,11 +2272,11 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "飲[の]みます sudah memiliki objek 「お 湯[ゆ] **を**」, sehingga orang yang disuruh/dianjurkan minum ditandai partikel **「に」**.",
-    "quickAnswer": "Sudah ada objek 「お湯を」 → pasien (患者) ditandai partikel 「に」.",
+    "explain": "飲[の]みます sudah memiliki objek 「お 湯[ゆ] を」, sehingga orang yang disuruh/dianjurkan minum ditandai partikel 「に」.",
+    "quickAnswer": "Sudah ada objek 「お湯[ゆ]を」 → pasien (患者[かんじゃ]) ditandai partikel 「に」.",
     "optionExplains": [
-      "Benar: Karena 飲みます memiliki objek 「お湯を」, pelaku kausatif (患者) memakai に.",
-      "Salah: Memakai を pada 患者 melanggar larangan partikel を ganda dalam satu klausa.",
+      "Benar: Karena 飲[の]みます memiliki objek 「お湯[ゆ]を」, pelaku kausatif (患者[かんじゃ]) memakai に.",
+      "Salah: Memakai を pada 患者[かんじゃ] melanggar larangan partikel を ganda dalam satu klausa.",
       "Salah: Partikel へ menandai arah tempat, bukan pasien yang disuruh minum.",
       "Salah: Partikel で tidak menandai pelaku kausatif."
     ]
@@ -2292,7 +2292,7 @@ window.MNN_N4_BANK[48] = [
     "badge": "Bab 48 · Bunpou Partikel に (Transitif)",
     "prompt": "母[はは]は 妹[いもうと] ＿＿＿＿ 自分[じぶん]の 部屋[へや]を 掃除[そうじ]させました。",
     "promptRomaji": "Haha wa imouto ____ jibun no heya o souji sasemashita.",
-    "sub": "Pilih partikel untuk 「妹」 ketika kata kerja transitif memiliki objek 「部屋を」.",
+    "sub": "Pilih partikel untuk 「妹[いもうと]」 ketika kata kerja transitif memiliki objek 「部屋[へや]を」.",
     "options": [
       {
         "jp": "を",
@@ -2312,12 +2312,12 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "掃除[そうじ]します memiliki objek 「部屋[へや] **を**」, maka orang yang disuruh membersihkan memakai partikel **「に」**.",
-    "quickAnswer": "Sudah ada objek 「部屋を」 → pelaku suruhan (妹) memakai 「に」.",
+    "explain": "掃除[そうじ]します memiliki objek 「部屋[へや] を」, maka orang yang disuruh membersihkan memakai partikel 「に」.",
+    "quickAnswer": "Sudah ada objek 「部屋[へや]を」 → pelaku suruhan (妹[いもうと]) memakai 「に」.",
     "optionExplains": [
-      "Salah: Memakai を akan menimbulkan を ganda bersama 部屋を.",
-      "Benar: 掃除します sudah berobjek 部屋を, sehingga 妹 ditandai partikel に.",
-      "Salah: Partikel が menandai subjek penyuruh (母), bukan adik.",
+      "Salah: Memakai を akan menimbulkan を ganda bersama 部屋[へや]を.",
+      "Benar: 掃除[そうじ]します sudah berobjek 部屋[へや]を, sehingga 妹[いもうと] ditandai partikel に.",
+      "Salah: Partikel が menandai subjek penyuruh (母[はは]), bukan adik.",
       "Salah: Partikel と berarti 'bersama adik', bukan menyuruh adik."
     ]
   },
@@ -2332,7 +2332,7 @@ window.MNN_N4_BANK[48] = [
     "badge": "Bab 48 · Bunpou Partikel に (Transitif)",
     "prompt": "課長[かちょう]は 新人[しんじん] ＿＿＿＿ 取引先[とりひきさき]へ 書類[しょるい]を 届[とど]けさせました。",
     "promptRomaji": "Kachou wa shinjin ____ torihikisaki e shorui o todokesasemashita.",
-    "sub": "Pilih partikel untuk 「新人」 pada kata kerja transitif 「届[とど]けます」.",
+    "sub": "Pilih partikel untuk 「新人[しんじん]」 pada kata kerja transitif 「届[とど]けます」.",
     "options": [
       {
         "jp": "を",
@@ -2352,13 +2352,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "届[とど]けます adalah kata kerja transitif yang sudah memakai 「書類[しょるい] **を**」, sehingga pelaku suruhan (新人[しんじん]) ditandai **「に」**.",
-    "quickAnswer": "Transitif dengan 「書類を」 → pelaku suruhan (新人) memakai 「に」.",
+    "explain": "届[とど]けます adalah kata kerja transitif yang sudah memakai 「書類[しょるい] を」, sehingga pelaku suruhan (新人[しんじん]) ditandai 「に」.",
+    "quickAnswer": "Transitif dengan 「書類[しょるい]を」 → pelaku suruhan (新人[しんじん]) memakai 「に」.",
     "optionExplains": [
-      "Salah: Memakai を memicu partikel を ganda bersama 書類を.",
-      "Salah: Partikel が menandai subjek penyuruh (課長), bukan karyawan baru.",
+      "Salah: Memakai を memicu partikel を ganda bersama 書類[しょるい]を.",
+      "Salah: Partikel が menandai subjek penyuruh (課長[かちょう]), bukan karyawan baru.",
       "Salah: Partikel で tidak menandai orang yang disuruh mengantar.",
-      "Benar: Karena sudah ada objek 書類を, pelaku suruhan (新人) memakai に."
+      "Benar: Karena sudah ada objek 書類[しょるい]を, pelaku suruhan (新人[しんじん]) memakai に."
     ]
   },
   {
@@ -2392,12 +2392,12 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "運[はこ]びます mempunyai objek 「料理[りょうり] **を**」, sehingga pekerja paruh waktu yang disuruh mengantar ditandai **「に」**.",
-    "quickAnswer": "Transitif dengan 「料理を」 → pelaku suruhan (アルバイト) memakai 「に」.",
+    "explain": "運[はこ]びます mempunyai objek 「料理[りょうり] を」, sehingga pekerja paruh waktu yang disuruh mengantar ditandai 「に」.",
+    "quickAnswer": "Transitif dengan 「料理[りょうり]を」 → pelaku suruhan (アルバイト) memakai 「に」.",
     "optionExplains": [
-      "Salah: Memakai を akan bertabrakan dengan 料理を (を ganda).",
+      "Salah: Memakai を akan bertabrakan dengan 料理[りょうり]を (を ganda).",
       "Salah: Partikel で tidak dipakai untuk orang yang disuruh mengantar makanan.",
-      "Benar: 運びます berobjek 料理を, maka pekerja paruh waktu (アルバイト) memakai に.",
+      "Benar: 運[はこ]びます berobjek 料理[りょうり]を, maka pekerja paruh waktu (アルバイト) memakai に.",
       "Salah: Partikel へ menandai arah tujuan, bukan pelaku suruhan."
     ]
   },
@@ -2432,13 +2432,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "Kalimat ke-4 benar keduanya: 「行[い]かせます」 (intransitif tanpa objek を) memakai 「弟[おとうと] **を**」, dan 「飲[の]ませます」 (transitif dengan 牛乳[ぎゅうにゅう] **を**) memakai 「弟[おとうと] **に**」.",
-    "quickAnswer": "Intransitif pakai 「を」 (弟を 行かせました); transitif pakai 「に」 (弟に 飲ませました).",
+    "explain": "Kalimat ke-4 benar keduanya: 「行[い]かせます」 (intransitif tanpa objek を) memakai 「弟[おとうと] を」, dan 「飲[の]ませます」 (transitif dengan 牛乳[ぎゅうにゅう] を) memakai 「弟[おとうと] に」.",
+    "quickAnswer": "Intransitif pakai 「を」 (弟[おとうと]を 行[い]かせました); transitif pakai 「に」 (弟[おとうと]に 飲[の]ませました).",
     "optionExplains": [
-      "Salah: 生徒を 作文を mengandung partikel を ganda (seharusnya 生徒に).",
-      "Salah: 「友達に 笑わせました」 keliru; 笑います intransitif sehingga seharusnya 友達を (dan subjek tidak jelas).",
-      "Salah: 買い物を 行かせました salah partikel tujuan (seharusnya 買い物に 行かせました).",
-      "Benar: 弟を 塾へ 行かせました (intransitif) dan 弟に 牛乳を 飲ませました (transitif) keduanya tepat."
+      "Salah: 生徒[せいと]を 作文[さくぶん]を mengandung partikel を ganda (seharusnya 生徒[せいと]に).",
+      "Salah: 「友達[ともだち]に 笑[わら]わせました」 keliru; 笑[わら]います intransitif sehingga seharusnya 友達[ともだち]を (dan subjek tidak jelas).",
+      "Salah: 買[か]い物[もの]を 行[い]かせました salah partikel tujuan (seharusnya 買[か]い物[もの]に 行[い]かせました).",
+      "Benar: 弟[おとうと]を 塾[じゅく]へ 行[い]かせました (intransitif) dan 弟[おとうと]に 牛乳[ぎゅうにゅう]を 飲[の]ませました (transitif) keduanya tepat."
     ]
   },
   {
@@ -2449,10 +2449,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou Makna 強制 (Menyuruh)",
+    "badge": "Bab 48 · Bunpou Makna 強制[きょうせい] (Menyuruh)",
     "prompt": "子[こ]どもは ピーマンが 嫌[きら]いですが、母[はは]は 体[からだ]に いいから 毎日[まいにち] 子[こ]どもに ピーマンを 食[た]べさせます。\nこの 「食[た]べさせます」 の 意味[いみ]に もっとも 近[ちか]いのは どれですか。",
     "promptRomaji": "Kodomo wa piiman ga kirai desu ga, haha wa karada ni ii kara mainichi kodomo ni piiman o tabesasemasu.\nKono \"tabesasemasu\" no imi ni mottomo chikai no wa dore desu ka.",
-    "sub": "Bedakan makna kausatif menyuruh/memaksa (強制) vs mengizinkan (許可).",
+    "sub": "Bedakan makna kausatif menyuruh/memaksa (強制[きょうせい]) vs mengizinkan (許可[きょか]).",
     "options": [
       {
         "jp": "Ibu menyuruh / membuat anak makan paprika meski anak tidak suka",
@@ -2472,12 +2472,12 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "Ketika pihak yang dikenai aksi tidak menginginkannya (嫌[きら]い), bentuk 使役形 bermakna **menyuruh/memaksa (強制)**.",
-    "quickAnswer": "Objek tidak suka (嫌い) → kausatif bermakna menyuruh/memaksa (強制).",
+    "explain": "Ketika pihak yang dikenai aksi tidak menginginkannya (嫌[きら]い), bentuk 使役形[しえきけい] bermakna menyuruh/memaksa (強制[きょうせい]).",
+    "quickAnswer": "Objek tidak suka (嫌[きら]い) → kausatif bermakna menyuruh/memaksa (強制[きょうせい]).",
     "optionExplains": [
-      "Benar: Karena anak tidak menyukai paprika (嫌い), 食べさせます bermakna menyuruh/membuat anak memakannya.",
-      "Salah: Makna izin (許可) tidak cocok dengan konteks anak membenci paprika.",
-      "Salah: Kalimat ini subjeknya ibu (母は), bukan anak yang memohon izin.",
+      "Benar: Karena anak tidak menyukai paprika (嫌[きら]い), 食[た]べさせます bermakna menyuruh/membuat anak memakannya.",
+      "Salah: Makna izin (許可[きょか]) tidak cocok dengan konteks anak membenci paprika.",
+      "Salah: Kalimat ini subjeknya ibu (母[はは]は), bukan anak yang memohon izin.",
       "Salah: Tidak ada makna ibu memakan diam-diam dalam bentuk kausatif."
     ]
   },
@@ -2489,7 +2489,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou Makna 許可 (Mengizinkan)",
+    "badge": "Bab 48 · Bunpou Makna 許可[きょか] (Mengizinkan)",
     "prompt": "娘[むすめ]が 「どうしても 日本[にほん]で 勉強[べんきょう]したい」 と 言[い]うので、両親[りょうしん]は 娘[むすめ]を 留学[りゅうがく]させる ことに しました。\nここでの 「留学[りゅうがく]させる」 の 意味[いみ]は どれですか。",
     "promptRomaji": "Musume ga \"doushite mo Nihon de benkyoushitai\" to iu node, ryoushin wa musume o ryuugakusaseru koto ni shimashita.\nKoko de no \"ryuugakusaseru\" no imi wa dore desu ka.",
     "sub": "Pahami makna kausatif ketika pihak kedua memang menginginkan aksi tersebut.",
@@ -2512,13 +2512,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "Karena sang putri sendiri ingin pergi (勉強[べんきょう]したい), maka 「留学[りゅうがく]させる」 di sini bermakna **mengizinkan / memberi izin (許可)**.",
-    "quickAnswer": "Pihak kedua menginginkan (勉強したい) → kausatif bermakna mengizinkan (許可).",
+    "explain": "Karena sang putri sendiri ingin pergi (勉強[べんきょう]したい), maka 「留学[りゅうがく]させる」 di sini bermakna mengizinkan / memberi izin (許可[きょか]).",
+    "quickAnswer": "Pihak kedua menginginkan (勉強[べんきょう]したい) → kausatif bermakna mengizinkan (許可[きょか]).",
     "optionExplains": [
       "Salah: Sang putri sendiri ingin sekali belajar di Jepang, jadi bukan paksaan.",
-      "Benar: Ketika anak menginginkannya, 留学させる bermakna orang tua mengizinkannya belajar di Jepang.",
+      "Benar: Ketika anak menginginkannya, 留学[りゅうがく]させる bermakna orang tua mengizinkannya belajar di Jepang.",
       "Salah: Bentuknya kausatif positif, bukan melarang anak pergi.",
-      "Salah: Kausatif 留学させる bukan berarti orang tua menggantikan posisi anak."
+      "Salah: Kausatif 留学[りゅうがく]させる bukan berarti orang tua menggantikan posisi anak."
     ]
   },
   {
@@ -2529,7 +2529,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 許可 (～させて くれました)",
+    "badge": "Bab 48 · Bunpou 許可[きょか] (～させて くれました)",
     "prompt": "私[わたし]の 両親[りょうしん]は、私[わたし]が 好[す]きな 道[みち]へ 進[すす]みたいと 言[い]った とき、反対[はんたい]しないで 自由[じゆう]に ＿＿＿＿。",
     "promptRomaji": "Watashi no ryoushin wa, watashi ga suki na michi e susumitai to itta toki, hantaishinaide jiyuu ni ____.",
     "sub": "Pilih ungkapan kausatif + pemberi bantuan ('orang tua mengizinkan saya memilih jalan yang saya sukai').",
@@ -2553,12 +2553,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "「選[えら]ばせて くれました」 menggabungkan kausatif izin + くれました: '(orang tua) bermurah hati mengizinkan saya memilih dengan bebas'.",
-    "quickAnswer": "「V-使役て + くれました」 = (orang lain) bermurah hati mengizinkan saya.",
+    "quickAnswer": "「V-使役[しえき]て + くれました」 = (orang lain) bermurah hati mengizinkan saya.",
     "optionExplains": [
-      "Salah: 選ばれました adalah bentuk pasif ('dipilih'), tidak bermakna mengizinkan.",
-      "Salah: 選んでいただきました berarti '(orang tua) memilihkan untuk saya', bukan mengizinkan saya memilih.",
-      "Benar: 選ばせて くれました berarti orang tua bermurah hati mengizinkan saya memilih dengan bebas.",
-      "Salah: 選びたくなりました berarti '(saya) menjadi ingin memilih', tidak cocok dengan subjek 両親は."
+      "Salah: 選[えら]ばれました adalah bentuk pasif ('dipilih'), tidak bermakna mengizinkan.",
+      "Salah: 選[えら]んでいただきました berarti '(orang tua) memilihkan untuk saya', bukan mengizinkan saya memilih.",
+      "Benar: 選[えら]ばせて くれました berarti orang tua bermurah hati mengizinkan saya memilih dengan bebas.",
+      "Salah: 選[えら]びたくなりました berarti '(saya) menjadi ingin memilih', tidak cocok dengan subjek 両親[りょうしん]は."
     ]
   },
   {
@@ -2569,7 +2569,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 強制 (Atasan ke Bawahan)",
+    "badge": "Bab 48 · Bunpou 強制[きょうせい] (Atasan ke Bawahan)",
     "prompt": "レポートに 間違[まちが]いが 多[おお]かったので、部長[ぶちょう]は 社員[しゃいん]に もう一度[いちど] レポートを ＿＿＿＿。",
     "promptRomaji": "Repooto ni machigai ga ookatta node, buchou wa shain ni mou ichido repooto o ____.",
     "sub": "Pilih kata kerja kausatif untuk 'menyuruh karyawan memperbaiki laporan'.",
@@ -2593,12 +2593,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "書[か]き直[なお]します (Golongan I) → 書[か]き直[なお]させました ('Pak Kabag menyuruh karyawan menulis ulang laporan').",
-    "quickAnswer": "「書き直します」 (Gol. I) → kausatif lampau 「書き直させました」.",
+    "quickAnswer": "「書[か]き直[なお]します」 (Gol. I) → kausatif lampau 「書[か]き直[なお]させました」.",
     "optionExplains": [
-      "Benar: 書き直します (Gol. I) → 書き直させました ('menyuruh menulis ulang').",
-      "Salah: 書き直されました adalah bentuk pasif/hormat, bukan kausatif menyuruh bawahan.",
-      "Salah: Gol. I tidak disisipi bentuk-ます (書き直しさせました salah).",
-      "Salah: 書き直せていただきました terbalik: itu berarti meminta izin agar kita yang memperbaiki."
+      "Benar: 書[か]き直[なお]します (Gol. I) → 書[か]き直[なお]させました ('menyuruh menulis ulang').",
+      "Salah: 書[か]き直[なお]されました adalah bentuk pasif/hormat, bukan kausatif menyuruh bawahan.",
+      "Salah: Gol. I tidak disisipi bentuk-ます (書[か]き直[なお]しさせました salah).",
+      "Salah: 書[か]き直[なお]せていただきました terbalik: itu berarti meminta izin agar kita yang memperbaiki."
     ]
   },
   {
@@ -2633,12 +2633,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "Subjek 「部長[ぶちょう]は」 adalah pihak yang menyuruh/mengizinkan, sedangkan 「佐藤[さとう]さんに」 adalah orang yang benar-benar menyetir mobil.",
-    "quickAnswer": "Dalam 「Aは Bに Vさせる」, A penyuruh dan B (佐藤さん) pelaku aksi V.",
+    "quickAnswer": "Dalam 「Aは Bに Vさせる」, A penyuruh dan B (佐藤[さとう]さん) pelaku aksi V.",
     "optionExplains": [
-      "Salah: 部長 adalah pihak yang menyuruh/mengizinkan, bukan yang menyetir.",
+      "Salah: 部長[ぶちょう] adalah pihak yang menyuruh/mengizinkan, bukan yang menyetir.",
       "Salah: Perusahaan mobil tidak disebut dalam kalimat ini.",
-      "Salah: Pembicara (私) tidak terlibat dalam kalimat ini.",
-      "Benar: 佐藤さんに menandai orang yang benar-benar melakukan aksi menyetir mobil."
+      "Salah: Pembicara (私[わたし]) tidak terlibat dalam kalimat ini.",
+      "Benar: 佐藤[さとう]さんに menandai orang yang benar-benar melakukan aksi menyetir mobil."
     ]
   },
   {
@@ -2649,7 +2649,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou Kontras 使役 vs 受身",
+    "badge": "Bab 48 · Bunpou Kontras 使役[しえき] vs 受身[うけみ]",
     "prompt": "「姉[あね]は 弟[おとうと]に 自分[じぶん]の ケーキを 食[た]べられました。」と 「姉[あね]は 弟[おとうと]に 自分[じぶん]の ケーキを 食[た]べさせました。」 の 違[ちが]いで 正[ただ]しいのは どれですか。",
     "promptRomaji": "\"Ane wa otouto ni jibun no keeki o taberaremashita.\" to \"Ane wa otouto ni jibun no keeki o tabesasemashita.\" no chigai de tadashii no wa dore desu ka.",
     "sub": "Bedakan bentuk pasif merugikan (Bab 37) dengan bentuk kausatif (Bab 48).",
@@ -2659,26 +2659,26 @@ window.MNN_N4_BANK[48] = [
         "romaji": "Keduanya berarti kakak menyuruh adik memakan kuenya"
       },
       {
-        "jp": "食べられました = adik membuatkan kue untuk kakak",
+        "jp": "食[た]べられました = adik membuatkan kue untuk kakak",
         "romaji": "taberaremashita = adik membuatkan kue untuk kakak"
       },
       {
-        "jp": "食べられました = kakak kesal kuenya dimakan adik; 食べさせました = kakak menyuruh/mengizinkan adik memakan kuenya",
+        "jp": "食[た]べられました = kakak kesal kuenya dimakan adik; 食[た]べさせました = kakak menyuruh/mengizinkan adik memakan kuenya",
         "romaji": "taberaremashita = kakak kesal kuenya dimakan adik; tabesasemashita = kakak menyuruh/mengizinkan adik memakan kuenya"
       },
       {
-        "jp": "食べさせました = adik mencuri kue tanpa izin kakak",
+        "jp": "食[た]べさせました = adik mencuri kue tanpa izin kakak",
         "romaji": "tabesasemashita = adik mencuri kue tanpa izin kakak"
       }
     ],
     "answer": 2,
-    "explain": "食[た]べられました (受身形, Bab 37) menyatakan pihak 「は」 dirugikan oleh aksi adik tanpa izin; 食[た]べさせました (使役形, Bab 48) berarti kakak yang menyuruh atau mengizinkan adik makan kue itu.",
-    "quickAnswer": "「食べられました」 = pasif dirugikan; 「食べさせました」 = kausatif menyuruh/mengizinkan.",
+    "explain": "食[た]べられました (受身形[うけみけい], Bab 37) menyatakan pihak 「は」 dirugikan oleh aksi adik tanpa izin; 食[た]べさせました (使役形[しえきけい], Bab 48) berarti kakak yang menyuruh atau mengizinkan adik makan kue itu.",
+    "quickAnswer": "「食[た]べられました」 = pasif dirugikan; 「食[た]べさせました」 = kausatif menyuruh/mengizinkan.",
     "optionExplains": [
-      "Salah: 食べられました adalah bentuk pasif (受身形), bukan menyuruh.",
-      "Salah: Tidak ada makna membuatkan kue pada kalimat pasif 食べられました.",
-      "Benar: 食べられました menyatakan kakak dirugikan (kue dimakan adik), sedangkan 食べさせました kakak menyuruh/mengizinkan.",
-      "Salah: 食べさせました adalah tindakan penyuruhan/izin dari kakak, bukan pencurian oleh adik."
+      "Salah: 食[た]べられました adalah bentuk pasif (受身形[うけみけい]), bukan menyuruh.",
+      "Salah: Tidak ada makna membuatkan kue pada kalimat pasif 食[た]べられました.",
+      "Benar: 食[た]べられました menyatakan kakak dirugikan (kue dimakan adik), sedangkan 食[た]べさせました kakak menyuruh/mengizinkan.",
+      "Salah: 食[た]べさせました adalah tindakan penyuruhan/izin dari kakak, bukan pencurian oleh adik."
     ]
   },
   {
@@ -2689,7 +2689,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou V-使役て いただけませんか",
+    "badge": "Bab 48 · Bunpou V-使役[しえき]て いただけませんか",
     "prompt": "熱[ねつ]が あって 頭[あたま]が 痛[いた]いので、今日[きょう]は 少[すこ]し 早[はや]く ＿＿＿＿。",
     "promptRomaji": "Netsu ga atte atama ga itai node, kyou wa sukoshi hayaku ____.",
     "sub": "Pilih permohonan izin sangat sopan ('bolehkah saya diizinkan pulang lebih awal?').",
@@ -2713,12 +2713,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "Karena pembicara sendiri yang ingin pulang (bukan menyuruh atasan pulang!), pakai bentuk kausatif 「帰[かえ]らせて いただけませんか」. Ingat 「帰[かえ]ります」 adalah Golongan I → 帰[かえ]らせて.",
-    "quickAnswer": "Mohon izin pulang cepat: 「帰らせて いただけませんか」 (帰ります = Gol. I).",
+    "quickAnswer": "Mohon izin pulang cepat: 「帰[かえ]らせて いただけませんか」 (帰[かえ]ります = Gol. I).",
     "optionExplains": [
-      "Salah: 帰っていただけませんか artinya justru menyuruh/meminta atasan yang pulang lebih awal.",
-      "Benar: Mohon izin untuk diri sendiri memakai V-使役て + いただけませんか → 帰らせていただけませんか.",
-      "Salah: 帰ります adalah Gol. I (bukan Gol. II), jadi tidak bisa menjadi 帰させて.",
-      "Salah: 帰られていただけませんか memakai bentuk pasif, bukan kausatif."
+      "Salah: 帰[かえ]っていただけませんか artinya justru menyuruh/meminta atasan yang pulang lebih awal.",
+      "Benar: Mohon izin untuk diri sendiri memakai V-使役[しえき]て + いただけませんか → 帰[かえ]らせていただけませんか.",
+      "Salah: 帰[かえ]ります adalah Gol. I (bukan Gol. II), jadi tidak bisa menjadi 帰[かえ]させて.",
+      "Salah: 帰[かえ]られていただけませんか memakai bentuk pasif, bukan kausatif."
     ]
   },
   {
@@ -2729,7 +2729,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou V-使役て いただけませんか",
+    "badge": "Bab 48 · Bunpou V-使役[しえき]て いただけませんか",
     "prompt": "すみません、私[わたし]の パソコンが 壊[こわ]れて しまったので、ちょっと こちらの パソコンを ＿＿＿＿。",
     "promptRomaji": "Sumimasen, watashi no pasokon ga kowarete shimatta node, chotto kochira no pasokon o ____.",
     "sub": "Pilih permohonan izin sopan ('bolehkah saya diizinkan memakai komputer ini?').",
@@ -2752,13 +2752,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "使[つか]います (Golongan I berakhiran -い) berubah ke kausatif て menjadi **使[つか]わせて** + いただけませんか ('bolehkah saya diizinkan memakai').",
-    "quickAnswer": "Mohon izin memakai: 「使わせて いただけませんか」 (使います -い → わ).",
+    "explain": "使[つか]います (Golongan I berakhiran -い) berubah ke kausatif て menjadi 使[つか]わせて + いただけませんか ('bolehkah saya diizinkan memakai').",
+    "quickAnswer": "Mohon izin memakai: 「使[つか]わせて いただけませんか」 (使[つか]います -い → わ).",
     "optionExplains": [
-      "Benar: 使います (Gol. I -い) → 使わせて いただけませんか ('bolehkah saya izin memakai?').",
-      "Salah: 使っていただけませんか berarti meminta lawan bicara yang memakai komputer tersebut.",
-      "Salah: Konjugasi Gol. I akhiran -い berubah ke わ, bukan あ (使あせて salah).",
-      "Salah: 使させていただけませんか keliru memakai pola Gol. II."
+      "Benar: 使[つか]います (Gol. I -い) → 使[つか]わせて いただけませんか ('bolehkah saya izin memakai?').",
+      "Salah: 使[つか]っていただけませんか berarti meminta lawan bicara yang memakai komputer tersebut.",
+      "Salah: Konjugasi Gol. I akhiran -い berubah ke わ, bukan あ (使[つか]あせて salah).",
+      "Salah: 使[つか]させていただけませんか keliru memakai pola Gol. II."
     ]
   },
   {
@@ -2769,7 +2769,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou V-使役て いただけませんか",
+    "badge": "Bab 48 · Bunpou V-使役[しえき]て いただけませんか",
     "prompt": "来週[らいしゅう] 家族[かぞく]を 空港[くうこう]へ 迎[むか]えに 行[い]きたいので、午前中[ごぜんちゅう] 仕事[しごと]を ＿＿＿＿。",
     "promptRomaji": "Raishuu kazoku o kuukou e mukae ni ikitai node, gozenchuu shigoto o ____.",
     "sub": "Pilih permohonan izin cuti/libur yang sopan kepada atasan.",
@@ -2793,12 +2793,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "休[やす]みます (Golongan I) → 休[やす]ませて いただけませんか ('bolehkah saya izin libur'). 「休[やす]んで いただけませんか」 artinya justru menyuruh atasan yang beristirahat.",
-    "quickAnswer": "Mohon izin cuti/libur: 「休ませて いただけませんか」.",
+    "quickAnswer": "Mohon izin cuti/libur: 「休[やす]ませて いただけませんか」.",
     "optionExplains": [
-      "Salah: 休んでいただけませんか berarti meminta atasan yang mengambil cuti/beristirahat.",
-      "Salah: Gol. I 休みます tidak membentuk kausatif dengan 休みさせて.",
-      "Benar: Mohon izin diri sendiri untuk libur memakai 休ませて いただけませんか.",
-      "Salah: 休まれていただけませんか memakai bentuk pasif yang keliru di sini."
+      "Salah: 休[やす]んでいただけませんか berarti meminta atasan yang mengambil cuti/beristirahat.",
+      "Salah: Gol. I 休[やす]みます tidak membentuk kausatif dengan 休[やす]みさせて.",
+      "Benar: Mohon izin diri sendiri untuk libur memakai 休[やす]ませて いただけませんか.",
+      "Salah: 休[やす]まれていただけませんか memakai bentuk pasif yang keliru di sini."
     ]
   },
   {
@@ -2809,7 +2809,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou V-使役て いただけませんか (Golongan II)",
+    "badge": "Bab 48 · Bunpou V-使役[しえき]て いただけませんか (Golongan II)",
     "prompt": "その 珍[めずら]しい 切手[きって]の コレクション、私[わたし]にも ちょっと ＿＿＿＿。",
     "promptRomaji": "Sono mezurashii kitte no korekushon, watashi ni mo chotto ____.",
     "sub": "Pilih ungkapan izin untuk melihat koleksi perangko milik lawan bicara.",
@@ -2832,13 +2832,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "見[み]ます adalah Golongan II → kausatif て menjadi **見[み]させて** + いただけませんか ('bolehkah saya izin melihat?').",
-    "quickAnswer": "Mohon izin melihat (Gol. II 見ます): 「見させて いただけませんか」.",
+    "explain": "見[み]ます adalah Golongan II → kausatif て menjadi 見[み]させて + いただけませんか ('bolehkah saya izin melihat?').",
+    "quickAnswer": "Mohon izin melihat (Gol. II 見[み]ます): 「見[み]させて いただけませんか」.",
     "optionExplains": [
-      "Salah: 見られていただけませんか memakai bentuk pasif/potensial, bukan kausatif.",
-      "Salah: 見って bukanlah bentuk-て dari 見ます (Gol. II).",
-      "Salah: 見らせていただけませんか keliru memakai aturan Gol. I pada Gol. II 見ます.",
-      "Benar: 見ます (Gol. II) → 見させて いただけませんか ('bolehkah saya izin melihat?')."
+      "Salah: 見[み]られていただけませんか memakai bentuk pasif/potensial, bukan kausatif.",
+      "Salah: 見[み]って bukanlah bentuk-て dari 見[み]ます (Gol. II).",
+      "Salah: 見[み]らせていただけませんか keliru memakai aturan Gol. I pada Gol. II 見[み]ます.",
+      "Benar: 見[み]ます (Gol. II) → 見[み]させて いただけませんか ('bolehkah saya izin melihat?')."
     ]
   },
   {
@@ -2849,7 +2849,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou V-使役て いただけませんか (Golongan III)",
+    "badge": "Bab 48 · Bunpou V-使役[しえき]て いただけませんか (Golongan III)",
     "prompt": "とても 興味[きょうみ]が ある テーマなので、今度[こんど]の 研究会[けんきゅうかい]に ぜひ ＿＿＿＿。",
     "promptRomaji": "Totemo kyoumi ga aru teema na node, kondo no kenkyuukai ni zehi ____.",
     "sub": "Pilih permohonan izin mengikuti rapat studi (kata kerja Golongan III 「参加[さんか]します」).",
@@ -2873,12 +2873,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "参加[さんか]します (Golongan III) → 参加[さんか]させて いただけませんか ('bolehkah saya diizinkan ikut serta?').",
-    "quickAnswer": "Mohon izin ikut (Gol. III 参加します): 「参加させて いただけませんか」.",
+    "quickAnswer": "Mohon izin ikut (Gol. III 参加[さんか]します): 「参加[さんか]させて いただけませんか」.",
     "optionExplains": [
-      "Salah: 参加していただけませんか berarti meminta lawan bicara yang ikut berpartisipasi.",
-      "Benar: 参加します (Gol. III) → 参加させて いただけませんか ('izinkan saya berpartisipasi').",
+      "Salah: 参加[さんか]していただけませんか berarti meminta lawan bicara yang ikut berpartisipasi.",
+      "Benar: 参加[さんか]します (Gol. III) → 参加[さんか]させて いただけませんか ('izinkan saya berpartisipasi').",
       "Salah: Gol. III します langsung menjadi させて, bukan しさせて.",
-      "Salah: 参加されていただけませんか memakai bentuk pasif yang tidak tepat."
+      "Salah: 参加[さんか]されていただけませんか memakai bentuk pasif yang tidak tepat."
     ]
   },
   {
@@ -2889,7 +2889,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou V-使役て いただけませんか (Golongan II)",
+    "badge": "Bab 48 · Bunpou V-使役[しえき]て いただけませんか (Golongan II)",
     "prompt": "すみませんが、荷[に]降[お]ろしの 間[あいだ]だけ、この 前[まえ]に 車[くるま]を ＿＿＿＿。",
     "promptRomaji": "Sumimasen ga, nioroshi no aida dake, kono mae ni kuruma o ____.",
     "sub": "Pilih izin sopan untuk memarkir/menghentikan mobil sebentar (「止[と]めます」 Golongan II).",
@@ -2913,12 +2913,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "止[と]めます (memarkirkan/menghentikan mobil, Golongan II) → 止[と]めさせて いただけませんか ('bolehkah saya izin memarkir mobil sebentar?').",
-    "quickAnswer": "Mohon izin memarkir mobil (Gol. II 止めます): 「止めさせて いただけませんか」.",
+    "quickAnswer": "Mohon izin memarkir mobil (Gol. II 止[と]めます): 「止[と]めさせて いただけませんか」.",
     "optionExplains": [
-      "Salah: 止められていただけませんか memakai bentuk pasif, bukan kausatif izin.",
-      "Salah: 止まって berasal dari intransitif 止まります dan meminta orang lain yang berhenti.",
-      "Benar: 止めます (transitif Gol. II) → 止めさせて いただけませんか ('izinkan saya menghentikan mobil sebentar').",
-      "Salah: 止めらせていただけませんか keliru memakai aturan Gol. I pada Gol. II 止めます."
+      "Salah: 止[と]められていただけませんか memakai bentuk pasif, bukan kausatif izin.",
+      "Salah: 止[と]まって berasal dari intransitif 止[と]まります dan meminta orang lain yang berhenti.",
+      "Benar: 止[と]めます (transitif Gol. II) → 止[と]めさせて いただけませんか ('izinkan saya menghentikan mobil sebentar').",
+      "Salah: 止[と]めらせていただけませんか keliru memakai aturan Gol. I pada Gol. II 止[と]めます."
     ]
   },
   {
@@ -2952,13 +2952,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "Penting! **V-て いただけませんか** meminta lawan bicara melakukan V untuk kita ('sudikah Bapak menjelaskan lagi?'), sedangkan **V-させて いただけませんか** artinya 'izinkan saya yang menjelaskan'.",
-    "quickAnswer": "Meminta GURU menjelaskan: 「説明して いただけませんか」 (bukan させて!).",
+    "explain": "Penting! V-て いただけませんか meminta lawan bicara melakukan V untuk kita ('sudikah Bapak menjelaskan lagi?'), sedangkan V-させて いただけませんか artinya 'izinkan saya yang menjelaskan'.",
+    "quickAnswer": "Meminta GURU menjelaskan: 「説明[せつめい]して いただけませんか」 (bukan させて!).",
     "optionExplains": [
       "Benar: Yang diminta menjelaskan adalah guru (lawan bicara), jadi pakai V-て + いただけませんか.",
-      "Salah: 説明させていただけませんか berarti 'izinkan SAYA yang menjelaskan lagi', terbalik konteksnya.",
-      "Salah: 説明されていただけませんか memakai bentuk pasif yang tidak gramatikal.",
-      "Salah: 説明しさせて adalah konjugasi yang salah untuk Gol. III します."
+      "Salah: 説明[せつめい]させていただけませんか berarti 'izinkan SAYA yang menjelaskan lagi', terbalik konteksnya.",
+      "Salah: 説明[せつめい]されていただけませんか memakai bentuk pasif yang tidak gramatikal.",
+      "Salah: 説明[せつめい]しさせて adalah konjugasi yang salah untuk Gol. III します."
     ]
   },
   {
@@ -2992,11 +2992,11 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "Karena subjek pelakunya adalah 「私[わたし]が」, pembicara memohon izin untuk melakukannya sendiri → コピー **させて いただけますか**.",
-    "quickAnswer": "Subjek pelaku 「私が」 memohon izin melakukan: 「コピー させて いただけますか」.",
+    "explain": "Karena subjek pelakunya adalah 「私[わたし]が」, pembicara memohon izin untuk melakukannya sendiri → コピー させて いただけますか.",
+    "quickAnswer": "Subjek pelaku 「私[わたし]が」 memohon izin melakukan: 「コピー させて いただけますか」.",
     "optionExplains": [
-      "Salah: コピーしていただけますか berarti meminta lawan bicara yang memfotokopi, bertentangan dengan 私が.",
-      "Benar: Karena 「私が」 yang akan memfotokopi, mohon izin memakai させていただけますか.",
+      "Salah: コピーしていただけますか berarti meminta lawan bicara yang memfotokopi, bertentangan dengan 私[わたし]が.",
+      "Benar: Karena 「私[わたし]が」 yang akan memfotokopi, mohon izin memakai させていただけますか.",
       "Salah: コピーされていただけますか memakai bentuk pasif yang keliru.",
       "Salah: Tidak ada gabungan potensial+kausatif できさせて."
     ]
@@ -3032,13 +3032,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "Yang duduk di dekat jendela adalah senior, sehingga kita meminta tolong BELIAU menutup jendela → **閉[し]めて いただけませんか** (V-て いただけませんか).",
-    "quickAnswer": "Meminta senior menutup jendela: 「閉めて いただけませんか」 (V-て いただけませんか).",
+    "explain": "Yang duduk di dekat jendela adalah senior, sehingga kita meminta tolong BELIAU menutup jendela → 閉[し]めて いただけませんか (V-て いただけませんか).",
+    "quickAnswer": "Meminta senior menutup jendela: 「閉[と]めて いただけませんか」 (V-て いただけませんか).",
     "optionExplains": [
-      "Salah: 閉めさせていただけませんか berarti kita yang meminta izin menutup jendela sendiri.",
-      "Salah: 閉められていただけませんか memakai bentuk pasif yang salah.",
-      "Salah: 閉めてさせませんか adalah gabungan struktur yang tidak gramatikal.",
-      "Benar: Meminta tolong senior melakukan aksi untuk kita memakai V-て + いただけませんか → 閉めていただけませんか."
+      "Salah: 閉[と]めさせていただけませんか berarti kita yang meminta izin menutup jendela sendiri.",
+      "Salah: 閉[と]められていただけませんか memakai bentuk pasif yang salah.",
+      "Salah: 閉[と]めてさせませんか adalah gabungan struktur yang tidak gramatikal.",
+      "Benar: Meminta tolong senior melakukan aksi untuk kita memakai V-て + いただけませんか → 閉[と]めていただけませんか."
     ]
   },
   {
@@ -3072,13 +3072,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "Pembicara memohon izin agar dirinya diperbolehkan memotret lukisan tersebut → **撮[と]らせて いただけませんか** (撮[と]ります = Golongan I).",
-    "quickAnswer": "Pembicara ingin memotret sendiri: 「撮らせて いただけませんか」.",
+    "explain": "Pembicara memohon izin agar dirinya diperbolehkan memotret lukisan tersebut → 撮[と]らせて いただけませんか (撮[と]ります = Golongan I).",
+    "quickAnswer": "Pembicara ingin memotret sendiri: 「撮[と]らせて いただけませんか」.",
     "optionExplains": [
-      "Benar: Pembicara memohon izin agar diizinkan memotret (撮ります Gol. I → 撮らせていただけませんか).",
-      "Salah: 撮っていただけませんか berarti meminta lawan bicara yang memotretkan.",
-      "Salah: 撮られていただけませんか memakai bentuk pasif yang salah.",
-      "Salah: 撮りさせていただけませんか keliru menyisipkan bentuk-ます pada Gol. I."
+      "Benar: Pembicara memohon izin agar diizinkan memotret (撮[と]ります Gol. I → 撮[と]らせていただけませんか).",
+      "Salah: 撮[と]っていただけませんか berarti meminta lawan bicara yang memotretkan.",
+      "Salah: 撮[と]られていただけませんか memakai bentuk pasif yang salah.",
+      "Salah: 撮[と]りさせていただけませんか keliru menyisipkan bentuk-ます pada Gol. I."
     ]
   },
   {
@@ -3089,7 +3089,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou 聞かせて いただけませんか",
+    "badge": "Bab 48 · Bunpou 聞[き]かせて いただけませんか",
     "prompt": "ぜひ その 時[とき]の 詳[くわ]しい お 話[はなし]を 私[わたし]にも ＿＿＿＿。",
     "promptRomaji": "Zehi sono toki no kuwashii o-hanashi o watashi ni mo ____.",
     "sub": "Pilih ungkapan sopan untuk meminta izin mendengarkan cerita/penjelasan lawan bicara.",
@@ -3113,12 +3113,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "「お 話[はなし]を 聞[き]かせて いただけませんか」 secara harfiah berarti 'bolehkah saya diizinkan mendengar cerita Anda?' (= sudikah Anda menceritakannya kepada saya?).",
-    "quickAnswer": "「お 話を 聞かせて いただけませんか」 = bolehkah saya mendengar cerita Anda?",
+    "quickAnswer": "「お 話[はなし]を 聞[き]かせて いただけませんか」 = bolehkah saya mendengar cerita Anda?",
     "optionExplains": [
-      "Salah: 聞いてさせませんか adalah struktur kata kerja yang tidak gramatikal.",
-      "Salah: 聞かれていただけませんか memakai bentuk pasif yang keliru.",
-      "Benar: 聞きます (Gol. I) → 聞かせて いただけませんか ('izinkan saya mendengar cerita Anda').",
-      "Salah: 聞きさせていただけませんか keliru memakai akhiran させて pada Gol. I."
+      "Salah: 聞[き]いてさせませんか adalah struktur kata kerja yang tidak gramatikal.",
+      "Salah: 聞[き]かれていただけませんか memakai bentuk pasif yang keliru.",
+      "Benar: 聞[き]きます (Gol. I) → 聞[き]かせて いただけませんか ('izinkan saya mendengar cerita Anda').",
+      "Salah: 聞[き]きさせていただけませんか keliru memakai akhiran させて pada Gol. I."
     ]
   },
   {
@@ -3147,7 +3147,7 @@ window.MNN_N4_BANK[48] = [
         "romaji": "Iie, dou itashimashite."
       },
       {
-        "jp": "すみませんが、お 願いします。",
+        "jp": "すみませんが、お願[ねが]いします。",
         "romaji": "Sumimasen ga, onegaishimasu."
       }
     ],
@@ -3155,10 +3155,10 @@ window.MNN_N4_BANK[48] = [
     "explain": "Untuk mengizinkan permohonan 「～させて いただけませんか」, respons standar yang ramah dan alami adalah 「ええ、かまいませんよ」 atau 「ええ、いいですよ」.",
     "quickAnswer": "Respons mengizinkan 「～させていただけませんか」: 「ええ、かまいませんよ」.",
     "optionExplains": [
-      "Salah: Atasan tidak menjawab permohonan izin bawahan dengan 取らせていただきましょう.",
+      "Salah: Atasan tidak menjawab permohonan izin bawahan dengan 取[と]らせていただきましょう.",
       "Benar: ええ、かまいませんよ ('ya, tidak apa-apa / silakan') adalah jawaban alami memberi izin.",
       "Salah: いいえ、どういたしまして adalah jawaban atas ucapan terima kasih, bukan permohonan izin.",
-      "Salah: お願いします berarti 'tolong/mohon', tidak cocok untuk mengizinkan bawahan."
+      "Salah: お願[ねが]いします berarti 'tolong/mohon', tidak cocok untuk mengizinkan bawahan."
     ]
   },
   {
@@ -3169,7 +3169,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Bunpou Evaluasi Kalimat 使役形",
+    "badge": "Bab 48 · Bunpou Evaluasi Kalimat 使役形[しえきけい]",
     "prompt": "次[つぎ]の 4つの 文[ぶん]の 中[なか]で、文法[ぶんぽう]が 100％ 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Tsugi no yottsu no bun no naka de, bunpou ga hyakupaasento tadashii bun wa dore desu ka.",
     "sub": "Gabungkan aturan konjugasi Golongan I/II/III, partikel 「を／に」, dan 「させていただけませんか」.",
@@ -3193,12 +3193,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "Kalimat ke-4 benar sempurna! Pilihan 1 salah partikel ganda 「を」, pilihan 2 salah konjugasi 「来[き]ます」 (seharusnya 来[こ]させます), dan pilihan 3 terbalik menyuruh atasan beristirahat.",
-    "quickAnswer": "「4時に 帰らせて いただけませんか」 benar (Gol. I 帰る → 帰らせて).",
+    "quickAnswer": "「4時[じ]に 帰[かえ]らせて いただけませんか」 benar (Gol. I 帰[かえ]る → 帰[かえ]らせて).",
     "optionExplains": [
-      "Salah: 生徒を 作文を mengandung partikel を ganda (seharusnya 生徒に).",
-      "Salah: Gol. III 来ます wajib dibaca 来[こ]させます (kosasemasu), bukan 来[き]させます (kisasemasu).",
-      "Salah: Menyuruh atasan istirahat dengan 部長に 休んでいただけませんか tidak sopan/terbalik.",
-      "Benar: 用事があるので、今日は 4時に 帰らせて いただけませんか benar konjugasi dan konteksnya."
+      "Salah: 生徒[せいと]を 作文[さくぶん]を mengandung partikel を ganda (seharusnya 生徒[せいと]に).",
+      "Salah: Gol. III 来[き]ます wajib dibaca 来[こ]させます (kosasemasu), bukan 来[き]させます (kisasemasu).",
+      "Salah: Menyuruh atasan istirahat dengan 部長[ぶちょう]に 休[やす]んでいただけませんか tidak sopan/terbalik.",
+      "Benar: 用事[ようじ]があるので、今日[きょう]は 4時[じ]に 帰[かえ]らせて いただけませんか benar konjugasi dan konteksnya."
     ]
   },
   {
@@ -3208,7 +3208,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "カリナ：「部長[ぶちょう]、今[いま] よろしいでしょうか。ちょっと ＿＿＿＿ あるんですが。」",
     "promptRomaji": "Karina: \"Buchou, ima yoroshii deshou ka. Chotto ____ aru n desu ga.\"",
     "sub": "Lengkapi pembuka sopan Karina kepada Pak Kepala Bagian di Kaiwa Bab 48.",
@@ -3232,12 +3232,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 1,
     "explain": "Dalam Kaiwa Bab 48, Karina membuka percakapan dengan: 「部長[ぶちょう]、今[いま] よろしいでしょうか。ちょっと お 願[ねが]いが あるんですが。」",
-    "quickAnswer": "Pembuka Kaiwa Bab 48 oleh Karina: 「ちょっと お 願いが あるんですが」.",
+    "quickAnswer": "Pembuka Kaiwa Bab 48 oleh Karina: 「ちょっと お 願[ねが]いが あるんですが」.",
     "optionExplains": [
       "Salah: Karina bukan menyebut スケジュールがあるんですが di kalimat pembuka.",
-      "Benar: Dalam Kaiwa Bab 48, Karina berkata: 「部長、今 よろしいでしょうか。ちょっと お 願いが あるんですが」.",
-      "Salah: 代わりがあるんですが tidak diucapkan oleh Karina.",
-      "Salah: お世話があるんですが bukan ungkapan pembuka permohonan izin."
+      "Benar: Dalam Kaiwa Bab 48, Karina berkata: 「部長[ぶちょう]、今[いま] よろしいでしょうか。ちょっと お 願[ねが]いが あるんですが」.",
+      "Salah: 代[だい]わりがあるんですが tidak diucapkan oleh Karina.",
+      "Salah: お世話[せわ]があるんですが bukan ungkapan pembuka permohonan izin."
     ]
   },
   {
@@ -3247,7 +3247,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "カリナ：「実[じつ]は、来週[らいしゅう]の 火曜日[かようび]に ＿＿＿＿ へ 行[い]きたいので、午前中[ごぜんちゅう] 休[やす]ませて いただけませんか。」",
     "promptRomaji": "Karina: \"Jitsu wa, raishuu no kayoubi ni ____ e ikitai node, gozenchuu yasumasete itadakemasen ka.\"",
     "sub": "Ingat tujuan Karina pergi pada hari Selasa pagi di Kaiwa Bab 48.",
@@ -3271,11 +3271,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "Karina memohon izin cuti Selasa pagi karena hendak pergi ke kantor imigrasi (入管[にゅうかん]).",
-    "quickAnswer": "Tujuan Karina pada Selasa pagi di Kaiwa Bab 48 adalah 「入管」 (imigrasi).",
+    "quickAnswer": "Tujuan Karina pada Selasa pagi di Kaiwa Bab 48 adalah 「入管[にゅうかん]」 (imigrasi).",
     "optionExplains": [
-      "Benar: Karina meminta izin Selasa pagi karena hendak pergi ke kantor imigrasi (入管).",
-      "Salah: 営業 berarti divisi penjualan, bukan tujuan izin Karina.",
-      "Salah: 塾 berarti tempat les/bimbel.",
+      "Benar: Karina meminta izin Selasa pagi karena hendak pergi ke kantor imigrasi (入管[にゅうかん]).",
+      "Salah: 営業[えいぎょう] berarti divisi penjualan, bukan tujuan izin Karina.",
+      "Salah: 塾[じゅく] berarti tempat les/bimbel.",
       "Salah: サーカス berarti sirkus."
     ]
   },
@@ -3286,7 +3286,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "カリナ：「来週[らいしゅう]の 火曜日[かようび]に 入管[にゅうかん]へ 行[い]きたいので、午前中[ごぜんちゅう] ＿＿＿＿。」",
     "promptRomaji": "Karina: \"Raishuu no kayoubi ni nyuukan e ikitai node, gozenchuu ____.\"",
     "sub": "Lengkapi permohonan izin cuti yang diucapkan Karina dalam Kaiwa Bab 48.",
@@ -3310,12 +3310,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "Karina menggunakan bentuk kausatif sopan: 「午前中[ごぜんちゅう] 休[やす]ませて いただけませんか。」",
-    "quickAnswer": "Permohonan izin cuti Karina di Kaiwa Bab 48: 「休ませて いただけませんか」.",
+    "quickAnswer": "Permohonan izin cuti Karina di Kaiwa Bab 48: 「休[やす]ませて いただけませんか」.",
     "optionExplains": [
-      "Salah: 休んでいただけませんか artinya meminta Pak Kabag yang mengambil cuti.",
-      "Salah: 休まれていただけませんか memakai bentuk pasif yang salah.",
-      "Benar: Karina memohon izin libur setengah hari dengan 休ませて いただけませんか.",
-      "Salah: 休みさせていただけませんか salah konjugasi karena 休みます adalah Gol. I."
+      "Salah: 休[やす]んでいただけませんか artinya meminta Pak Kabag yang mengambil cuti.",
+      "Salah: 休[やす]まれていただけませんか memakai bentuk pasif yang salah.",
+      "Benar: Karina memohon izin libur setengah hari dengan 休[やす]ませて いただけませんか.",
+      "Salah: 休[やす]みさせていただけませんか salah konjugasi karena 休[やす]みます adalah Gol. I."
     ]
   },
   {
@@ -3325,7 +3325,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "部長[ぶちょう]：「火曜日[かようび]の 午前[ごぜん]ですね。仕事[しごと]の ＿＿＿＿ は 大丈夫[だいじょうぶ]ですか。」",
     "promptRomaji": "Buchou: \"Kayoubi no gozen desu ne. Shigoto no ____ wa daijoubu desu ka.\"",
     "sub": "Apa yang langsung ditanyakan Pak Kepala Bagian sebelum memberi izin?",
@@ -3349,12 +3349,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "Pak Kepala Bagian memastikan pekerjaan Karina aman dengan bertanya: 「仕事[しごと]の スケジュールは 大丈夫[だいじょうぶ]ですか。」",
-    "quickAnswer": "Pak Kabag memastikan jadwal kerja Karina: 「仕事の スケジュールは 大丈夫ですか」.",
+    "quickAnswer": "Pak Kabag memastikan jadwal kerja Karina: 「仕事[しごと]の スケジュールは 大丈夫[だいじょうぶ]ですか」.",
     "optionExplains": [
       "Salah: Pak Kabag tidak menanyakan スピード (kecepatan).",
       "Salah: Pak Kabag tidak menanyakan ビザ; urusan visa adalah alasan Karina ke imigrasi.",
-      "Salah: 生徒 (murid) tidak terkait dengan pekerjaan kantor Karina.",
-      "Benar: Pak Kabag memastikan kelancaran kerja dengan bertanya: 仕事の スケジュールは 大丈夫ですか."
+      "Salah: 生徒[せいと] (murid) tidak terkait dengan pekerjaan kantor Karina.",
+      "Benar: Pak Kabag memastikan kelancaran kerja dengan bertanya: 仕事[しごと]の スケジュールは 大丈夫[だいじょうぶ]ですか."
     ]
   },
   {
@@ -3364,7 +3364,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "カリナ：「ええ。大切[たいせつ]な 書類[しょるい]は 月曜日[げつようび]までに 全部[ぜんぶ] ＿＿＿＿ おきます。」",
     "promptRomaji": "Karina: \"Ee. Taisetsu na shorui wa getsuyoubi made ni zenbu ____ okimasu.\"",
     "sub": "Lengkapi janji Karina untuk menuntaskan dokumen penting paling lambat hari Senin.",
@@ -3388,12 +3388,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "Dalam Kaiwa Bab 48, Karina berkata: 「大切[たいせつ]な 書類[しょるい]は 月曜日[げつようび]までに 全部[ぜんぶ] 終[お]わらせて おきます。」",
-    "quickAnswer": "Janji Karina di Kaiwa Bab 48: 「月曜日までに 全部 終わらせて おきます」.",
+    "quickAnswer": "Janji Karina di Kaiwa Bab 48: 「月曜日[げつようび]までに 全部[ぜんぶ] 終[お]わらせて おきます」.",
     "optionExplains": [
-      "Benar: Karina berjanji menuntaskan dokumen penting paling lambat Senin → 終わらせて おきます.",
-      "Salah: 降ろしておきます berarti menurunkan dari kendaraan.",
-      "Salah: 遊ばせておきます berarti membiarkan bermain.",
-      "Salah: 楽しんでおきます berarti menikmati terlebih dahulu."
+      "Benar: Karina berjanji menuntaskan dokumen penting paling lambat Senin → 終[お]わらせて おきます.",
+      "Salah: 降[ふ]ろしておきます berarti menurunkan dari kendaraan.",
+      "Salah: 遊[あそ]ばせておきます berarti membiarkan bermain.",
+      "Salah: 楽[たの]しんでおきます berarti menikmati terlebih dahulu."
     ]
   },
   {
@@ -3403,7 +3403,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "カリナが 言[い]った 「月曜日[げつようび]までに 全部[ぜんぶ] 終[お]わらせて おきます」 の 意味[いみ]として 正[ただ]しいのは どれですか。",
     "promptRomaji": "Karina ga itta \"Getsuyoubi made ni zenbu owarasete okimasu\" no imi to shite tadashii no wa dore desu ka.",
     "sub": "Pahami gabungan kausatif 「終[お]わらせる」 + 「～ておきます」.",
@@ -3427,11 +3427,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "終[お]わらせる (menyelesaikan sesuatu) + ておきます (melakukan persiapan lebih dulu) berarti Karina akan menuntaskan semua dokumen paling lambat Senin sebelum dia izin cuti.",
-    "quickAnswer": "「終わらせて おきます」 = menuntaskan lebih dulu sebelum batas waktu (Senin).",
+    "quickAnswer": "「終[お]わらせて おきます」 = menuntaskan lebih dulu sebelum batas waktu (Senin).",
     "optionExplains": [
       "Salah: Subjeknya Karina sendiri, bukan menyuruh orang lain setelah Selasa.",
-      "Salah: 終わらせておきます bermakna persiapan tuntas, bukan lupa mengerjakan.",
-      "Benar: Gabungan 終わらせる (menuntaskan) + ておきます (persiapan lebih dulu) = selesai paling lambat Senin.",
+      "Salah: 終[お]わらせておきます bermakna persiapan tuntas, bukan lupa mengerjakan.",
+      "Benar: Gabungan 終[お]わらせる (menuntaskan) + ておきます (persiapan lebih dulu) = selesai paling lambat Senin.",
       "Salah: Bentuknya kalimat pernyataan janji, bukan pertanyaan berhenti."
     ]
   },
@@ -3442,7 +3442,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "部長[ぶちょう]：「そうですか。それなら ＿＿＿＿ よ。気[き]をつけて 行[い]って 来[き]なさい。」",
     "promptRomaji": "Buchou: \"Sou desu ka. Sorenara ____ yo. Ki o tsukete itte kinasai.\"",
     "sub": "Lengkapi kalimat persetujuan Pak Kepala Bagian dalam Kaiwa Bab 48.",
@@ -3468,10 +3468,10 @@ window.MNN_N4_BANK[48] = [
     "explain": "Setelah mendengar persiapan Karina, Pak Kepala Bagian memberi izin: 「そうですか。それなら かまいませんよ。」",
     "quickAnswer": "Persetujuan Pak Kabag di Kaiwa Bab 48: 「それなら かまいませんよ」.",
     "optionExplains": [
-      "Salah: 厳しいです berarti tegas/ketat, bukan jawaban menyetujui izin.",
+      "Salah: 厳[きび]しいです berarti tegas/ketat, bukan jawaban menyetujui izin.",
       "Benar: Pak Kabag mengizinkan Karina dengan berkata: 「それなら かまいませんよ」.",
-      "Salah: お忙しいです berarti sibuk.",
-      "Salah: 嫌です berarti tidak mau/tidak suka."
+      "Salah: お忙[いそが]しいです berarti sibuk.",
+      "Salah: 嫌[いや]です berarti tidak mau/tidak suka."
     ]
   },
   {
@@ -3481,7 +3481,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "部長[ぶちょう]：「それなら かまいませんよ。気[き]をつけて ＿＿＿＿。」",
     "promptRomaji": "Buchou: \"Sorenara kamaimasen yo. Ki o tsukete ____.\"",
     "sub": "Lengkapi pesan hangat Pak Kepala Bagian kepada bawahan yang akan berangkat.",
@@ -3505,12 +3505,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 3,
     "explain": "「気[き]をつけて 行[い]って 来[き]なさい」 adalah ungkapan hangat atasan/orang tua yang berarti 'hati-hati di jalan dan kembalilah dengan selamat'.",
-    "quickAnswer": "Pesan hangat atasan saat melepas bawahan: 「気をつけて 行って 来なさい」.",
+    "quickAnswer": "Pesan hangat atasan saat melepas bawahan: 「気[き]をつけて 行[い]って 来[き]なさい」.",
     "optionExplains": [
-      "Salah: 久しぶりですね berarti sudah lama tidak bertemu.",
-      "Salah: 届けてください berarti tolong antarkan, tidak sesuai pesan pelepasan.",
-      "Salah: お忙しいですか berarti apakah sibuk.",
-      "Benar: Pak Kabag melepas Karina dengan pesan hangat: 「気をつけて 行って 来なさい」."
+      "Salah: 久[ひさ]しぶりですね berarti sudah lama tidak bertemu.",
+      "Salah: 届[とど]けてください berarti tolong antarkan, tidak sesuai pesan pelepasan.",
+      "Salah: お忙[いそが]しいですか berarti apakah sibuk.",
+      "Benar: Pak Kabag melepas Karina dengan pesan hangat: 「気[き]をつけて 行[い]って 来[き]なさい」."
     ]
   },
   {
@@ -3520,7 +3520,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "カリナ：「ありがとうございます。午後[ごご]の ＿＿＿＿ の 前[まえ]までには 会社[かいしゃ]へ 戻[もど]ります。」",
     "promptRomaji": "Karina: \"Arigatou gozaimasu. Gogo no ____ no mae made ni wa kaisha e modorimasu.\"",
     "sub": "Ingat agenda sore hari yang membuat Karina berjanji kembali ke kantor tepat waktu.",
@@ -3544,12 +3544,12 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 0,
     "explain": "Di akhir Kaiwa Bab 48, Karina berjanji: 「午後[ごご]の 会議[かいぎ]の 前[まえ]までには 会社[かいしゃ]へ 戻[もど]ります。」",
-    "quickAnswer": "Karina berjanji kembali sebelum rapat sore: 「午後の 会議の 前までには」.",
+    "quickAnswer": "Karina berjanji kembali sebelum rapat sore: 「午後[ごご]の 会議[かいぎ]の 前[まえ]までには」.",
     "optionExplains": [
-      "Benar: Karina berjanji kembali ke kantor sebelum rapat sore (午後の 会議) dimulai.",
-      "Salah: 競走 berarti lomba balap, tidak ada dalam dialog kantor.",
+      "Benar: Karina berjanji kembali ke kantor sebelum rapat sore (午後[ごご]の 会議[かいぎ]) dimulai.",
+      "Salah: 競走[きょうそう] berarti lomba balap, tidak ada dalam dialog kantor.",
       "Salah: サーカス berarti pertunjukan sirkus.",
-      "Salah: 塾 berarti tempat bimbel."
+      "Salah: 塾[じゅく] berarti tempat bimbel."
     ]
   },
   {
@@ -3559,7 +3559,7 @@ window.MNN_N4_BANK[48] = [
     "ed": [
       2
     ],
-    "badge": "Bab 48 · Kaiwa 休ませて いただけませんか",
+    "badge": "Bab 48 · Kaiwa 休[やす]ませて いただけませんか",
     "prompt": "第[だい]48課[か]の 会話[かいわ]の 内容[ないよう]と 合[あ]っているのは どれですか。",
     "promptRomaji": "Dai-yonjuuhakka no kaiwa no naiyou to atte iru no wa dore desu ka.",
     "sub": "Simpulkan alur percakapan Karina dan Pak Kepala Bagian di Kaiwa Bab 48.",
@@ -3583,11 +3583,11 @@ window.MNN_N4_BANK[48] = [
     ],
     "answer": 2,
     "explain": "Sesuai Kaiwa Bab 48, Karina memohon izin Selasa pagi ke 入管[にゅうかん], memastikan dokumen selesai paling lambat Senin, mendapat izin dari Pak Kabag, dan berjanji kembali sebelum rapat sore.",
-    "quickAnswer": "Inti Kaiwa Bab 48: izin Selasa pagi ke 入管, bereskan dokumen Senin, kembali sebelum rapat.",
+    "quickAnswer": "Inti Kaiwa Bab 48: izin Selasa pagi ke 入管[にゅうかん], bereskan dokumen Senin, kembali sebelum rapat.",
     "optionExplains": [
       "Salah: Karina izin Selasa pagi (bukan Senin penuh hingga Rabu).",
       "Salah: Pak Kabag menyetujui permohonan Karina, bukan menolaknya.",
-      "Benar: Sesuai Kaiwa Bab 48, Karina izin Selasa pagi ke 入管, menuntaskan dokumen Senin, dan kembali sebelum rapat sore.",
+      "Benar: Sesuai Kaiwa Bab 48, Karina izin Selasa pagi ke 入管[にゅうかん], menuntaskan dokumen Senin, dan kembali sebelum rapat sore.",
       "Salah: Karina sendiri yang pergi ke imigrasi, tidak meminta Pak Kabag menggantikannya."
     ]
   },
@@ -3599,10 +3599,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji & Jebakan 降",
+    "badge": "Bab 48 · Kanji & Jebakan 降[ふ]",
     "prompt": "「荷物を 降ろします」の 「降ろします」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Nimotsu o 降ろします\" no \"降ろします\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Waspadai jebakan kun'yomi kanji 「降」 pada 「降ろします」 vs 「降ります」.",
+    "sub": "Waspadai jebakan kun'yomi kanji 「降[ふ]」 pada 「降[ふ]ろします」 vs 「降[ふ]ります」.",
     "options": [
       {
         "jp": "ふろします",
@@ -3622,13 +3622,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "「降ろします」 (transitif: menurunkan barang/penumpang) dibaca **おろします**. Jangan tertukar dengan 降[お]ります (intransitif: turun kendaraan) atau 降[ふ]ります (hujan/salju turun).",
-    "quickAnswer": "Transitif 「降ろします」 dibaca おろします (turun = おります).",
+    "explain": "「降[ふ]ろします」 (transitif: menurunkan barang/penumpang) dibaca おろします. Jangan tertukar dengan 降[お]ります (intransitif: turun kendaraan) atau 降[ふ]ります (hujan/salju turun).",
+    "quickAnswer": "Transitif 「降[ふ]ろします」 dibaca おろします (turun = おります).",
     "optionExplains": [
-      "Salah: ふ adalah bacaan untuk hujan/salju turun (降ります = ふります), bukan 降ろします.",
-      "Salah: おります adalah bacaan untuk intransitif 降ります (turun kendaraan).",
-      "Salah: こう adalah on'yomi kanji 降 (seperti 降水), tidak dipakai pada 降ろします.",
-      "Benar: 降ろします (menurunkan barang/penumpang) dibaca おろします."
+      "Salah: ふ adalah bacaan untuk hujan/salju turun (降[ふ]ります = ふります), bukan 降[ふ]ろします.",
+      "Salah: おります adalah bacaan untuk intransitif 降[ふ]ります (turun kendaraan).",
+      "Salah: こう adalah on'yomi kanji 降[ふ] (seperti 降水[こうすい]), tidak dipakai pada 降[ふ]ろします.",
+      "Benar: 降[ふ]ろします (menurunkan barang/penumpang) dibaca おろします."
     ]
   },
   {
@@ -3639,10 +3639,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 届",
+    "badge": "Bab 48 · Kanji 届[とど]",
     "prompt": "「手紙を 届けます」の 「届けます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Tegami o 届けます\" no \"届けます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「届」 (mengantarkan/melapor).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「届[とど]」 (mengantarkan/melapor).",
     "options": [
       {
         "jp": "とどきます",
@@ -3662,13 +3662,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "「届けます」 dibaca **とどけます** (transitif: mengantarkan/melaporkan), sedangkan 「届きます」 dibaca とどきます (intransitif: sampai).",
-    "quickAnswer": "Transitif 「届けます」 dibaca とどけます (intransitif 届きます = とどきます).",
+    "explain": "「届[とど]けます」 dibaca とどけます (transitif: mengantarkan/melaporkan), sedangkan 「届[とど]きます」 dibaca とどきます (intransitif: sampai).",
+    "quickAnswer": "Transitif 「届[とど]けます」 dibaca とどけます (intransitif 届[とど]きます = とどきます).",
     "optionExplains": [
-      "Salah: とどきます adalah bacaan intransitif 届きます ('sampai/tiba'), bukan 届けます.",
-      "Benar: 届けます (mengantarkan/melapor) dibaca とどけます.",
-      "Salah: おきます adalah bacaan untuk 置きます ('meletakkan') atau 起きます.",
-      "Salah: つけます adalah bacaan untuk 付けます ('memasang/menyalakan')."
+      "Salah: とどきます adalah bacaan intransitif 届[とど]きます ('sampai/tiba'), bukan 届[とど]けます.",
+      "Benar: 届[とど]けます (mengantarkan/melapor) dibaca とどけます.",
+      "Salah: おきます adalah bacaan untuk 置[お]きます ('meletakkan') atau 起[お]きます.",
+      "Salah: つけます adalah bacaan untuk 付[つ]けます ('memasang/menyalakan')."
     ]
   },
   {
@@ -3679,10 +3679,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji & Jebakan 嫌",
+    "badge": "Bab 48 · Kanji & Jebakan 嫌[いや]",
     "prompt": "「嫌な 仕事」の 「嫌な」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"嫌な shigoto\" no \"嫌な\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Waspadai dua bacaan kun'yomi kanji 「嫌」: 「いや」 vs 「きらい」.",
+    "sub": "Waspadai dua bacaan kun'yomi kanji 「嫌[いや]」: 「いや」 vs 「きらい」.",
     "options": [
       {
         "jp": "いやな",
@@ -3702,13 +3702,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "Tanpa okurigana 「い」, bentuk 「嫌な」 dibaca **いやな** (tidak menyenangkan/enggan). Jika ada okurigana 「嫌い」, barulah dibaca きらい.",
-    "quickAnswer": "「嫌な」 tanpa okurigana い dibaca いやな (bukan きらいな).",
+    "explain": "Tanpa okurigana 「い」, bentuk 「嫌[いや]な」 dibaca いやな (tidak menyenangkan/enggan). Jika ada okurigana 「嫌[きら]い」, barulah dibaca きらい.",
+    "quickAnswer": "「嫌[いや]な」 tanpa okurigana い dibaca いやな (bukan きらいな).",
     "optionExplains": [
-      "Benar: Bentuk 嫌な dibaca いやな ('enggan / menyebalkan').",
-      "Salah: Kanji 嫌 baru dibaca きらい bila ada okurigana い (嫌い / 嫌いな).",
-      "Salah: けん adalah on'yomi kanji 嫌 (seperti 嫌悪), tidak dipakai pada 嫌な.",
-      "Salah: ほしな adalah bacaan untuk 欲しい (dengan salah kelas kata)."
+      "Benar: Bentuk 嫌[いや]な dibaca いやな ('enggan / menyebalkan').",
+      "Salah: Kanji 嫌[いや] baru dibaca きらい bila ada okurigana い (嫌[きら]い / 嫌[きら]いな).",
+      "Salah: けん adalah on'yomi kanji 嫌[いや] (seperti 嫌悪[けんお]), tidak dipakai pada 嫌[いや]な.",
+      "Salah: ほしな adalah bacaan untuk 欲[ほ]しい (dengan salah kelas kata)."
     ]
   },
   {
@@ -3719,10 +3719,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 厳",
+    "badge": "Bab 48 · Kanji 厳[きび]",
     "prompt": "「厳しい ルール」の 「厳しい」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"厳しい ruuru\" no \"厳しい\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「厳」 (ketat/tegas).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「厳[きび]」 (ketat/tegas).",
     "options": [
       {
         "jp": "げんしい",
@@ -3742,13 +3742,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "「厳しい」 dibaca **きびしい** (ketat, disiplin, tegas). Jangan tertukar dengan 寂[さび]しい (kesepian).",
-    "quickAnswer": "「厳しい」 dibaca きびしい ('ketat / tegas / keras').",
+    "explain": "「厳[きび]しい」 dibaca きびしい (ketat, disiplin, tegas). Jangan tertukar dengan 寂[さび]しい (kesepian).",
+    "quickAnswer": "「厳[きび]しい」 dibaca きびしい ('ketat / tegas / keras').",
     "optionExplains": [
-      "Salah: げん adalah on'yomi kanji 厳 (seperti 厳重), bukan kata sifat 厳しい.",
-      "Salah: さびしい adalah bacaan untuk 寂しい ('kesepian').",
-      "Benar: 厳しい dibaca きびしい (ketat/disiplin).",
-      "Salah: はげしい adalah bacaan untuk 激しい ('hebat/sengit')."
+      "Salah: げん adalah on'yomi kanji 厳[きび] (seperti 厳重[げんじゅう]), bukan kata sifat 厳[きび]しい.",
+      "Salah: さびしい adalah bacaan untuk 寂[さび]しい ('kesepian').",
+      "Benar: 厳[きび]しい dibaca きびしい (ketat/disiplin).",
+      "Salah: はげしい adalah bacaan untuk 激[はげ]しい ('hebat/sengit')."
     ]
   },
   {
@@ -3759,10 +3759,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 徒",
+    "badge": "Bab 48 · Kanji 徒[と]",
     "prompt": "「塾の 生徒」の 「生徒」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Juku no 生徒\" no \"生徒\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Perhatikan vokal panjang 「せい」 pada gabungan kanji 「生」 + 「徒」.",
+    "sub": "Perhatikan vokal panjang 「せい」 pada gabungan kanji 「生[う]」 + 「徒[と]」.",
     "options": [
       {
         "jp": "せと",
@@ -3782,13 +3782,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "「生徒」 dibaca **せいと** (生 = せい, 徒 = と), artinya murid/siswa.",
-    "quickAnswer": "「生徒」 dibaca せいと (生 = せい, 徒 = と).",
+    "explain": "「生徒[せいと]」 dibaca せいと (生[う] = せい, 徒[と] = と), artinya murid/siswa.",
+    "quickAnswer": "「生徒[せいと]」 dibaca せいと (生[う] = せい, 徒[と] = と).",
     "optionExplains": [
-      "Salah: 生 memiliki vokal panjang せい, bukan pendek せと.",
-      "Benar: 生徒 dibaca せいと ('murid/siswa').",
-      "Salah: 生 dalam 生徒 dibaca せい, bukan しょう (seperti 一生).",
-      "Salah: がくと adalah bacaan untuk 学徒, bukan 生徒."
+      "Salah: 生[う] memiliki vokal panjang せい, bukan pendek せと.",
+      "Benar: 生徒[せいと] dibaca せいと ('murid/siswa').",
+      "Salah: 生[う] dalam 生徒[せいと] dibaca せい, bukan しょう (seperti 一生[いっしょう]).",
+      "Salah: がくと adalah bacaan untuk 学徒[がくと], bukan 生徒[せいと]."
     ]
   },
   {
@@ -3799,7 +3799,7 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji & Jebakan 由",
+    "badge": "Bab 48 · Kanji & Jebakan 由[ゆう]",
     "prompt": "「自由に 遊ばせます」の 「自由」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"自由 ni asobasemasu\" no \"自由\" no tadashii yomikata wa dore desu ka.",
     "sub": "Waspadai jebakan 「じゆう」 vs 「じゅう」 (dengan huruf kecil ゅ).",
@@ -3822,13 +3822,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "「自由」 dibaca **じゆう** (自 = じ, 由 = ゆう dengan ゆ besar + う). Jebakan N4 klasik: 「じゅう」 berarti angka 10 (十) atau penuh (中).",
-    "quickAnswer": "「自由」 dibaca じゆう (ゆ besar + う, bukan じゅう).",
+    "explain": "「自由[じゆう]」 dibaca じゆう (自[じ] = じ, 由[ゆう] = ゆう dengan ゆ besar + う). Jebakan N4 klasik: 「じゅう」 berarti angka 10 (十[じゅう]) atau penuh (中[なか]).",
+    "quickAnswer": "「自由[じゆう]」 dibaca じゆう (ゆ besar + う, bukan じゅう).",
     "optionExplains": [
-      "Salah: じゅう (huruf kecil ゅ) adalah bacaan angka 十 atau 中, bukan 自由.",
-      "Salah: 自 dibaca じ dengan tenten, bukan し.",
-      "Salah: 由 bervokal panjang ゆう, bukan pendek ゆ.",
-      "Benar: 自由 dibaca じゆう (自 = じ, 由 = ゆう dengan ゆ besar)."
+      "Salah: じゅう (huruf kecil ゅ) adalah bacaan angka 十[じゅう] atau 中[なか], bukan 自由[じゆう].",
+      "Salah: 自[じ] dibaca じ dengan tenten, bukan し.",
+      "Salah: 由[ゆう] bervokal panjang ゆう, bukan pendek ゆ.",
+      "Benar: 自由[じゆう] dibaca じゆう (自[じ] = じ, 由[ゆう] = ゆう dengan ゆ besar)."
     ]
   },
   {
@@ -3839,10 +3839,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 営",
+    "badge": "Bab 48 · Kanji 営[えい]",
     "prompt": "「営業の 仕事」の 「営業」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"営業 no shigoto\" no \"営業\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Perhatikan vokal panjang pada kedua suku kata 「営」 dan 「業」.",
+    "sub": "Perhatikan vokal panjang pada kedua suku kata 「営[えい]」 dan 「業[ぎょう]」.",
     "options": [
       {
         "jp": "えぎょう",
@@ -3862,13 +3862,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 2,
-    "explain": "「営業」 dibaca **えいぎょう** (営 = えい, 業 = ぎょう; keduanya bervokal panjang).",
-    "quickAnswer": "「営業」 dibaca えいぎょう (keduanya vokal panjang: えい + ぎょう).",
+    "explain": "「営業[えいぎょう]」 dibaca えいぎょう (営[えい] = えい, 業[ぎょう] = ぎょう; keduanya bervokal panjang).",
+    "quickAnswer": "「営業[えいぎょう]」 dibaca えいぎょう (keduanya vokal panjang: えい + ぎょう).",
     "optionExplains": [
-      "Salah: 営 bervokal panjang えい, bukan pendek え.",
-      "Salah: 業 bervokal panjang ぎょう, bukan pendek ぎょ.",
-      "Benar: 営業 dibaca えいぎょう (営 = えい, 業 = ぎょう).",
-      "Salah: 営 dibaca えい tanpa konsonan k- (bukan けい)."
+      "Salah: 営[えい] bervokal panjang えい, bukan pendek え.",
+      "Salah: 業[ぎょう] bervokal panjang ぎょう, bukan pendek ぎょ.",
+      "Benar: 営業[えいぎょう] dibaca えいぎょう (営[えい] = えい, 業[ぎょう] = ぎょう).",
+      "Salah: 営[えい] dibaca えい tanpa konsonan k- (bukan けい)."
     ]
   },
   {
@@ -3879,10 +3879,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 美",
+    "badge": "Bab 48 · Kanji 美[うつく]",
     "prompt": "「美しい 山」の 「美しい」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"美しい yama\" no \"美しい\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「美」 (indah).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「美[うつく]」 (indah).",
     "options": [
       {
         "jp": "うつくしい",
@@ -3902,13 +3902,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 0,
-    "explain": "「美しい」 dibaca **うつくしい** (indah/cantik). On'yomi 「ビ」 muncul dalam kata majemuk seperti 美術館[びじゅつかん].",
-    "quickAnswer": "「美しい」 dibaca うつくしい ('indah / elok').",
+    "explain": "「美[うつく]しい」 dibaca うつくしい (indah/cantik). On'yomi 「ビ」 muncul dalam kata majemuk seperti 美術館[びじゅつかん].",
+    "quickAnswer": "「美[うつく]しい」 dibaca うつくしい ('indah / elok').",
     "optionExplains": [
-      "Benar: 美しい dibaca うつくしい ('indah/cantik').",
-      "Salah: おいしい berarti 'enak/lezat', bukan bacaan 美しい.",
-      "Salah: び adalah on'yomi kanji 美 (seperti 美術館), bukan untuk 美しい.",
-      "Salah: たのしい adalah bacaan untuk 楽しい ('menyenangkan')."
+      "Benar: 美[うつく]しい dibaca うつくしい ('indah/cantik').",
+      "Salah: おいしい berarti 'enak/lezat', bukan bacaan 美[うつく]しい.",
+      "Salah: び adalah on'yomi kanji 美[うつく] (seperti 美術館[びじゅつかん]), bukan untuk 美[うつく]しい.",
+      "Salah: たのしい adalah bacaan untuk 楽[たの]しい ('menyenangkan')."
     ]
   },
   {
@@ -3919,10 +3919,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 姿",
+    "badge": "Bab 48 · Kanji 姿[すがた]",
     "prompt": "「走る 馬の 姿」の 「姿」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Hashiru uma no 姿\" no \"姿\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「姿」 (sosok/penampilan).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「姿[すがた]」 (sosok/penampilan).",
     "options": [
       {
         "jp": "かた",
@@ -3942,13 +3942,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 3,
-    "explain": "「姿」 bila berdiri sendiri sebagai kata benda dibaca **すがた** (sosok/penampilan).",
-    "quickAnswer": "「姿」 berdiri sendiri dibaca すがた ('sosok / penampilan').",
+    "explain": "「姿[すがた]」 bila berdiri sendiri sebagai kata benda dibaca すがた (sosok/penampilan).",
+    "quickAnswer": "「姿[すがた]」 berdiri sendiri dibaca すがた ('sosok / penampilan').",
     "optionExplains": [
-      "Salah: かた adalah bacaan untuk 方 ('arah/cara'), bukan 姿.",
-      "Salah: し adalah on'yomi kanji 姿 (seperti 姿勢), bukan saat berdiri sendiri.",
-      "Salah: かお adalah bacaan untuk 顔 ('wajah').",
-      "Benar: 姿 sebagai kata benda mandiri dibaca すがた."
+      "Salah: かた adalah bacaan untuk 方[かた] ('arah/cara'), bukan 姿[すがた].",
+      "Salah: し adalah on'yomi kanji 姿[すがた] (seperti 姿勢[しせい]), bukan saat berdiri sendiri.",
+      "Salah: かお adalah bacaan untuk 顔[かお] ('wajah').",
+      "Benar: 姿[すがた] sebagai kata benda mandiri dibaca すがた."
     ]
   },
   {
@@ -3959,10 +3959,10 @@ window.MNN_N4_BANK[48] = [
       1,
       2
     ],
-    "badge": "Bab 48 · Kanji 心 & Jebakan N4",
+    "badge": "Bab 48 · Kanji 心[こころ] & Jebakan N4",
     "prompt": "Jebakan JLPT N4: 「心」を 「こころ」と 読[よ]み、さらに 使役形[しえきけい]の 文法[ぶんぽう]も 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Jebakan JLPT N4: \"心\" o \"kokoro\" to yomi, sara ni shiekikei no bunpou mo tadashii bun wa dore desu ka.",
-    "sub": "Uji bacaan kanji 「心」 sekaligus aturan partikel kausatif dan konjugasi 「させる」.",
+    "sub": "Uji bacaan kanji 「心[こころ]」 sekaligus aturan partikel kausatif dan konjugasi 「させる」.",
     "options": [
       {
         "jp": "母[はは]は 娘[むすめ]を ピアノを 弾[ひ]かせて、みんなを 心[こころ]を とらえました。",
@@ -3982,13 +3982,13 @@ window.MNN_N4_BANK[48] = [
       }
     ],
     "answer": 1,
-    "explain": "「心を とらえます」 dibaca **こころを とらえます** (memikat hati). Kalimat ke-2 juga memakai tata bahasa kausatif yang tepat: 「生徒[せいと]に 自由[じゆう]に 絵[え]を 書[か]かせて」 (「に」 karena ada objek 「絵を」).",
-    "quickAnswer": "「心」 = こころ; kausatif dengan objek 「絵を」 wajib memakai 「生徒に」.",
+    "explain": "「心[こころ]を とらえます」 dibaca こころを とらえます (memikat hati). Kalimat ke-2 juga memakai tata bahasa kausatif yang tepat: 「生徒[せいと]に 自由[じゆう]に 絵[え]を 書[か]かせて」 (「に」 karena ada objek 「絵[え]を」).",
+    "quickAnswer": "「心[こころ]」 = こころ; kausatif dengan objek 「絵[え]を」 wajib memakai 「生徒[せいと]に」.",
     "optionExplains": [
-      "Salah: 娘を ピアノを dan みんなを 心を melanggar larangan partikel を ganda.",
-      "Benar: 心 dibaca こころ, dan karena ada objek 絵を, pelaku (生徒) memakai に → 生徒に 絵を 書かせて.",
-      "Salah: 社員を 英語を mengandung partikel を ganda (seharusnya 社員に).",
-      "Salah: 弟に 遊ばせて keliru karena 遊びます intransitif (harusnya 弟を), dan みんなに 心を salah partikel."
+      "Salah: 娘[むすめ]を ピアノを dan みんなを 心[こころ]を melanggar larangan partikel を ganda.",
+      "Benar: 心[こころ] dibaca こころ, dan karena ada objek 絵[え]を, pelaku (生徒[せいと]) memakai に → 生徒[せいと]に 絵[え]を 書[か]かせて.",
+      "Salah: 社員[しゃいん]を 英語[えいご]を mengandung partikel を ganda (seharusnya 社員[しゃいん]に).",
+      "Salah: 弟[おとうと]に 遊[あそ]ばせて keliru karena 遊[あそ]びます intransitif (harusnya 弟[おとうと]を), dan みんなに 心[こころ]を salah partikel."
     ]
   }
 ];

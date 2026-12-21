@@ -1071,7 +1071,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
       <section class="ua-card">
         <div class="ua-run-meta">
           <div class="ua-row">
-            <span class="ua-badge is-accent">${esc(q.badge || q.category)}</span>
+            <span class="ua-badge is-accent">${formatJpHtml(q.badge || q.category)}</span>
             <span class="ua-badge">${s.step + 1} / ${total}</span>
             <span class="ua-badge ua-clock ${s.timerMode === "none" ? "is-stopwatch" : "is-warn"}" id="uaClockBadge">⏱ ${formatClock(s.timerMode === "none" ? s.elapsedSec || 0 : s.timeLeftSec)}</span>
             ${isSim && flaggedCount > 0 ? `<span class="ua-badge is-flag">🚩 ${flaggedCount}</span>` : ""}
@@ -1189,7 +1189,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
               return `
                 <article class="ua-review-item ${ok ? "is-ok" : "is-bad"}">
                   <div class="ua-run-meta">
-                    <span class="ua-badge">${esc(q.badge || q.category)} · #${q.number}</span>
+                    <span class="ua-badge">${formatJpHtml(q.badge || q.category)} · #${q.number}</span>
                     <div class="ua-row">
                       ${isFlg ? `<span class="ua-badge is-flag">🚩 Ditandai Ragu</span>` : ""}
                       <span class="ua-badge ${ok ? "is-ok" : "is-danger"}">${ok ? "✓ Benar" : "✕ Salah"}</span>

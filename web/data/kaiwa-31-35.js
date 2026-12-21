@@ -4,8 +4,8 @@ Object.assign(window.MNN_N4_KAIWA, {
   "31": {
     "bab": 31,
     "ed": [2],
-    "title": "料理を 習おうと 思っています — Mutasi Kerja & Rencana Maksud (意向形)",
-    "scene": "Di kantor IMC, Ogawa memberi tahu Mike Miller bahwa dirinya dimutasi ke Kantor Pusat Osaka seorang diri (単身赴任), sementara istri dan anaknya tetap di Tokyo, lalu bercerita berencana belajar memasak.",
+    "title": "料理[りょうり]を 習[なら]おうと 思[おも]っています — Mutasi Kerja & Rencana Maksud (意向形[いこうけい])",
+    "scene": "Di kantor IMC, Ogawa memberi tahu Mike Miller bahwa dirinya dimutasi ke Kantor Pusat Osaka seorang diri (単身赴任[たんしんふにん]), sementara istri dan anaknya tetap di Tokyo, lalu bercerita berencana belajar memasak.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
       "gender": "female",
@@ -50,7 +50,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ミラーさん、わたしは 来月[らいげつ]から 独身[どくしん]です。",
         "romaji": "Miraa-san, watashi wa raigetsu kara dokushin desu.",
         "id": "Pak Miller, mulai bulan depan saya 'bujangan' lagi nih.",
-        "note": "Candaan khas karyawan Jepang saat ditugaskan tinggal terpisah dari keluarga (単身赴任)."
+        "note": "Candaan khas karyawan Jepang saat ditugaskan tinggal terpisah dari keluarga (単身赴任[たんしんふにん])."
       },
       {
         "speakerId": "miller",
@@ -68,7 +68,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "実[じつ]は 大阪[おおさか]の 本社[ほんしゃ]へ 転勤[てんきん]なんです。",
         "romaji": "Jitsu wa Oosaka no honsha e tenkin na n desu.",
         "id": "Sebenarnya saya dimutasi ke kantor pusat di Osaka.",
-        "note": "本社 (honsha) = kantor pusat; 転勤 (N) + な + んです."
+        "note": "本社[ほんしゃ] (honsha) = kantor pusat; 転勤[てんきん] (N) + な + んです."
       },
       {
         "speakerId": "miller",
@@ -86,7 +86,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "子[こ]どもは 来年[らいねん] 大学[だいがく]の 入学[にゅうがく]試験[しけん]が あるので、東京[とうきょう]に 残[のこ]ると 言[い]っています。妻[つま]も 今[いま]の 会社[かいしゃ]を 辞[や]めたくないと 言[い]うんです。",
         "romaji": "Kodomo wa rainen daigaku no nyuugaku shiken ga aru node, Toukyou ni nokoru to itte imasu. Tsuma mo ima no kaisha o yametakunai to iu n desu.",
         "id": "Anak saya tahun depan ada ujian masuk universitas, jadi bilang akan tetap tinggal di Tokyo. Istri saya juga bilang tidak mau berhenti dari perusahaannya sekarang.",
-        "note": "残ります (nokorimasu) = tetap tinggal/tersisa."
+        "note": "残[のこ]ります (nokorimasu) = tetap tinggal/tersisa."
       },
       {
         "speakerId": "miller",
@@ -95,7 +95,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "じゃ、別々[べつべつ]に 住[す]むんですか。",
         "romaji": "Ja, betsubetsu ni sumu n desu ka.",
         "id": "Berarti kalian tinggal terpisah ya?",
-        "note": "別々に = secara terpisah."
+        "note": "別々[べつべつ]に = secara terpisah."
       },
       {
         "speakerId": "ogawa",
@@ -105,7 +105,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "tts": "ええ。つきに に、さんかい しゅうまつに かえる つもりです。",
         "romaji": "Ee. Tsuki ni ni, sankai shuumatsu ni kaeru tsumori desu.",
         "id": "Iya. Saya berniat pulang 2–3 kali sebulan di akhir pekan.",
-        "note": "Niat pribadi Bab 31: V-辞書形 + つもりです."
+        "note": "Niat pribadi Bab 31: V-辞書形[じしょけい] + つもりです."
       },
       {
         "speakerId": "miller",
@@ -114,7 +114,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ひとり 暮[ぐ]らしは 大変[たいへん]ですね。",
         "romaji": "Hitori-gurashi wa taihen desu ne.",
         "id": "Hidup sendiri pasti repot ya.",
-        "note": "ひとり暮らし = tinggal seorang diri."
+        "note": "ひとり暮[ぐ]らし = tinggal seorang diri."
       },
       {
         "speakerId": "ogawa",
@@ -123,7 +123,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ。ですから、今度[こんど]の 土曜日[どようび]から 料理[りょうり]を 習[なら]おうと 思[おも]っています。",
         "romaji": "Ee. Desu kara, kondo no doyoubi kara ryouri o naraou to omotte imasu.",
         "id": "Iya. Karena itu, mulai Sabtu ini saya berencana belajar memasak.",
-        "note": "Pola inti Ed. 2 Bab 31: 習います → 習おう + と 思っています (niat yang dipikirkan)."
+        "note": "Pola inti Ed. 2 Bab 31: 習[なら]います → 習[なら]おう + と 思[おも]っています (niat yang dipikirkan)."
       },
       {
         "speakerId": "miller",
@@ -136,15 +136,15 @@ Object.assign(window.MNN_N4_KAIWA, {
       }
     ],
     "tips": [
-      "Di Edisi 2 (第2版), dialog Ogawa diperbarui menjadi kursus memasak (`料理を 習おうと 思っています`), menggantikan topik Ed. 1 (`インターネットを始めようと思っています`).",
-      "Bedakan `～つもりです` (niat tegas pembicara, bisa negatif `～ない つもりです`) dengan `～ようと 思っています` (keinginan/rencana hati, selalu positif)."
+      "Di Edisi 2 (第[だい]2版[はん]), dialog Ogawa diperbarui menjadi kursus memasak (料理[りょうり]を 習[なら]おうと 思[おも]っています), menggantikan topik Ed. 1 (インターネットを始[はじ]めようと思[おも]っています).",
+      "Bedakan ～つもりです (niat tegas pembicara, bisa negatif ～ない つもりです) dengan ～ようと 思[おも]っています (keinginan/rencana hati, selalu positif)."
     ]
   },
 
   "32": {
     "bab": 32,
     "ed": [1, 2],
-    "title": "無理を しない ほうが いいですよ — Saran Kesehatan & Dugaan (～かもしれません)",
+    "title": "無理[むり]を しない ほうが いいですよ — Saran Kesehatan & Dugaan (～かもしれません)",
     "scene": "Karina memperhatikan Schmidt terlihat kurang sehat di kantor. Schmidt mengaku sakit lambung dan demam karena pekerjaan menumpuk, sehingga Karina menyarankan jangan memaksakan diri dan segera ke dokter.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
@@ -190,7 +190,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "シュミットさん、元気[げんき]が ありませんね。どうしたんですか。",
         "romaji": "Shumitto-san, genki ga arimasen ne. Dou shita n desu ka.",
         "id": "Pak Schmidt, Bapak kelihatan kurang bersemangat ya. Ada apa?",
-        "note": "元気 (kekuatan/semangat) + が ありません = tampak lesu."
+        "note": "元気[げんき] (kekuatan/semangat) + が ありません = tampak lesu."
       },
       {
         "speakerId": "schmidt",
@@ -199,7 +199,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ、きのうから 少[すこ]し 胃[い]が 痛[いた]いんです。熱[ねつ]も あるんですが……。",
         "romaji": "Ee, kinou kara sukoshi i ga itai n desu. Netsu mo aru n desu ga......",
         "id": "Iya, sejak kemarin lambung saya agak sakit. Ada demam juga...",
-        "note": "胃 (i) = lambung; んです menjelaskan gejala sakit."
+        "note": "胃[い] (i) = lambung; んです menjelaskan gejala sakit."
       },
       {
         "speakerId": "karina",
@@ -208,7 +208,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "それは いけませんね。すぐ 病院[びょういん]へ 行[い]った ほうが いいですよ。",
         "romaji": "Sore wa ikemasen ne. Sugu byouin e itta hou ga ii desu yo.",
         "id": "Wah, gawat itu. Sebaiknya Bapak segera pergi ke rumah sakit lho!",
-        "note": "それは いけませんね = ungkapan empati standar; saran pakai V-た形 + ほうがいい."
+        "note": "それは いけませんね = ungkapan empati standar; saran pakai V-た形[けい] + ほうがいい."
       },
       {
         "speakerId": "schmidt",
@@ -244,7 +244,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "今夜[こんや]は 遅[おそ]くまで 残業[ざんぎょう]しない ほうが いいですよ。早[はや]く 帰[かえ]って、ゆっくり 休[やす]んで ください。",
         "romaji": "Kon'ya wa osoku made zangyou shinai hou ga ii desu yo. Hayaku kaette, yukkuri yasunde kudasai.",
         "id": "Malam ini sebaiknya jangan lembur sampai larut ya. Pulanglah lebih awal dan istirahat yang tenang.",
-        "note": "Saran negatif + instruksi ramah ゆっくり 休んで ください."
+        "note": "Saran negatif + instruksi ramah ゆっくり 休[やす]んで ください."
       },
       {
         "speakerId": "schmidt",
@@ -254,19 +254,19 @@ Object.assign(window.MNN_N4_KAIWA, {
         "tts": "わかりました。じゃあ、きょうは ごじごろ かえることに します。ありがとう ございます。",
         "romaji": "Wakarimashita. Jaa, kyou wa go-ji goro kaeru koto ni shimasu. Arigatou gozaimasu.",
         "id": "Saya mengerti. Kalau begitu, hari ini saya putuskan pulang sekitar jam 5. Terima kasih banyak.",
-        "note": "帰ることに します = memutuskan untuk pulang (diulas tuntas di Bab 36)."
+        "note": "帰[かえ]ることに します = memutuskan untuk pulang (diulas tuntas di Bab 36)."
       }
     ],
     "tips": [
-      "Jangan pernah memakai Bentuk Biasa tanpa `た` untuk saran positif (`行った ほうがいい`, bukan `行く ほうがいい`).",
-      "Kata Benda & KS-な langsung menyambung ke `でしょう` / `かもしれません` tanpa `だ` (`ストレスかもしれません`, `晴れでしょう`)."
+      "Jangan pernah memakai Bentuk Biasa tanpa た untuk saran positif (行[い]った ほうがいい, bukan 行[い]く ほうがいい).",
+      "Kata Benda & KS-な langsung menyambung ke でしょう / かもしれません tanpa だ (ストレスかもしれません, 晴[は]れでしょう)."
     ]
   },
 
   "33": {
     "bab": 33,
     "ed": [1, 2],
-    "title": "これは どういう 意味ですか — Membaca Rambu & Surat Tilang (駐車違反)",
+    "title": "これは どういう 意味[いみ]ですか — Membaca Rambu & Surat Tilang (駐車違反[ちゅうしゃいはん])",
     "scene": "Watt menemukan stiker tempelan aneh di mobilnya setelah membeli majalah di depan stasiun, lalu bertanya kepada staf universitas dan terkejut mengetahui kena denda tilang parkir 15.000 yen.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
@@ -312,7 +312,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "すみません。わたしの 車[くるま]に 変[へん]な 紙[かみ]が 貼[は]って あったんですが、この 漢字[かんじ]は 何[なん]と 読[よ]むんですか。",
         "romaji": "Sumimasen. Watashi no kuruma ni hen na kami ga hatte atta n desu ga, kono kanji wa nan to yomu n desu ka.",
         "id": "Permisi. Di mobil saya tertempel kertas aneh, kanji ini dibacanya apa ya?",
-        "note": "何と 読みますか = dibaca apa? (menanyakan pelafalan tulisan/kanji)."
+        "note": "何[なに]と 読[よ]みますか = dibaca apa? (menanyakan pelafalan tulisan/kanji)."
       },
       {
         "speakerId": "shokuin",
@@ -321,7 +321,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "これは 「駐車違反[ちゅうしゃいはん]」と 読[よ]みます。",
         "romaji": "Kore wa \"chuusha ihan\" to yomimasu.",
         "id": "Ini dibaca 'chuusha ihan' (pelanggaran parkir).",
-        "note": "Pola Bab 33: [Teks] と 読みます."
+        "note": "Pola Bab 33: [Teks] と 読[よ]みます."
       },
       {
         "speakerId": "watt",
@@ -330,7 +330,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ちゅうしゃいはん……、どういう 意味[いみ]ですか。",
         "romaji": "Chuusha ihan......, dou iu imi desu ka.",
         "id": "Chuusha ihan... itu apa artinya?",
-        "note": "どういう 意味ですか = kalimat wajib saat menanyakan definisi istilah."
+        "note": "どういう 意味[いみ]ですか = kalimat wajib saat menanyakan definisi istilah."
       },
       {
         "speakerId": "shokuin",
@@ -339,7 +339,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "車[くるま]を 止[と]めては いけない 場所[ばしょ]に 止[と]めたという 意味[いみ]です。どこに 止[と]めたんですか。",
         "romaji": "Kuruma o tomete wa ikenai basho ni tometa to iu imi desu. Doko ni tometa n desu ka.",
         "id": "Artinya memarkir mobil di tempat yang tidak boleh dipakai parkir. Memangnya parkir di mana?",
-        "note": "[Bentuk Biasa] + という 意味です menjelaskan makna suatu kata/rambu."
+        "note": "[Bentuk Biasa] + という 意味[いみ]です menjelaskan makna suatu kata/rambu."
       },
       {
         "speakerId": "watt",
@@ -368,7 +368,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "これは 何[なん]と 書[か]いて あるんですか。",
         "romaji": "Kore wa nan to kaite aru n desu ka.",
         "id": "Di bagian ini tertulis apa ya?",
-        "note": "何と 書いて ありますか = tertulis apa?"
+        "note": "何[なに]と 書[か]いて ありますか = tertulis apa?"
       },
       {
         "speakerId": "shokuin",
@@ -378,7 +378,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "tts": "いっしゅうかん いないに けいさつへ きて ください、と かいて あります。",
         "romaji": "\"Isshuukan inai ni keisatsu e kite kudasai\" to kaite arimasu.",
         "id": "Tertulis 'Harap datang ke kantor polisi dalam waktu 1 minggu'.",
-        "note": "～以内 (inai) = dalam batas waktu/jarak tertentu."
+        "note": "～以内[いない] (inai) = dalam batas waktu/jarak tertentu."
       },
       {
         "speakerId": "watt",
@@ -387,7 +387,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "それだけですか。罰金[ばっきん]は 払[はら]わなくても いいんですか。",
         "romaji": "Sore dake desu ka. Bakkin wa harawanakute mo ii n desu ka.",
         "id": "Itu saja? Tidak usah bayar denda ya?",
-        "note": "罰金 (bakkin) = denda uang."
+        "note": "罰金[ばっきん] (bakkin) = denda uang."
       },
       {
         "speakerId": "shokuin",
@@ -411,16 +411,16 @@ Object.assign(window.MNN_N4_KAIWA, {
       }
     ],
     "tips": [
-      "Hafalkan 6 rambu kanji wajib JLPT N4: `使用禁止` (dilarang pakai), `立入禁止` (dilarang masuk), `非常口` (pintu darurat), `無料` (gratis), `本日休業` (tutup hari ini), `営業中` (sedang buka).",
-      "Ingat beda bentuk perintah vs larangan: `命令形` berubah vokal `-i`→`-e` (Grp I) / `～ろ` (Grp II), sedangkan `禁止形` selalu `V-辞書形 + な`."
+      "Hafalkan 6 rambu kanji wajib JLPT N4: 使用禁止[しようきんし] (dilarang pakai), 立入禁止[たちいりきんし] (dilarang masuk), 非常口[ひじょうぐち] (pintu darurat), 無料[むりょう] (gratis), 本日休業[ほんじつきゅうぎょう] (tutup hari ini), 営業中[えいぎょうちゅう] (sedang buka).",
+      "Ingat beda bentuk perintah vs larangan: 命令形[めいれいけい] berubah vokal -i→-e (Grp I) / ～ろ (Grp II), sedangkan 禁止形[きんしけい] selalu V-辞書形[じしょけい] + な."
     ]
   },
 
   "34": {
     "bab": 34,
     "ed": [1, 2],
-    "title": "わたしが した とおりに、して ください — Upacara Minum Teh (茶道)",
-    "scene": "Karina belajar tata cara upacara minum teh tradisional Jepang (茶道). Ibu Guru menjelaskan urutan makan kue manis sebelum minum matcha dan cara memegang serta memutar mangkuk teh sesuai contoh.",
+    "title": "わたしが した とおりに、して ください — Upacara Minum Teh (茶道[さどう])",
+    "scene": "Karina belajar tata cara upacara minum teh tradisional Jepang (茶道[さどう]). Ibu Guru menjelaskan urutan makan kue manis sebelum minum matcha dan cara memegang serta memutar mangkuk teh sesuai contoh.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
       "gender": "female",
@@ -474,7 +474,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "先[さき]に お菓子[かし]を どうぞ。それから お茶[ちゃ]を 飲[の]みます。",
         "romaji": "Saki ni okashi o douzo. Sorekara ocha o nomimasu.",
         "id": "Silakan makan kuenya lebih dulu. Setelah itu baru minum tehnya.",
-        "note": "先に = lebih dulu (urutan tradisi 茶道)."
+        "note": "先[さき]に = lebih dulu (urutan tradisi 茶道[さどう])."
       },
       {
         "speakerId": "karina",
@@ -483,7 +483,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "お茶[ちゃ]を 飲[の]んだ あとで、お菓子[かし]を 食[た]べるんじゃ ないんですね。",
         "romaji": "Ocha o nonda ato de, okashi o taberu n ja nai n desu ne.",
         "id": "Jadi bukan setelah minum teh baru makan kue ya.",
-        "note": "Pola Bab 34: V-た形 + あとで (setelah melakukan)."
+        "note": "Pola Bab 34: V-た形[けい] + あとで (setelah melakukan)."
       },
       {
         "speakerId": "sensei",
@@ -492,7 +492,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ。お茶[ちゃ]は 少[すこ]し 苦[にが]いですから、先[さき]に 甘[あま]い お菓子[かし]を 食[た]べるんですよ。……では、わたしが した とおりに、して ください。",
         "romaji": "Ee. Ocha wa sukoshi nigai desu kara, saki ni amai okashi o taberu n desu yo. ...... Dewa, watashi ga shita toori ni, shite kudasai.",
         "id": "Betul. Karena tehnya agak pahit, makanya makan kue manis dulu. ...Nah, sekarang lakukan persis seperti yang saya lakukan ya.",
-        "note": "Pola inti Bab 34: わたしが した とおりに (V-た形 + とおりに)."
+        "note": "Pola inti Bab 34: わたしが した とおりに (V-た形[けい] + とおりに)."
       },
       {
         "speakerId": "sensei",
@@ -502,7 +502,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "tts": "ひだりの ての うえに ちゃわんを のせて、みぎの てで にかい まわして、のみます。",
         "romaji": "Hidari no te no ue ni chawan o nosete, migi no te de nikai mawashite, nomimasu.",
         "id": "Taruh mangkuk di atas telapak tangan kiri, putar 2 kali dengan tangan kanan, lalu minum.",
-        "note": "載せます (meletakkan di atas) & 回します (memutar)."
+        "note": "載[の]せます (meletakkan di atas) & 回[まわ]します (memutar)."
       },
       {
         "speakerId": "karina",
@@ -529,20 +529,20 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "少[すこ]し 苦[にが]いですが、とても おいしいです。",
         "romaji": "Sukoshi nigai desu ga, totemo oishii desu.",
         "id": "Agak pahit, tapi sangat enak!",
-        "note": "苦い (nigai) = pahit."
+        "note": "苦[くる]い (nigai) = pahit."
       }
     ],
     "tips": [
-      "Hafalkan pasangan kontras waktu: `V-辞書形 + 前に` vs `V-た形 + あとで`.",
-      "Untuk menyatakan aksi tanpa/mengganti aksi lain (`tanpa pakai kacamata`), gunakan `V-ないで` (bukan `なくて`)."
+      "Hafalkan pasangan kontras waktu: V-辞書形[じしょけい] + 前[まえ]に vs V-た形[けい] + あとで.",
+      "Untuk menyatakan aksi tanpa/mengganti aksi lain (tanpa pakai kacamata), gunakan V-ないで (bukan なくて)."
     ]
   },
 
   "35": {
     "bab": 35,
     "ed": [1, 2],
-    "title": "どこか いい 所、ありませんか — Rekomendasi Onsen & Bentuk Syarat (～ば)",
-    "scene": "Mike Miller bertanya kepada Sato tempat wisata bagus untuk libur panjang. Sato merekomendasikan Kusatsu untuk onsen (温泉なら), menyarankan cek ke agen perjalanan (行けば), dan mengingatkan pesan lebih awal (早ければ早いほど).",
+    "title": "どこか いい 所[ところ]、ありませんか — Rekomendasi Onsen & Bentuk Syarat (～ば)",
+    "scene": "Mike Miller bertanya kepada Sato tempat wisata bagus untuk libur panjang. Sato merekomendasikan Kusatsu untuk onsen (温泉[おんせん]なら), menyarankan cek ke agen perjalanan (行[い]けば), dan mengingatkan pesan lebih awal (早[はや]ければ早[はや]いほど).",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
       "gender": "female",
@@ -587,7 +587,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "今度[こんど]の 連休[れんきゅう]に 友[とも]だちと 旅行[りょこう]に 行[い]きたいんですが、どこか いい 所[ところ]、ありませんか。",
         "romaji": "Kondo no renkyuu ni tomodachi to ryokou ni ikitai n desu ga, doko ka ii tokoro, arimasen ka.",
         "id": "Libur panjang nanti saya ingin berwisata bersama teman, ada tempat yang bagus tidak ya?",
-        "note": "連休 = libur beruntun / libur panjang."
+        "note": "連休[れんきゅう] = libur beruntun / libur panjang."
       },
       {
         "speakerId": "sato",
@@ -605,7 +605,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ゆっくり 温泉[おんせん]に 入[はい]れて、きれいな 景色[けしき]が 見[み]られる 所[ところ]が いいんですが……。",
         "romaji": "Yukkuri onsen ni hairete, kirei na keshiki ga mirareru tokoro ga ii n desu ga......",
         "id": "Saya ingin tempat di mana bisa berendam air panas dengan santai dan melihat pemandangan indah...",
-        "note": "Menggunakan bentuk potensial Bab 27 (入れます, 見られます)."
+        "note": "Menggunakan bentuk potensial Bab 27 (入[い]れます, 見[み]られます)."
       },
       {
         "speakerId": "sato",
@@ -632,7 +632,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "駅前[えきまえ]の 旅行社[りょこうしゃ]へ 行[い]けば わかりますよ。詳[くわ]しい パンフレットも もらえますから。",
         "romaji": "Ekimae no ryokousha e ikeba wakarimasu yo. Kuwashii panfuretto mo moraemasu kara.",
         "id": "Kalau pergi ke agen perjalanan di depan stasiun, nanti langsung jelas kok! Soalnya Anda juga bisa dapat brosur yang detail.",
-        "note": "行きます → 行けば (syarat kondisi logis)."
+        "note": "行[い]きます → 行[い]けば (syarat kondisi logis)."
       },
       {
         "speakerId": "miller",
@@ -650,12 +650,12 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "連休[れんきゅう]は 込[こ]みますから、予約[よやく]は 早[はや]ければ 早[はや]いほど いいですよ。",
         "romaji": "Renkyuu wa komimasu kara, yoyaku wa hayakereba hayai hodo ii desu yo.",
         "id": "Libur panjang itu pasti ramai, jadi pemesanannya semakin cepat semakin baik lho!",
-        "note": "Pola inti Bab 35: 早ければ 早いほど いいです (semakin cepat semakin baik)."
+        "note": "Pola inti Bab 35: 早[はや]ければ 早[はや]いほど いいです (semakin cepat semakin baik)."
       }
     ],
     "tips": [
-      "Pengecualian wajib di JLPT N4: `いい` selalu berubah menjadi `よければ` (BUKAN `いければ`!).",
-      "Untuk menyatakan 'makin A makin B', ulang kata yang sama: `V-ば V-辞書形 ほど` atau `KS-いければ KS-いほど`."
+      "Pengecualian wajib di JLPT N4: いい selalu berubah menjadi よければ (BUKAN いければ!).",
+      "Untuk menyatakan 'makin A makin B', ulang kata yang sama: V-ば V-辞書形[じしょけい] ほど atau KS-いければ KS-いほど."
     ]
   }
 });

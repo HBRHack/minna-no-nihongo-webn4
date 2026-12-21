@@ -31,10 +31,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Membaca buku setiap pagi"
         ],
         answer: 0,
-        explain: "Kalimat 1: 毎朝 走っています (berlari setiap pagi).",
+        explain: "Kalimat 1: 毎朝[まいあさ] 走[はし]っています (berlari setiap pagi).",
         quickAnswer: "Jawaban yang benar adalah A karena kalimat 1 menyebutkan bahwa penulis berlari setiap pagi sejak tahun lalu.",
         optionExplains: [
-          "Benar: kalimat 1 secara langsung menyebutkan bahwa penulis berlari setiap pagi sejak tahun lalu (去年から毎朝走っています).",
+          "Benar: kalimat 1 secara langsung menyebutkan bahwa penulis berlari setiap pagi sejak tahun lalu (去年[きょねん]から毎朝[まいあさ]走[はし]っています).",
           "Salah: bacaan tidak pernah menyebut aktivitas berenang di malam hari; penulis justru membiasakan tidur sebelum jam 10 malam.",
           "Salah: bacaan hanya menyinggung kebiasaan tidak makan makanan manis di malam hari, bukan memasak setiap hari.",
           "Salah: bacaan tidak menyebutkan kebiasaan membaca buku setiap pagi, melainkan berlatih lari."
@@ -57,19 +57,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Makanan manis"
         ],
         answer: 3,
-        explain: "Kalimat 2: 甘い物を 食べないようにしています.",
+        explain: "Kalimat 2: 甘[あま]い物[もの]を 食[た]べないようにしています.",
         quickAnswer: "Jawaban yang benar adalah D karena kalimat 2 menyebutkan bahwa penulis membiasakan diri tidak makan makanan manis di malam hari.",
         optionExplains: [
           "Salah: daging tidak disebutkan dalam bacaan sebagai makanan yang dihindari pada malam hari.",
           "Salah: ikan tidak disebutkan sama sekali di dalam bacaan.",
           "Salah: sayuran tidak disebutkan dalam bacaan.",
-          "Benar: kalimat 2 menyatakan bahwa agar tidak gemuk, penulis membiasakan diri tidak makan makanan manis di malam hari (夜は甘い物を食べないようにしています)."
+          "Benar: kalimat 2 menyatakan bahwa agar tidak gemuk, penulis membiasakan diri tidak makan makanan manis di malam hari (夜[よる]は甘[あま]い物[もの]を食[た]べないようにしています)."
         ]
       },
       {
         id: "d36_3",
         prompt: "「走[はし]れるように なりました」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「走れるようになりました」?",
+        promptId: "Apa arti 「走[はし]れるようになりました」?",
         options: [
           "走[はし]るのが きらいに なりました",
           "走[はし]る ことが できる ように 変[か]わりました",
@@ -113,7 +113,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban yang benar adalah C karena pada kalimat 6 penulis mengatakan ia berlatih setiap hari supaya bisa ikut lomba maraton bulan depan.",
         optionExplains: [
           "Salah: tidak ada penyebutan tentang guru atau suruhan orang lain dalam bacaan.",
-          "Salah: bertentangan dengan kalimat 2 yang menyatakan penulis berusaha supaya tidak gemuk (太らないように).",
+          "Salah: bertentangan dengan kalimat 2 yang menyatakan penulis berusaha supaya tidak gemuk (太[ふと]らないように).",
           "Benar: kalimat 6 secara jelas menyebutkan bahwa penulis berlatih setiap hari agar bisa mengikuti lomba maraton bulan depan.",
           "Salah: bacaan tidak menyinggung teman atau keinginan bertemu teman."
         ]
@@ -395,12 +395,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Ulang tahun ibu"
         ],
         answer: 2,
-        explain: "Kalimat 1: 昨日は大変な一日でした, lalu diceritakan kejadiannya.",
+        explain: "Kalimat 1: 昨日[きのう]は大変[たいへん]な一日[いちにち]でした, lalu diceritakan kejadiannya.",
         quickAnswer: "Jawaban yang benar adalah C karena kalimat 1 dan seluruh isi bacaan menceritakan pengalaman hari kemarin yang berat sejak pagi.",
         optionExplains: [
           "Salah: bacaan tidak membahas perjalanan wisata yang menyenangkan, melainkan rangkaian kejadian buruk sejak pagi hingga malam.",
           "Salah: bacaan hanya menyebut orang asing di kereta, kepala bagian, dan ibu, bukan tentang teman baru.",
-          "Benar: kalimat 1 membuka cerita dengan '昨日は大変な一日でした' dan kalimat berikutnya merinci kejadian berat kemarin.",
+          "Benar: kalimat 1 membuka cerita dengan '昨日[きのう]は大変[たいへん]な一日[いちにち]でした' dan kalimat berikutnya merinci kejadian berat kemarin.",
           "Salah: ibu memang muncul di kalimat 6 saat menegur penulis yang pulang larut, tetapi bacaan sama sekali tidak membahas ulang tahun ibu."
         ]
       },
@@ -421,10 +421,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Diminta oleh kepala bagian untuk pulang cepat"
         ],
         answer: 0,
-        explain: "Kalimat 3: 部長に資料を作るように頼まれました.",
+        explain: "Kalimat 3: 部長[ぶちょう]に資料[しりょう]を作[つく]るように頼[たの]まれました.",
         quickAnswer: "Jawaban yang benar adalah A karena kalimat 3 menyatakan penulis diminta oleh kepala bagian di kantor untuk membuat dokumen.",
         optionExplains: [
-          "Benar: sesuai kalimat 3, di kantor penulis diminta oleh kepala bagian untuk membuat dokumen (部長に資料を作るように頼まれました).",
+          "Benar: sesuai kalimat 3, di kantor penulis diminta oleh kepala bagian untuk membuat dokumen (部長[ぶちょう]に資料[しりょう]を作[つく]るように頼[たの]まれました).",
           "Salah: ibu baru disebut di kalimat 6 saat penulis tiba di rumah, bukan di kantor dan tidak meminta menelepon.",
           "Salah: tidak ada teman dalam bacaan, dan penulis sendiri tidak membawa payung sehingga kehujanan.",
           "Salah: kepala bagian meminta membuat dokumen, bukan menyuruh pulang cepat (penulis bahkan sampai di rumah larut malam)."
@@ -433,7 +433,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d37_3",
         prompt: "「雨[あめ]に 降[ふ]られました」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「雨に降られました」?",
+        promptId: "Apa arti 「雨[あめ]に降[ふ]られました」?",
         options: [
           "雨[あめ]が 降[ふ]って 助[たす]かりました",
           "雨[あめ]が 降[ふ]って 困[こま]りました",
@@ -448,10 +448,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 1,
         explain: "Pasif 'terkena kejadian' (pasif penderitaan): hujan turun dan merugikan; hasilnya basah (kalimat 4–5).",
-        quickAnswer: "Jawaban yang benar adalah B karena bentuk pasif 「雨に降られました」 menyatakan peristiwa hujan yang merugikan atau membuat kerepotan (kehujanan).",
+        quickAnswer: "Jawaban yang benar adalah B karena bentuk pasif 「雨[あめ]に降[ふ]られました」 menyatakan peristiwa hujan yang merugikan atau membuat kerepotan (kehujanan).",
         optionExplains: [
-          "Salah: bentuk pasif 「降られました」 bermakna merugikan (kehujanan dan basah kuyup di kalimat 5), bukan terbantu.",
-          "Benar: 「雨に降られました」 adalah kalimat pasif penderitaan yang berarti terkena hujan hingga kerepotan atau dirugikan.",
+          "Salah: bentuk pasif 「降[ふ]られました」 bermakna merugikan (kehujanan dan basah kuyup di kalimat 5), bukan terbantu.",
+          "Benar: 「雨[あめ]に降[ふ]られました」 adalah kalimat pasif penderitaan yang berarti terkena hujan hingga kerepotan atau dirugikan.",
           "Salah: penulis tidak menunggu hujan turun, melainkan tiba-tiba kehujanan saat pulang tanpa membawa payung.",
           "Salah: bacaan tidak menyebutkan penulis menyukai hujan; ia justru basah kuyup dan menganggap hari itu berat."
         ]
@@ -473,11 +473,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena rumahnya jauh"
         ],
         answer: 1,
-        explain: "Kalimat 5: 傘を持っていなかったので (karena tidak membawa payung).",
+        explain: "Kalimat 5: 傘[かさ]を持[も]っていなかったので (karena tidak membawa payung).",
         quickAnswer: "Jawaban yang benar adalah B karena kalimat 5 menyebutkan penulis basah kuyup akibat tidak membawa payung.",
         optionExplains: [
           "Salah: bacaan mengatakan penulis tidak membawa payung, bukan tertinggal di kereta.",
-          "Benar: kalimat 5 secara langsung menyatakan alasannya, yaitu tidak membawa payung (傘を持っていなかったので).",
+          "Benar: kalimat 5 secara langsung menyatakan alasannya, yaitu tidak membawa payung (傘[かさ]を持[も]っていなかったので).",
           "Salah: yang mendorong penulis adalah orang asing di dalam kereta (kalimat 2), bukan ibu, dan itu bukan penyebab basah kuyup.",
           "Salah: jarak rumah tidak disebutkan sebagai penyebab penulis basah kuyup dalam bacaan."
         ]
@@ -759,11 +759,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Menggambar"
         ],
         answer: 1,
-        explain: "Kalimat 1: 写真を撮るのが好きです.",
+        explain: "Kalimat 1: 写真[しゃしん]を撮[と]るのが好[す]きです.",
         quickAnswer: "Jawaban yang benar adalah B karena pada kalimat 1 penulis menyatakan bahwa ia suka memotret.",
         optionExplains: [
           "Salah: kegiatan memasak tidak pernah disebutkan di dalam bacaan.",
-          "Benar: kalimat 1 menyatakan penulis suka memotret (写真を撮るのが好きです) dan pada hari libur ia berjalan keliling kota membawa kamera.",
+          "Benar: kalimat 1 menyatakan penulis suka memotret (写真[しゃしん]を撮[と]るのが好[す]きです) dan pada hari libur ia berjalan keliling kota membawa kamera.",
           "Salah: penulis hanya melihat bunga cantik yang sedang mekar (kalimat 6), bukan hobi merawat atau menanam bunga.",
           "Salah: bacaan tidak menyebutkan hobi menggambar atau melukis."
         ]
@@ -785,19 +785,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Pergi keluar pada hari libur"
         ],
         answer: 2,
-        explain: "Kalimat 4: 写真を整理するのはあまり好きではありません.",
+        explain: "Kalimat 4: 写真[しゃしん]を整理[せいり]するのはあまり好[す]きではありません.",
         quickAnswer: "Jawaban yang benar adalah C karena kalimat 4 menyebutkan bahwa penulis kurang suka merapikan foto.",
         optionExplains: [
           "Salah: berjalan keliling kota dilakukan setiap hari libur dan menurut kalimat 3 itu baik untuk kesehatan.",
           "Salah: bacaan tidak membahas kegiatan membeli kamera.",
-          "Benar: kalimat 4 secara langsung menyatakan bahwa penulis kurang suka merapikan foto (写真を整理するのはあまり好きではありません).",
+          "Benar: kalimat 4 secara langsung menyatakan bahwa penulis kurang suka merapikan foto (写真[しゃしん]を整理[せいり]するのはあまり好[す]きではありません).",
           "Salah: penulis justru senang keluar berjalan keliling kota sambil membawa kamera pada hari libur."
         ]
       },
       {
         id: "d38_3",
         prompt: "「持[も]って 行[い]くのを 忘[わす]れました」の「の」は 何[なに]を して いますか。",
-        promptId: "Apa fungsi 「の」 pada 「持って行くのを忘れました」?",
+        promptId: "Apa fungsi 「の」 pada 「持[も]って行[い]くのを忘[わす]れました」?",
         options: [
           "「持[も]って 行[い]く」を 名詞[めいし]の ように する",
           "理由[りゆう]を 表[あらわ]す",
@@ -805,16 +805,16 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "質問[しつもん]の 意味[いみ]に する"
         ],
         optionsId: [
-          "Mengubah 「持って行く」 menjadi seperti kata benda",
+          "Mengubah 「持[も]って行[い]く」 menjadi seperti kata benda",
           "Menyatakan alasan",
           "Menyatakan tempat",
           "Membuat kalimat bermakna pertanyaan"
         ],
         answer: 0,
-        explain: "の mengubah kalimat/verba 持って行く menjadi bentuk kata benda sehingga bisa diikuti を (kalimat 5).",
-        quickAnswer: "Jawaban yang benar adalah A karena partikel 「の」 berfungsi membendakan frasa kerja 「持って行く」 agar dapat menjadi objek dari 「忘れました」.",
+        explain: "の mengubah kalimat/verba 持[も]って行[い]く menjadi bentuk kata benda sehingga bisa diikuti を (kalimat 5).",
+        quickAnswer: "Jawaban yang benar adalah A karena partikel 「の」 berfungsi membendakan frasa kerja 「持[も]って行[い]く」 agar dapat menjadi objek dari 「忘[わす]れました」.",
         optionExplains: [
-          "Benar: 「の」 berfungsi membendakan kata kerja 「持って行く」 menjadi seperti kata benda sehingga bisa diikuti partikel を.",
+          "Benar: 「の」 berfungsi membendakan kata kerja 「持[も]って行[い]く」 menjadi seperti kata benda sehingga bisa diikuti partikel を.",
           "Salah: 「の」 di sini bukan penanda alasan; alasan dinyatakan dengan ～から atau ～ので.",
           "Salah: 「の」 tidak menunjukkan lokasi atau tempat.",
           "Salah: kalimat ini adalah kalimat berita lampau ('lupa membawa'), bukan kalimat tanya."
@@ -840,7 +840,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         explain: "Kalimat 5–6: lupa membawa kamera sehingga tidak bisa memotret.",
         quickAnswer: "Jawaban yang benar adalah D karena pada kalimat 5–6 penulis lupa membawa kamera sehingga tidak bisa memotret bunga yang mekar.",
         optionExplains: [
-          "Salah: bertentangan dengan kalimat 6 yang menyebut bunga itu cantik (きれいな花が咲いている).",
+          "Salah: bertentangan dengan kalimat 6 yang menyebut bunga itu cantik (きれいな花[はな]が咲[さ]いている).",
           "Salah: bacaan sama sekali tidak menyinggung soal hujan.",
           "Salah: bacaan tidak menyebut kekurangan waktu sebagai penyebabnya.",
           "Benar: kalimat 5 mengatakan penulis lupa membawa kamera minggu lalu, sehingga di kalimat 6 ia tidak bisa memotret bunga tersebut."
@@ -1149,12 +1149,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena tidak suka obat"
         ],
         answer: 2,
-        explain: "Kalimat 3: 頭が痛くて、何も食べられませんでした.",
+        explain: "Kalimat 3: 頭[あたま]が痛[いた]くて、何[なに]も食[た]べられませんでした.",
         quickAnswer: "Jawaban yang benar adalah C karena kalimat 3 menyatakan bahwa kepala Yamada sakit sehingga ia tidak bisa makan apa pun.",
         optionExplains: [
           "Salah: bacaan tidak menyebutkan masalah uang sama sekali.",
           "Salah: Yamada tidak bisa mengumpulkan PR karena sakit, bukan karena PR-nya terlalu banyak hingga tidak bisa makan.",
-          "Benar: kalimat 3 secara eksplisit menyebutkan penyebabnya: kepalanya sakit sehingga tidak bisa makan apa pun (頭が痛くて、何も食べられませんでした).",
+          "Benar: kalimat 3 secara eksplisit menyebutkan penyebabnya: kepalanya sakit sehingga tidak bisa makan apa pun (頭[あたま]が痛[いた]くて、何[なに]も食[た]べられませんでした).",
           "Salah: bertentangan dengan kalimat 4 yang menyebut Yamada sudah minum obat."
         ]
       },
@@ -1201,7 +1201,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Pergi ke rumah guru"
         ],
         answer: 1,
-        explain: "Kalimat 6: 明日は持って行きます (membawa PR).",
+        explain: "Kalimat 6: 明日[あした]は持[も]って行[い]きます (membawa PR).",
         quickAnswer: "Jawaban yang benar adalah B karena pada kalimat 5–6 Yamada menyatakan akan membawa PR-nya besok.",
         optionExplains: [
           "Salah: Yamada sudah sehat pagi ini setelah minum obat (kalimat 4) dan tidak menyebutkan akan pergi ke rumah sakit besok.",
@@ -1514,19 +1514,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Bertemu dengan teman"
         ],
         answer: 2,
-        explain: "Kalimat 3: 旅行会社に電話してみました.",
+        explain: "Kalimat 3: 旅行会社[りょこうがいしゃ]に電話[でんわ]してみました.",
         quickAnswer: "Jawaban yang benar adalah C karena kalimat 3 menyatakan bahwa hari ini penulis mencoba menelepon biro perjalanan.",
         optionExplains: [
           "Salah: penulis belum memesan atau menginap di hotel; ia masih menunggu kabar ketersediaan kamar.",
           "Salah: perjalanan ke Kyoto baru akan dilakukan minggu depan (kalimat 1), bukan hari ini.",
-          "Benar: kalimat 3 secara eksplisit menyebutkan bahwa hari ini penulis menelepon biro perjalanan (今日旅行会社に電話してみました).",
+          "Benar: kalimat 3 secara eksplisit menyebutkan bahwa hari ini penulis menelepon biro perjalanan (今日[きょう]旅行会社[りょこうがいしゃ]に電話[でんわ]してみました).",
           "Salah: bacaan tidak menyatakan bahwa penulis bertemu temannya hari ini."
         ]
       },
       {
         id: "d40_3",
         prompt: "「調[しら]べて みます」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「調べてみます」?",
+        promptId: "Apa arti 「調[しら]べてみます」?",
         options: [
           "調[しら]べては いけません",
           "調[しら]べた ことが あります",
@@ -1566,11 +1566,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Mengubah jadwal ke bulan depan"
         ],
         answer: 1,
-        explain: "Kalimat 6: 安い旅館も探してみます.",
+        explain: "Kalimat 6: 安[やす]い旅館[りょかん]も探[さが]してみます.",
         quickAnswer: "Jawaban yang benar adalah B karena kalimat 6 menyebutkan jika hotel tidak tersedia, penulis akan mencoba mencari penginapan (ryokan) yang murah.",
         optionExplains: [
           "Salah: penulis tidak berniat membatalkan perjalanan ke Kyoto.",
-          "Benar: kalimat 6 secara langsung menyatakan bahwa kalau hotelnya tidak bisa, penulis akan mencoba mencari ryokan yang murah (安い旅館も探してみます).",
+          "Benar: kalimat 6 secara langsung menyatakan bahwa kalau hotelnya tidak bisa, penulis akan mencoba mencari ryokan yang murah (安[やす]い旅館[りょかん]も探[さが]してみます).",
           "Salah: bacaan tidak menyebut adanya rumah teman di Kyoto.",
           "Salah: bacaan tidak menyebutkan rencana menunda keberangkatan ke bulan depan."
         ]

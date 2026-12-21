@@ -1341,7 +1341,7 @@ if (typeof document !== "undefined" && typeof window !== "undefined") {
               <div class="jft-top-actions" style="justify-content:space-between; margin-bottom:6px;">
                 <div class="jft-top-actions">
                   <span class="jft-level-pill is-${lvl.toLowerCase()}">[${lvl}]</span>
-                  <span class="jft-pill">#${q.number} · ${esc(q.badge || `Seksi ${q.section}`)}${q.bab ? ` · Bab ${q.bab}` : ""}</span>
+                  <span class="jft-pill">#${q.number} · ${formatJpHtml(q.badge || `Seksi ${q.section}`)}${q.bab ? ` · Bab ${q.bab}` : ""}</span>
                   ${isFlg ? `<span class="jft-pill is-flag">🚩 Ditandai Ragu</span>` : ""}
                 </div>
                 <span class="jft-pill ${isOk ? "is-ok" : "is-danger"}">

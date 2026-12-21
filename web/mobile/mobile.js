@@ -158,6 +158,7 @@ const state = {
   refSearch: "",
   kaiwaStyle: "formal", // "formal" | "casual" | "situasi"
   kaiwaSituasiIdx: 0,
+  kaiwaSituasiFilter: "all", // "all" | "formal" | "casual"
   kaiwaCasualExtraIdx: null,
   kaiwaQuiz: null,
   choukaiSession: null,
@@ -1992,7 +1993,7 @@ function renderModuleQuizTab() {
   return `
     <article class="m-card">
       <div class="m-row-between" style="margin-bottom:8px;">
-        <span class="m-ed-pill is-ed2">${qz.idx + 1}/${qz.qs.length} · ${escapeHtml(q.badge || `Bab ${qz.bab}`)}</span>
+        <span class="m-ed-pill is-ed2">${qz.idx + 1}/${qz.qs.length} · ${renderFuriganaHtml(q.badge || `Bab ${qz.bab}`)}</span>
         <button type="button" class="m-top-pill" id="btnResetMobileMQuiz">Tutup</button>
       </div>
       <div class="m-jp">${renderFuriganaHtml(q.prompt || "")}</div>
@@ -2225,7 +2226,7 @@ function renderMobChoukaiTab() {
         </div>
       `
           : `
-        ${q.situation ? `<div class="m-choukai-situation-box"><strong>Situasi:</strong> ${escapeHtml(q.situation)}</div>` : ""}
+        ${q.situation ? `<div class="m-choukai-situation-box"><strong>Situasi:</strong> ${renderFuriganaHtml(q.situation)}</div>` : ""}
         <div class="m-row-between" style="align-items:flex-start;gap:8px;">
           <div style="flex:1;min-width:0;">
             <div class="m-jp" style="font-size:16.5px;">${renderFuriganaHtml(q.prompt || "")}</div>
@@ -2233,7 +2234,7 @@ function renderMobChoukaiTab() {
           </div>
           <button type="button" class="m-top-pill" id="btnMobPlayChoukaiPrompt" title="Putar ulang pertanyaan" ${!support.canPlay ? "disabled" : ""}>🔊</button>
         </div>
-        ${answered && q.promptId ? `<div style="font-size:12.5px;color:var(--color-accent);margin-top:4px;">🇮🇩 ${escapeHtml(q.promptId)}</div>` : ""}
+        ${answered && q.promptId ? `<div style="font-size:12.5px;color:var(--color-accent);margin-top:4px;">🇮🇩 ${renderFuriganaHtml(q.promptId)}</div>` : ""}
       `
       }
       <div class="m-opt-list">
@@ -2249,7 +2250,7 @@ function renderMobChoukaiTab() {
             <button type="button" class="${cls}" data-mch-opt="${idx}" ${answered ? "disabled" : ""}>
               <div><strong>${letters[idx] || idx + 1}.</strong> ${renderFuriganaHtml(opt)}</div>
               ${optRomaji ? `<div class="romaji" style="font-size:12.5px;margin-top:2px;">${escapeHtml(optRomaji)}</div>` : ""}
-              ${optId ? `<div style="font-size:12px;color:var(--color-ink-muted);margin-top:2px;">🇮🇩 ${escapeHtml(optId)}</div>` : ""}
+              ${optId ? `<div style="font-size:12px;color:var(--color-ink-muted);margin-top:2px;">🇮🇩 ${renderFuriganaHtml(optId)}</div>` : ""}
             </button>
           `;
         }).join("")}
@@ -2379,10 +2380,10 @@ function renderKaiwaTab() {
       </div>
       ${renderMobAudioSupportBannerHtml(audioSupport)}
       <h2 style="margin-top:8px;">${renderFuriganaHtml(kaiwa.title || "")}</h2>
-      <p>${escapeHtml(kaiwa.scene || "")}</p>
+      <p>${renderFuriganaHtml(kaiwa.scene || "")}</p>
       <div class="m-chip-row" style="margin-top:8px;">
-        <button type="button" class="m-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-mkstyle="formal">👔 Sopan</button>
-        <button type="button" class="m-chip ${isCasual ? "is-active" : ""}" data-mkstyle="casual">😎 Kasual</button>
+        <button type="button" class="m-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-mkstyle="formal">👔 Formal (25)</button>
+        <button type="button" class="m-chip ${isCasual ? "is-active" : ""}" data-mkstyle="casual">😎 Kasual (${25 + casualExtraList.length})</button>
         <button type="button" class="m-chip ${isSituasi ? "is-active" : ""}" data-mkstyle="situasi">🌍 ${situasiList.length || 30} Situasi</button>
         <button type="button" class="m-chip ${withIntro ? "is-active" : ""}" id="btnMobToggleIntro">🎙️ Intro CD: ${withIntro ? "ON" : "OFF"}</button>
         <button type="button" class="m-chip ${state.kaiwaListenRepeat ? "is-active" : ""}" id="btnMobToggleLR">🔁 Jeda 4 dtk</button>
@@ -2395,11 +2396,24 @@ function renderKaiwaTab() {
       </div>
       ${
         isSituasi
-          ? `<div style="margin-top:8px;">
+          ? (() => {
+              const sitFormalCnt = situasiList.filter((s) => (s.register || "formal") === "formal").length;
+              const sitCasualCnt = situasiList.filter((s) => s.register === "casual").length;
+              const curFilter = state.kaiwaSituasiFilter || "all";
+              const filteredSit = situasiList
+                .map((s, si) => ({ s, si }))
+                .filter(({ s }) => curFilter === "all" || (s.register || "formal") === curFilter);
+              return `<div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+               <div class="m-chip-row">
+                 <button type="button" class="m-chip ${curFilter === "all" ? "is-active" : ""}" data-mksit-filter="all">Semua (${situasiList.length})</button>
+                 <button type="button" class="m-chip ${curFilter === "formal" ? "is-active" : ""}" data-mksit-filter="formal">👔 Formal (${sitFormalCnt})</button>
+                 <button type="button" class="m-chip ${curFilter === "casual" ? "is-active" : ""}" data-mksit-filter="casual">😎 Kasual (${sitCasualCnt})</button>
+               </div>
                <select id="mSelectKaiwaSituasi" class="m-select" style="width:100%;">
-                 ${situasiList.map((s, si) => `<option value="${si}" ${state.kaiwaSituasiIdx === si ? "selected" : ""}>#${s.no} ${escapeHtml(s.category)} — ${escapeHtml(stripFuriganaForTts(s.title))}</option>`).join("")}
+                 ${filteredSit.map(({ s, si }) => `<option value="${si}" ${state.kaiwaSituasiIdx === si ? "selected" : ""}>#${s.no} ${escapeHtml(s.category)} — ${escapeHtml(stripFuriganaForTts(s.title))}</option>`).join("")}
                </select>
-             </div>`
+             </div>`;
+            })()
           : isCasual
           ? `<div style="margin-top:8px;">
                <div class="m-chip-row">
@@ -2582,7 +2596,7 @@ function renderRefsTab() {
     const practicedSet = new Set(prof.mensetsu?.practicedIds || []);
     const mCats = mensetsu.categories || [];
     const mCatBar = mCats.length
-      ? `<article class="m-card" style="padding:10px 12px;"><div class="m-chip-row">${mCats.map((c) => `<button type="button" class="m-chip ${state.mensetsuCategory === c.id ? "is-active" : ""}" data-mmensetsu-cat="${escapeHtml(c.id)}">${escapeHtml(c.label)}</button>`).join("")}</div></article>`
+      ? `<article class="m-card" style="padding:10px 12px;"><div class="m-chip-row">${mCats.map((c) => `<button type="button" class="m-chip ${state.mensetsuCategory === c.id ? "is-active" : ""}" data-mmensetsu-cat="${escapeHtml(c.id)}">${renderFuriganaHtml(c.label)}</button>`).join("")}</div></article>`
       : "";
     const mQs = (mensetsu.questions || []).filter((it) => {
       if (state.mensetsuCategory !== "all" && it.category !== state.mensetsuCategory) return false;
@@ -2601,14 +2615,14 @@ function renderRefsTab() {
             <div class="m-jp" style="font-size:15.5px;">${renderFuriganaHtml(it.jp || "")}</div>
             <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(stripFuriganaForTts(it.jp || ""))}">🔊</button>
           </div>
-          <div style="font-size:12px;color:var(--color-ink-muted);">${escapeHtml(it.idText || "")}</div>
+          <div style="font-size:12px;color:var(--color-ink-muted);">${renderFuriganaHtml(it.idText || "")}</div>
           <div class="m-preview-box" style="margin-top:6px;">
             <div class="m-row-between">
               <strong style="font-size:11.5px;">Template Keigo N4:</strong>
               <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(stripFuriganaForTts(it.templateJp || ""))}">🔊</button>
             </div>
             <div class="m-jp" style="font-size:14.5px;">${renderFuriganaHtml(it.templateJp || "")}</div>
-            <div style="font-size:12px;color:var(--color-ink-muted);">${escapeHtml(it.templateId || "")}</div>
+            <div style="font-size:12px;color:var(--color-ink-muted);">${renderFuriganaHtml(it.templateId || "")}</div>
           </div>
           ${it.redFlagWarning ? `<div class="m-explain is-wrong-state" style="font-size:12px;">${renderFuriganaHtml(it.redFlagWarning)}</div>` : ""}
         </article>
@@ -2642,8 +2656,8 @@ function renderRefsTab() {
         <span class="m-ed-pill is-ed2">${escapeHtml(catLabels[ref.category] || "🇯🇵 Panduan")}</span>
         <span class="m-ed-pill is-ed2">${(ref.items || []).length} poin</span>
       </div>
-      <h2>${escapeHtml(ref.icon || "🇯🇵")} ${escapeHtml(ref.title || "")}</h2>
-      <p>${escapeHtml(ref.summary || "")}</p>
+      <h2>${escapeHtml(ref.icon || "🇯🇵")} ${renderFuriganaHtml(ref.title || "")}</h2>
+      <p>${renderFuriganaHtml(ref.summary || "")}</p>
       <div class="m-item-list" style="margin-top:10px;">
         ${(ref.items || []).map((it) => `
           <div class="m-item-card">
@@ -2653,7 +2667,7 @@ function renderRefsTab() {
             </div>
             ${it.read ? `<div class="romaji">${escapeHtml(it.read)}</div>` : ""}
             <div style="font-size:13px;font-weight:700;margin-top:3px;">${escapeHtml(it.id || "")}</div>
-            ${it.note ? `<div style="font-size:12px;color:var(--color-ink-muted);margin-top:3px;">💡 ${escapeHtml(it.note)}</div>` : ""}
+            ${it.note ? `<div style="font-size:12px;color:var(--color-ink-muted);margin-top:3px;">💡 ${renderFuriganaHtml(it.note)}</div>` : ""}
           </div>
         `).join("")}
       </div>
@@ -3211,6 +3225,21 @@ function bindEvents() {
       stopSpeech();
       const v = mkStyleBtn.getAttribute("data-mkstyle");
       state.kaiwaStyle = v === "casual" || v === "situasi" ? v : "formal";
+      state.kaiwaQuiz = null;
+      renderTab();
+      return;
+    }
+    const mkSitFilterBtn = e.target.closest("[data-mksit-filter]");
+    if (mkSitFilterBtn) {
+      stopSpeech();
+      const flt = mkSitFilterBtn.getAttribute("data-mksit-filter");
+      state.kaiwaSituasiFilter = flt === "formal" || flt === "casual" ? flt : "all";
+      const list = Array.isArray(window.MNN_N4_KAIWA_SITUASI) ? window.MNN_N4_KAIWA_SITUASI : [];
+      const curItem = list[state.kaiwaSituasiIdx || 0];
+      if (state.kaiwaSituasiFilter !== "all" && curItem && (curItem.register || "formal") !== state.kaiwaSituasiFilter) {
+        const firstIdx = list.findIndex((s) => (s.register || "formal") === state.kaiwaSituasiFilter);
+        if (firstIdx >= 0) state.kaiwaSituasiIdx = firstIdx;
+      }
       state.kaiwaQuiz = null;
       renderTab();
       return;

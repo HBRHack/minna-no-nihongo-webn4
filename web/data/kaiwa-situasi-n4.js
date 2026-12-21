@@ -4,6 +4,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-01",
     "no": 1,
     "category": "Klinik & Apotek",
+    "register": "formal",
     "title": "病院[びょういん]と 薬局[やっきょく] — Klinik & Tebus Resep",
     "scene": "Rudi memeriksakan demam dan sakit tenggorokan ke klinik di Jepang menggunakan ～んです dan ～てしまいました, lalu menebus resep di apotek.",
     "grammarFocus": "～んです · ～てしまいました · ～たばかり · ～ておく",
@@ -113,8 +114,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Menjelaskan gejala sakit memakai '~n desu' sangat natural."
     },
     "tips": [
-      "処方箋 (しょほうせん) di Jepang berlaku 4 hari sejak dikeluarkan klinik.",
-      "Jika tidak mengerti jenis obat, cek catatan alkohol/gelatin ke 薬剤師 (apoteker)."
+      "処方箋[しょほうせん] (しょほうせん) di Jepang berlaku 4 hari sejak dikeluarkan klinik.",
+      "Jika tidak mengerti jenis obat, cek catatan alkohol/gelatin ke 薬剤師[やくざいし] (apoteker)."
     ],
     "quiz": [
       {
@@ -142,11 +143,11 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 0,
         "quickAnswer": "～んです (Bab 26) dipakai untuk menjelaskan keadaan/alasan sakit kepada lawan bicara.",
-        "explain": "Kalimat 「のども痛くなったんです」 menjelaskan kondisi yang melatarbelakangi kedatangan Rudi ke klinik.",
+        "explain": "Kalimat 「のども痛[いた]くなったんです」 menjelaskan kondisi yang melatarbelakangi kedatangan Rudi ke klinik.",
         "optionExplains": [
           "Benar: ～んです menjelaskan alasan atau kondisi yang terlihat/dialami.",
-          "Salah: dokter tidak diperintah; bentuk perintah memakai 命令形.",
-          "Salah: kata kerja potensial/memuji tidak dibentuk dengan 痛くなったんです.",
+          "Salah: dokter tidak diperintah; bentuk perintah memakai 命令形[めいれいけい].",
+          "Salah: kata kerja potensial/memuji tidak dibentuk dengan 痛[いた]くなったんです.",
           "Salah: kabar angin memakai ～そうです (Bab 47), bukan ～んです."
         ]
       },
@@ -174,11 +175,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Apoteker berpesan minum 毎食後 (setelah makan) dan 運転はしないでください (jangan menyetir).",
+        "quickAnswer": "Apoteker berpesan minum 毎食後[まいしょくご] (setelah makan) dan 運転[うんてん]はしないでください (jangan menyetir).",
         "explain": "Pada dialog, obat diminum setiap sesudah makan dan menyebabkan kantuk sehingga dilarang menyetir.",
         "optionExplains": [
-          "Salah: 毎食後 berarti sesudah makan, bukan sebelum makan, dan menyetir dilarang.",
-          "Benar: sesuai kalimat 「毎食後に飲んでください。運転はしないでください。」.",
+          "Salah: 毎食後[まいしょくご] berarti sesudah makan, bukan sebelum makan, dan menyetir dilarang.",
+          "Benar: sesuai kalimat 「毎食後[まいしょくご]に飲[の]んでください。運転[うんてん]はしないでください。」.",
           "Salah: tidak disebut hanya saat demam (tonpuku).",
           "Salah: tidak ada larangan air hangat dalam dialog."
         ]
@@ -222,8 +223,9 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-02",
     "no": 2,
     "category": "Bank & Balai Kota",
+    "register": "formal",
     "title": "市役所[しやくしょ]で 転入届[てんにゅうとどけ] — Lapor Alamat di Balai Kota",
-    "scene": "Tama baru pindah kota dan melapor 転入届 di balai kota sambil meminta bantuan mengisi formulir.",
+    "scene": "Tama baru pindah kota dan melapor 転入届[てんにゅうとどけ] di balai kota sambil meminta bantuan mengisi formulir.",
     "grammarFocus": "～ていただけませんか · ～かどうか · ～ために",
     "roles": [
       {
@@ -257,7 +259,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "speakerId": "tama",
         "speaker": "タマ",
         "gender": "male",
-        "jp": "すみません。先週[せんしゅう] 引っ越[ひっこ]して きたんですが、何[なに]を 出[だ]せば いいですか。",
+        "jp": "すみません。先週[せんしゅう] 引[ひ]っ越[こ]して きたんですが、何[なに]を 出[だ]せば いいですか。",
         "tts": "すみません。せんしゅう ひっこして きたんですが、なにを だせば いいですか。",
         "romaji": "Sumimasen. Senshuu hikkoshite kita n desu ga, nani o daseba ii desu ka.",
         "id": "Permisi. Minggu lalu saya pindah kemari, dokumen apa yang harus diserahkan?",
@@ -305,7 +307,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "speakerId": "shokuin",
         "speaker": "職員[しょくいん]",
         "gender": "male",
-        "jp": "承知[しょうち]いたしました。20分[ぷん]ほど かかりますので、呼ば[よ]れましたら カウンターへ お越[こ]し ください。",
+        "jp": "承知[しょうち]いたしました。20分[ぷん]ほど かかりますので、呼[よ]ばれましたら カウンターへ お越[こ]し ください。",
         "tts": "しょうち いたしました。にじゅっぷんほど かかりますので、よばれましたら カウンターへ おこし ください。",
         "romaji": "Shouchi itashimashita. Nijuppun hodo kakarimasu node, yobaremashitara kauntaa e okoshi kudasai.",
         "id": "Baik, dimengerti. Karena memakan waktu sekitar 20 menit, silakan datang ke loket begitu nama Anda dipanggil."
@@ -321,8 +323,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Memakai '~te itadakemasen ka' membuat permintaan di loket terdengar sangat sopan."
     },
     "tips": [
-      "転入届 wajib dilaporkan maksimal 14 hari sejak menempati alamat baru.",
-      "住民票 biaya sekitar ¥300 dan sering diminta bank serta HR perusahaan."
+      "転入届[てんにゅうとどけ] wajib dilaporkan maksimal 14 hari sejak menempati alamat baru.",
+      "住民票[じゅうみんひょう] biaya sekitar ¥300 dan sering diminta bank serta HR perusahaan."
     ],
     "quiz": [
       {
@@ -349,10 +351,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Tama mengurus pindah masuk (転入) dan meminta 1 lembar 住民票 untuk buka rekening bank.",
-        "explain": "Ia menanyakan dokumen yang harus diserahkan setelah pindah lalu meminta 1 lembar 住民票.",
+        "quickAnswer": "Tama mengurus pindah masuk (転入[てんにゅう]) dan meminta 1 lembar 住民票[じゅうみんひょう] untuk buka rekening bank.",
+        "explain": "Ia menanyakan dokumen yang harus diserahkan setelah pindah lalu meminta 1 lembar 住民票[じゅうみんひょう].",
         "optionExplains": [
-          "Benar: Tama menyerahkan dokumen pindah dan meminta 住民票.",
+          "Benar: Tama menyerahkan dokumen pindah dan meminta 住民票[じゅうみんひょう].",
           "Salah: ia hanya butuh surat domisili untuk nanti buka rekening di bank, bukan meminjam uang di balai kota.",
           "Salah: ia cuma meminta contoh formulir karena khawatir kanji.",
           "Salah: tidak ada urusan membeli paspor."
@@ -383,12 +385,12 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 2,
         "quickAnswer": "～てくださいますか / ～ていただけませんか sama-sama sopan kepada petugas.",
-        "explain": "見せてくださいますか memakai bentuk hormat くださいます (Bab 41).",
+        "explain": "見[み]せてくださいますか memakai bentuk hormat くださいます (Bab 41).",
         "optionExplains": [
-          "Salah: 見せろ adalah perintah kasar (命令形).",
+          "Salah: 見[み]せろ adalah perintah kasar (命令形[めいれいけい]).",
           "Salah: ～てくれない？ adalah gaya kasual ke teman dekat.",
           "Benar: ～てくださいますか adalah permintaan sopan yang tepat.",
-          "Salah: 見るな berarti larangan kasar 'jangan lihat'."
+          "Salah: 見[み]るな berarti larangan kasar 'jangan lihat'."
         ]
       },
       {
@@ -415,10 +417,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "「銀行の口座を作るために」= demi membuat rekening bank.",
+        "quickAnswer": "「銀行[ぎんこう]の口座[こうざ]を作[つく]るために」= demi membuat rekening bank.",
         "explain": "Tama menyebutkan secara langsung tujuannya adalah membuat rekening bank.",
         "optionExplains": [
-          "Benar: tertulis 「銀行の口座を作るために1通お願いします」.",
+          "Benar: tertulis 「銀行[ぎんこう]の口座[こうざ]を作[つく]るために1通[とお]お願[ねが]いします」.",
           "Salah: panduan bahasa Inggris hanya diberi petugas agar mudah mengisi form.",
           "Salah: surat domisili bukan untuk naik kereta.",
           "Salah: ia justru baru pindah ke kota ini."
@@ -430,9 +432,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-03",
     "no": 3,
     "category": "Apartemen & Kurir",
+    "register": "formal",
     "title": "部屋[へや]の トラブルと 再配達[さいはいたつ] — Lapor Kerusakan & Paket",
     "scene": "Sinta menelepon perusahaan pengelola apartemen karena keran bocor, lalu membahas pengiriman ulang paket.",
-    "grammarFocus": "自動詞 + ています · ～てほしいんですが · ～やすい",
+    "grammarFocus": "自動詞[じどうし] + ています · ～てほしいんですが · ～やすい",
     "roles": [
       {
         "id": "shinta",
@@ -469,7 +472,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "もしもし、サクラハイツ にひゃくさんごうしつの シンタと もうします。",
         "romaji": "Moshimoshi, Sakura Haitsu 203-goushitsu no Shinta to moushimasu.",
         "id": "Halo, saya Sinta dari Sakura Heights kamar 203.",
-        "note": "～と申します = nama saya ~ (Kenjougo Bab 50)."
+        "note": "～と申[もう]します = nama saya ~ (Kenjougo Bab 50)."
       },
       {
         "speakerId": "kanri",
@@ -488,7 +491,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "じつは、だいどころの すいどうが こわれて しまって、みずが とまらないんです。",
         "romaji": "Jitsu wa, daidokoro no suidou ga kowarete shimatte, mizu ga tomaranai n desu.",
         "id": "Sebenarnya, keran dapur rusak dan airnya tidak mau berhenti.",
-        "note": "壊れる dan 止まる adalah kata kerja intransitif (Bab 29)."
+        "note": "壊[こわ]れる dan 止[と]まる adalah kata kerja intransitif (Bab 29)."
       },
       {
         "speakerId": "kanri",
@@ -498,13 +501,13 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "それは たいへんですね。あした しゅうりの ひとを いかせますので、ございたく いただけますか。",
         "romaji": "Sore wa taihen desu ne. Ashita shuuri no hito o ikasemasu node, gozaitaku itadakemasu ka.",
         "id": "Wah gawat ya. Besok saya suruh teknisi ke sana, apakah Anda bisa berada di rumah?",
-        "note": "行かせます = kausatif menyuruh pergi (Bab 48)."
+        "note": "行[い]かせます = kausatif menyuruh pergi (Bab 48)."
       },
       {
         "speakerId": "shinta",
         "speaker": "シンタ",
         "gender": "female",
-        "jp": "はい、午前[ごぜん]中[ちゅう]なら ずっと 部屋[へや]に います。あと、宅配[たくはい]ボックスの 使い方[つかいかた]も 教[おし]えて ほしいんですが。",
+        "jp": "はい、午前[ごぜん]中[ちゅう]なら ずっと 部屋[へや]に います。あと、宅配[たくはい]ボックスの 使[つか]い方[かた]も 教[おし]えて ほしいんですが。",
         "tts": "はい、ごぜんちゅうなら ずっと へやに います。あと、たくはいボックスの つかいかたも おしえて ほしいんですが。",
         "romaji": "Hai, gozenchuu nara zutto heya ni imasu. Ato, takuhai bokkusu no tsukaikata mo oshiete hoshii n desu ga.",
         "id": "Ya, kalau pagi sampai siang saya terus di kamar. Selain itu saya juga ingin diajari cara pakai loker paket.",
@@ -531,7 +534,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat alat rusak, gunakan kata kerja intransitif seperti 壊れました / 止まりません."
     },
     "tips": [
-      "Jangan pakai 壊しました (saya merusaknya) ke pengelola apartemen jika rusak alami! Pakai 自動詞 壊れました."
+      "Jangan pakai 壊[こわ]しました (saya merusaknya) ke pengelola apartemen jika rusak alami! Pakai 自動詞[じどうし] 壊[こわ]れました."
     ],
     "quiz": [
       {
@@ -558,20 +561,20 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Subjek benda alami memakai partikel が + intransitif: 水道が壊れて、水が止まりません.",
-        "explain": "壊れる dan 止まる adalah intransitif sehingga memakai partikel が, bukan を.",
+        "quickAnswer": "Subjek benda alami memakai partikel が + intransitif: 水道[すいどう]が壊[こわ]れて、水[みず]が止[と]まりません.",
+        "explain": "壊[こわ]れる dan 止[と]まる adalah intransitif sehingga memakai partikel が, bukan を.",
         "optionExplains": [
-          "Salah: kata kerja intransitif 壊れる/止まる tidak memakai partikel を.",
+          "Salah: kata kerja intransitif 壊[こわ]れる/止[と]まる tidak memakai partikel を.",
           "Benar: keduanya intransitif (N が V).",
-          "Salah: 壊す dan 止める adalah transitif (aktor melakukan ke objek).",
+          "Salah: 壊[こわ]す dan 止[と]める adalah transitif (aktor melakukan ke objek).",
           "Salah: itu berarti 'saya tidak sengaja merusaknya'."
         ]
       },
       {
         "id": "sit03_q2",
         "prompt": "管理[かんり]会社[がいしゃ]が 「修理[しゅうり]の 人[ひと]を 行[い]かせます」と 言[い]ったのは どんな 意味[いみ]ですか。",
-        "promptRomaji": "Apa arti 行かせます pada ucapan staf pengelola?",
-        "sub": "Bentuk kausatif 使役形 Bab 48.",
+        "promptRomaji": "Apa arti ikasemasu pada ucapan staf pengelola?",
+        "sub": "Bentuk kausatif 使役形[しえきけい] Bab 48.",
         "options": [
           {
             "jp": "シンタさんに 修理[しゅうり]して もらう",
@@ -591,11 +594,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "行かせます (kausatif dari 行きます) berarti menyuruh/mengirim teknisi datang.",
+        "quickAnswer": "行[い]かせます (kausatif dari 行[い]きます) berarti menyuruh/mengirim teknisi datang.",
         "explain": "Staf pengelola menugaskan teknisi perbaikan datang besok pagi ke apartemen Sinta.",
         "optionExplains": [
           "Salah: bukan Sinta yang memperbaiki.",
-          "Benar: kausatif 行かせる bermakna mengutus/menyuruh teknisi pergi ke sana.",
+          "Benar: kausatif 行[い]かせる bermakna mengutus/menyuruh teknisi pergi ke sana.",
           "Salah: tidak ada makna kabur.",
           "Salah: Sinta justru diminta menunggu di kamar."
         ]
@@ -628,7 +631,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "explain": "Kalimat terakhir menyatakan staf pengelola akan memasukkan panduan ke kotak surat.",
         "optionExplains": [
           "Salah: わかりやすい berarti mudah dipahami, bukan sulit (にくい).",
-          "Benar: staf berkata ポストに入れておきます.",
+          "Benar: staf berkata ポストに入[い]れておきます.",
           "Salah: tidak disebut dikirim bulan depan lewat pos.",
           "Salah: pengelola yang menyediakannya."
         ]
@@ -639,6 +642,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-04",
     "no": 4,
     "category": "SIM/Wi-Fi & NHK",
+    "register": "formal",
     "title": "携帯[けいたい]ショップと NHKの 訪問[ほうもん] — Urus SIM & Tolak Sopan NHK",
     "scene": "Andi menanyakan kontrak SIM murah lalu menghadapi petugas NHK yang mengetuk pintu apartemen saat ia tidak punya TV.",
     "grammarFocus": "～かどうか · ～しか～ません · ～んです",
@@ -697,7 +701,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "よかった！じゃあ、いちねん いないに かいやくする ばあいは、いやくきんが かかりますか。",
         "romaji": "Yokatta! Jaa, ichinen inai ni kaiyaku suru baai wa, iyakukin ga kakarimasu ka.",
         "id": "Syukurlah! Kalau berhenti langganan dalam 1 tahun, apakah kena denda?",
-        "note": "～場合は (Bab 45)."
+        "note": "～場合[ばあい]は (Bab 45)."
       },
       {
         "speakerId": "staff",
@@ -751,7 +755,7 @@ window.MNN_N4_KAIWA_SITUASI = [
             "romaji": "kurejitto kaado shika tsukaenai"
           },
           {
-            "jp": "銀行[ぎんこう]の 口座[こうざ]振替[ふりかえ]でも 申し込[もうしこ]める",
+            "jp": "銀行[ぎんこう]の 口座[こうざ]振替[ふりかえ]でも 申[もう]し込[もうしこ]める",
             "romaji": "ginkou no kouza furikae demo moushikomeru"
           },
           {
@@ -764,19 +768,19 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Staf menjawab bisa daftar lewat 口座振替 (autodebet rekening bank) juga.",
+        "quickAnswer": "Staf menjawab bisa daftar lewat 口座振替[こうざふりかえ] (autodebet rekening bank) juga.",
         "explain": "Staf meluruskan bahwa pembayaran tidak terbatas kartu kredit, rekening bank juga bisa.",
         "optionExplains": [
           "Salah: staf menjawab 「いいえ」 terhadap dugaan hanya kartu kredit.",
-          "Benar: 口座振替でもお申し込みになれます.",
+          "Benar: 口座振替[こうざふりかえ]でもお申[もう]し込[こ]みになれます.",
           "Salah: bukan tunai di muka melainkan autodebet rekening bank.",
-          "Salah: bebas biaya pembatalan kapan saja (いつでも無料で解約できます)."
+          "Salah: bebas biaya pembatalan kapan saja (いつでも無料[むりょう]で解約[かいやく]できます)."
         ]
       },
       {
         "id": "sit04_q2",
         "prompt": "「解約[かいやく]する 場合[ばあい]は」の 「場合[ばあい]」の 意味[いみ]として 正[ただ]しいのは どれですか。",
-        "promptRomaji": "Apa arti ～場合は (Bab 45)?",
+        "promptRomaji": "Apa arti ~baai wa (Bab 45)?",
         "sub": "Digunakan untuk kondisi/situasi khusus.",
         "options": [
           {
@@ -797,8 +801,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "～場合は berarti 'dalam kasus / andaikata terjadi situasi ~'.",
-        "explain": "Bab 45 mengajarkan 場合は untuk menanyakan prosedur pada skenario tertentu.",
+        "quickAnswer": "～場合[ばあい]は berarti 'dalam kasus / andaikata terjadi situasi ~'.",
+        "explain": "Bab 45 mengajarkan 場合[ばあい]は untuk menanyakan prosedur pada skenario tertentu.",
         "optionExplains": [
           "Salah: urutan setelah melakukan memakai ～あとで.",
           "Benar: menggambarkan kondisi kasus tertentu.",
@@ -845,9 +849,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-05",
     "no": 5,
     "category": "Kerja & Hourenso",
+    "register": "formal",
     "title": "職場[しょくば]の 報連相[ほうれんそう]と 休暇[きゅうか] — Lapor Masalah & Izin Sopan",
     "scene": "Budi segera melapor ke atasan saat alat produksi bermasalah dan mengajukan izin cuti dengan bahasa sopan.",
-    "grammarFocus": "報連相 · ～てしまいました · ～させていただけませんか",
+    "grammarFocus": "報連相[ほうれんそう] · ～てしまいました · ～させていただけませんか",
     "roles": [
       {
         "id": "budi",
@@ -951,7 +956,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "id": "sit05_q1",
         "prompt": "ブディさんが 上司[じょうし]に ほめられた 理由[りゆう]は どれですか。",
         "promptRomaji": "Mengapa Budi diapresiasi oleh atasannya?",
-        "sub": "Etos kerja 報連相.",
+        "sub": "Etos kerja 報連相[ほうれんそう].",
         "options": [
           {
             "jp": "自分[じぶん]ひとりで 機械[きかい]を 直[なお]したから",
@@ -971,11 +976,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Atasan langsung berterima kasih karena Budi segera melapor (すぐ報告してくれて).",
-        "explain": "Kecepatan melaporkan masalah (報告) adalah kunci kepercayaan di tempat kerja Jepang.",
+        "quickAnswer": "Atasan langsung berterima kasih karena Budi segera melapor (すぐ報告[ほうこく]してくれて).",
+        "explain": "Kecepatan melaporkan masalah (報告[ほうこく]) adalah kunci kepercayaan di tempat kerja Jepang.",
         "optionExplains": [
           "Salah: Budi belum memperbaiki mesinnya sendirian.",
-          "Benar: atasan mengucapkan 「すぐ報告してくれてありがとう」.",
+          "Benar: atasan mengucapkan 「すぐ報告[ほうこく]してくれてありがとう」.",
           "Salah: Budi tetap meminta izin pulang lebih awal Jumat depan.",
           "Salah: atasan justru menyuruh mematikan daya dulu."
         ]
@@ -1008,7 +1013,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "explain": "Pola Bab 48 ini memohon atasan untuk mengizinkan kita melakukan suatu hal.",
         "optionExplains": [
           "Salah: bukan bentuk pasif.",
-          "Benar: 早退させる adalah bentuk kausatif dari 早退する.",
+          "Benar: 早退[そうたい]させる adalah bentuk kausatif dari 早退[そうたい]する.",
           "Salah: bukan kalimat perintah ke atasan.",
           "Salah: potensial menyatakan kemampuan, bukan izin sopan."
         ]
@@ -1037,7 +1042,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Atasan meminta Budi mengirimkan catatan izin lewat email (メールで連絡を送ってください).",
+        "quickAnswer": "Atasan meminta Budi mengirimkan catatan izin lewat email (メールで連絡[れんらく]を送[おく]ってください).",
         "explain": "Agar jadwal shift tercatat resmi, konfirmasi tertulis dikirim lewat email.",
         "optionExplains": [
           "Benar: sesuai akhir dialog.",
@@ -1052,8 +1057,9 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-06",
     "no": 6,
     "category": "Transportasi",
+    "register": "formal",
     "title": "電車[でんしゃ]の 遅延[ちえん] — Minta Surat Telat & Kabari Kantor",
-    "scene": "Kereta mogok mendadak sehingga Rina meminta 遅延証明書 di gerbang stasiun lalu mengabari kantor.",
+    "scene": "Kereta mogok mendadak sehingga Rina meminta 遅延証明書[ちえんしょうめいしょ] di gerbang stasiun lalu mengabari kantor.",
     "grammarFocus": "～ので · ～はずです · ～かどうか",
     "roles": [
       {
@@ -1130,7 +1136,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ありがとう ございます。でんしゃが おくれた ので、くじ じゅうごふんごろ つく よていです。",
         "romaji": "Arigatou gozaimasu. Densha ga okureta node, kuji juugofun goro tsuku yotei desu.",
         "id": "Terima kasih. (Telepon ke kantor) Karena kereta terlambat, diperkirakan saya tiba sekitar pukul 09.15.",
-        "note": "Bila telat karena kereta, selalu beri tahu estimasi jam tiba (予定)."
+        "note": "Bila telat karena kereta, selalu beri tahu estimasi jam tiba (予定[よてい])."
       }
     ],
     "outro": {
@@ -1143,7 +1149,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Dengan surat keterangan telat, keterlambatan kereta dapat dibuktikan resmi ke perusahaan."
     },
     "tips": [
-      "Jika buru-buru pindah jalur, 遅延証明書 bisa diunduh gratis di website resmi operator kereta (JR/Tokyo Metro/dll) hari itu juga."
+      "Jika buru-buru pindah jalur, 遅延証明書[ちえんしょうめいしょ] bisa diunduh gratis di website resmi operator kereta (JR/Tokyo Metro/dll) hari itu juga."
     ],
     "quiz": [
       {
@@ -1170,11 +1176,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Petugas menjawab 「信号の故障で20分ほど遅れています」 (gangguan sinyal).",
-        "explain": "Partikel で pada 信号の故障で menunjukkan penyebab keterlambatan.",
+        "quickAnswer": "Petugas menjawab 「信号[しんごう]の故障[こしょう]で20分[ぷん]ほど遅[おく]れています」 (gangguan sinyal).",
+        "explain": "Partikel で pada 信号[しんごう]の故障[こしょう]で menunjukkan penyebab keterlambatan.",
         "optionExplains": [
           "Salah: tidak ada info topan.",
-          "Benar: karena gangguan sinyal (信号の故障).",
+          "Benar: karena gangguan sinyal (信号[しんごう]の故障[こしょう]).",
           "Salah: Rina tidak kesiangan.",
           "Salah: gerbang tiket tetap buka untuk membagikan surat telat."
         ]
@@ -1203,7 +1209,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Dibagikan di dekat 改札 (gerbang tiket) atau melalui ホームページ (situs web).",
+        "quickAnswer": "Dibagikan di dekat 改札[かいさつ] (gerbang tiket) atau melalui ホームページ (situs web).",
         "explain": "Stasiun di Jepang selalu membagikan kertas ini di gerbang tiket dan merilis PDF di situs webnya.",
         "optionExplains": [
           "Benar: kedua tempat tersebut disebut petugas.",
@@ -1251,6 +1257,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-07",
     "no": 7,
     "category": "Restoran & Pantangan",
+    "register": "formal",
     "title": "レストランで 食材[しょくざい]の 確認[かくにん] — Tanya Bahan Halal / Alergi",
     "scene": "Fajar menanyakan apakah ramen atau kare mengandung daging babi/alkohol dan meminta bahan tertentu dipisahkan atau dihilangkan.",
     "grammarFocus": "～て あります · ～ずに / ～ないで · ～て いただけませんか",
@@ -1299,7 +1306,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "かくにんして まいりますね。おまたせしました。ぶたにくは つかって いませんが、スープに どうぶつせいの あぶらが つかわれて います。",
         "romaji": "Kakunin shite mairimasu ne. ...Omatase shimashita. Butaniku wa tsukatte imasen ga, suupu ni doubutsusei no abura ga tsukawarete imasu.",
         "id": "Saya cek dulu ke dapur ya... Terima kasih sudah menunggu. Daging babi tidak dipakai, tapi kuahnya memakai minyak hewani.",
-        "note": "使われています = bentuk pasif (Bab 37) karena kuah dibuat dengan bahan tsb."
+        "note": "使[つか]われています = bentuk pasif (Bab 37) karena kuah dibuat dengan bahan tsb."
       },
       {
         "speakerId": "fajar",
@@ -1309,7 +1316,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "そうなんですね。では、シーフードの パスタは おさけを つかわないで つくれますか。",
         "romaji": "Sou nan desu ne. Dewa, shiifuudo no pasuta wa osake o tsukawanaide tsukuremasu ka.",
         "id": "Oh begitu ya. Kalau begitu, apakah pasta seafood bisa dibuat tanpa memakai alkohol (mirin/wine)?",
-        "note": "～ないで (tanpa melakukan A, Bab 34) + 作れます (potensial Bab 27)."
+        "note": "～ないで (tanpa melakukan A, Bab 34) + 作[つく]れます (potensial Bab 27)."
       },
       {
         "speakerId": "tenin",
@@ -1368,10 +1375,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Tidak ada daging babi langsung, namun kuahnya memakai minyak hewani (動物性の油).",
+        "quickAnswer": "Tidak ada daging babi langsung, namun kuahnya memakai minyak hewani (動物性[どうぶつせい]の油[あぶら]).",
         "explain": "Pelayan menjelaskan secara rinci agar tamu tidak salah makan kaldu/lemak hewani.",
         "optionExplains": [
-          "Salah: 豚肉は使っていません.",
+          "Salah: 豚肉[ぶたにく]は使[つか]っていません.",
           "Benar: minyak hewani masih dipakai di kuah kare.",
           "Salah: itu menu pasta di pilihan berikutnya.",
           "Salah: tidak membahas waktu penyajian kare."
@@ -1401,11 +1408,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Fajar memesan pasta seafood tanpa white wine (お酒を使わないで).",
+        "quickAnswer": "Fajar memesan pasta seafood tanpa white wine (お酒[さけ]を使[つか]わないで).",
         "explain": "Koki bisa menghilangkan white wine dari pasta seafood meski butuh waktu sedikit lebih lama.",
         "optionExplains": [
           "Salah: ditolak karena memakai minyak hewani.",
-          "Benar: 「白ワインを抜いてお作りできます」.",
+          "Benar: 「白[しろ]ワインを抜[ぬ]いてお作[つく]りできます」.",
           "Salah: tidak ada ramen di dialog.",
           "Salah: ia bersedia menunggu pesanannya dimasak."
         ]
@@ -1414,7 +1421,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "id": "sit07_q3",
         "prompt": "「確認[かくにん]して まいります」の 「まいります」は だれの 行動[こうどう]ですか。",
         "promptRomaji": "Subjek kata まいります (Kenjougo) adalah siapa?",
-        "sub": "Aturan 謙譲語 Bab 50.",
+        "sub": "Aturan 謙譲語[けんじょうご] Bab 50.",
         "options": [
           {
             "jp": "店員[てんいん] (自分[じぶん]側[がわ])",
@@ -1434,7 +1441,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "まいります adalah Kenjougo dari 行きます/来ます, selalu dipakai untuk aksi diri sendiri.",
+        "quickAnswer": "まいります adalah Kenjougo dari 行[い]きます/来[き]ます, selalu dipakai untuk aksi diri sendiri.",
         "explain": "Pelayan merendahkan tindakannya sendiri saat pergi ke dapur mengecek lalu kembali.",
         "optionExplains": [
           "Benar: Kenjougo hanya untuk diri/pihak pembicara.",
@@ -1449,6 +1456,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-08",
     "no": 8,
     "category": "Kerja & Senpai",
+    "register": "formal",
     "title": "先輩[せんぱい]への 質問[しつもん] — Belajar Prosedur Baru dari Senpai",
     "scene": "Dina menanyakan cara mengoperasikan mesin baru kepada Senpai menggunakan ～てみる dan ～ようにしています.",
     "grammarFocus": "～てみます · ～とおりに · ～ようにしています",
@@ -1498,13 +1506,13 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "うん、バッチリだよ！でも、さいごに ロックを かくにんする のを わすれないで ね。",
         "romaji": "Un, batchiri da yo! Demo, saigo ni rokku o kakunin suru no o wasurenaide ne.",
         "id": "Yap, mantap banget! Tapi terakhir jangan lupa cek penguncinya ya.",
-        "note": "～のを忘れないで (nominalisasi の Bab 38)."
+        "note": "～のを忘[わす]れないで (nominalisasi の Bab 38)."
       },
       {
         "speakerId": "dina",
         "speaker": "ディナ",
         "gender": "female",
-        "jp": "はい！ミスを 減[へ]らす ために、メモを 見[み]ながら 指[ゆび]差し[さし] 確認[かくにん]する ように して います。",
+        "jp": "はい！ミスを 減[へ]らす ために、メモを 見[み]ながら 指[ゆび]差[さ]し 確認[かくにん]する ように して います。",
         "tts": "はい！ミスを へらす ために、メモを みながら ゆびさし かくにんする ように して います。",
         "romaji": "Hai! Misu o herasu tame ni, memo o minagara yubisashi kakunin suru you ni shite imasu.",
         "id": "Baik! Demi mengurangi kesalahan, saya membiasakan cek sambil tunjuk jari melihat catatan.",
@@ -1539,14 +1547,14 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Ungkapan '~te mimasu' dan '~you ni shite imasu' menunjukkan semangat belajar yang baik."
     },
     "tips": [
-      "指差し確認 (yubisashi kakunin / menunjuk sambil mengecek) adalah budaya keselamatan wajib di pabrik dan transportasi Jepang."
+      "指差[ゆびさ]し確認[かくにん] (yubisashi kakunin / menunjuk sambil mengecek) adalah budaya keselamatan wajib di pabrik dan transportasi Jepang."
     ],
     "quiz": [
       {
         "id": "sit08_q1",
         "prompt": "高橋[たかはし]先輩[せんぱい]の アドバイスは 何[なん]ですか。",
         "promptRomaji": "Apa nasihat yang diberikan Senpai Takahashi?",
-        "sub": "Perhatikan kalimat yang memakai のを忘れないで.",
+        "sub": "Perhatikan kalimat yang memakai のを忘[わす]れないで.",
         "options": [
           {
             "jp": "ロックを 確認[かくにん]する のを 忘[わす]れない こと",
@@ -1566,7 +1574,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Senpai mengingatkan: 「最後にロックを確認するのを忘れないでね」.",
+        "quickAnswer": "Senpai mengingatkan: 「最後[さいご]にロックを確認[かくにん]するのを忘[わす]れないでね」.",
         "explain": "Meski langkah Dina sudah benar, ia tidak boleh lupa mengecek pengunci di langkah terakhir.",
         "optionExplains": [
           "Benar: persis seperti pesan Senpai di baris kedua.",
@@ -1577,12 +1585,12 @@ window.MNN_N4_KAIWA_SITUASI = [
       },
       {
         "id": "sit08_q2",
-        "prompt": "ディナさんが 毎日[まいにち] 心が[こころが]けて いる 習慣[しゅうかん]は どれですか。",
+        "prompt": "ディナさんが 毎日[まいにち] 心[こころ]がけて いる 習慣[しゅうかん]は どれですか。",
         "promptRomaji": "Kebiasaan baik apa yang sedang dibiasakan Dina?",
         "sub": "Pola ～ようにしています Bab 36.",
         "options": [
           {
-            "jp": "メモを 見[み]ながら 指[ゆび]差し[さし] 確認[かくにん]を する",
+            "jp": "メモを 見[み]ながら 指[ゆび]差[さ]し 確認[かくにん]を する",
             "romaji": "memo o minagara yubisashi kakunin o suru"
           },
           {
@@ -1602,7 +1610,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "quickAnswer": "Dina membiasakan diri melakukan penunjukan jari sambil melihat catatan.",
         "explain": "～ながら (sambil, Bab 28) + ～ようにしています (membiasakan, Bab 36).",
         "optionExplains": [
-          "Benar: langsung diucapkan untuk mengurangi kesalahan (ミスを減らすために).",
+          "Benar: langsung diucapkan untuk mengurangi kesalahan (ミスを減[へ]らすために).",
           "Salah: tidak disebut hanya di depan Senpai.",
           "Salah: ia justru sedang melatih mengoperasikan mesin.",
           "Salah: tidak menyinggung lembur."
@@ -1636,7 +1644,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "explain": "Bab 34 menggunakan とおりに untuk meniru cara yang diajarkan atau tertulis.",
         "optionExplains": [
           "Benar: sesuai dengan cara yang diajarkan.",
-          "Salah: sebelum ~ memakai 前に.",
+          "Salah: sebelum ~ memakai 前[まえ]に.",
           "Salah: tidak usah ~ memakai ～なくてもいい.",
           "Salah: niat memakai つもり."
         ]
@@ -1647,9 +1655,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-09",
     "no": 9,
     "category": "Kasual Teman",
-    "title": "JLPTの 試験[しけん]と 引[ひ]っ越[こ]しの 相談[そうだん] — Curhat Kasual (タメ口)",
+    "register": "casual",
+    "title": "JLPTの 試験[しけん]と 引[ひ]っ越[こ]しの 相談[そうだん] — Curhat Kasual (タメ口[ぐち])",
     "scene": "Kenji dan Yoga mengobrol kasual di kafe tentang persiapan JLPT N4 dan gosip restoran baru dekat stasiun.",
-    "grammarFocus": "タメ口 · ～ばよかった · ～らしい / ～みたい",
+    "grammarFocus": "タメ口[ぐち] · ～ばよかった · ～らしい / ～みたい",
     "roles": [
       {
         "id": "kenji",
@@ -1702,7 +1711,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "speakerId": "kenji",
         "speaker": "ケンジ",
         "gender": "male",
-        "jp": "まだ 1か月[いっかげつ] あるから 間に合[まにあ]う はずだよ。毎日[まいにち] 5個[ごこ]ずつ 書[か]けば？",
+        "jp": "まだ 1か月[いっかげつ] あるから 間[ま]に合[まにあ]う はずだよ。毎日[まいにち] 5個[ごこ]ずつ 書[か]けば？",
         "tts": "まだ いっかげつ あるから まにあう はずだよ。まいにち ごこずつ かけば？",
         "romaji": "Mada ikkagetsu aru kara maniau hazu da yo. Mainichi goko zutsu kakeba?",
         "id": "Kan masih ada 1 bulan jadi pasti keburu kok. Gimana kalau nulis 5 huruf tiap hari?",
@@ -1725,7 +1734,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "えっ、いって みたい！しけんが おわったら、いっしょに いこうよ。",
         "romaji": "E', itte mitai! Shiken ga owattara, issho ni ikou yo.",
         "id": "Wah, pengin nyoba ke sana! Kalau ujiannya kelar, ayo bareng!",
-        "note": "行こう = bentuk ajakan kasual 意向形 (Bab 31)."
+        "note": "行[い]こう = bentuk ajakan kasual 意向形[いこうけい] (Bab 31)."
       }
     ],
     "outro": {
@@ -1738,7 +1747,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "'~ba yokatta' sangat sering muncul dalam obrolan kasual sehari-hari."
     },
     "tips": [
-      "Akhiran ～って di percakapan santai sering menggantikan kabar angin ～そうです/と聞きました."
+      "Akhiran ～って di percakapan santai sering menggantikan kabar angin ～そうです/と聞[き]きました."
     ],
     "quiz": [
       {
@@ -1765,7 +1774,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "「もっと早く始めればよかった」 berarti menyesal tidak mulai belajar kanji lebih awal.",
+        "quickAnswer": "「もっと早[はや]く始[はじ]めればよかった」 berarti menyesal tidak mulai belajar kanji lebih awal.",
         "explain": "Pola V-ばよかった mengungkapkan penyesalan atas hal yang tidak dilakukan.",
         "optionExplains": [
           "Benar: Yoga merasa belum hafal kanji dan menyesal tidak mulai lebih cepat.",
@@ -1798,7 +1807,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "「毎日5個ずつ書けば？」= Bagaimana kalau menulis 5 kanji setiap hari?",
+        "quickAnswer": "「毎日[まいにち]5個[ごこ]ずつ書[か]けば？」= Bagaimana kalau menulis 5 kanji setiap hari?",
         "explain": "Kenji menyarankan latihan menulis 5 huruf per hari karena masih ada waktu 1 bulan.",
         "optionExplains": [
           "Benar: langsung diucapkan Kenji sebagai saran.",
@@ -1809,7 +1818,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       },
       {
         "id": "sit09_q3",
-        "prompt": "二人は いつ 新[あたら]しい カフェへ 行[い]く 予定[よてい]ですか。",
+        "prompt": "二人[ふたり]は いつ 新[あたら]しい カフェへ 行[い]く 予定[よてい]ですか。",
         "promptRomaji": "Kapan mereka berdua berencana pergi ke kafe baru?",
         "sub": "Perhatikan kondisi ～たら (Bab 25/N4).",
         "options": [
@@ -1831,7 +1840,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "「試験が終わったら、一緒に行こうよ」= setelah ujian selesai.",
+        "quickAnswer": "「試験[しけん]が終[お]わったら、一緒[いっしょ]に行[い]こうよ」= setelah ujian selesai.",
         "explain": "Klausa berakhir -たら menyatakan waktu sesudah syarat/ujian berakhir.",
         "optionExplains": [
           "Benar: akan merayakan setelah ujian selesai.",
@@ -1846,9 +1855,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-10",
     "no": 10,
     "category": "Telepon & Keigo",
+    "register": "formal",
     "title": "会社[かいしゃ]への 電話[でんわ]予約[よやく] — Menelepon Resmi dengan Keigo",
-    "scene": "Tama menelepon perusahaan mitra memakai 尊敬語 & 謙譲語 (Bab 49–50) untuk mengonfirmasi jadwal kunjungan.",
-    "grammarFocus": "～と申します · いらっしゃいますか · 伺います (Keigo Bab 49–50)",
+    "scene": "Tama menelepon perusahaan mitra memakai 尊敬語[そんけいご] & 謙譲語[けんじょうご] (Bab 49–50) untuk mengonfirmasi jadwal kunjungan.",
+    "grammarFocus": "～と申[もう]します · いらっしゃいますか · 伺[うかが]います (Keigo Bab 49–50)",
     "roles": [
       {
         "id": "tama",
@@ -1894,7 +1904,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "いつも おせわに なって おります。エービーシーしゃの タマと もうします。さとうぶちょうは いらっしゃいますか。",
         "romaji": "Itsumo osewa ni natte orimasu. ABC-sha no Tama to moushimasu. Satou-buchou wa irasshaimasu ka.",
         "id": "Terima kasih atas kerja samanya selalu. Saya Tama dari PT ABC. Apakah Manajer Sato ada di tempat?",
-        "note": "申します (Kenjougo diri) vs いらっしゃいます (Sonkeigo lawan)."
+        "note": "申[もう]します (Kenjougo diri) vs いらっしゃいます (Sonkeigo lawan)."
       },
       {
         "speakerId": "uketsuke",
@@ -1914,7 +1924,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "さようでございますか。では、あしたの ごぜん じゅうじに おんしゃへ うかがっても よろしいでしょうか。",
         "romaji": "Sayou de gozaimasu ka. Dewa, ashita no gozen juuji ni onsha e ukagatte mo yoroshii deshou ka.",
         "id": "Oh begitu ya. Kalau begitu, apakah boleh besok pukul 10 pagi saya berkunjung ke kantor Anda?",
-        "note": "伺います = Kenjougo dari 行きます (Bab 50); 御社 (bahasa lisan)."
+        "note": "伺[うかが]います = Kenjougo dari 行[い]きます (Bab 50); 御社[おんしゃ] (bahasa lisan)."
       },
       {
         "speakerId": "uketsuke",
@@ -1936,14 +1946,14 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Dalam telepon, perusahaan lawan disebut 御社 (onsha) dan aksi berkunjung disebut 伺います (ukagaimasu)."
     },
     "tips": [
-      "Saat menelepon ke perusahaan luar, jangan menambahkan -さん / gelar 部長 saat menyebut atasan internal kita sendiri (pakai 「佐藤は…」)."
+      "Saat menelepon ke perusahaan luar, jangan menambahkan -さん / gelar 部長[ぶちょう] saat menyebut atasan internal kita sendiri (pakai 「佐藤[さとう]は…」)."
     ],
     "quiz": [
       {
         "id": "sit10_q1",
-        "prompt": "田中[たなか]さんが 社外[しゃがい]の タマさんに 対[たい]して 「佐藤[さとう]は 出て おりまして」と 言[い]った 理由[りゆう]は 何[なん]ですか。",
-        "promptRomaji": "Mengapa Tanaka tidak memakai -部長 dan memakai おります untuk Pak Sato?",
-        "sub": "Aturan 内/外 (Uchi vs Soto) dalam Keigo Bab 50.",
+        "prompt": "田中[たなか]さんが 社外[しゃがい]の タマさんに 対[たい]して 「佐藤[さとう]は 出[で]て おりまして」と 言[い]った 理由[りゆう]は 何[なん]ですか。",
+        "promptRomaji": "Mengapa Tanaka tidak memakai -buchou dan memakai orimasu untuk Pak Sato?",
+        "sub": "Aturan 内[うち]/外[はず] (Uchi vs Soto) dalam Keigo Bab 50.",
         "options": [
           {
             "jp": "社外[しゃがい]の 人[ひと]には 自社[じしゃ]の 人[ひと]に 敬称[けいしょう]を つけず 謙譲語[けんじょうご]を 使[つか]うから",
@@ -1963,19 +1973,19 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Atasan satu perusahaan dianggap pihak dalam (内) sehingga disebut tanpa gelar + Kenjougo ke pihak luar.",
+        "quickAnswer": "Atasan satu perusahaan dianggap pihak dalam (内[うち]) sehingga disebut tanpa gelar + Kenjougo ke pihak luar.",
         "explain": "Ini aturan inti bisnis Jepang: menyebut staf/atasan sendiri ke klien tidak memakai -san/-buchou.",
         "optionExplains": [
-          "Benar: etiket bisnis 内/外 memakai 謙譲語 ke pihak luar.",
-          "Salah: resepsionis tetap menghormati atasan di dalam kantor, tapi ke luar mengikuti aturan 内.",
-          "Salah: jabatannya 部長 (Manajer).",
+          "Benar: etiket bisnis 内[うち]/外[はず] memakai 謙譲語[けんじょうご] ke pihak luar.",
+          "Salah: resepsionis tetap menghormati atasan di dalam kantor, tapi ke luar mengikuti aturan 内[うち].",
+          "Salah: jabatannya 部長[ぶちょう] (Manajer).",
           "Salah: kalimat Tanaka sudah sangat sopan memakai おります・ございます."
         ]
       },
       {
         "id": "sit10_q2",
         "prompt": "タマさんの 「明日[あした] 10時[じ]に 伺[うかが]っても よろしいでしょうか」の 意味[いみ]は どれですか。",
-        "promptRomaji": "Apa makna kata 伺います (Bab 50)?",
+        "promptRomaji": "Apa makna kata ukagaimasu (Bab 50)?",
         "sub": "Kenjougo untuk pergi/berkunjung.",
         "options": [
           {
@@ -1996,13 +2006,13 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "伺います (うかがいます) adalah bentuk merendah diri (謙譲語) dari 行きます atau 聞きます.",
+        "quickAnswer": "伺[うかが]います (うかがいます) adalah bentuk merendah diri (謙譲語[けんじょうご]) dari 行[い]きます atau 聞[き]きます.",
         "explain": "Tama meminta izin dengan sangat sopan untuk berkunjung ke Sakura Trading esok pukul 10.",
         "optionExplains": [
           "Benar: mengunjungi kantor lawan bicara.",
-          "Salah: menyuruh orang lain datang bukan memakai 伺う.",
-          "Salah: merendah diri dari 見る adalah 拝見します.",
-          "Salah: merendah diri dari 食べる adalah いただきます."
+          "Salah: menyuruh orang lain datang bukan memakai 伺[うかが]う.",
+          "Salah: merendah diri dari 見[み]る adalah 拝見[はいけん]します.",
+          "Salah: merendah diri dari 食[た]べる adalah いただきます."
         ]
       },
       {
@@ -2029,10 +2039,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "「ただいま会議に出ておりまして」= sedang menghadiri rapat sampai sekitar jam 15.00.",
+        "quickAnswer": "「ただいま会議[かいぎ]に出[で]ておりまして」= sedang menghadiri rapat sampai sekitar jam 15.00.",
         "explain": "Manajer Sato dijadwalkan kembali pukul 15.00 setelah rapat selesai.",
         "optionExplains": [
-          "Benar: sedang rapat (会議に出ております).",
+          "Benar: sedang rapat (会議[かいぎ]に出[で]ております).",
           "Salah: ia kembali pukul 15.00.",
           "Salah: tidak sedang makan siang.",
           "Salah: tidak ada info perjalanan dinas ke Indonesia."
@@ -2044,9 +2054,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-11",
     "no": 11,
     "category": "Wawancara & Keigo",
+    "register": "formal",
     "title": "面接[めんせつ]での 敬語[けいご] — Wawancara Kerja Formal (Keigo)",
-    "scene": "Rizal mengikuti wawancara kerja di perusahaan Jepang menggunakan Kenjougo (謙譲語) untuk merendahkan diri dan Sonkeigo (尊敬語) untuk menghormati pewawancara.",
-    "grammarFocus": "謙譲語 (申します・いたします・おります) · 尊敬語 (おっしゃる・なさる) · ～ております",
+    "scene": "Rizal mengikuti wawancara kerja di perusahaan Jepang menggunakan Kenjougo (謙譲語[けんじょうご]) untuk merendahkan diri dan Sonkeigo (尊敬語[そんけいご]) untuk menghormati pewawancara.",
+    "grammarFocus": "謙譲語[けんじょうご] (申[もう]します・いたします・おります) · 尊敬語[そんけいご] (おっしゃる・なさる) · ～ております",
     "roles": [
       {
         "id": "mensetsukan",
@@ -2083,7 +2094,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "どうぞ おはいり ください。おかけに なって ください。",
         "romaji": "Douzo ohairi kudasai. Okake ni natte kudasai.",
         "id": "Silakan masuk. Silakan duduk.",
-        "note": "お＋ます形＋ください / おかけになってください = instruksi sopan/hormat (Bab 49)."
+        "note": "お＋ます形[けい]＋ください / おかけになってください = instruksi sopan/hormat (Bab 49)."
       },
       {
         "speakerId": "rizal",
@@ -2093,7 +2104,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "しつれい いたします。リザルと もうします。ほんじつは よろしく おねがい いたします。",
         "romaji": "Shitsurei itashimasu. Rizaru to moushimasu. Honjitsu wa yoroshiku onegai itashimasu.",
         "id": "Permisi. Nama saya Rizal. Hari ini mohon bimbingannya.",
-        "note": "いたします dan 申します adalah Kenjougo dari します dan 言います (Bab 50)."
+        "note": "いたします dan 申[もう]します adalah Kenjougo dari します dan 言[い]います (Bab 50)."
       },
       {
         "speakerId": "mensetsukan",
@@ -2103,7 +2114,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "りれきしょを はいけん しました。にほんごは どのくらい べんきょう なさいましたか。",
         "romaji": "Rirekisho o haiken shimashita. Nihongo wa donokurai benkyou nasaimashita ka.",
         "id": "Saya sudah membaca daftar riwayat hidup Anda. Sudah berapa lama belajar bahasa Jepang?",
-        "note": "拝見します = melihat dengan hormat (Bab 50); なさいましたか = Sonkeigo dari しましたか (Bab 49)."
+        "note": "拝見[はいけん]します = melihat dengan hormat (Bab 50); なさいましたか = Sonkeigo dari しましたか (Bab 49)."
       },
       {
         "speakerId": "rizal",
@@ -2153,7 +2164,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "しょうち いたしました。おいそがしい ところ、おじかんを いただき ありがとう ございました。",
         "romaji": "Shouchi itashimashita. Oisogashii tokoro, ojikan o itadaki arigatou gozaimashita.",
         "id": "Baik, saya mengerti. Terima kasih banyak telah meluangkan waktu di tengah kesibukan Anda.",
-        "note": "承知いたしました = lebih formal dari わかりました; いただき = Kenjougo dari もらう."
+        "note": "承知[しょうち]いたしました = lebih formal dari わかりました; いただき = Kenjougo dari もらう."
       }
     ],
     "outro": {
@@ -2166,8 +2177,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Dalam wawancara, aksi diri sendiri memakai 'itasu/oru' dan aksi lawan bicara memakai 'nasaru'."
     },
     "tips": [
-      "Jangan tertukar: 申します dan いたします hanya untuk aksi diri sendiri (謙譲語), jangan dipakai untuk pewawancara.",
-      "お掛けになってください adalah bentuk halus dari 座ってください saat dipersilakan duduk."
+      "Jangan tertukar: 申[もう]します dan いたします hanya untuk aksi diri sendiri (謙譲語[けんじょうご]), jangan dipakai untuk pewawancara.",
+      "お掛[か]けになってください adalah bentuk halus dari 座[すわ]ってください saat dipersilakan duduk."
     ],
     "quiz": [
       {
@@ -2194,19 +2205,19 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "おります adalah bentuk merendah diri (謙譲語) dari います, sehingga ～ています menjadi ～ております.",
-        "explain": "Rizal merendahkan diri di hadapan pewawancara dengan mengganti 練習しています menjadi 練習しております.",
+        "quickAnswer": "おります adalah bentuk merendah diri (謙譲語[けんじょうご]) dari います, sehingga ～ています menjadi ～ております.",
+        "explain": "Rizal merendahkan diri di hadapan pewawancara dengan mengganti 練習[れんしゅう]しています menjadi 練習[れんしゅう]しております.",
         "optionExplains": [
-          "Salah: Kenjougo dari 行きます adalah 参ります atau 伺います.",
-          "Salah: Kenjougo dari 見ます adalah 拝見します.",
+          "Salah: Kenjougo dari 行[い]きます adalah 参[まい]ります atau 伺[うかが]います.",
+          "Salah: Kenjougo dari 見[み]ます adalah 拝見[はいけん]します.",
           "Benar: います → おります (Bab 50).",
-          "Salah: Kenjougo dari 来ます adalah 参ります."
+          "Salah: Kenjougo dari 来[き]ます adalah 参[まい]ります."
         ]
       },
       {
         "id": "sit11_q2",
         "prompt": "面接官[めんせつかん]の 「お掛[か]けに なって ください」は 何[なに]を お願[ねが]いして いますか。",
-        "promptRomaji": "Apa yang diminta pewawancara lewat kalimat 「お掛けになってください」?",
+        "promptRomaji": "Apa yang diminta pewawancara lewat kalimat 'Okake ni natte kudasai'?",
         "sub": "Ungkapan sopan saat memasuki ruang wawancara.",
         "options": [
           {
@@ -2227,19 +2238,19 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "お掛けになる berasal dari 腰を掛ける yang berarti duduk di kursi.",
-        "explain": "Dalam situasi resmi, 座ってください diganti menjadi お掛けになってください atau どうぞお掛けください.",
+        "quickAnswer": "お掛[か]けになる berasal dari 腰[こし]を掛[か]ける yang berarti duduk di kursi.",
+        "explain": "Dalam situasi resmi, 座[すわ]ってください diganti menjadi お掛[か]けになってください atau どうぞお掛[か]けください.",
         "optionExplains": [
-          "Benar: お掛けになる berarti duduk secara hormat.",
-          "Salah: menutup pintu adalah 閉めてください.",
+          "Benar: お掛[か]けになる berarti duduk secara hormat.",
+          "Salah: menutup pintu adalah 閉[と]めてください.",
           "Salah: meskipun menelepon memakai かける, di awal wawancara artinya duduk.",
-          "Salah: melepas jaket adalah 脱いでください."
+          "Salah: melepas jaket adalah 脱[ぬ]いでください."
         ]
       },
       {
         "id": "sit11_q3",
         "prompt": "面接[めんせつ]の 最後[さいご]に リザルさんが 言[い]った 「承知[しょうち] いたしました」の 意味[いみ]は どれですか。",
-        "promptRomaji": "Apa arti 「承知いたしました」 di akhir wawancara?",
+        "promptRomaji": "Apa arti 'Shouchi itashimashita' di akhir wawancara?",
         "sub": "Respons formal menerima informasi dari atasan/pewawancara.",
         "options": [
           {
@@ -2260,12 +2271,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "承知いたしました adalah bentuk sangat sopan dari わかりました.",
+        "quickAnswer": "承知[しょうち]いたしました adalah bentuk sangat sopan dari わかりました.",
         "explain": "Rizal menyatakan bahwa ia memahami jadwal pengumuman hasil wawancara dari Pak Yamada.",
         "optionExplains": [
           "Salah: tidak berarti menolak.",
-          "Benar: 承知いたしました = baik, saya mengerti/paham.",
-          "Salah: meminta mengulang bukan arti dari 承知.",
+          "Benar: 承知[しょうち]いたしました = baik, saya mengerti/paham.",
+          "Salah: meminta mengulang bukan arti dari 承知[しょうち].",
           "Salah: kalimat tersebut diucapkan setelah paham pemberitahuan hasil."
         ]
       }
@@ -2275,9 +2286,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-12",
     "no": 12,
     "category": "Kerja & Hourenso",
+    "register": "formal",
     "title": "機械[きかい]の 故障[こしょう]と 報連相[ほうれんそう] — Lapor Mesin Rusak di Tempat Kerja",
-    "scene": "Mesin pengemas nomor 3 di pabrik tiba-tiba berbunyi aneh dan berhenti. Budi segera melapor kepada kepala bagian (主任) menerapkan prinsip Hourenso (報告・連絡・相談).",
-    "grammarFocus": "～てしまいました · ～てみます · ～んです · ～ように伝える · ～ておく",
+    "scene": "Mesin pengemas nomor 3 di pabrik tiba-tiba berbunyi aneh dan berhenti. Budi segera melapor kepada kepala bagian (主任[しゅにん]) menerapkan prinsip Hourenso (報告[ほうこく]・連絡[れんらく]・相談[そうだん]).",
+    "grammarFocus": "～てしまいました · ～てみます · ～んです · ～ように伝[つた]える · ～ておく",
     "roles": [
       {
         "id": "budi",
@@ -2344,7 +2356,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "えっ、でんげんを いれなおして みましたか。",
         "romaji": "E', dengen o irenaoshite mimashita ka.",
         "id": "Hah, apakah sudah mencoba menyalakan ulang dayanya?",
-        "note": "～てみます = mencoba melakukan tindakan (Bab 40); V-直す = melakukan ulang."
+        "note": "～てみます = mencoba melakukan tindakan (Bab 40); V-直[なお]す = melakukan ulang."
       },
       {
         "speakerId": "budi",
@@ -2354,7 +2366,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい、にど やって みましたが、エラーが でたまま うごかないんです。",
         "romaji": "Hai, nido yatte mimashita ga, eraa ga deta mama ugokanai n desu.",
         "id": "Ya, sudah saya coba dua kali, tetapi tetap muncul error dan tidak bergerak.",
-        "note": "出たまま = tetap dalam keadaan error muncul."
+        "note": "出[で]たまま = tetap dalam keadaan error muncul."
       },
       {
         "speakerId": "shunin",
@@ -2364,7 +2376,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "わかりました。すぐ みに いきます。あぶないので、ほかの ひとにも さわらないように つたえて おいて ください。",
         "romaji": "Wakarimashita. Sugu mi ni ikimasu. Abunai node, hoka no hito ni mo sawaranai you ni tsutaete oite kudasai.",
         "id": "Mengerti. Saya segera pergi melihat. Karena berbahaya, tolong sampaikan ke orang lain agar tidak menyentuhnya.",
-        "note": "～ないように伝える (Bab 36) + ～ておく (persiapan keamanan, Bab 30)."
+        "note": "～ないように伝[つた]える (Bab 36) + ～ておく (persiapan keamanan, Bab 30)."
       },
       {
         "speakerId": "budi",
@@ -2374,7 +2386,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "しょうち しました。すぐ みんなに つたえて おきます。",
         "romaji": "Shouchi shimashita. Sugu minna ni tsutaete okimasu.",
         "id": "Baik, dimengerti. Segera saya sampaikan ke semuanya.",
-        "note": "Mengonfirmasi instruksi dengan 承知しました dan ～ておきます."
+        "note": "Mengonfirmasi instruksi dengan 承知[しょうち]しました dan ～ておきます."
       }
     ],
     "outro": {
@@ -2387,7 +2399,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat melapor kerusakan, sebaiknya jelaskan lebih dulu apa yang terjadi dan apa yang sudah dicoba."
     },
     "tips": [
-      "Dalam 報連相 (ほうれんそう), sebutkan dulu nomor/nama mesin dan gejala error sebelum menebak penyebabnya.",
+      "Dalam 報連相[ほうれんそう] (ほうれんそう), sebutkan dulu nomor/nama mesin dan gejala error sebelum menebak penyebabnya.",
       "Jika mesin rusak di pabrik Jepang, jangan memaksakan perbaikan sendiri tanpa izin atasan demi keselamatan."
     ],
     "quiz": [
@@ -2415,8 +2427,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Budi menjawab 「二度やってみました」 setelah ditanya apakah sudah menyalakan ulang daya (電源を入れ直す).",
-        "explain": "Dalam dialog, Takahashi bertanya soal 電源を入れ直してみましたか dan Budi sudah mencobanya 2 kali.",
+        "quickAnswer": "Budi menjawab 「二度[にど]やってみました」 setelah ditanya apakah sudah menyalakan ulang daya (電源[でんげん]を入[い]れ直[なお]す).",
+        "explain": "Dalam dialog, Takahashi bertanya soal 電源[でんげん]を入[い]れ直[なお]してみましたか dan Budi sudah mencobanya 2 kali.",
         "optionExplains": [
           "Salah: Budi tidak membongkar mesin.",
           "Benar: ia sudah mencoba restart daya dua kali tapi masih error.",
@@ -2448,19 +2460,19 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Kalimat atasan diawali dengan 「危ないので」(karena berbahaya).",
+        "quickAnswer": "Kalimat atasan diawali dengan 「危[あぶ]ないので」(karena berbahaya).",
         "explain": "Keselamatan kerja diutamakan sehingga pekerja lain tidak boleh menyentuh mesin rusak sebelum diperiksa.",
         "optionExplains": [
           "Salah: jam kerja belum selesai.",
           "Salah: tidak membahas pembelian mesin baru.",
           "Salah: tidak berkaitan dengan tarif listrik.",
-          "Benar: 「危ないので」 berarti karena berbahaya."
+          "Benar: 「危[あぶ]ないので」 berarti karena berbahaya."
         ]
       },
       {
         "id": "sit12_q3",
         "prompt": "「今[いま] 少[すこ]し よろしいでしょうか」は どんな ときに 使[つか]いますか。",
-        "promptRomaji": "Kapan ungkapan 「今少しよろしいでしょうか」 digunakan?",
+        "promptRomaji": "Kapan ungkapan 'Ima sukoshi yoroshii deshou ka' digunakan?",
         "sub": "Etiket memulai pembicaraan dengan atasan.",
         "options": [
           {
@@ -2482,10 +2494,10 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 0,
         "quickAnswer": "Kalimat ini adalah cara sopan menanyakan apakah lawan bicara bisa meluangkan waktu sebentar.",
-        "explain": "Sebelum melapor atau berkonsultasi ke atasan yang sibuk, selalu buka dengan 今少しよろしいでしょうか.",
+        "explain": "Sebelum melapor atau berkonsultasi ke atasan yang sibuk, selalu buka dengan 今[いま]少[すこ]しよろしいでしょうか.",
         "optionExplains": [
           "Benar: meminta waktu bicara dengan sopan.",
-          "Salah: saat pulang memakai お先に失礼します.",
+          "Salah: saat pulang memakai お先[さき]に失礼[しつれい]します.",
           "Salah: berterima kasih memakai ありがとうございます.",
           "Salah: terlalu formal untuk sekadar mengajak makan siang teman."
         ]
@@ -2496,8 +2508,9 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-13",
     "no": 13,
     "category": "Kerja & Izin",
+    "register": "formal",
     "title": "有給休暇[ゆうきゅうきゅうか]と 遅刻[ちこく]の 連絡[れんらく] — Izin Cuti & Terlambat ke Atasan",
-    "scene": "Dewi berkonsultasi kepada manajer (課長) untuk mengajukan cuti berbayar (有給休暇) karena harus mengurus dokumen di kantor imigrasi, sekaligus meminta maaf atas keterlambatannya pagi tadi.",
+    "scene": "Dewi berkonsultasi kepada manajer (課長[かちょう]) untuk mengajukan cuti berbayar (有給休暇[ゆうきゅうきゅうか]) karena harus mengurus dokumen di kantor imigrasi, sekaligus meminta maaf atas keterlambatannya pagi tadi.",
     "grammarFocus": "～なければならないため · ～させていただきたい · ～ておく · ～てしまい",
     "roles": [
       {
@@ -2535,7 +2548,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "すずきかちょう、おいそがしい ところ きょうしゅくですが、らいしゅうの よていについて ごそうだんが ございます。",
         "romaji": "Suzuki-kachou, oisogashii tokoro kyoushuku desu ga, raishuu no yotei ni tsuite gosoudan ga gozaimasu.",
         "id": "Manajer Suzuki, maaf mengganggu di tengah kesibukan, saya ada hal yang ingin dikonsultasikan soal jadwal minggu depan.",
-        "note": "お忙しいところ恐縮ですが = ungkapan pembuka formal yang sangat sopan."
+        "note": "お忙[いそが]しいところ恐縮[きょうしゅく]ですが = ungkapan pembuka formal yang sangat sopan."
       },
       {
         "speakerId": "kachou",
@@ -2565,7 +2578,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "もくようびですね。その ひの しごとの ひきつぎは だいじょうぶですか。",
         "romaji": "Mokuyoubi desu ne. Sono hi no shigoto no hikitsugi wa daijoubu desu ka.",
         "id": "Hari Kamis ya. Bagaimana dengan serah terima pekerjaan untuk hari itu?",
-        "note": "引き継ぎ (ひきつぎ) = serah terima tugas kepada rekan kerja."
+        "note": "引[ひ]き継[つ]ぎ (ひきつぎ) = serah terima tugas kepada rekan kerja."
       },
       {
         "speakerId": "dewi",
@@ -2585,7 +2598,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "それなら あんしんですね。しんせいしょを だして おいて ください。",
         "romaji": "Sore nara anshin desu ne. Shinseisho o dashite oite kudasai.",
         "id": "Kalau begitu tenang ya. Tolong ajukan formulir permohonannya lebih dulu.",
-        "note": "申請書 (しんせいしょ) = formulir pengajuan cuti."
+        "note": "申請書[しんせいしょ] (しんせいしょ) = formulir pengajuan cuti."
       },
       {
         "speakerId": "dewi",
@@ -2595,7 +2608,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ありがとう ございます。それから、けさ でんしゃが おくれて しまい、もうしわけ ございませんでした。",
         "romaji": "Arigatou gozaimasu. Sorekara, kesa densha ga okurete shimai, moushiwake gozaimasen deshita.",
         "id": "Terima kasih. Selain itu, mohon maaf sekali pagi tadi kereta mengalami keterlambatan sehingga saya telat.",
-        "note": "～てしまい = bentuk sambung penyesalan; 申し訳ございませんでした = minta maaf sopan atas kejadian lampau."
+        "note": "～てしまい = bentuk sambung penyesalan; 申[もう]し訳[わけ]ございませんでした = minta maaf sopan atas kejadian lampau."
       }
     ],
     "outro": {
@@ -2608,8 +2621,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat mengajukan cuti, sampaikan alasan bersama rencana serah terima pekerjaannya."
     },
     "tips": [
-      "Mengajukan cuti paling sopan memakai 「～させていただきたいのですが」 daripada 「休みたいです」.",
-      "Jika terlambat karena kereta, mintalah 遅延証明書 (surat keterlambatan) di stasiun untuk diserahkan ke kantor."
+      "Mengajukan cuti paling sopan memakai 「～させていただきたいのですが」 daripada 「休[やす]みたいです」.",
+      "Jika terlambat karena kereta, mintalah 遅延証明書[ちえんしょうめいしょ] (surat keterlambatan) di stasiun untuk diserahkan ke kantor."
     ],
     "quiz": [
       {
@@ -2636,10 +2649,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Dewi mengatakan 「入国管理局へ行かなければならないため」 (harus pergi ke kantor imigrasi).",
+        "quickAnswer": "Dewi mengatakan 「入国管理局[にゅうこくかんりきょく]へ行[い]かなければならないため」 (harus pergi ke kantor imigrasi).",
         "explain": "Karena kantor imigrasi hanya buka di hari kerja, Dewi mengajukan cuti berbayar pada hari Kamis.",
         "optionExplains": [
-          "Benar: pergi ke kantor imigrasi (入国管理局).",
+          "Benar: pergi ke kantor imigrasi (入国管理局[にゅうこくかんりきょく]).",
           "Salah: bukan untuk berwisata.",
           "Salah: tidak ke dokter gigi.",
           "Salah: bukan untuk persiapan pindahan."
@@ -2649,7 +2662,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "id": "sit13_q2",
         "prompt": "デウィさんは 休[やす]む 前[まえ]に 仕事[しごと]を どうする つもりですか。",
         "promptRomaji": "Apa rencana Dewi terkait pekerjaannya sebelum libur hari Kamis?",
-        "sub": "Perhatikan bagian serah terima (引き継ぎ).",
+        "sub": "Perhatikan bagian serah terima (引[ひ]き継[つ]ぎ).",
         "options": [
           {
             "jp": "木曜日[もくようび]の 朝[あさ]に メールで 送[おく]る",
@@ -2669,7 +2682,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Dewi berencana merangkum dokumen sampai Rabu (水曜日までに) dan menitipkannya ke Pak Sato.",
+        "quickAnswer": "Dewi berencana merangkum dokumen sampai Rabu (水曜日[すいようび]までに) dan menitipkannya ke Pak Sato.",
         "explain": "Serah terima yang rapi sebelum cuti membuat atasan tenang menyetujui permohonan cuti.",
         "optionExplains": [
           "Salah: disiapkan sebelum hari Kamis, yaitu paling lambat Rabu.",
@@ -2681,7 +2694,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit13_q3",
         "prompt": "「有給休暇[ゆうきゅうきゅうか]を 取[と]らせて いただきたいのですが」の 表現[ひょうげん]として 正[ただ]しい 説明[せつめい]は どれですか。",
-        "promptRomaji": "Penjelasan manakah yang tepat mengenai ungkapan 「取らせていただきたいのですが」?",
+        "promptRomaji": "Penjelasan manakah yang tepat mengenai ungkapan 'Torasete itadakitai no desu ga'?",
         "sub": "Tata bahasa Kausatif + Itadaku (Bab 48).",
         "options": [
           {
@@ -2703,7 +2716,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 3,
         "quickAnswer": "～させていただきたい adalah pola sangat sopan untuk memohon izin melakukan sesuatu.",
-        "explain": "Bentuk ini memadukan kausatif (取らせる) dengan いただきたい (ingin menerima izin dari atasan).",
+        "explain": "Bentuk ini memadukan kausatif (取[と]らせる) dengan いただきたい (ingin menerima izin dari atasan).",
         "optionExplains": [
           "Salah: bukan perintah.",
           "Salah: bukan larangan.",
@@ -2717,6 +2730,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-14",
     "no": 14,
     "category": "Bank & Keuangan",
+    "register": "formal",
     "title": "銀行口座[ぎんこうこうざ]の 開設[かいせつ]と 海外送金[かいがいそうきん] — Buka Rekening Bank & Transfer",
     "scene": "Putra mendatangi loket bank untuk membuka rekening tabungan baru dan menanyakan syarat serta biaya pengiriman uang ke luar negeri (Indonesia).",
     "grammarFocus": "～たいんですが · ～ていらっしゃる · ～ば · ～ほど",
@@ -2756,7 +2770,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "いらっしゃいませ。ほんじつは どのような ごようけんでしょうか。",
         "romaji": "Irasshaimase. Honjitsu wa dono you na goyouken deshou ka.",
         "id": "Selamat datang. Hari ini ada keperluan apa?",
-        "note": "ご用件でしょうか = cara sangat sopan staf menanyakan keperluan pelanggan."
+        "note": "ご用件[ようけん]でしょうか = cara sangat sopan staf menanyakan keperluan pelanggan."
       },
       {
         "speakerId": "putra",
@@ -2776,7 +2790,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ざいりゅうカードと パスポート、それに いんかんか サインが ひつように なります。おもちに なって おりますか。",
         "romaji": "Zairyuu kaado to pasupooto, soreni inkan ka sain ga hitsuyou ni narimasu. Omochi ni natte orimasu ka.",
         "id": "Diperlukan kartu tinggal, paspor, serta stempel (inkan) atau tanda tangan. Apakah Anda membawanya?",
-        "note": "お持ちになっておりますか = apakah Anda membawa (bentuk hormat di loket layanan)."
+        "note": "お持[も]ちになっておりますか = apakah Anda membawa (bentuk hormat di loket layanan)."
       },
       {
         "speakerId": "putra",
@@ -2786,7 +2800,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい、ぜんぶ もって きました。それから、インドネシアへ そうきんも したいんですが、この こうざから おくれますか。",
         "romaji": "Hai, zenbu motte kimashita. Sorekara, Indoneshia e soukin mo shitai n desu ga, kono kouza kara okuremasu ka.",
         "id": "Ya, saya bawa semuanya. Selain itu, saya juga ingin transfer ke Indonesia, apakah bisa mengirim dari rekening ini?",
-        "note": "送れますか = bentuk potensial dari 送ります (Bab 27)."
+        "note": "送[おく]れますか = bentuk potensial dari 送[おく]ります (Bab 27)."
       },
       {
         "speakerId": "madoguchi",
@@ -2806,7 +2820,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "そうですか。てすうりょうは どのくらい かかりますか。",
         "romaji": "Sou desu ka. Tesuuryou wa donokurai kakarimasu ka.",
         "id": "Begitu ya. Biaya adminnya kira-kira berapa?",
-        "note": "手数料 (てすうりょう) = biaya administrasi/transfer."
+        "note": "手数料[てすうりょう] (てすうりょう) = biaya administrasi/transfer."
       },
       {
         "speakerId": "madoguchi",
@@ -2816,7 +2830,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "いっかい さんぜんえんほど かかります。まず こちらの もうしこみしょに ごきにゅうを おねがい いたします。",
         "romaji": "Ikkai sanzen-en hodo kakarimasu. Mazu kochira no moushikomisho ni gokinyuu o onegai itashimasu.",
         "id": "Sekali transfer biayanya sekitar 3.000 yen. Pertama-tama silakan isi formulir pendaftaran ini.",
-        "note": "ご記入をお願いいたします = silakan mengisi (bentuk sangat sopan)."
+        "note": "ご記入[きにゅう]をお願[ねが]いいたします = silakan mengisi (bentuk sangat sopan)."
       }
     ],
     "outro": {
@@ -2829,8 +2843,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat mengurus prosedur di bank, pastikan dokumen yang diperlukan dan biaya adminnya terlebih dahulu."
     },
     "tips": [
-      "Banyak bank Jepang mewajibkan 印鑑 (stempel pribadi) atau tanda tangan yang sama persis, plus kartu tinggal yang masih berlaku minimal 3-6 bulan.",
-      "Untuk 海外送金 (transfer luar negeri), pendaftaran マイナンバー hampir selalu wajib sesuai aturan pajak Jepang."
+      "Banyak bank Jepang mewajibkan 印鑑[いんかん] (stempel pribadi) atau tanda tangan yang sama persis, plus kartu tinggal yang masih berlaku minimal 3-6 bulan.",
+      "Untuk 海外送金[かいがいそうきん] (transfer luar negeri), pendaftaran マイナンバー hampir selalu wajib sesuai aturan pajak Jepang."
     ],
     "quiz": [
       {
@@ -2857,7 +2871,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Petugas meminta 在留カード, パスポート, dan 印鑑かサイン; SIM (運転免許証) tidak disebut.",
+        "quickAnswer": "Petugas meminta 在留[ざいりゅう]カード, パスポート, dan 印鑑[いんかん]かサイン; SIM (運転免許証[うんてんめんきょしょう]) tidak disebut.",
         "explain": "Untuk warga asing di Jepang, identitas utama di bank adalah kartu tinggal dan paspor.",
         "optionExplains": [
           "Salah: kartu tinggal wajib dibawa.",
@@ -2890,11 +2904,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "木村さんは 「マイナンバーをご登録いただければ、アプリからも海外送金ができます」と言いました。",
+        "quickAnswer": "木村[きむら]さんは 「マイナンバーをご登録[とうろく]いただければ、アプリからも海外送金[かいがいそうきん]ができます」と言[い]いました。",
         "explain": "Pendaftaran My Number diperlukan oleh bank sebelum mengaktifkan layanan transfer internasional.",
         "optionExplains": [
           "Salah: tidak perlu membuat dua stempel.",
-          "Benar: mendaftarkan My Number (マイナンバーを登録する).",
+          "Benar: mendaftarkan My Number (マイナンバーを登録[とうろく]する).",
           "Salah: justru lewat aplikasi tidak perlu datang setiap minggu.",
           "Salah: tidak diminta menulis formulir dalam bahasa Inggris."
         ]
@@ -2923,12 +2937,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "「一回三千円ほどかかります」= sekitar 3.000 yen sekali kirim.",
-        "explain": "Perhatikan perbedaan 三百円 (300), 千円 (1.000), 三千円 (3.000), dan 三万円 (30.000).",
+        "quickAnswer": "「一回[いっかい]三千円[さんぜんえん]ほどかかります」= sekitar 3.000 yen sekali kirim.",
+        "explain": "Perhatikan perbedaan 三百円[さんびゃくえん] (300), 千円[せんえん] (1.000), 三千円[さんぜんえん] (3.000), dan 三万円[さんまんえん] (30.000).",
         "optionExplains": [
           "Salah: 300 yen terlalu kecil.",
           "Salah: bukan 1.000 yen.",
-          "Benar: 三千円ほど (sekitar 3.000 yen).",
+          "Benar: 三千円[さんぜんえん]ほど (sekitar 3.000 yen).",
           "Salah: 30.000 yen terlalu besar."
         ]
       }
@@ -2938,9 +2952,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-15",
     "no": 15,
     "category": "Kantor Pos & Pengiriman",
+    "register": "formal",
     "title": "郵便局[ゆうびんきょく]で 小包[こづつみ]と 書留[かきとめ] — Kirim Paket & Surat Tercatat",
-    "scene": "Sari datang ke kantor pos untuk mengirim paket ke Indonesia melalui EMS serta mengirimkan dokumen penting dengan surat tercatat (簡易書留).",
-    "grammarFocus": "～ていただけますか · ～ております · ～必要があります · 敬語",
+    "scene": "Sari datang ke kantor pos untuk mengirim paket ke Indonesia melalui EMS serta mengirimkan dokumen penting dengan surat tercatat (簡易書留[かんいかきとめ]).",
+    "grammarFocus": "～ていただけますか · ～ております · ～必要[ひつよう]があります · 敬語[けいご]",
     "roles": [
       {
         "id": "sari",
@@ -2987,7 +3002,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "この にもつを インドネシアまで おくりたいんですが、いちばん はやい ほうほうで おねがい できますか。",
         "romaji": "Kono nimotsu o Indoneshia made okuritai n desu ga, ichiban hayai houhou de onegai dekimasu ka.",
         "id": "Saya ingin mengirim paket ini ke Indonesia, bisa tolong dengan cara yang paling cepat?",
-        "note": "お願いできますか = permohonan sopan memakai potensial."
+        "note": "お願[ねが]いできますか = permohonan sopan memakai potensial."
       },
       {
         "speakerId": "yubin",
@@ -2997,7 +3012,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "それでしたら、イーエムエスが よろしいかと おもいます。なかには なにが はいって いますか。",
         "romaji": "Sore deshitara, ii-emu-esu ga yoroshii ka to omoimasu. Naka ni wa nani ga haitte imasu ka.",
         "id": "Kalau begitu, saya rasa EMS paling cocok. Di dalamnya berisi apa saja?",
-        "note": "よろしいかと思います = saran halus (lebih sopan dari いいと思います)."
+        "note": "よろしいかと思[おも]います = saran halus (lebih sopan dari いいと思[おも]います)."
       },
       {
         "speakerId": "sari",
@@ -3007,7 +3022,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "おかしと ふくが はいって おります。いつごろ つきますか。",
         "romaji": "Okashi to fuku ga haitte orimasu. Itsugoro tsukimasu ka.",
         "id": "Di dalamnya ada camilan dan pakaian. Kira-kira kapan sampainya?",
-        "note": "入っております = bentuk sopan/merendah dari 入っています."
+        "note": "入[はい]っております = bentuk sopan/merendah dari 入[はい]っています."
       },
       {
         "speakerId": "yubin",
@@ -3017,7 +3032,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "だいたい いっしゅうかん ほどで とどく よていです。あと、おくりじょうは スマホで じぜんに つくる ひつようが あります。",
         "romaji": "Daitai isshuukan hodo de todoku yotei desu. Ato, okurijou wa sumaho de jizen ni tsukuru hitsuyou ga arimasu.",
         "id": "Rencananya tiba dalam waktu sekitar satu minggu. Lalu, label pengirimannya perlu dibuat dulu lewat ponsel.",
-        "note": "送り状 (おくりじょう) = resi/label pengiriman; 事前に = terlebih dahulu."
+        "note": "送[おく]り状[じょう] (おくりじょう) = resi/label pengiriman; 事前[じぜん]に = terlebih dahulu."
       },
       {
         "speakerId": "sari",
@@ -3037,7 +3052,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "かしこまりました。たいせつな しょるいですので、うけとりしょうを だいじに ほかんして ください。",
         "romaji": "Kashikomarimashita. Taisetsu na shorui desu node, uketorishou o daiji ni hokan shite kudasai.",
         "id": "Baik, siap. Karena ini dokumen penting, mohon simpan tanda terimanya baik-baik.",
-        "note": "かしこまりました = siap/baik (untuk pelanggan); 受け取り証 = tanda terima/resi."
+        "note": "かしこまりました = siap/baik (untuk pelanggan); 受[う]け取[と]り証[しょう] = tanda terima/resi."
       }
     ],
     "outro": {
@@ -3050,8 +3065,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Untuk dokumen penting gunakan 'kakitome', dan untuk paket luar negeri yang mendesak gunakan 'EMS'."
     },
     "tips": [
-      "Kantor pos Jepang mewajibkan label paket internasional (国際郵便マイページサービス) diisi secara digital lewat HP/PC sebelum dicetak di loket.",
-      "簡易書留 (かんいかきとめ) memberi nomor pelacakan dan bukti pengiriman dengan biaya tambahan lebih murah daripada 書留 penuh."
+      "Kantor pos Jepang mewajibkan label paket internasional (国際郵便[こくさいゆうびん]マイページサービス) diisi secara digital lewat HP/PC sebelum dicetak di loket.",
+      "簡易書留[かんいかきとめ] (かんいかきとめ) memberi nomor pelacakan dan bukti pengiriman dengan biaya tambahan lebih murah daripada 書留[かきとめ] penuh."
     ],
     "quiz": [
       {
@@ -3078,12 +3093,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Petugas berkata 「送り状はスマホで事前に作る必要があります」.",
+        "quickAnswer": "Petugas berkata 「送[おく]り状[じょう]はスマホで事前[じぜん]に作[つく]る必要[ひつよう]があります」.",
         "explain": "Sejak aturan pengiriman internasional diperketat, label/resi EMS wajib dibuat secara elektronik terlebih dahulu.",
         "optionExplains": [
           "Salah: tidak perlu mengecat kardus.",
           "Salah: tidak perlu pergi ke kedutaan.",
-          "Benar: membuat label pengiriman (送り状) lewat ponsel.",
+          "Benar: membuat label pengiriman (送[おく]り状[じょう]) lewat ponsel.",
           "Salah: camilan tidak perlu dikeluarkan semua."
         ]
       },
@@ -3111,13 +3126,13 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Sari meminta 「この書類を簡易書留で出していただけますか」.",
-        "explain": "簡易書留 adalah layanan surat tercatat dengan nomor resi dan ganti rugi terbatas.",
+        "quickAnswer": "Sari meminta 「この書類[しょるい]を簡易書留[かんいかきとめ]で出[だ]していただけますか」.",
+        "explain": "簡易書留[かんいかきとめ] adalah layanan surat tercatat dengan nomor resi dan ganti rugi terbatas.",
         "optionExplains": [
-          "Benar: 簡易書留 (surat tercatat sederhana).",
+          "Benar: 簡易書留[かんいかきとめ] (surat tercatat sederhana).",
           "Salah: Cool Takkyubin adalah paket dingin dari kurir swasta.",
           "Salah: kartu pos biasa tidak tercatat.",
-          "Salah: pos laut (船便) bukan untuk dokumen kilat."
+          "Salah: pos laut (船便[ふなびん]) bukan untuk dokumen kilat."
         ]
       },
       {
@@ -3144,13 +3159,13 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Petugas memperkirakan 「だいたい一週間ほどで届く予定です」.",
+        "quickAnswer": "Petugas memperkirakan 「だいたい一週間[いっしゅうかん]ほどで届[とど]く予定[よてい]です」.",
         "explain": "EMS merupakan layanan kilat internasional dengan perkiraan sampai sekitar 1 minggu.",
         "optionExplains": [
           "Salah: pengiriman luar negeri tidak sampai keesokan harinya.",
           "Salah: 3 bulan biasanya durasi jalur laut.",
           "Salah: setengah tahun terlalu lama.",
-          "Benar: sekitar satu minggu (一週間ほど)."
+          "Benar: sekitar satu minggu (一週間[いっしゅうかん]ほど)."
         ]
       }
     ]
@@ -3159,8 +3174,9 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-16",
     "no": 16,
     "category": "Balai Kota & Administrasi",
+    "register": "formal",
     "title": "市役所[しやくしょ]での 転出届[てんしゅつとどけ]と 住民票[じゅうみんひょう] — Lapor Pindah Kota & Dokumen",
-    "scene": "Hendra akan pindah ke Tokyo bulan depan sehingga mengurus surat lapor pindah keluar (転出届) dan meminta salinan surat keterangan domisili (住民票) di balai kota.",
+    "scene": "Hendra akan pindah ke Tokyo bulan depan sehingga mengurus surat lapor pindah keluar (転出届[てんしゅつとどけ]) dan meminta salinan surat keterangan domisili (住民票[じゅうみんひょう]) di balai kota.",
     "grammarFocus": "～ことに なりました · ～ていただけませんか · ～ために · ～ないように",
     "roles": [
       {
@@ -3198,7 +3214,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "つぎの ばんごうの おきゃくさま、にばんまどぐちへ どうぞ。ほんじつは どのような ごようけんですか。",
         "romaji": "Tsugi no bangou no okyakusama, niban madoguchi e douzo. Honjitsu wa dono you na goyouken desu ka.",
         "id": "Pelanggan dengan nomor antrean berikutnya, silakan ke loket 2. Hari ini ada keperluan apa?",
-        "note": "お客様 (おきゃくさま) = panggilan sopan kepada warga/pengunjung di loket resmi."
+        "note": "お客様[きゃくさま] (おきゃくさま) = panggilan sopan kepada warga/pengunjung di loket resmi."
       },
       {
         "speakerId": "hendra",
@@ -3218,7 +3234,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "かしこまりました。おひっこしの よていびは いつで ございますか。",
         "romaji": "Kashikomarimashita. Ohikkoshi no yoteibi wa itsu de gozaimasu ka.",
         "id": "Baik, dimengerti. Kapan rencana tanggal kepindahan Anda?",
-        "note": "お引っ越し + でございますか = sangat sopan (Bab 50)."
+        "note": "お引[ひ]っ越[こ]し + でございますか = sangat sopan (Bab 50)."
       },
       {
         "speakerId": "hendra",
@@ -3228,7 +3244,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ごがつ じゅうごにちです。それから、かいしゃに だす ために じゅうみんひょうも いっつう はっこうして いただけませんか。",
         "romaji": "Gogatsu juugonichi desu. Sorekara, kaisha ni dasu tame ni juuminhyou mo ittsuu hakkou shite itadakemasen ka.",
         "id": "Tanggal 15 Mei. Lalu, bisakah menerbitkan satu lembar salinan surat domisili (住民票) untuk diserahkan ke perusahaan?",
-        "note": "一通 (いっつう) = kata bantu bilangan untuk surat/dokumen resmi."
+        "note": "一通[いっつう] (いっつう) = kata bantu bilangan untuk surat/dokumen resmi."
       },
       {
         "speakerId": "shokuin",
@@ -3238,7 +3254,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい、しょうち いたしました。マイナンバーカードは おもちで いらっしゃいますか。",
         "romaji": "Hai, shouchi itashimashita. Mainanbaa kaado wa omochi de irasshaimasu ka.",
         "id": "Baik, siap. Apakah Anda membawa kartu My Number?",
-        "note": "お持ちでいらっしゃいますか = bentuk hormat tingkat tinggi dari 持っていますか."
+        "note": "お持[も]ちでいらっしゃいますか = bentuk hormat tingkat tinggi dari 持[も]っていますか."
       },
       {
         "speakerId": "hendra",
@@ -3258,7 +3274,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ありがとう ございます。てんしゅつしょうめいしょは ひっこしさきの しやくしょで ひつように なりますので、なくさないように おきを つけ ください。",
         "romaji": "Arigatou gozaimasu. Tenshutsu shoumeisho wa hikkoshisaki no shiyakusho de hitsuyou ni narimasu node, nakusanai you ni oki o tsuke kudasai.",
         "id": "Terima kasih. Surat keterangan pindah keluar akan diperlukan di balai kota tujuan pindah, jadi harap berhati-hati agar tidak hilang.",
-        "note": "～ないように お気をつけください = peringatan sopan agar tidak kehilangan."
+        "note": "～ないように お気[き]をつけください = peringatan sopan agar tidak kehilangan."
       }
     ],
     "outro": {
@@ -3271,8 +3287,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Sebelum pindah ke kota atau distrik lain, pastikan selalu mengajukan 'tenshutsu todoke'."
     },
     "tips": [
-      "転出届 bisa diajukan sekitar 14 hari sebelum tanggal pindah, lalu 転出証明書 wajib dibawa ke kantor kota/ku yang baru dalam 14 hari setelah pindah.",
-      "Jika memakai マイナンバーカード, prosedur 転出届 tertentu bisa langsung terhubung secara elektronik (特例転出)."
+      "転出届[てんしゅつとどけ] bisa diajukan sekitar 14 hari sebelum tanggal pindah, lalu 転出証明書[てんしゅつしょうめいしょ] wajib dibawa ke kantor kota/ku yang baru dalam 14 hari setelah pindah.",
+      "Jika memakai マイナンバーカード, prosedur 転出届[てんしゅつとどけ] tertentu bisa langsung terhubung secara elektronik (特例転出[とくれいてんしゅつ])."
     ],
     "quiz": [
       {
@@ -3299,8 +3315,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Hendra mengajukan 転出届 (lapor pindah keluar) dan meminta penerbitan 住民票 (untuk kantor).",
-        "explain": "Pada dialog disebut: 「転出届を出したいんですが」 dan 「住民票も一通発行していただけませんか」.",
+        "quickAnswer": "Hendra mengajukan 転出届[てんしゅつとどけ] (lapor pindah keluar) dan meminta penerbitan 住民票[じゅうみんひょう] (untuk kantor).",
+        "explain": "Pada dialog disebut: 「転出届[てんしゅつとどけ]を出[だ]したいんですが」 dan 「住民票[じゅうみんひょう]も一通[いっつう]発行[はっこう]していただけませんか」.",
         "optionExplains": [
           "Salah: SIM dan kendaraan diurus di pusat SIM/kantor transportasi.",
           "Benar: menyerahkan lapor pindah keluar dan mencetak salinan kartu penduduk.",
@@ -3333,7 +3349,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 3,
         "quickAnswer": "Kata kerja bentuk kamus + ために menyatakan tujuan (untuk diserahkan ke perusahaan).",
-        "explain": "会社に出すために berarti 'demi/untuk diserahkan ke perusahaan' (Bab 42).",
+        "explain": "会社[かいしゃ]に出[だ]すために berarti 'demi/untuk diserahkan ke perusahaan' (Bab 42).",
         "optionExplains": [
           "Salah: setelah melakukan sesuatu memakai ～たあとで.",
           "Salah: ないように dipakai untuk mencegah keadaan tidak diinginkan.",
@@ -3344,7 +3360,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit16_q3",
         "prompt": "森[もり]さんは 「転出証明書[てんしゅつしょうめいしょ]」について 何[なん]と 注意[ちゅうい]しましたか。",
-        "promptRomaji": "Apa pesan Ibu Mori terkait surat keterangan pindah keluar (転出証明書)?",
+        "promptRomaji": "Apa pesan Ibu Mori terkait surat keterangan pindah keluar (tenshutsu shoumeisho)?",
         "sub": "Simak kalimat penutup petugas.",
         "options": [
           {
@@ -3365,8 +3381,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Surat itu dibutuhkan di balai kota tujuan pindah (引っ越し先の市役所) sehingga jangan sampai hilang.",
-        "explain": "Tanpa 転出証明書, pengurusan 転入届 di kota baru akan terhambat.",
+        "quickAnswer": "Surat itu dibutuhkan di balai kota tujuan pindah (引[ひ]っ越[こ]し先[さき]の市役所[しやくしょ]) sehingga jangan sampai hilang.",
+        "explain": "Tanpa 転出証明書[てんしゅつしょうめいしょ], pengurusan 転入届[てんにゅうとどけ] di kota baru akan terhambat.",
         "optionExplains": [
           "Benar: diperlukan di balai kota baru sehingga harus dijaga jangan hilang.",
           "Salah: tidak boleh dibuang.",
@@ -3380,6 +3396,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-17",
     "no": 17,
     "category": "Belanja & Komplain",
+    "register": "formal",
     "title": "不良品[ふりょうひん]の 交換[こうかん]と 返品[へんぴん] — Komplain Barang Rusak & Retur",
     "scene": "Pemanas listrik yang baru dibeli Nadia tidak menyala saat dicoba di rumah. Nadia kembali ke toko elektronik untuk mengajukan penukaran barang atau pengembalian dana dengan sopan.",
     "grammarFocus": "～てみたら · ～てしまいました · おっしゃる · ～てまいります",
@@ -3429,7 +3446,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "それは たいへん もうしわけ ございません。レシートと ほしょうしょを おもちに なって おりますか。",
         "romaji": "Sore wa taihen moushiwake gozaimasen. Reshiito to hoshousho o omochi ni natte orimasu ka.",
         "id": "Mohon maaf sekali atas hal tersebut. Apakah Anda membawa struk dan kartu garansinya?",
-        "note": "保証書 (ほしょうしょ) = kartu garansi resmi barang elektronik."
+        "note": "保証書[ほしょうしょ] (ほしょうしょ) = kartu garansi resmi barang elektronik."
       },
       {
         "speakerId": "nadia",
@@ -3439,7 +3456,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい、こちらです。はこは すこし やぶれて しまったんですが、あたらしい ものと こうかんして いただけますか。",
         "romaji": "Hai, kochira desu. Hako wa sukoshi yaburete shimatta n desu ga, atarashii mono to koukan shite itadakemasu ka.",
         "id": "Ya, ini dia. Kardusnya sedikit robek, apakah boleh ditukar dengan barang yang baru?",
-        "note": "破れてしまったんです = tidak sengaja robek saat dibuka (Bab 29)."
+        "note": "破[やぶ]れてしまったんです = tidak sengaja robek saat dibuka (Bab 29)."
       },
       {
         "speakerId": "tenin",
@@ -3449,7 +3466,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "かくにん いたしますね。おっしゃる とおり、スイッチが はいりませんね。",
         "romaji": "Kakunin itashimasu ne. Ossharu toori, suicchi ga hairimasen ne.",
         "id": "Saya periksa ya. Benar seperti yang Anda katakan, sakelarnya tidak mau menyala.",
-        "note": "おっしゃる = bentuk Sonkeigo dari 言う (Bab 49); おっしゃるとおり = benar seperti kata Anda."
+        "note": "おっしゃる = bentuk Sonkeigo dari 言[い]う (Bab 49); おっしゃるとおり = benar seperti kata Anda."
       },
       {
         "speakerId": "nadia",
@@ -3479,7 +3496,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "おまたせ いたしました。おなじ しょうひんが ございましたので、こちらで どうさを かくにんして おわたし いたします。",
         "romaji": "Omatase itashimashita. Onaji shouhin ga gozaimashita node, kochira de dousa o kakunin shite owatashi itashimasu.",
         "id": "Terima kasih sudah menunggu. Karena produk yang sama tersedia, kami cek fungsinya di sini lalu kami serahkan kepada Anda.",
-        "note": "お渡しいたします = bentuk Kenjougo dari 渡します (お＋ます形＋いたします, Bab 50)."
+        "note": "お渡[わた]しいたします = bentuk Kenjougo dari 渡[わた]します (お＋ます形[けい]＋いたします, Bab 50)."
       }
     ],
     "outro": {
@@ -3492,7 +3509,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Untuk penukaran atau retur sering kali dibutuhkan struk dan kartu garansi, jadi simpanlah tanpa dibuang."
     },
     "tips": [
-      "Di toko elektronik Jepang (家電量販店), 初期不良 (kerusakan pabrik di awal pembelian) biasanya langsung diganti baru atau refund penuh selama membawa struk.",
+      "Di toko elektronik Jepang (家電量販店[かでんりょうはんてん]), 初期不良[しょきふりょう] (kerusakan pabrik di awal pembelian) biasanya langsung diganti baru atau refund penuh selama membawa struk.",
       "おっしゃる adalah kata kerja Sonkeigo penting di Bab 49 yang berarti 'berkata/mengatakan'."
     ],
     "quiz": [
@@ -3520,8 +3537,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Nadia berkata 「家でつけてみたら動かないんです」 (tidak berfungsi saat dicoba di rumah).",
-        "explain": "Sakelar pemanas listrik tidak mau menyala meskipun baru dibeli kemarin (初期不良).",
+        "quickAnswer": "Nadia berkata 「家[いえ]でつけてみたら動[うご]かないんです」 (tidak berfungsi saat dicoba di rumah).",
+        "explain": "Sakelar pemanas listrik tidak mau menyala meskipun baru dibeli kemarin (初期不良[しょきふりょう]).",
         "optionExplains": [
           "Benar: tidak menyala/berfungsi saat dicoba di rumah.",
           "Salah: bukan karena alasan selera warna.",
@@ -3553,10 +3570,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "おっしゃる adalah Sonkeigo dari 言う, sehingga berarti 'persis seperti yang pelanggan katakan'.",
+        "quickAnswer": "おっしゃる adalah Sonkeigo dari 言[い]う, sehingga berarti 'persis seperti yang pelanggan katakan'.",
         "explain": "Setelah memeriksa sakelar, Inoue membenarkan keluhan Nadia dengan おっしゃるとおり.",
         "optionExplains": [
-          "Salah: bentuk hormat melihat adalah ご覧になる.",
+          "Salah: bentuk hormat melihat adalah ご覧[らん]になる.",
           "Salah: tidak berarti kehabisan waktu.",
           "Benar: おっしゃる = berkata (hormat), とおり = sesuai/seperti.",
           "Salah: tidak berkaitan dengan pembayaran."
@@ -3601,9 +3618,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-18",
     "no": 18,
     "category": "Apartemen & Pengelola",
+    "register": "formal",
     "title": "管理会社[かんりがいしゃ]への 修理[しゅうり]依頼[いらい] — Lapor Masalah AC & Air ke Pengelola",
-    "scene": "AC di apartemen Rama bocor meneteskan air dan saluran air wastafel menjadi mampet. Rama menelepon pengelola apartemen (管理会社) untuk meminta perbaikan dan mengatur jadwal kunjungan teknisi.",
-    "grammarFocus": "～てしまって · ～にくく なる · ～ていただけると助かります · 電話敬語",
+    "scene": "AC di apartemen Rama bocor meneteskan air dan saluran air wastafel menjadi mampet. Rama menelepon pengelola apartemen (管理会社[かんりがいしゃ]) untuk meminta perbaikan dan mengatur jadwal kunjungan teknisi.",
+    "grammarFocus": "～てしまって · ～にくく なる · ～ていただけると助[たす]かります · 電話敬語[でんわけいご]",
     "roles": [
       {
         "id": "kanri",
@@ -3650,7 +3668,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "いつも おせわに なって おります。さくらハイツ にひゃくさんごうしつの ラマと もうします。",
         "romaji": "Itsumo osewa ni natte orimasu. Sakura Haitsu nihyakusan-goushitsu no Rama to moushimasu.",
         "id": "Terima kasih atas bantuannya selalu. Saya Rama dari Sakura Heights kamar 203.",
-        "note": "Menyebut nama gedung + nomor kamar + と申します saat menelepon pengelola."
+        "note": "Menyebut nama gedung + nomor kamar + と申[もう]します saat menelepon pengelola."
       },
       {
         "speakerId": "kanri",
@@ -3660,7 +3678,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ラマさま、いつも ありがとう ございます。ほんじつは いかが なさいましたか。",
         "romaji": "Rama-sama, itsumo arigatou gozaimasu. Honjitsu wa ikaga nasaimashita ka.",
         "id": "Tuan Rama, terima kasih selalu. Hari ini ada kendala apa?",
-        "note": "様 (さま) adalah panggilan formal untuk penghuni/pelanggan."
+        "note": "様[さま] (さま) adalah panggilan formal untuk penghuni/pelanggan."
       },
       {
         "speakerId": "rama",
@@ -3670,7 +3688,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "じつは、きのうから エアコンから みずが もれて しまって、せんめんだいの みずも ながれにくく なったんです。",
         "romaji": "Jitsu wa, kinou kara eakon kara mizu ga morete shimatte, senmendai no mizu mo nagarenikuku natta n desu.",
         "id": "Sebenarnya, sejak kemarin AC meneteskan air, dan air di wastafel juga jadi sulit mengalir.",
-        "note": "流れにくい = sulit mengalir (ます形 + にくい, Bab 44); 漏れる = bocor."
+        "note": "流[なが]れにくい = sulit mengalir (ます形[けい] + にくい, Bab 44); 漏[も]れる = bocor."
       },
       {
         "speakerId": "kanri",
@@ -3680,7 +3698,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "それは ごふべんを おかけして もうしわけ ございません。しゅうりぎょうしゃを てはい いたしますので、おたちあい いただけますか。",
         "romaji": "Sore wa gofuben o okake shite moushiwake gozaimasen. Shuuri gyousha o tehai itashimasu node, otachiai itadakemasu ka.",
         "id": "Mohon maaf atas ketidaknyamanan tersebut. Kami akan mengatur teknisi perbaikan, apakah Anda bisa mendampingi di rumah?",
-        "note": "お立ち会い (おたちあい) = hadir di tempat saat teknisi memeriksa kamar."
+        "note": "お立[た]ち会[あ]い (おたちあい) = hadir di tempat saat teknisi memeriksa kamar."
       },
       {
         "speakerId": "rama",
@@ -3690,7 +3708,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい。こんしゅうの どようびの ごぜんちゅうに きて いただけると たすかります。",
         "romaji": "Hai. Konshuu no doyoubi no gozenchuu ni kite itadakeru to tasukarimasu.",
         "id": "Ya. Saya akan sangat terbantu jika teknisi bisa datang Sabtu pagi minggu ini.",
-        "note": "～ていただけると助かります = permohonan halus agar jadwal disesuaikan."
+        "note": "～ていただけると助[たす]かります = permohonan halus agar jadwal disesuaikan."
       },
       {
         "speakerId": "kanri",
@@ -3700,7 +3718,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "しょうち いたしました。ぎょうしゃに かくにん しまして、おりかえし ごれんらく いたします。",
         "romaji": "Shouchi itashimashita. Gyousha ni kakunin shimashite, orikaeshi gorenraku itashimasu.",
         "id": "Baik, dimengerti. Kami akan mengecek jadwal ke teknisi lalu segera menghubungi Anda kembali.",
-        "note": "折り返しご連絡いたします = ungkapan bisnis klasik: 'kami akan menelepon balik'."
+        "note": "折[お]り返[かえ]しご連絡[れんらく]いたします = ungkapan bisnis klasik: 'kami akan menelepon balik'."
       }
     ],
     "outro": {
@@ -3713,7 +3731,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Dengan memakai '-nikuku naru', kondisi aliran air atau fungsi yang memburuk bisa dijelaskan dengan jelas."
     },
     "tips": [
-      "Kerusakan fasilitas bawaan apartemen (エアコン, 水道, 給湯器) umumnya ditanggung pengelola, kecuali disebabkan kelalaian penyewa.",
+      "Kerusakan fasilitas bawaan apartemen (エアコン, 水道[すいどう], 給湯器[きゅうとうき]) umumnya ditanggung pengelola, kecuali disebabkan kelalaian penyewa.",
       "Jangan lupa menyiapkan foto/video kebocoran sebelum menelepon agar teknisi lebih mudah membawa suku cadang yang tepat."
     ],
     "quiz": [
@@ -3741,7 +3759,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Rama melaporkan AC bocor air (水が漏れてしまって) dan air wastafel sulit mengalir (流れにくくなった).",
+        "quickAnswer": "Rama melaporkan AC bocor air (水[みず]が漏[も]れてしまって) dan air wastafel sulit mengalir (流[なが]れにくくなった).",
         "explain": "Kedua masalah air tersebut terjadi sejak kemarin dan membutuhkan teknisi perbaikan.",
         "optionExplains": [
           "Salah: tidak membahas masalah internet.",
@@ -3774,7 +3792,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Rama meminta 「今週の土曜日の午前中に来ていただけると助かります」.",
+        "quickAnswer": "Rama meminta 「今週[こんしゅう]の土曜日[どようび]の午前中[ごぜんちゅう]に来[き]ていただけると助[たす]かります」.",
         "explain": "Rama bersedia mendampingi teknisi pada Sabtu pagi minggu ini.",
         "optionExplains": [
           "Salah: bukan malam ini.",
@@ -3786,7 +3804,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit18_q3",
         "prompt": "小林[こばやし]さんの 「折[お]り返[かえ]し ご連絡[れんらく] いたします」は どういう 意味[いみ]ですか。",
-        "promptRomaji": "Apa maksud kalimat Kobayashi 「折り返しご連絡いたします」?",
+        "promptRomaji": "Apa maksud kalimat Kobayashi 'Orikaeshi gorenraku itashimasu'?",
         "sub": "Kosakata telepon bisnis/layanan.",
         "options": [
           {
@@ -3807,8 +3825,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "折り返しご連絡いたします berarti pihak pengelola akan menghubungi balik setelah mengonfirmasi ke teknisi.",
-        "explain": "折り返し berarti 'segera setelah dicek, kami yang menelepon balik'.",
+        "quickAnswer": "折[お]り返[かえ]しご連絡[れんらく]いたします berarti pihak pengelola akan menghubungi balik setelah mengonfirmasi ke teknisi.",
+        "explain": "折[お]り返[かえ]し berarti 'segera setelah dicek, kami yang menelepon balik'.",
         "optionExplains": [
           "Salah: bukan mengirim surat besok.",
           "Salah: tidak langsung datang ke kamar saat itu juga.",
@@ -3822,9 +3840,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-19",
     "no": 19,
     "category": "Kerja & Shift",
+    "register": "formal",
     "title": "残業[ざんぎょう]と シフトの 相談[そうだん] — Konsultasi Jadwal Lembur & Shift",
-    "scene": "Tika berkonsultasi dengan manajer toko (店長) mengenai jadwal shift bulan depan karena ia mulai mengikuti kelas bahasa Jepang pada Selasa sore, lalu menawarkan masuk di akhir pekan.",
-    "grammarFocus": "～ても よろしいでしょうか · ～ことに なっている · ～ため · ～代わりに",
+    "scene": "Tika berkonsultasi dengan manajer toko (店長[てんちょう]) mengenai jadwal shift bulan depan karena ia mulai mengikuti kelas bahasa Jepang pada Selasa sore, lalu menawarkan masuk di akhir pekan.",
+    "grammarFocus": "～ても よろしいでしょうか · ～ことに なっている · ～ため · ～代[だい]わりに",
     "roles": [
       {
         "id": "tika",
@@ -3871,7 +3890,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "いいですよ。らいげつは セールが あるので、いそがしく なりそうですね。",
         "romaji": "Ii desu yo. Raigetsu wa seeru ga aru node, isogashiku narisou desu ne.",
         "id": "Boleh saja. Bulan depan ada obral jadi sepertinya akan sibuk ya.",
-        "note": "忙しくなりそうですね = perkiraan dari situasi yang terlihat (～そうです, Bab 43)."
+        "note": "忙[いそが]しくなりそうですね = perkiraan dari situasi yang terlihat (～そうです, Bab 43)."
       },
       {
         "speakerId": "tika",
@@ -3891,7 +3910,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "なるほど。かようびは ていじで かえりたいと いう ことですね。",
         "romaji": "Naruhodo. Kayoubi wa teiji de kaeritai to iu koto desu ne.",
         "id": "Begitu ya. Berarti hari Selasa ingin pulang tepat waktu ya.",
-        "note": "定時 (ていじ) = jam pulang kerja reguler tanpa lembur."
+        "note": "定時[ていじ] (ていじ) = jam pulang kerja reguler tanpa lembur."
       },
       {
         "speakerId": "tika",
@@ -3901,7 +3920,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい。その かわりに、どようびと にちようびの シフトに おおく はいらせて いただけませんか。",
         "romaji": "Hai. Sono kawari ni, doyoubi to nichiyoubi no shifuto ni ooku hairasete itadakemasen ka.",
         "id": "Ya. Sebagai gantinya, bisakah saya diizinkan masuk lebih banyak di shift hari Sabtu dan Minggu?",
-        "note": "その代わりに = sebagai gantinya (Bab 42); 入らせていただけませんか = mohon izin masuk (kausatif + itadaku)."
+        "note": "その代[だい]わりに = sebagai gantinya (Bab 42); 入[はい]らせていただけませんか = mohon izin masuk (kausatif + itadaku)."
       },
       {
         "speakerId": "tenchou",
@@ -3911,7 +3930,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "しゅうまつに はいって くれると とても たすかります。ざんぎょうてあても しっかり つきますからね。",
         "romaji": "Shuumatsu ni haitte kureru to totemo tasukarimasu. Zangyou teate mo shikkari tsukimasu kara ne.",
         "id": "Kalau bersedia masuk akhir pekan, sangat membantu. Tunjangan lemburnya juga pasti diberikan dengan benar ya.",
-        "note": "残業手当 (ざんぎょうてあて) = uang/tunjangan lembur."
+        "note": "残業手当[ざんぎょうてあて] (ざんぎょうてあて) = uang/tunjangan lembur."
       },
       {
         "speakerId": "tika",
@@ -3921,7 +3940,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ごはいりょ いただき ありがとう ございます。せいいっぱい がんばります。",
         "romaji": "Gohairyo itadaki arigatou gozaimasu. Seiippai ganbarimasu.",
         "id": "Terima kasih atas pengertiannya. Saya akan bekerja semaksimal mungkin.",
-        "note": "ご配慮 (ごはいりょ) = perhatian/kebijakan atasan kepada staf."
+        "note": "ご配慮[はいりょ] (ごはいりょ) = perhatian/kebijakan atasan kepada staf."
       }
     ],
     "outro": {
@@ -3935,7 +3954,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     },
     "tips": [
       "Jika berhalangan lembur di hari tertentu, ajukan sebelum jadwal shift bulanan dicetak (biasanya sebelum tanggal 15 atau 20).",
-      "Menawarkan pengganti hari (その代わりに週末に入ります) sangat dihargai oleh manajer di Jepang."
+      "Menawarkan pengganti hari (その代[だい]わりに週末[しゅうまつ]に入[はい]ります) sangat dihargai oleh manajer di Jepang."
     ],
     "quiz": [
       {
@@ -3962,8 +3981,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Tika mengikuti kelas bahasa Jepang pada sore hari mulai bulan depan (夕方日本語教室へ通う).",
-        "explain": "Karena kelas dimulai sore, Tika meminta pulang tepat waktu (定時で帰る) tiap hari Selasa.",
+        "quickAnswer": "Tika mengikuti kelas bahasa Jepang pada sore hari mulai bulan depan (夕方[ゆうがた]日本語教室[にほんごきょうしつ]へ通[とお]う).",
+        "explain": "Karena kelas dimulai sore, Tika meminta pulang tepat waktu (定時[ていじ]で帰[かえ]る) tiap hari Selasa.",
         "optionExplains": [
           "Salah: hari Selasa tetap bekerja, hanya tidak bisa lembur.",
           "Salah: tidak membahas kondisi kesehatan buruk.",
@@ -3975,7 +3994,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "id": "sit19_q2",
         "prompt": "火曜日[かようび]に 残業[ざんぎょう]できない 代[か]わりに、ティカさんは 何[なに]を 提案[ていあん]しましたか。",
         "promptRomaji": "Sebagai gantinya tidak bisa lembur hari Selasa, apa yang diusulkan Tika?",
-        "sub": "Perhatikan kalimat 「その代わりに」.",
+        "sub": "Perhatikan kalimat 「その代[だい]わりに」.",
         "options": [
           {
             "jp": "土曜日[どようび]と 日曜日[にちようび]の シフトに 多[おお]く 入[はい]る こと",
@@ -3995,7 +4014,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Tika mengusulkan masuk shift lebih banyak di akhir pekan (土曜日と日曜日のシフトに多く入る).",
+        "quickAnswer": "Tika mengusulkan masuk shift lebih banyak di akhir pekan (土曜日[どようび]と日曜日[にちようび]のシフトに多[おお]く入[はい]る).",
         "explain": "Usulan tersebut membantu manajer menghadapi bulan obral (セール) yang sibuk di akhir pekan.",
         "optionExplains": [
           "Benar: menambah jadwal kerja di hari Sabtu dan Minggu.",
@@ -4007,7 +4026,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit19_q3",
         "prompt": "伊藤[いとう]店長[てんちょう]の 「火曜日[かようび]は 定時[ていじ]で 帰[かえ]りたい」の 「定時[ていじ]」とは どういう 意味[いみ]ですか。",
-        "promptRomaji": "Apa arti kata 「定時」 dalam kalimat Manajer Ito?",
+        "promptRomaji": "Apa arti kata 'teiji' dalam kalimat Manajer Ito?",
         "sub": "Kosakata dunia kerja Jepang.",
         "options": [
           {
@@ -4028,12 +4047,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "定時 (ていじ) berarti jam kerja reguler yang telah ditetapkan (pulang tepat waktu tanpa lembur).",
-        "explain": "定時で帰る adalah ungkapan umum di kantor/toko Jepang untuk pulang sesuai jadwal selesai kerja.",
+        "quickAnswer": "定時[ていじ] (ていじ) berarti jam kerja reguler yang telah ditetapkan (pulang tepat waktu tanpa lembur).",
+        "explain": "定時[ていじ]で帰[かえ]る adalah ungkapan umum di kantor/toko Jepang untuk pulang sesuai jadwal selesai kerja.",
         "optionExplains": [
           "Salah: bukan jam istirahat siang.",
           "Salah: bukan jam rapat pagi.",
-          "Salah: kebalikannya, 定時 berarti tanpa lembur.",
+          "Salah: kebalikannya, 定時[ていじ] berarti tanpa lembur.",
           "Benar: jam berakhirnya kerja yang telah ditetapkan."
         ]
       }
@@ -4043,9 +4062,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-20",
     "no": 20,
     "category": "Pos Polisi & Keamanan",
+    "register": "formal",
     "title": "交番[こうばん]での 遺失物届[いしつぶつとどけ] — Lapor Kehilangan Barang di Pos Polisi",
-    "scene": "Dompet Fajar yang berisi kartu Zairyu dan kartu ATM terjatuh dalam perjalanan pulang. Ia segera melapor ke pos polisi (交番) untuk membuat surat laporan kehilangan (遺失物届).",
-    "grammarFocus": "～てしまったんです · ～かもしれません · ～ておいたほうがいい · 念のため",
+    "scene": "Dompet Fajar yang berisi kartu Zairyu dan kartu ATM terjatuh dalam perjalanan pulang. Ia segera melapor ke pos polisi (交番[こうばん]) untuk membuat surat laporan kehilangan (遺失物届[いしつぶつとどけ]).",
+    "grammarFocus": "～てしまったんです · ～かもしれません · ～ておいたほうがいい · 念[ねん]のため",
     "roles": [
       {
         "id": "keikan",
@@ -4082,7 +4102,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "すみません、おねがい します。さっき さいふを おとして しまったんです。",
         "romaji": "Sumimasen, onegai shimasu. Sakki saifu o otoshite shimatta n desu.",
         "id": "Permisi, mohon bantuannya. Barusan saya menjatuhkan dompet saya.",
-        "note": "落としてしまったんです = kejadian tidak sengaja + menjelaskan alasan kedatangan."
+        "note": "落[お]としてしまったんです = kejadian tidak sengaja + menjelaskan alasan kedatangan."
       },
       {
         "speakerId": "keikan",
@@ -4092,7 +4112,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "おちついて ください。いつごろ、どこで おとしたか おぼえて いますか。",
         "romaji": "Ochitsuite kudasai. Itsugoro, doko de otoshita ka oboete imasu ka.",
         "id": "Harap tenang ya. Apakah Anda ingat kira-kira kapan dan di mana menjatuhkannya?",
-        "note": "いつごろ、どこで落としたか = kalimat tanya sisipan (Bab 40)."
+        "note": "いつごろ、どこで落[お]としたか = kalimat tanya sisipan (Bab 40)."
       },
       {
         "speakerId": "fajar",
@@ -4112,7 +4132,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "さいふの いろと なかみを おしえて いただけますか。",
         "romaji": "Saifu no iro to nakami o oshiete itadakemasu ka.",
         "id": "Bisakah Anda memberi tahu warna dompet dan isinya?",
-        "note": "中身 (なかみ) = isi di dalam dompet."
+        "note": "中身[なかみ] (なかみ) = isi di dalam dompet."
       },
       {
         "speakerId": "fajar",
@@ -4152,7 +4172,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "ええ、あくようされないように、ねんの ため すぐ ぎんこうに れんらくして おいて ください。みつかったら おでんわ いたします。",
         "romaji": "Ee, akuyou sarenai you ni, nen no tame sugu ginkou ni renraku shite oite kudasai. Mitsukattara odenwa itashimasu.",
         "id": "Ya, agar tidak disalahgunakan, untuk berjaga-jaga segera hubungi pihak bank. Jika ditemukan, kami akan menelepon Anda.",
-        "note": "悪用されないように = pasif negatif + ように (agar tidak disalahgunakan, Bab 36 + 37); 念のため = untuk berjaga-jaga."
+        "note": "悪用[あくよう]されないように = pasif negatif + ように (agar tidak disalahgunakan, Bab 36 + 37); 念[ねん]のため = untuk berjaga-jaga."
       }
     ],
     "outro": {
@@ -4165,8 +4185,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat kehilangan kartu tinggal, penting sekali mendapatkan nomor registrasi laporan kehilangan dari pos polisi."
     },
     "tips": [
-      "Simpan 受理番号 (nomor bukti laporan polisi) karena wajib dibawa saat mengurus ulang 在留カード di kantor imigrasi dalam waktu 14 hari.",
-      "Barang hilang di dekat stasiun sering diserahkan penemunya ke loket stasiun (駅事務室) sebelum dikirim ke kantor polisi pusat."
+      "Simpan 受理番号[じゅりばんごう] (nomor bukti laporan polisi) karena wajib dibawa saat mengurus ulang 在留[ざいりゅう]カード di kantor imigrasi dalam waktu 14 hari.",
+      "Barang hilang di dekat stasiun sering diserahkan penemunya ke loket stasiun (駅事務室[えきじむしつ]) sebelum dikirim ke kantor polisi pusat."
     ],
     "quiz": [
       {
@@ -4193,7 +4213,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Di dalam dompet kulit hitam terdapat 在留カード (kartu tinggal) dan 銀行のキャッシュカード (kartu ATM).",
+        "quickAnswer": "Di dalam dompet kulit hitam terdapat 在留[ざいりゅう]カード (kartu tinggal) dan 銀行[ぎんこう]のキャッシュカード (kartu ATM).",
         "explain": "Fajar menjawab pertanyaan polisi tentang warna dompet dan isinya secara rinci.",
         "optionExplains": [
           "Salah: paspor dan SIM tidak ada di dalam dompet.",
@@ -4205,7 +4225,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit20_q2",
         "prompt": "警察官[けいさつかん]が 「駅[えき]に 届[とど]いて いる かもしれません」と 言[い]ったのは なぜですか。",
-        "promptRomaji": "Mengapa petugas polisi mengatakan 「駅に届いているかもしれません」?",
+        "promptRomaji": "Mengapa petugas polisi mengatakan 'Eki ni todoite iru kamoshiremasen'?",
         "sub": "Perhatikan lokasi hilangnya dompet.",
         "options": [
           {
@@ -4226,7 +4246,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Fajar berjalan dari pintu utara stasiun (駅の北口), sehingga mungkin penemunya menyerahkan dompet ke pihak stasiun.",
+        "quickAnswer": "Fajar berjalan dari pintu utara stasiun (駅[えき]の北口[きたぐち]), sehingga mungkin penemunya menyerahkan dompet ke pihak stasiun.",
         "explain": "～かもしれません (Bab 32) menyatakan dugaan yang mungkin terjadi.",
         "optionExplains": [
           "Salah: Fajar sedang berjalan kaki, bukan tidur di kereta.",
@@ -4259,7 +4279,7 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "悪用されないように berarti agar kartu ATM tidak disalahgunakan oleh orang lain.",
+        "quickAnswer": "悪用[あくよう]されないように berarti agar kartu ATM tidak disalahgunakan oleh orang lain.",
         "explain": "Pemblokiran kartu bank segera mencegah penarikan uang secara ilegal.",
         "optionExplains": [
           "Benar: agar kartu tidak dipakai sembarangan oleh orang lain.",
@@ -4274,6 +4294,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-21",
     "no": 21,
     "category": "Klinik & Gigi",
+    "register": "formal",
     "title": "歯医者[はいしゃ]での 診察[しんさつ]と 再診[さいしん]相談[そうだん] — Periksa Gigi & Konsultasi Lanjutan",
     "scene": "Bima memeriksakan gigi geraham yang ngilu sejak beberapa hari lalu ke dokter gigi, lalu berkonsultasi mengenai perawatan serta jadwal kontrol lanjutan.",
     "grammarFocus": "～んです · ～ておく · ～ようにしてください · ～ばいいですか",
@@ -4396,8 +4417,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Di dokter gigi, ungkapan 'shimiru n desu' (ngilu) dan 'kamanai you ni shite kudasai' sering dipakai."
     },
     "tips": [
-      "Simpan 診察券 (しんさつけん / kartu pasien) karena diperlukan saat kontrol ulang (再診).",
-      "Di Jepang, klinik gigi umumnya mewajibkan reservasi (完全予約制) kecuali kondisi darurat."
+      "Simpan 診察券[しんさつけん] (しんさつけん / kartu pasien) karena diperlukan saat kontrol ulang (再診[さいしん]).",
+      "Di Jepang, klinik gigi umumnya mewajibkan reservasi (完全予約制[かんぜんよやくせい]) kecuali kondisi darurat."
     ],
     "quiz": [
       {
@@ -4424,8 +4445,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Gigi geraham kanan Bima terasa ngilu saat minum sesuatu yang dingin (冷たい物を飲むと).",
-        "explain": "Pada dialog baris 2, Bima berkata 「冷たい物を飲むと しみるんです」.",
+        "quickAnswer": "Gigi geraham kanan Bima terasa ngilu saat minum sesuatu yang dingin (冷[ひ]たい物[もの]を飲[の]むと).",
+        "explain": "Pada dialog baris 2, Bima berkata 「冷[ひ]たい物[もの]を飲[の]むと しみるんです」.",
         "optionExplains": [
           "Salah: tidak disebutkan ngilu saat baru bangun tidur.",
           "Benar: pola ～と menyatakan kondisi yang memicu rasa ngilu saat minum minuman dingin.",
@@ -4457,12 +4478,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Dokter meminta Bima mengangkat tangan (手を上げて) bila terasa sakit.",
-        "explain": "Kalimat dokter: 「痛ければ 手を上げてください」 berarti jika sakit, angkatlah tangan.",
+        "quickAnswer": "Dokter meminta Bima mengangkat tangan (手[て]を上[あ]げて) bila terasa sakit.",
+        "explain": "Kalimat dokter: 「痛[いた]ければ 手[て]を上[あ]げてください」 berarti jika sakit, angkatlah tangan.",
         "optionExplains": [
           "Salah: berteriak tidak diinstruksikan.",
           "Salah: berdiri dari kursi saat dibor berbahaya dan tidak diminta.",
-          "Benar: sesuai 「痛ければ 手を上げてください」.",
+          "Benar: sesuai 「痛[いた]ければ 手[て]を上[あ]げてください」.",
           "Salah: tidak diminta menahan rasa sakit."
         ]
       },
@@ -4505,9 +4526,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-22",
     "no": 22,
     "category": "Kantor & Rapat",
+    "register": "formal",
     "title": "会議室[かいぎしつ]の 予約[よやく]と 予定[よてい]確認[かくにん] — Pesan Ruang Rapat & Konfirmasi Jadwal Klien",
     "scene": "Sari memesan ruang rapat kantor melalui bagian umum, memastikan perlengkapan siap pakai, lalu menghubungi klien untuk konfirmasi jadwal pertemuan.",
-    "grammarFocus": "～てあります · ～予定です · ご確認[かくにん]いただけますか · ～ておきます",
+    "grammarFocus": "～てあります · ～予定[よてい]です · ご確認[かくにん]いただけますか · ～ておきます",
     "roles": [
       {
         "id": "soumu",
@@ -4584,7 +4606,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "おせわに なって おります。ごごにじに おんしゃへ うかがう よていです。",
         "romaji": "Osewa ni natte orimasu. Gogo niji ni onsha e ukagau yotei desu.",
         "id": "Terima kasih atas kerja samanya selama ini. Saya berencana berkunjung ke perusahaan Anda pukul 2 siang.",
-        "note": "伺[うかが]う = bentuk Kenjougo dari 行[い]く (Bab 50); ～予定です = rencana jadwal (Bab 31)."
+        "note": "伺[うかが]う = bentuk Kenjougo dari 行[い]く (Bab 50); ～予定[よてい]です = rencana jadwal (Bab 31)."
       },
       {
         "speakerId": "sari",
@@ -4627,8 +4649,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "'Oite arimasu' menyatakan kondisi sudah disiapkan, dan kepada rekan bisnis gunakanlah Kenjougo."
     },
     "tips": [
-      "Saat menelepon klien, sebut nama perusahaan lawan dengan 御社 (おんしゃ) dalam percakapan lisan, dan 貴社 (きしゃ) dalam tulisan/email.",
-      "Selalu konfirmasi jumlah tamu (何名様か) agar ruang rapat dan minuman yang disiapkan pas."
+      "Saat menelepon klien, sebut nama perusahaan lawan dengan 御社[おんしゃ] (おんしゃ) dalam percakapan lisan, dan 貴社[きしゃ] (きしゃ) dalam tulisan/email.",
+      "Selalu konfirmasi jumlah tamu (何名様[なんめいさま]か) agar ruang rapat dan minuman yang disiapkan pas."
     ],
     "quiz": [
       {
@@ -4655,11 +4677,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Ruangan masih kosong dan proyektor sudah tersedia di dalamnya (置いてあります).",
-        "explain": "Staf umum menjawab: 「空いていますよ。プロジェクターはもう部屋に置いてあります。」.",
+        "quickAnswer": "Ruangan masih kosong dan proyektor sudah tersedia di dalamnya (置[お]いてあります).",
+        "explain": "Staf umum menjawab: 「空[す]いていますよ。プロジェクターはもう部屋[へや]に置[お]いてあります。」.",
         "optionExplains": [
           "Salah: masalah kebersihan tidak dibahas.",
-          "Salah: ruangan tersebut masih kosong (空いています).",
+          "Salah: ruangan tersebut masih kosong (空[す]いています).",
           "Benar: ～てあります menyatakan proyektor sudah diletakkan di ruang rapat.",
           "Salah: ruangan bisa dipakai lusa pukul 2 siang."
         ]
@@ -4667,7 +4689,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit22_q2",
         "prompt": "高橋[たかはし]様[さま]が 「2名[めい]で 参[まい]ります」と 言[い]った 意味[いみ]は どれですか。",
-        "promptRomaji": "Apa arti kalimat Takahashi '2名で参ります'?",
+        "promptRomaji": "Apa arti kalimat Takahashi 'nimei de mairimasu'?",
         "sub": "Kosakata Kenjougo Bab 50.",
         "options": [
           {
@@ -4688,13 +4710,13 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "参ります (Kenjougo, Bab 50) berarti datang/pergi dengan merendah; 2名 artinya 2 orang.",
-        "explain": "Klien menggunakan 参ります untuk menyatakan diri sendiri dan rekannya (2 orang) akan datang.",
+        "quickAnswer": "参[まい]ります (Kenjougo, Bab 50) berarti datang/pergi dengan merendah; 2名[めい] artinya 2 orang.",
+        "explain": "Klien menggunakan 参[まい]ります untuk menyatakan diri sendiri dan rekannya (2 orang) akan datang.",
         "optionExplains": [
-          "Benar: 参ります adalah bentuk Kenjougo dari 行きます dan 来ます.",
+          "Benar: 参[まい]ります adalah bentuk Kenjougo dari 行[い]きます dan 来[き]ます.",
           "Salah: tidak ada keterlambatan 2 jam.",
-          "Salah: 2名 adalah satuan orang, bukan frekuensi telepon.",
-          "Salah: 部 adalah satuan dokumen, bukan 名."
+          "Salah: 2名[めい] adalah satuan orang, bukan frekuensi telepon.",
+          "Salah: 部[ぶ] adalah satuan dokumen, bukan 名[めい]."
         ]
       },
       {
@@ -4722,7 +4744,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 1,
         "quickAnswer": "Sari akan mengirim materi rapat lewat email dan meminta klien mengeceknya.",
-        "explain": "Pada baris 6, Sari berkata: 「会議の資料をメールでお送りしますので、ご確認いただけますか。」.",
+        "explain": "Pada baris 6, Sari berkata: 「会議[かいぎ]の資料[しりょう]をメールでお送[おく]りしますので、ご確認[かくにん]いただけますか。」.",
         "optionExplains": [
           "Salah: tidak dikirim lewat pos pada hari H.",
           "Benar: dikirim melalui email agar klien bisa mengecek lebih dulu.",
@@ -4736,6 +4758,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-23",
     "no": 23,
     "category": "Telepon & Keigo",
+    "register": "formal",
     "title": "来客[らいきゃく]対応[たいおう]と ビジネス電話[でんわ] — Terima Tamu & Telepon Bisnis (Keigo)",
     "scene": "Andi menerima tamu perusahaan rekanan di resepsionis kantor dan menerima telepon bisnis saat kepala divisi sedang tidak ada di tempat menggunakan Keigo Bab 49–50.",
     "grammarFocus": "いらっしゃいます · おります · 申[もう]します · お伝[つた]えいたします · ご覧[らん]になる",
@@ -4795,7 +4818,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "おそれいりますが、おうせつしつへ ごあんない いたしますので、しょうしょう おまち いただけますか。",
         "romaji": "Osoreirimasu ga, ousetsushitsu e goannai itashimasu node, shoushou omachi itadakemasu ka.",
         "id": "Mohon maaf merepotkan, saya akan mengantar Anda ke ruang tamu, jadi bisakah menunggu sebentar?",
-        "note": "ご案内[あんない]いたします = Kenjougo (Bab 50); おそれ入ります = frasa pembuka maaf yang sangat sopan."
+        "note": "ご案内[あんない]いたします = Kenjougo (Bab 50); おそれ入[はい]ります = frasa pembuka maaf yang sangat sopan."
       },
       {
         "speakerId": "yamada",
@@ -4858,8 +4881,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Menggunakan Sonkeigo untuk tamu dan Kenjougo untuk orang internal perusahaan adalah etika bisnis Jepang."
     },
     "tips": [
-      "Jangan pernah menambahkan -san pada nama atasan/rekan sekantor saat berbicara dengan orang luar (sebut 「田中は〜」, bukan 「田中さんは〜」).",
-      "Untuk menjawab telepon kantor, hindari 「もしもし」; gunakan 「お電話ありがとうございます。○○（nama perusahaan）でございます。」."
+      "Jangan pernah menambahkan -san pada nama atasan/rekan sekantor saat berbicara dengan orang luar (sebut 「田中[たなか]は〜」, bukan 「田中[たなか]さんは〜」).",
+      "Untuk menjawab telepon kantor, hindari 「もしもし」; gunakan 「お電話[でんわ]ありがとうございます。○○（nama perusahaan）でございます。」."
     ],
     "quiz": [
       {
@@ -4899,7 +4922,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "id": "sit23_q2",
         "prompt": "「パンフレットを 拝見[はいけん]しても よろしいですか」に 対[たい]する 尊敬語[そんけいご]の 返事[へんじ]は どれですか。",
         "promptRomaji": "Manakah balasan Sonkeigo yang tepat untuk permintaan melihat brosur tersebut?",
-        "sub": "Pasangan Kenjougo 拝見します vs Sonkeigo Bab 49–50.",
+        "sub": "Pasangan Kenjougo 拝見[はいけん]します vs Sonkeigo Bab 49–50.",
         "options": [
           {
             "jp": "どうぞ 拝見[はいけん]して ください",
@@ -4919,20 +4942,20 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "ご覧になる (Bab 49) adalah bentuk Sonkeigo dari 見る untuk mempersilakan lawan bicara melihat.",
-        "explain": "拝見します dipakai untuk merendahkan aksi diri sendiri; untuk tamu melihat sesuatu digunakan ご覧になってください.",
+        "quickAnswer": "ご覧[らん]になる (Bab 49) adalah bentuk Sonkeigo dari 見[み]る untuk mempersilakan lawan bicara melihat.",
+        "explain": "拝見[はいけん]します dipakai untuk merendahkan aksi diri sendiri; untuk tamu melihat sesuatu digunakan ご覧[らん]になってください.",
         "optionExplains": [
-          "Salah: 拝見します adalah Kenjougo, tidak boleh dipakai untuk menyuruh tamu.",
-          "Salah: 参ります adalah Kenjougo dari datang/pergi.",
-          "Benar: ご覧になる adalah Sonkeigo yang tepat dari 見る.",
-          "Salah: 申します adalah Kenjougo dari 言う."
+          "Salah: 拝見[はいけん]します adalah Kenjougo, tidak boleh dipakai untuk menyuruh tamu.",
+          "Salah: 参[まい]ります adalah Kenjougo dari datang/pergi.",
+          "Benar: ご覧[らん]になる adalah Sonkeigo yang tepat dari 見[み]る.",
+          "Salah: 申[もう]します adalah Kenjougo dari 言[い]う."
         ]
       },
       {
         "id": "sit23_q3",
         "prompt": "電話[でんわ]の とき、鈴木[すずき]部長[ぶちょう]は どこに いますか。",
         "promptRomaji": "Di mana Manajer Suzuki saat telepon masuk?",
-        "sub": "Pahami arti kata 外出しております.",
+        "sub": "Pahami arti kata 外出[がいしゅつ]しております.",
         "options": [
           {
             "jp": "応接室[おうせつしつ]で 待[ま]って いる",
@@ -4952,13 +4975,13 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "外出しております berarti sedang keluar kantor (外出 = keluar gedung/kantor).",
-        "explain": "Andi menjawab: 「鈴木はただいま外出しております」 yang berarti Manajer Suzuki sedang bertugas di luar kantor.",
+        "quickAnswer": "外出[がいしゅつ]しております berarti sedang keluar kantor (外出[がいしゅつ] = keluar gedung/kantor).",
+        "explain": "Andi menjawab: 「鈴木[すずき]はただいま外出[がいしゅつ]しております」 yang berarti Manajer Suzuki sedang bertugas di luar kantor.",
         "optionExplains": [
           "Salah: ruang tamu digunakan oleh tamu (Yamada), bukan Suzuki.",
           "Salah: bukan di ruangan lain, melainkan di luar kantor.",
           "Salah: makan siang tidak disebut dalam dialog.",
-          "Benar: 外出 (がいしゅつ) berarti pergi keluar dari kantor."
+          "Benar: 外出[がいしゅつ] (がいしゅつ) berarti pergi keluar dari kantor."
         ]
       }
     ]
@@ -4967,9 +4990,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-24",
     "no": 24,
     "category": "Apartemen & Aturan",
+    "register": "formal",
     "title": "ゴミ分別[ぶんべつ]と リフォーム工事[こうじ] — Aturan Sampah & Renovasi Apartemen",
-    "scene": "Nadia berdiskusi dengan pengelola gedung apartemen tentang aturan pemilahan sampah (燃えるゴミ dan 資源ゴミ) serta informasi jadwal renovasi pipa air.",
-    "grammarFocus": "～なければなりません · ～てはいけません · ～そうです（伝聞） · ～ことに なっています",
+    "scene": "Nadia berdiskusi dengan pengelola gedung apartemen tentang aturan pemilahan sampah (燃[も]えるゴミ dan 資源[しげん]ゴミ) serta informasi jadwal renovasi pipa air.",
+    "grammarFocus": "～なければなりません · ～てはいけません · ～そうです（伝聞[でんぶん]） · ～ことに なっています",
     "roles": [
       {
         "id": "kanrinin",
@@ -5090,7 +5114,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     },
     "tips": [
       "Di Jepang, sampah botol PET (ペットボトル) harus dibilas dan dilepas tutup serta label plastiknya sebelum dibuang.",
-      "Periksa papan pengumuman apartemen (掲示板 / けいじばん) atau kotak surat untuk info pemadaman air/listrik (断水・停電)."
+      "Periksa papan pengumuman apartemen (掲示板[けいじばん] / けいじばん) atau kotak surat untuk info pemadaman air/listrik (断水[だんすい]・停電[ていでん])."
     ],
     "quiz": [
       {
@@ -5120,8 +5144,8 @@ window.MNN_N4_KAIWA_SITUASI = [
         "quickAnswer": "Botol PET harus dilepas tutup & labelnya serta dibuang paling lambat Rabu pukul 8.30 pagi.",
         "explain": "Pengelola menjelaskan: buang Rabu sebelum 8.30 pagi, dilarang membuang malam sebelumnya, serta lepas tutup dan label.",
         "optionExplains": [
-          "Salah: bagian dalam botol harus dibilas ringan (軽く洗って).",
-          "Salah: membuang malam sebelumnya justru dilarang (出してはいけません).",
+          "Salah: bagian dalam botol harus dibilas ringan (軽[かる]く洗[あら]って).",
+          "Salah: membuang malam sebelumnya justru dilarang (出[だ]してはいけません).",
           "Benar: sesuai seluruh aturan yang disebutkan pengelola.",
           "Salah: waktunya adalah pagi hingga 8.30, bukan sore."
         ]
@@ -5150,11 +5174,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Air dimatikan karena ada penggantian pipa air (水道管の交換のため).",
-        "explain": "Kalimat pengelola: 「水道管の交換のため、水が止められることになります。」.",
+        "quickAnswer": "Air dimatikan karena ada penggantian pipa air (水道管[すいどうかん]の交換[こうかん]のため).",
+        "explain": "Kalimat pengelola: 「水道管[すいどうかん]の交換[こうかん]のため、水[みず]が止[と]められることになります。」.",
         "optionExplains": [
           "Salah: tempat sampah tidak sedang direnovasi.",
-          "Benar: 水道管の交換 berarti penggantian pipa air.",
+          "Benar: 水道管[すいどうかん]の交換[こうかん] berarti penggantian pipa air.",
           "Salah: pekerjaan listrik tidak disebut.",
           "Salah: perbaikan lift tidak dibahas."
         ]
@@ -5183,8 +5207,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Nadia berencana menampung air lebih dahulu sehari sebelumnya (水をためておく).",
-        "explain": "Nadia berkata: 「前の日に水をためておいたほうがいいですね。」 sebagai langkah persiapan.",
+        "quickAnswer": "Nadia berencana menampung air lebih dahulu sehari sebelumnya (水[みず]をためておく).",
+        "explain": "Nadia berkata: 「前[まえ]の日[ひ]に水[みず]をためておいたほうがいいですね。」 sebagai langkah persiapan.",
         "optionExplains": [
           "Benar: ためておく artinya menampung/menyimpan air sebelumnya.",
           "Salah: tidak meminta pengelola membelikan air.",
@@ -5198,8 +5222,9 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-25",
     "no": 25,
     "category": "Transportasi & Stasiun",
+    "register": "formal",
     "title": "迂回[うかい]ルートと 遅延証明書[ちえんしょうめいしょ] — Rute Alternatif & Surat Kereta Terlambat",
-    "scene": "Rizal bertanya kepada petugas stasiun mengenai rute alternatif akibat gangguan sinyal kereta serta meminta surat keterangan keterlambatan (遅延証明書) untuk kantor.",
+    "scene": "Rizal bertanya kepada petugas stasiun mengenai rute alternatif akibat gangguan sinyal kereta serta meminta surat keterangan keterlambatan (遅延証明書[ちえんしょうめいしょ]) untuk kantor.",
     "grammarFocus": "～ために · ～てしまいました · ～ば いいですか · ～ていただけませんか",
     "roles": [
       {
@@ -5237,7 +5262,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "すみません、この せんは いつごろ うごく よていですか。",
         "romaji": "Sumimasen, kono sen wa itsugoro ugoku yotei desu ka.",
         "id": "Permisi, jalur kereta ini rencananya kapan mulai beroperasi lagi?",
-        "note": "～予定です menanyakan estimasi jadwal pemulihan (Bab 31)."
+        "note": "～予定[よてい]です menanyakan estimasi jadwal pemulihan (Bab 31)."
       },
       {
         "speakerId": "ekiin",
@@ -5257,7 +5282,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "たいへんですね。しながわへ いきたいんですが、どう のりかえれば いいですか。",
         "romaji": "Taihen desu ne. Shinagawa e ikitai n desu ga, dou norikaereba ii desu ka.",
         "id": "Repot juga ya. Saya mau ke Shinagawa, sebaiknya pindah jalur lewat mana?",
-        "note": "疑問詞 + ～ばいいですか untuk menanyakan cara/rute terbaik (Bab 35)."
+        "note": "疑問詞[ぎもんし] + ～ばいいですか untuk menanyakan cara/rute terbaik (Bab 35)."
       },
       {
         "speakerId": "ekiin",
@@ -5307,7 +5332,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "おきを つけて いってらっしゃいませ。ごめいわくを おかけして もうしわけ ございません。",
         "romaji": "Oki o tsukete itterasshaimase. Gomeiwaku o okake shite moushiwake gozaimasen.",
         "id": "Hati-hati di jalan. Kami mohon maaf atas ketidaknyamanannya.",
-        "note": "ご迷惑[めいわく]をおかけして申し訳ございません = frasa baku permintaan maaf layanan publik."
+        "note": "ご迷惑[めいわく]をおかけして申[もう]し訳[わけ]ございません = frasa baku permintaan maaf layanan publik."
       }
     ],
     "outro": {
@@ -5320,8 +5345,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat kereta terlambat, Anda bisa mendapatkan surat keterangan terlambat di gerbang tiket stasiun atau situs resmi."
     },
     "tips": [
-      "Jika terjadi 運転見合わせ (penghentian operasi), minta 振替乗車票 (tiket pengalihan) ke petugas agar tidak perlu bayar dua kali di jalur alternatif.",
-      "Banyak operator kereta Jepang menyediakan 遅延証明書 digital di website mereka untuk diunduh sebagai bukti ke HR/atasan."
+      "Jika terjadi 運転[うんてん]見合[みあ]わせ (penghentian operasi), minta 振替乗車票[ふりかえじょうしゃひょう] (tiket pengalihan) ke petugas agar tidak perlu bayar dua kali di jalur alternatif.",
+      "Banyak operator kereta Jepang menyediakan 遅延証明書[ちえんしょうめいしょ] digital di website mereka untuk diunduh sebagai bukti ke HR/atasan."
     ],
     "quiz": [
       {
@@ -5348,12 +5373,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Kereta berhenti sementara karena ada gangguan sinyal (信号トラブルのために).",
-        "explain": "Petugas menjelaskan: 「信号トラブルのために 全線運転を見合わせております。」.",
+        "quickAnswer": "Kereta berhenti sementara karena ada gangguan sinyal (信号[しんごう]トラブルのために).",
+        "explain": "Petugas menjelaskan: 「信号[しんごう]トラブルのために 全線[ぜんせん]運転[うんてん]を見合[みあ]わせております。」.",
         "optionExplains": [
           "Salah: tidak ada informasi topan atau hujan deras.",
           "Salah: bukan kebakaran di stasiun.",
-          "Benar: 信号トラブル berarti gangguan sinyal kereta.",
+          "Benar: 信号[しんごう]トラブル berarti gangguan sinyal kereta.",
           "Salah: bukan pembersihan kereta."
         ]
       },
@@ -5381,8 +5406,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Petugas menyarankan keluar lewat pintu timur (東口) lalu naik kereta bawah tanah (地下鉄).",
-        "explain": "Petugas berkata: 「東口を出て地下鉄を使うほうが早いですよ」 serta memberi tiket pengalihan.",
+        "quickAnswer": "Petugas menyarankan keluar lewat pintu timur (東口[ひがしぐち]) lalu naik kereta bawah tanah (地下鉄[ちかてつ]).",
+        "explain": "Petugas berkata: 「東口[ひがしぐち]を出[で]て地下鉄[ちかてつ]を使[つか]うほうが早[はや]いですよ」 serta memberi tiket pengalihan.",
         "optionExplains": [
           "Salah: menunggu 30 menit lebih lambat dibanding pindah jalur.",
           "Benar: sesuai arahan petugas di baris ke-4.",
@@ -5414,13 +5439,13 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Rizal membutuhkannya karena harus diserahkan ke kantor (会社に出さなければならないので).",
-        "explain": "Rizal berkata: 「会社に出さなければならないので、遅延証明書をいただけませんか。」.",
+        "quickAnswer": "Rizal membutuhkannya karena harus diserahkan ke kantor (会社[かいしゃ]に出[だ]さなければならないので).",
+        "explain": "Rizal berkata: 「会社[かいしゃ]に出[だ]さなければならないので、遅延証明書[ちえんしょうめいしょ]をいただけませんか。」.",
         "optionExplains": [
-          "Salah: untuk naik jalur lain ia memakai 振替乗車票, bukan 遅延証明書.",
-          "Salah: yang ditunjukkan di gerbang kereta lain adalah 振替乗車票.",
+          "Salah: untuk naik jalur lain ia memakai 振替乗車票[ふりかえじょうしゃひょう], bukan 遅延証明書[ちえんしょうめいしょ].",
+          "Salah: yang ditunjukkan di gerbang kereta lain adalah 振替乗車票[ふりかえじょうしゃひょう].",
           "Salah: bukan untuk kenang-kenangan.",
-          "Benar: 出さなければならない artinya harus diserahkan ke kantor sebagai bukti telat."
+          "Benar: 出[だ]さなければならない artinya harus diserahkan ke kantor sebagai bukti telat."
         ]
       }
     ]
@@ -5429,9 +5454,10 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-26",
     "no": 26,
     "category": "Komunikasi & Kontrak",
+    "register": "formal",
     "title": "スマホ契約[けいやく]と インターネット回線[かいせん] — Beli SIM/HP & Kontrak Internet Rumah",
     "scene": "Putri datang ke toko elektronik untuk berlangganan kartu SIM dan internet Wi-Fi rumah, sambil memastikan syarat kontrak, biaya pemasangan, dan aturan pembatalan.",
-    "grammarFocus": "～場合[ばあい]は · ～のに（目的） · ～かかります · ～ことに します",
+    "grammarFocus": "～場合[ばあい]は · ～のに（目的[もくてき]） · ～かかります · ～ことに します",
     "roles": [
       {
         "id": "tenin",
@@ -5518,7 +5544,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "それは あんしんですね。もし とちゅうで かいやくする ばあいは、おかねが かかりますか。",
         "romaji": "Sore wa anshin desu ne. Moshi tochuu de kaiyaku suru baai wa, okane ga kakarimasu ka.",
         "id": "Itu melegakan ya. Kalau seandainya memutus kontrak di tengah jalan, apakah kena biaya?",
-        "note": "～場合は untuk mengantisipasi skenario atau kondisi tertentu (Bab 45)."
+        "note": "～場合[ばあい]は untuk mengantisipasi skenario atau kondisi tertentu (Bab 45)."
       },
       {
         "speakerId": "tenin",
@@ -5551,15 +5577,15 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Sebelum menandatangani kontrak, sangat penting memastikan biaya dengan pola '~baai wa okane ga kakarimasu ka'."
     },
     "tips": [
-      "Selalu tanyakan 違約金 (いやくきん / biaya penalti), 最低利用期間 (masa kontrak minimum), dan 工事費 (biaya instalasi) sebelum tanda tangan.",
-      "Untuk kontrak internet rumah di Jepang, pastikan apartemen sudah mengizinkan pemasangan kabel atau sudah ada jalur 光回線 (fiber optic)."
+      "Selalu tanyakan 違約金[いやくきん] (いやくきん / biaya penalti), 最低利用期間[さいていりようきかん] (masa kontrak minimum), dan 工事費[こうじひ] (biaya instalasi) sebelum tanda tangan.",
+      "Untuk kontrak internet rumah di Jepang, pastikan apartemen sudah mengizinkan pemasangan kabel atau sudah ada jalur 光回線[ひかりかいせん] (fiber optic)."
     ],
     "quiz": [
       {
         "id": "sit26_q1",
         "prompt": "この 契約[けいやく]を する のに 必要[ひつよう]な 物[もの]は 何[なん]ですか。",
         "promptRomaji": "Apa dokumen yang diperlukan untuk membuat kontrak ini?",
-        "sub": "Perhatikan pola ～のに必要です pada baris ke-3.",
+        "sub": "Perhatikan pola ～のに必要[ひつよう]です pada baris ke-3.",
         "options": [
           {
             "jp": "パスポートと 印鑑[いんかん]",
@@ -5579,8 +5605,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Diperlukan 在留カード (kartu izin tinggal) dan キャッシュカード (kartu debit bank).",
-        "explain": "Staf toko mengatakan: 「契約するのに 在留カードと キャッシュカードが必要です。」.",
+        "quickAnswer": "Diperlukan 在留[ざいりゅう]カード (kartu izin tinggal) dan キャッシュカード (kartu debit bank).",
+        "explain": "Staf toko mengatakan: 「契約[けいやく]するのに 在留[ざいりゅう]カードと キャッシュカードが必要[ひつよう]です。」.",
         "optionExplains": [
           "Salah: paspor dan stempel (inkan) tidak disebut.",
           "Benar: sesuai dengan syarat yang disebutkan staf toko.",
@@ -5612,11 +5638,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Toko meminjamkan Wi-Fi portabel secara gratis (無料でお貸しできます) sampai instalasi selesai.",
-        "explain": "Staf berkata: 「それまでモバイルWi-Fiを無料でお貸しできますよ。」.",
+        "quickAnswer": "Toko meminjamkan Wi-Fi portabel secara gratis (無料[むりょう]でお貸[か]しできます) sampai instalasi selesai.",
+        "explain": "Staf berkata: 「それまでモバイルWi-Fiを無料[むりょう]でお貸[か]しできますよ。」.",
         "optionExplains": [
           "Salah: tidak perlu menunggu tanpa internet.",
-          "Salah: peminjaman gratis (無料), bukan berbayar (有料).",
+          "Salah: peminjaman gratis (無料[むりょう]), bukan berbayar (有料[ゆうりょう]).",
           "Benar: toko meminjamkan mobile Wi-Fi gratis selama ±2 minggu.",
           "Salah: tidak perlu datang ke toko setiap hari."
         ]
@@ -5645,8 +5671,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Jika memutus kontrak dalam kurun 2 tahun (2年以内), dikenakan biaya penalti (違約金).",
-        "explain": "Staf menjelaskan: 「2年以内に解約される場合は違約金が発生します。2年を過ぎれば無料です。」.",
+        "quickAnswer": "Jika memutus kontrak dalam kurun 2 tahun (2年以内[ねんいない]), dikenakan biaya penalti (違約金[いやくきん]).",
+        "explain": "Staf menjelaskan: 「2年以内[ねんいない]に解約[かいやく]される場合[ばあい]は違約金[いやくきん]が発生[はっせい]します。2年[ねん]を過[す]ぎれば無料[むりょう]です。」.",
         "optionExplains": [
           "Salah: bebas biaya hanya jika sudah melewati 2 tahun.",
           "Salah: justru setelah lewat 2 tahun menjadi gratis.",
@@ -5660,6 +5686,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-27",
     "no": 27,
     "category": "Kerja & Shift",
+    "register": "formal",
     "title": "シフト交代[こうたい]の お願[ねが]い — Tukar Jadwal Libur Antar Rekan Kerja",
     "scene": "Deni perlu mengurus perpanjangan visa di kantor imigrasi yang hanya buka hari kerja, sehingga ia meminta izin dan kesediaan rekan kerjanya untuk bertukar jadwal libur dengan sopan.",
     "grammarFocus": "～ていただけませんか · ～させていただけませんか · ～んですが · ～ておきます",
@@ -5782,8 +5809,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Saat meminta tukar shift, sampaikan alasan memakai '~n desu' dan jangan lupa melapor ke atasan."
     },
     "tips": [
-      "Tukar jadwal shift antar rekan kerja selalu harus disetujui atasan (店長/上司) sebelum dianggap resmi.",
-      "Sediakan 引き継ぎメモ (catatan serah terima pekerjaan) agar rekan yang menggantikan tidak kebingungan."
+      "Tukar jadwal shift antar rekan kerja selalu harus disetujui atasan (店長[てんちょう]/上司[じょうし]) sebelum dianggap resmi.",
+      "Sediakan 引[ひ]き継[つ]ぎメモ (catatan serah terima pekerjaan) agar rekan yang menggantikan tidak kebingungan."
     ],
     "quiz": [
       {
@@ -5810,10 +5837,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "Kantor imigrasi (入管) hanya buka di hari kerja (平日しか開いていない), dan Deni harus memperpanjang visa.",
-        "explain": "Pada baris 3, Deni menjelaskan: 「ビザの更新で入管へ行かなければならないんですが、平日しか開いていないんです。」.",
+        "quickAnswer": "Kantor imigrasi (入管[にゅうかん]) hanya buka di hari kerja (平日[へいじつ]しか開[ひら]いていない), dan Deni harus memperpanjang visa.",
+        "explain": "Pada baris 3, Deni menjelaskan: 「ビザの更新[こうしん]で入管[にゅうかん]へ行[い]かなければならないんですが、平日[へいじつ]しか開[ひら]いていないんです。」.",
         "optionExplains": [
-          "Benar: 平日しか開いていない berarti hanya buka pada hari kerja.",
+          "Benar: 平日[へいじつ]しか開[ひら]いていない berarti hanya buka pada hari kerja.",
           "Salah: kedatangan keluarga tidak dibahas.",
           "Salah: Deni tidak sedang sakit.",
           "Salah: bukan untuk berlibur."
@@ -5844,12 +5871,12 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 1,
         "quickAnswer": "Deni ingin menukar libur Kamis minggu depan milik Suzuki dengan libur hari Sabtunya.",
-        "explain": "Deni berkata: 「来週の木曜日の休みを私の土曜日と交代していただけませんか。」.",
+        "explain": "Deni berkata: 「来週[らいしゅう]の木曜日[もくようび]の休[やす]みを私[わたし]の土曜日[どようび]と交代[こうたい]していただけませんか。」.",
         "optionExplains": [
           "Salah: bukan Selasa dan Minggu minggu ini.",
           "Benar: sesuai dengan hari dan minggu yang disebut Deni.",
           "Salah: bukan Senin dan Jumat.",
-          "Salah: bukan dua minggu lagi (再来週), melainkan minggu depan (来週)."
+          "Salah: bukan dua minggu lagi (再来週[さらいしゅう]), melainkan minggu depan (来週[らいしゅう])."
         ]
       },
       {
@@ -5876,8 +5903,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Deni segera melapor ke manajer toko dan menyiapkan catatan serah terima (引き継ぎのメモ).",
-        "explain": "Baris 8 menyatakan: 「すぐ店長に報告して、交代を認めていただきます。引き継ぎのメモも書いておきます。」.",
+        "quickAnswer": "Deni segera melapor ke manajer toko dan menyiapkan catatan serah terima (引[ひ]き継[つ]ぎのメモ).",
+        "explain": "Baris 8 menyatakan: 「すぐ店長[てんちょう]に報告[ほうこく]して、交代[こうたい]を認[みと]めていただきます。引[ひ]き継[つ]ぎのメモも書[か]いておきます。」.",
         "optionExplains": [
           "Salah: tidak membatalkan urusan ke imigrasi.",
           "Salah: harus melapor dan membuat memo terlebih dahulu.",
@@ -5891,6 +5918,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-28",
     "no": 28,
     "category": "Logistik & Gudang",
+    "register": "formal",
     "title": "出荷[しゅっか]調整[ちょうせい]と 在庫[ざいこ]確認[かくにん] — Koordinasi Pengiriman & Cek Stok Gudang",
     "scene": "Tono berkoordinasi dengan petugas gudang untuk mengecek sisa stok barang pesanan dan mengatur pengiriman sebelum truk kurir datang sore hari.",
     "grammarFocus": "～はずですが · ～てあります · ～ておきます · ～間[あいだ]に",
@@ -6013,8 +6041,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Di lapangan logistik dan gudang, '-hazu' dan '-te arimasu' dipakai untuk memastikan jumlah serta kondisi barang secara akurat."
     },
     "tips": [
-      "Biasakan selalu melakukan pengecekan fisik (現物確認) karena stok di sistem (～はず) bisa berbeda akibat barang rusak.",
-      "Istilah penting gudang: 在庫 (ざいこ / stok), 出荷 (しゅっか / pengiriman), 伝票 (でんぴょう / surat jalan/resi), 壊れ物 (barang pecah belah)."
+      "Biasakan selalu melakukan pengecekan fisik (現物確認[げんぶつかくにん]) karena stok di sistem (～はず) bisa berbeda akibat barang rusak.",
+      "Istilah penting gudang: 在庫[ざいこ] (ざいこ / stok), 出荷[しゅっか] (しゅっか / pengiriman), 伝票[でんぴょう] (でんぴょう / surat jalan/resi), 壊[こわ]れ物[もの] (barang pecah belah)."
     ],
     "quiz": [
       {
@@ -6041,10 +6069,10 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 0,
-        "quickAnswer": "3 kardus kondisinya basah (濡れてしまっていた) sehingga perlu diganti stok cadangan.",
-        "explain": "Petugas gudang melaporkan: 「そのうち3箱が濡れてしまっているんです。」.",
+        "quickAnswer": "3 kardus kondisinya basah (濡[ぬ]れてしまっていた) sehingga perlu diganti stok cadangan.",
+        "explain": "Petugas gudang melaporkan: 「そのうち3箱[はこ]が濡[ぬ]れてしまっているんです。」.",
         "optionExplains": [
-          "Benar: 濡れる (ぬれる) berarti basah/terkena air.",
+          "Benar: 濡[ぬ]れる (ぬれる) berarti basah/terkena air.",
           "Salah: belum dikirim.",
           "Salah: bukan kosong.",
           "Salah: barangnya sama, hanya kemasannya basah."
@@ -6053,7 +6081,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit28_q2",
         "prompt": "トノさんが 「伝票[でんぴょう]を 出[だ]して きます」と 言[い]った 意味[いみ]は どれですか。",
-        "promptRomaji": "Apa arti kalimat Tono '伝票を出してきます'?",
+        "promptRomaji": "Apa arti kalimat Tono 'denpyou o dashite kimasu'?",
         "sub": "Fungsi pola ～てきます pada Bab 43.",
         "options": [
           {
@@ -6078,7 +6106,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "explain": "Pola Vてきます (Bab 43) menyatakan pergi sebentar untuk melakukan aksi tersebut lalu kembali.",
         "optionExplains": [
           "Salah: tidak pulang ke rumah dan tidak membuang resi.",
-          "Benar: 出してきます berarti mencetak/mengeluarkan resi lalu kembali ke tempat semula.",
+          "Benar: 出[だ]してきます berarti mencetak/mengeluarkan resi lalu kembali ke tempat semula.",
           "Salah: resi disiapkan kantor sebelum truk datang.",
           "Salah: Tono sendiri yang pergi mencetak resi tersebut."
         ]
@@ -6107,11 +6135,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Agar mudah dimuat ke bak truk (荷台に積みやすいように) saat truk datang sore hari.",
-        "explain": "Petugas gudang berkata: 「荷台に積みやすいように、出口の近くに並べておきました。」.",
+        "quickAnswer": "Agar mudah dimuat ke bak truk (荷台[にだい]に積[つ]みやすいように) saat truk datang sore hari.",
+        "explain": "Petugas gudang berkata: 「荷台[にだい]に積[つ]みやすいように、出口[でぐち]の近[ちか]くに並[なら]べておきました。」.",
         "optionExplains": [
           "Salah: bukan agar terlihat luas.",
-          "Benar: 積みやすい berarti mudah dimuat ke kendaraan.",
+          "Benar: 積[つ]みやすい berarti mudah dimuat ke kendaraan.",
           "Salah: barang dipindah ke dekat pintu keluar untuk pemuatan, bukan menghindari hujan.",
           "Salah: barang akan dikirim sore ini jam 4, bukan disimpan sampai besok."
         ]
@@ -6122,8 +6150,9 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-29",
     "no": 29,
     "category": "Kerja & Evaluasi",
+    "register": "formal",
     "title": "人事[じんじ]面談[めんだん]と 目標[もくひょう]設定[せってい] — Wawancara Evaluasi Kinerja dengan Atasan",
-    "scene": "Maya mengikuti sesi evaluasi kinerja (面談) bersama manajer divisinya untuk merefleksikan perkembangan kerja selama enam bulan dan menyampaikan target periode berikutnya.",
+    "scene": "Maya mengikuti sesi evaluasi kinerja (面談[めんだん]) bersama manajer divisinya untuk merefleksikan perkembangan kerja selama enam bulan dan menyampaikan target periode berikutnya.",
     "grammarFocus": "～ように なりました · ～ように しています · おっしゃる · ～たいと 思[おも]って います",
     "roles": [
       {
@@ -6244,7 +6273,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Dalam wawancara evaluasi, '~you ni narimashita' menunjukkan perkembangan dan '~you ni shite imasu' menunjukkan upaya rutin."
     },
     "tips": [
-      "Saat evaluasi kinerja (面談 / めんだん), akui kekurangan secara jujur lalu langsung sertakan rencana perbaikan konkret.",
+      "Saat evaluasi kinerja (面談[めんだん] / めんだん), akui kekurangan secara jujur lalu langsung sertakan rencana perbaikan konkret.",
       "Frasa 「おっしゃるとおりです」 (persis seperti yang Anda katakan) sangat efektif dan sopan saat menyetujui masukan atasan."
     ],
     "quiz": [
@@ -6272,8 +6301,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "Maya membiasakan diri berlatih sambil mendengarkan audio setiap hari (音声を聞いて練習する).",
-        "explain": "Maya menjawab: 「毎日音声を聞いて練習するようにしています。」.",
+        "quickAnswer": "Maya membiasakan diri berlatih sambil mendengarkan audio setiap hari (音声[おんせい]を聞[き]いて練習[れんしゅう]する).",
+        "explain": "Maya menjawab: 「毎日[まいにち]音声[おんせい]を聞[き]いて練習[れんしゅう]するようにしています。」.",
         "optionExplains": [
           "Salah: membaca novel tidak disebutkan.",
           "Benar: sesuai dengan usaha rutin yang dilakukan Maya.",
@@ -6305,12 +6334,12 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "Saat sibuk, laporan dan koordinasi (報連相) Maya terkadang terlambat.",
-        "explain": "Maya berkata: 「業務が忙しくなると、報連相が遅れてしまうことがあります。」.",
+        "quickAnswer": "Saat sibuk, laporan dan koordinasi (報連相[ほうれんそう]) Maya terkadang terlambat.",
+        "explain": "Maya berkata: 「業務[ぎょうむ]が忙[いそが]しくなると、報連相[ほうれんそう]が遅[おく]れてしまうことがあります。」.",
         "optionExplains": [
           "Salah: bukan terlambat masuk kerja pagi.",
           "Salah: pengoperasian komputer tidak disebut.",
-          "Benar: 報連相 (lapor-hubung-konsultasi) yang terlambat saat sibuk.",
+          "Benar: 報連相[ほうれんそう] (lapor-hubung-konsultasi) yang terlambat saat sibuk.",
           "Salah: bukan masalah mengingat nama klien."
         ]
       },
@@ -6318,7 +6347,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "id": "sit29_q3",
         "prompt": "佐藤[さとう]部長[ぶちょう]は 来月[らいげつ]から マヤさんに 何[なに]を 任[まか]せようと 思[おも]って いますか。",
         "promptRomaji": "Apa yang rencananya akan dipercayakan Manajer Satou kepada Maya mulai bulan depan?",
-        "sub": "Perhatikan bentuk volitional ～ようと思います pada baris ke-7.",
+        "sub": "Perhatikan bentuk volitional ～ようと思[おも]います pada baris ke-7.",
         "options": [
           {
             "jp": "新人[しんじん]の 研修[けんしゅう]を 担当[たんとう]する こと",
@@ -6338,8 +6367,8 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 3,
-        "quickAnswer": "Manajer Satou berencana mempercayakan penanganan klien baru (新しいお客様の担当) kepada Maya.",
-        "explain": "Baris 7 menyatakan: 「来月から新しいお客様の担当も任せようと思います。」.",
+        "quickAnswer": "Manajer Satou berencana mempercayakan penanganan klien baru (新[あたら]しいお客様[きゃくさま]の担当[たんとう]) kepada Maya.",
+        "explain": "Baris 7 menyatakan: 「来月[らいげつ]から新[あたら]しいお客様[きゃくさま]の担当[たんとう]も任[まか]せようと思[おも]います。」.",
         "optionExplains": [
           "Salah: bukan pelatihan karyawan baru.",
           "Salah: bukan menjadi pemimpin cabang.",
@@ -6353,6 +6382,7 @@ window.MNN_N4_KAIWA_SITUASI = [
     "id": "sit-30",
     "no": 30,
     "category": "Perpisahan & Mutasi",
+    "register": "formal",
     "title": "異動[いどう]の あいさつと 送別[そうべつ] — Salam Perpisahan & Pindah Divisi Kerja",
     "scene": "Fajar mendapat penugasan mutasi ke kantor cabang Osaka bulan depan dan menyampaikan salam perpisahan resmi kepada kepala seksi serta rekan-rekan satu tim.",
     "grammarFocus": "お世[せ]話[わ]になりました · ～ていただきます · 参[まい]ります · ～ても 忘[わす]れません",
@@ -6452,7 +6482,7 @@ window.MNN_N4_KAIWA_SITUASI = [
         "tts": "はい、みなさまから おしえて いただいた ことを いかして、あたらしい しょくばでも せいいっぱい がんばって まいります。",
         "romaji": "Hai, minasama kara oshiete itadaita koto o ikashite, atarashii shokuba de mo seiippai ganbatte mairimasu.",
         "id": "Baik, dengan memanfaatkan ilmu yang telah diajarkan oleh Anda semua, saya akan terus berusaha sekuat tenaga di tempat kerja yang baru.",
-        "note": "教[おし]えて いただいた (Bab 41) + 頑張って参[まい]ります (Kenjougo masa depan, Bab 50)."
+        "note": "教[おし]えて いただいた (Bab 41) + 頑張[がんば]って参[まい]ります (Kenjougo masa depan, Bab 50)."
       },
       {
         "speakerId": "kachou",
@@ -6475,8 +6505,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       "id": "Dalam salam perpisahan, sampaikan 'Osewa ni narimashita' dan 'Ganbatte mairimasu' dengan tulus dan sopan."
     },
     "tips": [
-      "Di Jepang, orang yang pindah divisi atau resign biasanya membawa お菓子 (kue/cemilan kecil dalam kotak) di hari terakhir sebagai tanda terima kasih.",
-      "Gunakan bentuk lampau 「お世話になりました」 hanya saat benar-benar berpisah; selama masih bekerja bersama gunakan 「お世話になっております」."
+      "Di Jepang, orang yang pindah divisi atau resign biasanya membawa お菓子[かし] (kue/cemilan kecil dalam kotak) di hari terakhir sebagai tanda terima kasih.",
+      "Gunakan bentuk lampau 「お世話[せわ]になりました」 hanya saat benar-benar berpisah; selama masih bekerja bersama gunakan 「お世話[せわ]になっております」."
     ],
     "quiz": [
       {
@@ -6504,9 +6534,9 @@ window.MNN_N4_KAIWA_SITUASI = [
         ],
         "answer": 0,
         "quickAnswer": "Fajar dipindahtugaskan ke kantor cabang Osaka mulai tanggal 1 bulan depan.",
-        "explain": "Fajar mengumumkan: 「来月1日付けで 大阪支店へ 異動することになりました。」.",
+        "explain": "Fajar mengumumkan: 「来月[らいげつ]1日付[ひづけ]けで 大阪支店[おおさかしてん]へ 異動[いどう]することになりました。」.",
         "optionExplains": [
-          "Benar: 異動 (いどう) berarti mutasi/pindah bagian atau cabang dalam perusahaan yang sama.",
+          "Benar: 異動[いどう] (いどう) berarti mutasi/pindah bagian atau cabang dalam perusahaan yang sama.",
           "Salah: Fajar tidak berhenti kerja maupun pulang kampung.",
           "Salah: tidak diangkat menjadi kepala seksi di Tokyo.",
           "Salah: bukan mengambil cuti panjang 1 bulan."
@@ -6515,8 +6545,8 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit30_q2",
         "prompt": "ファジャルさんが 「頑張[がんば]って 参[まい]ります」と 言[い]った 表現[ひょうげん]に ついて 正[ただ]しいのは どれですか。",
-        "promptRomaji": "Manakah pernyataan yang benar tentang ungkapan '頑張って参ります'?",
-        "sub": "Fungsi 参ります pada Bab 50.",
+        "promptRomaji": "Manakah pernyataan yang benar tentang ungkapan 'ganbatte mairimasu'?",
+        "sub": "Fungsi 参[まい]ります pada Bab 50.",
         "options": [
           {
             "jp": "課長[かちょう]に 頑張[がんば]るように 命令[めいれい]している",
@@ -6536,11 +6566,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 2,
-        "quickAnswer": "～て参ります adalah bentuk Kenjougo yang menyatakan tekad untuk terus berusaha mulai sekarang ke depan.",
-        "explain": "参ります dipakai sebagai bentuk sopan merendah untuk arah pergerakan/tekad pembicara ke masa depan.",
+        "quickAnswer": "～て参[まい]ります adalah bentuk Kenjougo yang menyatakan tekad untuk terus berusaha mulai sekarang ke depan.",
+        "explain": "参[まい]ります dipakai sebagai bentuk sopan merendah untuk arah pergerakan/tekad pembicara ke masa depan.",
         "optionExplains": [
           "Salah: tidak memerintah atasan.",
-          "Salah: 参ります adalah Kenjougo untuk diri sendiri, bukan Sonkeigo untuk lawan bicara.",
+          "Salah: 参[まい]ります adalah Kenjougo untuk diri sendiri, bukan Sonkeigo untuk lawan bicara.",
           "Benar: menyatakan tekad diri sendiri di tempat baru secara sangat sopan.",
           "Salah: konteksnya adalah semangat dan tekad baru, bukan menyesali kegagalan."
         ]
@@ -6548,7 +6578,7 @@ window.MNN_N4_KAIWA_SITUASI = [
       {
         "id": "sit30_q3",
         "prompt": "高橋[たかはし]課長[かちょう]が 最後[さいご]に 「顔[かお]を 出[だ]して ください」と 言[い]ったのは どういう 意味[いみ]ですか。",
-        "promptRomaji": "Apa arti ucapan Kepala Seksi Takahashi '顔を出してください' di akhir?",
+        "promptRomaji": "Apa arti ucapan Kepala Seksi Takahashi 'kao o dashite kudasai' di akhir?",
         "sub": "Pahami idiom perpisahan kerja pada baris ke-8.",
         "options": [
           {
@@ -6569,11 +6599,11 @@ window.MNN_N4_KAIWA_SITUASI = [
           }
         ],
         "answer": 1,
-        "quickAnswer": "顔を出す adalah idiom yang berarti mampir atau datang menengok sebentar saat berada di dekat situ.",
+        "quickAnswer": "顔[かお]を出[だ]す adalah idiom yang berarti mampir atau datang menengok sebentar saat berada di dekat situ.",
         "explain": "Kepala Seksi Takahashi berpesan jika Fajar datang ke Tokyo lagi, silakan mampir menyapa rekan-rekan tim.",
         "optionExplains": [
           "Salah: bukan mengirim foto wajah.",
-          "Benar: 顔を出す secara idiomatis berarti mampir berkunjung sebentar.",
+          "Benar: 顔[かお]を出[だ]す secara idiomatis berarti mampir berkunjung sebentar.",
           "Salah: tidak ada hubungannya dengan masker.",
           "Salah: bukan tentang panggilan video."
         ]

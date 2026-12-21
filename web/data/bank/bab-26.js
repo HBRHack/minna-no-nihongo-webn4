@@ -274,7 +274,7 @@ window.MNN_N4_BANK[26] = [
     "explain": "荷物[にもつ]が 片付[かたづ]きます (nimotsu ga katazukimasu) adalah kata kerja intransitif yang berarti barang sudah beres/rapi.",
     "quickAnswer": "荷物[にもつ]が 片付[かたづ]きます adalah kata kerja intransitif yang berarti barang sudah beres/rapi.",
     "optionExplains": [
-      "Salah: 出[だ]しました adalah kata kerja transitif (mengeluarkan), subjeknya seharusnya orang bukan 荷物.",
+      "Salah: 出[だ]しました adalah kata kerja transitif (mengeluarkan), subjeknya seharusnya orang bukan 荷物[にもつ].",
       "Salah: 探[さが]しました berarti mencari, tidak cocok untuk menanyakan apakah barang pindahan sudah beres.",
       "Salah: 間[ま]に 合[あ]いました berarti sempat/tepat waktu, biasanya berpasangan dengan 時間[じかん]に.",
       "Benar: 片付[かたづ]きました (intransitif) tepat untuk menyatakan barang-barang pindahan sudah beres/rapi."
@@ -791,7 +791,7 @@ window.MNN_N4_BANK[26] = [
     "optionExplains": [
       "Salah: 大阪[おおさか]会社[がいしゃ] bukan kata yang wajar untuk menyebut kemampuan bahasa/dialek.",
       "Salah: ～様[さま] adalah sapaan hormat untuk nama orang/pelanggan, bukan nama daerah untuk bahasa.",
-      "Benar: 大阪弁[おおさかべん] berarti dialek Osaka (～弁 = dialek daerah).",
+      "Benar: 大阪弁[おおさかべん] berarti dialek Osaka (～弁[べん] = dialek daerah).",
       "Salah: 大阪[おおさか] 置[お]き 場[ば] berarti tempat menaruh di Osaka, tidak bermakna dialek."
     ]
   },
@@ -1265,7 +1265,7 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 3,
-    "explain": "宇宙船[うちゅうせん] (uchuusen) berarti pesawat ruang angkasa (宇宙 = luar angkasa + 船 = kapal/pesawat).",
+    "explain": "宇宙船[うちゅうせん] (uchuusen) berarti pesawat ruang angkasa (宇宙[うちゅう] = luar angkasa + 船[ふね] = kapal/pesawat).",
     "quickAnswer": "宇宙船[うちゅうせん] berarti pesawat ruang angkasa untuk pergi ke bulan.",
     "optionExplains": [
       "Salah: ガス会社[がいしゃ] adalah perusahaan gas, bukan kendaraan yang dinaiki ke bulan.",
@@ -1424,13 +1424,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 3,
-    "explain": "Di depan んです, kata kerja wajib memakai Bentuk Biasa (普通形), sehingga 行[い]きます menjadi 行[い]くんです.",
-    "quickAnswer": "Di depan んです, kata kerja wajib memakai Bentuk Biasa (普通形): 行[い]きます → 行[い]くんです.",
+    "explain": "Di depan んです, kata kerja wajib memakai Bentuk Biasa (普通形[ふつうけい]), sehingga 行[い]きます menjadi 行[い]くんです.",
+    "quickAnswer": "Di depan んです, kata kerja wajib memakai Bentuk Biasa (普通形[ふつうけい]): 行[い]きます → 行[い]くんです.",
     "optionExplains": [
-      "Salah: 行[い]きます adalah bentuk sopan (ます形), tidak boleh langsung sebelum んです.",
+      "Salah: 行[い]きます adalah bentuk sopan (ます形[けい]), tidak boleh langsung sebelum んです.",
       "Salah: Bentuk て (行[い]って) tidak bisa langsung menyambung ke んです.",
       "Salah: の tidak boleh digandakan sebelum んです (ん sudah berasal dari の).",
-      "Benar: Bentuk kamus (普通形) 行[い]く langsung disambung ke んです → 行[い]くんです."
+      "Benar: Bentuk kamus (普通形[ふつうけい]) 行[い]く langsung disambung ke んです → 行[い]くんです."
     ]
   },
   {
@@ -1707,7 +1707,7 @@ window.MNN_N4_BANK[26] = [
     "explain": "あります menjadi bentuk kamus ある di depan んです → 用事[ようじ]が あるんです.",
     "quickAnswer": "Bentuk kamus dari あります adalah ある → 用事[ようじ]が あるんです.",
     "optionExplains": [
-      "Salah: あります adalah bentuk sopan (ます形), tidak boleh sebelum んです.",
+      "Salah: あります adalah bentuk sopan (ます形[けい]), tidak boleh sebelum んです.",
       "Benar: ある adalah bentuk biasa non-lampau yang langsung menyambung ke んです.",
       "Salah: Kata kerja ある tidak memakai な sebelum んです.",
       "Salah: あり (bentuk akar ます) tidak dapat menyambung ke んです."
@@ -1881,7 +1881,7 @@ window.MNN_N4_BANK[26] = [
       1,
       2
     ],
-    "badge": "Bab 26 · ～んです (KS-い 怖い)",
+    "badge": "Bab 26 · ～んです (KS-い 怖[こわ]い)",
     "prompt": "A：どうして 飛行機[ひこうき]に 乗[の]らないんですか。\nB：高[たか]い ところへ 行[い]くのが （　） んです。",
     "promptRomaji": "A: Doushite hikouki ni noranai n desu ka. B: Takai tokoro e iku no ga ( ) n desu.",
     "sub": "Kenapa tidak naik pesawat? ...Karena saya takut pergi ke tempat tinggi.",
@@ -3156,7 +3156,7 @@ window.MNN_N4_BANK[26] = [
       1,
       2
     ],
-    "badge": "Bab 26 · 何でも",
+    "badge": "Bab 26 · 何[なに]でも",
     "prompt": "わからない ことが あったら、 （　） 聞[き]いて くださいね。",
     "promptRomaji": "Wakaranai koto ga attara, ( ) kiite kudasai ne.",
     "sub": "Kalau ada hal yang tidak dimengerti, silakan tanyakan apa saja ya.",
@@ -3278,7 +3278,7 @@ window.MNN_N4_BANK[26] = [
     "badge": "Bab 26 · Kaiwa (Ed. 2)",
     "prompt": "Kaiwa Bab 26: Kapan jadwal membuang 「燃[も]える ごみ」 di apartemen Pak Miller?",
     "promptRomaji": "Moeru gomi wa itsu dashimasu ka.",
-    "sub": "Pilih jadwal yang dijelaskan oleh Pengelola Apartemen (管理人).",
+    "sub": "Pilih jadwal yang dijelaskan oleh Pengelola Apartemen (管理人[かんりにん]).",
     "options": [
       {
         "jp": "火曜日[かようび]と 木曜日[もくようび]の 朝[あさ]",
@@ -3617,13 +3617,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 1,
-    "explain": "国会議事堂 dibaca こっかいぎじどう (kokkaigijidou) dengan bunyi konsonan ganda っ pada こっかい.",
-    "quickAnswer": "国会議事堂 dibaca こっかいぎじどう (dengan konsonan ganda っ pada こっかい).",
+    "explain": "国会議事堂[こっかいぎじどう] dibaca こっかいぎじどう (kokkaigijidou) dengan bunyi konsonan ganda っ pada こっかい.",
+    "quickAnswer": "国会議事堂[こっかいぎじどう] dibaca こっかいぎじどう (dengan konsonan ganda っ pada こっかい).",
     "optionExplains": [
       "Salah: Kurang bunyi ganda っ pada こっかい (tertulis こくかい).",
-      "Benar: 国会議事堂 dibaca tepat sebagai こっかいぎじどう.",
-      "Salah: 議事堂 dibaca ぎじどう (pakai dakuten ぎ dan どう), bukan きじとう.",
-      "Salah: 国 dibaca on-yomi こっ pada gabungan kata ini, bukan kun-yomi くに."
+      "Benar: 国会議事堂[こっかいぎじどう] dibaca tepat sebagai こっかいぎじどう.",
+      "Salah: 議事堂[ぎじどう] dibaca ぎじどう (pakai dakuten ぎ dan どう), bukan きじとう.",
+      "Salah: 国[くに] dibaca on-yomi こっ pada gabungan kata ini, bukan kun-yomi くに."
     ]
   },
   {
@@ -3656,13 +3656,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 3,
-    "explain": "平日 dibaca へいじつ (heijitsu), bukan へいにち.",
-    "quickAnswer": "平日 dibaca へいじつ (heijitsu), berarti hari kerja biasa Senin–Jumat.",
+    "explain": "平日[へいじつ] dibaca へいじつ (heijitsu), bukan へいにち.",
+    "quickAnswer": "平日[へいじつ] dibaca へいじつ (heijitsu), berarti hari kerja biasa Senin–Jumat.",
     "optionExplains": [
-      "Salah: 日 pada kata 平日 dibaca じつ, bukan にち.",
-      "Salah: 平 tidak dibaca ひら dan 日 tidak dibaca ひ pada gabungan kata ini.",
-      "Salah: 平 dibaca へい tanpa dakuten, bukan べい.",
-      "Benar: 平日 dibaca tepat sebagai へいじつ."
+      "Salah: 日[ひ] pada kata 平日[へいじつ] dibaca じつ, bukan にち.",
+      "Salah: 平[へい] tidak dibaca ひら dan 日[ひ] tidak dibaca ひ pada gabungan kata ini.",
+      "Salah: 平[へい] dibaca へい tanpa dakuten, bukan べい.",
+      "Benar: 平日[へいじつ] dibaca tepat sebagai へいじつ."
     ]
   },
   {
@@ -3695,12 +3695,12 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 0,
-    "explain": "財布 dibaca さいふ (saifu) tanpa dakuten pada さ maupun ふ.",
-    "quickAnswer": "財布 dibaca さいふ (saifu) tanpa dakuten pada さ maupun ふ.",
+    "explain": "財布[さいふ] dibaca さいふ (saifu) tanpa dakuten pada さ maupun ふ.",
+    "quickAnswer": "財布[さいふ] dibaca さいふ (saifu) tanpa dakuten pada さ maupun ふ.",
     "optionExplains": [
-      "Benar: Cara baca yang benar untuk 財布 (dompet) adalah さいふ.",
-      "Salah: 財 dibaca さい tanpa dakuten, bukan ざい.",
-      "Salah: 布 pada kata ini dibaca ふ, bukan ぶ.",
+      "Benar: Cara baca yang benar untuk 財布[さいふ] (dompet) adalah さいふ.",
+      "Salah: 財[ざい] dibaca さい tanpa dakuten, bukan ざい.",
+      "Salah: 布[ぬの] pada kata ini dibaca ふ, bukan ぶ.",
       "Salah: Kedua suku kata ざい dan ぶ salah memakai dakuten."
     ]
   },
@@ -3734,13 +3734,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 2,
-    "explain": "燃える dibaca もえる (moeru = terbakar/bisa dibakar), sehingga 燃えるごみ dibaca もえるごみ.",
-    "quickAnswer": "燃える dibaca もえる (moeru = terbakar), sehingga 燃えるごみ dibaca もえるごみ.",
+    "explain": "燃[も]える dibaca もえる (moeru = terbakar/bisa dibakar), sehingga 燃[も]えるごみ dibaca もえるごみ.",
+    "quickAnswer": "燃[も]える dibaca もえる (moeru = terbakar), sehingga 燃[も]えるごみ dibaca もえるごみ.",
     "optionExplains": [
-      "Salah: 燃 dibaca も pada 燃える, bukan た.",
-      "Salah: 燃 dibaca も, bukan ね.",
-      "Benar: 燃えるごみ dibaca tepat sebagai もえるごみ.",
-      "Salah: はえる adalah bacaan kata lain (生える = tumbuh), bukan 燃える."
+      "Salah: 燃[も] dibaca も pada 燃[も]える, bukan た.",
+      "Salah: 燃[も] dibaca も, bukan ね.",
+      "Benar: 燃[も]えるごみ dibaca tepat sebagai もえるごみ.",
+      "Salah: はえる adalah bacaan kata lain (生[う]える = tumbuh), bukan 燃[も]える."
     ]
   },
   {
@@ -3774,13 +3774,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 3,
-    "explain": "連絡します dibaca れんらくします (renrakushimasu).",
-    "quickAnswer": "連絡します dibaca れんらくします (renrakushimasu).",
+    "explain": "連絡[れんらく]します dibaca れんらくします (renrakushimasu).",
+    "quickAnswer": "連絡[れんらく]します dibaca れんらくします (renrakushimasu).",
     "optionExplains": [
-      "Salah: 絡 dibaca らく, bukan がく.",
-      "Salah: 絡 dibaca らく, bukan かく.",
-      "Salah: 連 dibaca on-yomi れん pada kata ini, bukan kun-yomi つれ.",
-      "Benar: 連絡します dibaca tepat sebagai れんらくします."
+      "Salah: 絡[らく] dibaca らく, bukan がく.",
+      "Salah: 絡[らく] dibaca らく, bukan かく.",
+      "Salah: 連[つ] dibaca on-yomi れん pada kata ini, bukan kun-yomi つれ.",
+      "Benar: 連絡[れんらく]します dibaca tepat sebagai れんらくします."
     ]
   },
   {
@@ -3794,7 +3794,7 @@ window.MNN_N4_BANK[26] = [
     "badge": "Bab 26 · Kanji",
     "prompt": "「荷物が 片付きます」の 下線[かせん]部[ぶ]「片付きます」の 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "Nimotsu ga (?) no yomikata wa dore desu ka.",
-    "sub": "Pilih cara baca yang tepat untuk 片付きます (beres / tertata rapi).",
+    "sub": "Pilih cara baca yang tepat untuk 片付[かたづ]きます (beres / tertata rapi).",
     "options": [
       {
         "jp": "かたつきます",
@@ -3814,13 +3814,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 1,
-    "explain": "片付きます dibaca かたづきます (katazukimasu) memakai huruf づ (bukan つ).",
-    "quickAnswer": "片付きます dibaca かたづきます (katazukimasu) memakai huruf づ.",
+    "explain": "片付[かたづ]きます dibaca かたづきます (katazukimasu) memakai huruf づ (bukan つ).",
+    "quickAnswer": "片付[かたづ]きます dibaca かたづきます (katazukimasu) memakai huruf づ.",
     "optionExplains": [
-      "Salah: Huruf 付 mengalami rendaku sehingga dibaca づ, bukan つ.",
-      "Benar: 片付きます dibaca tepat sebagai かたづきます.",
-      "Salah: 片 dibaca かた (kun-yomi) pada kata ini, bukan へん.",
-      "Salah: 片 dibaca かた tanpa dakuten, bukan かだ."
+      "Salah: Huruf 付[つ] mengalami rendaku sehingga dibaca づ, bukan つ.",
+      "Benar: 片付[かたづ]きます dibaca tepat sebagai かたづきます.",
+      "Salah: 片[かた] dibaca かた (kun-yomi) pada kata ini, bukan へん.",
+      "Salah: 片[かた] dibaca かた tanpa dakuten, bukan かだ."
     ]
   },
   {
@@ -3853,13 +3853,13 @@ window.MNN_N4_BANK[26] = [
       }
     ],
     "answer": 3,
-    "explain": "申し込みます dibaca もうしこみます (moushikomimasu) dengan vokal panjang もう dan こ tanpa dakuten.",
-    "quickAnswer": "申し込みます dibaca もうしこみます (vokal panjang もう dan こ tanpa dakuten).",
+    "explain": "申[もう]し込[こ]みます dibaca もうしこみます (moushikomimasu) dengan vokal panjang もう dan こ tanpa dakuten.",
+    "quickAnswer": "申[もう]し込[こ]みます dibaca もうしこみます (vokal panjang もう dan こ tanpa dakuten).",
     "optionExplains": [
-      "Salah: 込 dibaca こ tanpa dakuten, bukan ご.",
-      "Salah: Vokal 申 wajib panjang もう, bukan pendek も.",
-      "Salah: 申 pada kata ini dibaca kun-yomi もう, bukan on-yomi しん.",
-      "Benar: 申し込みます dibaca tepat sebagai もうしこみます."
+      "Salah: 込[こ] dibaca こ tanpa dakuten, bukan ご.",
+      "Salah: Vokal 申[もう] wajib panjang もう, bukan pendek も.",
+      "Salah: 申[もう] pada kata ini dibaca kun-yomi もう, bukan on-yomi しん.",
+      "Benar: 申[もう]し込[こ]みます dibaca tepat sebagai もうしこみます."
     ]
   },
   {
@@ -3899,7 +3899,7 @@ window.MNN_N4_BANK[26] = [
       "Salah: 見[み]ます berarti melihat biasa, bukan memeriksa secara medis.",
       "Benar: 診[み]ます adalah kanji khusus untuk pemeriksaan dokter.",
       "Salah: 観[み]ます dipakai untuk menonton/mengamati (misalnya pemandangan/film).",
-      "Salah: 看[み]ます dipakai untuk merawat/menjaga orang sakit (看病), bukan memeriksa tenggorokan."
+      "Salah: 看[み]ます dipakai untuk merawat/menjaga orang sakit (看病[かんびょう]), bukan memeriksa tenggorokan."
     ]
   },
   {

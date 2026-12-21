@@ -9,7 +9,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 増えます",
+    "badge": "Bab 43 · Kosakata 増[ふ]えます",
     "prompt": "最近[さいきん]、日本[にほん]へ 来[く]る 外国人[がいこくじん]が ＿＿＿＿ います。",
     "promptRomaji": "Saikin, Nihon e kuru gaikokujin ga ____ imasu.",
     "sub": "Pilih kata kerja intransitif Bab 43 yang berarti 'bertambah / meningkat'.",
@@ -33,7 +33,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "増[ふ]えます (Golongan II) berarti bertambah jumlahnya atau meningkat (intransitif, memakai partikel が).",
-    "quickAnswer": "Jumlah orang asing bertambah/meningkat (外国人が) memakai 増えて います.",
+    "quickAnswer": "Jumlah orang asing bertambah/meningkat (外国人[がいこくじん]が) memakai 増[ふ]えて います.",
     "optionExplains": [
       "Benar: 増[ふ]えます (bentuk-て: 増[ふ]えて) adalah verba intransitif Bab 43 yang berarti 'bertambah / meningkat'.",
       "Salah: 減[へ]って berasal dari 減[へ]ります ('berkurang'), kebalikan dari konteks bertambah.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 増えます",
+    "badge": "Bab 43 · Kosakata 増[ふ]えます",
     "prompt": "今年[ことし]は 自動車[じどうしゃ]の 輸出[ゆしゅつ]が 去年[きょねん]より ＿＿＿＿。",
     "promptRomaji": "Kotoshi wa jidousha no yushutsu ga kyonen yori ____.",
     "sub": "Lengkapi kalimat tentang peningkatan jumlah ekspor mobil tahun ini.",
@@ -73,7 +73,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "輸出[ゆしゅつ]が 増[ふ]えました berarti ekspor meningkat/bertambah dibandingkan tahun lalu.",
-    "quickAnswer": "Ekspor mobil meningkat (輸出が) dibanding tahun lalu memakai 増えました.",
+    "quickAnswer": "Ekspor mobil meningkat (輸出[ゆしゅつ]が) dibanding tahun lalu memakai 増[ふ]えました.",
     "optionExplains": [
       "Salah: 下[さ]がりました berarti turun (suhu/harga/demam), tidak dipakai untuk volume ekspor yang bertambah.",
       "Salah: 落[お]ちました berarti jatuh (benda/ujian), bukan meningkat.",
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 減ります",
+    "badge": "Bab 43 · Kosakata 減[へ]ります",
     "prompt": "夏[なつ]が 終[お]わると、アイスクリームを 買[か]う 人[ひと]が ＿＿＿＿。",
     "promptRomaji": "Natsu ga owaru to, aisukuriimu o kau hito ga ____.",
     "sub": "Pilih kata kerja Bab 43 yang merupakan lawan kata dari 「増[ふ]えます」.",
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "減[へ]ります (Golongan I) berarti berkurang atau menurun jumlahnya, merupakan antonim dari 増[ふ]えます.",
-    "quickAnswer": "Setelah musim panas berakhir, pembeli es krim berkurang → 減ります.",
+    "quickAnswer": "Setelah musim panas berakhir, pembeli es krim berkurang → 減[へ]ります.",
     "optionExplains": [
       "Salah: 増[ふ]えます berarti bertambah, bertentangan dengan berakhirnya musim panas untuk penjualan es krim.",
       "Benar: 減[へ]ります (Golongan I, intransitif) berarti berkurang jumlahnya, antonim dari 増[ふ]えます.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 減ります",
+    "badge": "Bab 43 · Kosakata 減[へ]ります",
     "prompt": "毎日[まいにち] 運動[うんどう]を して、体重[たいじゅう]が 3キロ ＿＿＿＿。",
     "promptRomaji": "Mainichi undou o shite, taijuu ga san-kiro ____.",
     "sub": "Pilih kata kerja yang tepat untuk menyatakan berat badan 'berkurang' 3 kg.",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "体重[たいじゅう]が 減[へ]りました berarti berat badan berkurang/turun sebanyak 3 kg.",
-    "quickAnswer": "Berat badan turun/berkurang 3 kg (体重が 3キロ) memakai 減りました.",
+    "quickAnswer": "Berat badan turun/berkurang 3 kg (体重[たいじゅう]が 3キロ) memakai 減[へ]りました.",
     "optionExplains": [
       "Salah: 切[き]れました berarti putus atau habis (tali/baterai), tidak dipakai untuk berat badan.",
       "Salah: 取[と]れました berarti copot/lepas.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 上がります",
+    "badge": "Bab 43 · Kosakata 上[あ]がります",
     "prompt": "最近[さいきん]、食料品[しょくりょうひん]や ガソリンの 値段[ねだん]が ＿＿＿＿。",
     "promptRomaji": "Saikin, shokuryouhin ya gasorin no nedan ga ____.",
     "sub": "Pilih kata kerja Bab 43 yang tepat untuk 'naik' (harga, nilai, atau suhu).",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "Untuk 値段[ねだん] (harga), kata kerja yang tepat adalah 上[あ]がります (naik) dan 下[さ]がります (turun).",
-    "quickAnswer": "Harga bahan pangan dan bensin naik (値段が) memakai 上がりました.",
+    "quickAnswer": "Harga bahan pangan dan bensin naik (値段[ねだん]が) memakai 上[あ]がりました.",
     "optionExplains": [
       "Benar: Untuk 値段[ねだん] (harga), kata kerja yang tepat untuk 'naik' adalah 上[あ]がります.",
       "Salah: 増[ふ]えました berarti bertambah kuantitas/jumlahnya, bukan naiknya angka harga.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 上がります",
+    "badge": "Bab 43 · Kosakata 上[あ]がります",
     "prompt": "かぜを ひいたようで、急[きゅう]に 熱[ねつ]が ＿＿＿＿ きました。",
     "promptRomaji": "Kaze o hiita you de, kyuu ni netsu ga ____ kimashita.",
     "sub": "Pilih kata kerja untuk menyatakan suhu tubuh/demam tiba-tiba naik.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "熱[ねつ]が 上[あ]がります berarti demam atau suhu badan naik.",
-    "quickAnswer": "Demam naik tiba-tiba (熱が ～ きました) memakai 上がって.",
+    "quickAnswer": "Demam naik tiba-tiba (熱[あつ]が ～ きました) memakai 上[あ]がって.",
     "optionExplains": [
       "Salah: 下[さ]がって berarti turun; kena flu membuat suhu demam naik, bukan turun.",
       "Benar: 熱[ねつ]が 上[あ]がって きました berarti suhu tubuh/demam mulai naik.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 下がります",
+    "badge": "Bab 43 · Kosakata 下[さ]がります",
     "prompt": "夜[よる]に なると、外[そと]の 気温[きおん]が ぐっと ＿＿＿＿。",
     "promptRomaji": "Yoru ni naru to, soto no kion ga gutto ____.",
     "sub": "Pilih kata kerja yang berarti suhu udara 'turun'.",
@@ -273,7 +273,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "気温[きおん]が 下[さ]がります berarti suhu udara turun (menjadi dingin).",
-    "quickAnswer": "Suhu udara malam hari turun (気温が) memakai 下がります.",
+    "quickAnswer": "Suhu udara malam hari turun (気温[きおん]が) memakai 下[さ]がります.",
     "optionExplains": [
       "Salah: 取[と]れます berarti copot/lepas.",
       "Salah: 切[き]れます berarti putus/habis.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 下がります",
+    "badge": "Bab 43 · Kosakata 下[さ]がります",
     "prompt": "薬[くすり]を 飲[の]んで ゆっくり 休[やす]んだら、やっと 熱[ねつ]が ＿＿＿＿。",
     "promptRomaji": "Kusuri o nonde yukkuri yasundara, yatto netsu ga ____.",
     "sub": "Lengkapi kalimat untuk menyatakan demam akhirnya turun.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "熱[ねつ]が 下[さ]がりました berarti demamnya sudah turun.",
-    "quickAnswer": "Setelah minum obat dan istirahat, demam akhirnya turun → 下がりました.",
+    "quickAnswer": "Setelah minum obat dan istirahat, demam akhirnya turun → 下[さ]がりました.",
     "optionExplains": [
       "Salah: 落[お]ちました berarti jatuh secara fisik (barang jatuh), bukan demam turun.",
       "Salah: 切[き]れました berarti putus/habis daya.",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 切れます",
+    "badge": "Bab 43 · Kosakata 切[き]れます",
     "prompt": "重[おも]い 本[ほん]を たくさん 入[い]れたので、紙袋[かみぶくろ]の ひもが ＿＿＿＿ しまいました。",
     "promptRomaji": "Omoi hon o takusan ireta node, kamibukuro no himo ga ____ shimaimashita.",
     "sub": "Pilih kata kerja Bab 43 untuk menyatakan tali/benang 'putus'.",
@@ -353,7 +353,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "ひもが 切[き]れます berarti tali putus (Golongan II, intransitif).",
-    "quickAnswer": "Tali tas kertas putus karena berat (ひもが) memakai 切れて.",
+    "quickAnswer": "Tali tas kertas putus karena berat (ひもが) memakai 切[き]れて.",
     "optionExplains": [
       "Salah: 取[と]れて berarti lepas/copot (seperti kancing), sedangkan tali yang putus memakai 切[き]れます.",
       "Benar: ひもが 切[き]れます (bentuk-て: 切[き]れて) berarti tali putus.",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 切れます",
+    "badge": "Bab 43 · Kosakata 切[き]れます",
     "prompt": "カメラを 使[つか]おうと したら、電池[でんち]が ＿＿＿＿ いました。",
     "promptRomaji": "Kamera o tsukaou to shitara, denchi ga ____ imashita.",
     "sub": "Pilih kata kerja Bab 43 yang juga berarti 'habis' untuk baterai atau masa berlaku.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "電池[でんち]が 切[き]れます berarti baterainya habis (daya terputus). Juga dipakai untuk 期限[きげん]が 切[き]れます (masa berlaku habis).",
-    "quickAnswer": "Baterai kamera habis (電池が ～ いました) memakai 切れて.",
+    "quickAnswer": "Baterai kamera habis (電池[でんち]が ～ いました) memakai 切[き]れて.",
     "optionExplains": [
       "Benar: 電池[でんち]が 切[き]れて います berarti daya baterainya habis/terputus.",
       "Salah: 落[お]ちて berarti jatuh secara fisik dari atas ke bawah.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 取れます",
+    "badge": "Bab 43 · Kosakata 取[と]れます",
     "prompt": "コートを 着[き]ようと したら、前[まえ]の ボタンが 一[ひと]つ ＿＿＿＿ いました。",
     "promptRomaji": "Kooto o kiyou to shitara, mae no botan ga hitotsu ____ imashita.",
     "sub": "Pilih kata kerja Bab 43 yang berarti 'lepas / copot' (kancing baju).",
@@ -433,7 +433,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "ボタンが 取[と]れます berarti kancingnya lepas/copot (Golongan II, intransitif).",
-    "quickAnswer": "Kancing jas lepas/copot (ボタンが) memakai kata kerja 取れて.",
+    "quickAnswer": "Kancing jas lepas/copot (ボタンが) memakai kata kerja 取[と]れて.",
     "optionExplains": [
       "Salah: 切[き]れて dipakai untuk tali/benang putus atau baterai habis, bukan kancing yang lepas.",
       "Salah: 減[へ]って berarti berkurang jumlahnya.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 取れます",
+    "badge": "Bab 43 · Kosakata 取[と]れます",
     "prompt": "古[ふる]い スーツケースなので、横[よこ]の 持[も]ち 手[て]が ＿＿＿＿ しまいました。",
     "promptRomaji": "Furui suutsukeesu na node, yoko no mochite ga ____ shimaimashita.",
     "sub": "Pilih kata kerja yang tepat saat pegangan koper copot/lepas.",
@@ -473,7 +473,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "取[と]れます digunakan untuk bagian benda yang menempel lalu lepas/copot, seperti kancing atau pegangan.",
-    "quickAnswer": "Pegangan koper tua copot/lepas (持ち手が) memakai 取れて.",
+    "quickAnswer": "Pegangan koper tua copot/lepas (持[も]ち手[て]が) memakai 取[と]れて.",
     "optionExplains": [
       "Salah: 下[さ]がって berarti turun (suhu/harga).",
       "Salah: なくなって berarti habis/lenyap persediaannya, bukan bagian barang yang lepas.",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 落ちます",
+    "badge": "Bab 43 · Kosakata 落[お]ちます",
     "prompt": "ポケットに 穴[あな]が あいて、かぎが 道[みち]に ＿＿＿＿ しまいました。",
     "promptRomaji": "Poketto ni ana ga aite, kagi ga michi ni ____ shimaimashita.",
     "sub": "Pilih kata kerja Bab 43 yang berarti 'jatuh' (benda).",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "落[お]ちます (Golongan II, intransitif) berarti jatuh ke bawah.",
-    "quickAnswer": "Kunci jatuh ke jalan dari saku berlubang (かぎが 道に) memakai 落ちて.",
+    "quickAnswer": "Kunci jatuh ke jalan dari saku berlubang (かぎが 道[みち]に) memakai 落[お]ちて.",
     "optionExplains": [
       "Benar: 落[お]ちます (bentuk-て: 落[お]ちて) adalah verba intransitif yang berarti jatuh ke bawah.",
       "Salah: 切[き]れて berarti putus (tali) atau habis (baterai).",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 落ちます",
+    "badge": "Bab 43 · Kosakata 落[お]ちます",
     "prompt": "風[かぜ]が 強[つよ]いので、テーブルの 端[はし]に 置[お]いた コップが ＿＿＿＿。",
     "promptRomaji": "Kaze ga tsuyoi node, teeburu no hashi ni oita koppu ga ____.",
     "sub": "Pilih kata kerja dasar yang berarti 'jatuh' dari tepi meja.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "コップが 落[お]ちます berarti gelas jatuh dari meja.",
-    "quickAnswer": "Gelas di tepi meja akan jatuh karena angin (コップが) memakai 落ちます.",
+    "quickAnswer": "Gelas di tepi meja akan jatuh karena angin (コップが) memakai 落[お]ちます.",
     "optionExplains": [
       "Salah: 上[あ]がります berarti naik ke atas.",
       "Salah: 増[ふ]えます berarti bertambah.",
@@ -633,7 +633,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "紙[かみ]が なくなります berarti kertasnya habis (tidak tersisa lagi).",
-    "quickAnswer": "Kertas printer habis sehingga tak bisa mencetak (紙が) memakai なくなって.",
+    "quickAnswer": "Kertas printer habis sehingga tak bisa mencetak (紙[かみ]が) memakai なくなって.",
     "optionExplains": [
       "Salah: 切[き]れて dipakai untuk tali/baterai/masa berlaku, bukan persediaan kertas.",
       "Salah: 下[さ]がって berarti turun.",
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 変な",
+    "badge": "Bab 43 · Kosakata 変[か]な",
     "prompt": "さっきから 機械[きかい]の 中[なか]から ＿＿＿＿ 音[おと]が していますよ。",
     "promptRomaji": "Sakki kara kikai no naka kara ____ oto ga shite imasu yo.",
     "sub": "Pilih kata sifat-な Bab 43 yang berarti 'aneh / ganjil'.",
@@ -673,7 +673,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "変[へん]な adalah kata sifat-な yang berarti aneh atau ganjil (変[へん]な 音[おと] = suara aneh).",
-    "quickAnswer": "Suara aneh/ganjil dari dalam mesin (～音) memakai kata sifat-な 変な.",
+    "quickAnswer": "Suara aneh/ganjil dari dalam mesin (～音[おと]) memakai kata sifat-な 変[か]な.",
     "optionExplains": [
       "Salah: 幸[しあわ]せな berarti bahagia, tidak cocok untuk suara mesin bermasalah.",
       "Benar: 変[へん]な berarti aneh/ganjil (変[へん]な 音[おと] = suara aneh).",
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 変な",
+    "badge": "Bab 43 · Kosakata 変[か]な",
     "prompt": "この 部屋[へや]は ドアの 形[かたち]が ちょっと ＿＿＿＿ ですね。",
     "promptRomaji": "Kono heya wa doa no katachi ga chotto ____ desu ne.",
     "sub": "Pilih kata sifat Bab 43 untuk bentuk pintu yang terasa janggal/aneh.",
@@ -713,7 +713,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "変[へん]です berarti aneh/ganjil (tanpa な jika diletakkan sebelum です).",
-    "quickAnswer": "Bentuk pintu yang agak aneh/ganjil sebelum です memakai 変 (tanpa な).",
+    "quickAnswer": "Bentuk pintu yang agak aneh/ganjil sebelum です memakai 変[か] (tanpa な).",
     "optionExplains": [
       "Benar: 変[へん]です (KS-な tanpa な sebelum です) berarti 'aneh / janggal'.",
       "Salah: うまい berarti enak/terampil, tidak cocok untuk bentuk pintu.",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 幸せな",
+    "badge": "Bab 43 · Kosakata 幸[しあわ]せな",
     "prompt": "家族[かぞく] みんなで 笑[わら]って 暮[く]らせる のが 一番[いちばん] ＿＿＿＿ ことだと 思[おも]います。",
     "promptRomaji": "Kazoku minna de waratte kuraseru no ga ichiban ____ koto da to omoimasu.",
     "sub": "Pilih kata sifat-な Bab 43 yang berarti 'bahagia'.",
@@ -753,7 +753,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "幸[しあわ]せな adalah kata sifat-な yang berarti bahagia.",
-    "quickAnswer": "Hidup tertawa bersama keluarga adalah hal paling bahagia → 幸せな.",
+    "quickAnswer": "Hidup tertawa bersama keluarga adalah hal paling bahagia → 幸[しあわ]せな.",
     "optionExplains": [
       "Salah: 変[へん]な berarti aneh/ganjil.",
       "Salah: まずい berarti tidak enak rasanya.",
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 幸せな",
+    "badge": "Bab 43 · Kosakata 幸[しあわ]せな",
     "prompt": "優[やさ]しい 家族[かぞく]に 囲[かこ]まれて、私[わたし]は 今[いま] 本当[ほんとう]に ＿＿＿＿ です。",
     "promptRomaji": "Yasashii kazoku ni kakomarete, watashi wa ima hontou ni ____ desu.",
     "sub": "Lengkapi kalimat untuk menyatakan perasaan sangat bahagia.",
@@ -793,7 +793,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "幸[しあわ]せです berarti bahagia (kata sifat-な membuang な sebelum です).",
-    "quickAnswer": "Dikelilingi keluarga penyayang → merasa bahagia (～です) memakai 幸せ.",
+    "quickAnswer": "Dikelilingi keluarga penyayang → merasa bahagia (～です) memakai 幸[しあわ]せ.",
     "optionExplains": [
       "Salah: 変[へん] berarti aneh/ganjil.",
       "Salah: つまらない berarti membosankan.",
@@ -873,7 +873,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "うまい memiliki dua makna utama di Bab 43: lezat (rasa makanan) dan pandai/terampil (kemampuan seperti 上手[じょうず]).",
-    "quickAnswer": "Selain 'enak', kata yang berarti 'pandai/mahir' (料理も ～ し) adalah うまい.",
+    "quickAnswer": "Selain 'enak', kata yang berarti 'pandai/mahir' (料理[りょうり]も ～ し) adalah うまい.",
     "optionExplains": [
       "Salah: まずい berarti tidak enak/buruk, berlawanan dengan 上手[じょうず]です.",
       "Salah: つまらない berarti membosankan.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 火",
+    "badge": "Bab 43 · Kosakata 火[ひ]",
     "prompt": "出[で]かける 前[まえ]に、台所[だいどころ]の ＿＿＿＿を 消[け]したかどうか 確[たし]かめて ください。",
     "promptRomaji": "Dekakeru mae ni, daidokoro no ____ o keshita ka dou ka tashikamete kudasai.",
     "sub": "Pilih kata benda Bab 43 yang berarti 'api'.",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "火[ひ] berarti api (火[ひ]を 消[け]します = mematikan api).",
-    "quickAnswer": "Memastikan sudah mematikan api dapur (台所の ～ を 消した) memakai 火.",
+    "quickAnswer": "Memastikan sudah mematikan api dapur (台所[だいどころ]の ～ を 消[け]した) memakai 火[ひ].",
     "optionExplains": [
       "Salah: バラ adalah bunga mawar, tidak 'dimatikan' (消[け]します).",
       "Salah: せんす adalah kipas lipat.",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 暖房",
+    "badge": "Bab 43 · Kosakata 暖房[だんぼう]",
     "prompt": "冬[ふゆ]の 朝[あさ]は 部屋[へや]が とても 寒[さむ]いので、起[お]きたら すぐ ＿＿＿＿を つけます。",
     "promptRomaji": "Fuyu no asa wa heya ga totemo samui node, okitara sugu ____ o tsukemasu.",
     "sub": "Pilih alat/sistem untuk menghangatkan ruangan pada kosakata Bab 43.",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "暖房[だんぼう] berarti pemanas ruangan (heater).",
-    "quickAnswer": "Menyalakan penghangat saat pagi musim dingin yang dingin memakai 暖房.",
+    "quickAnswer": "Menyalakan penghangat saat pagi musim dingin yang dingin memakai 暖房[だんぼう].",
     "optionExplains": [
       "Salah: せんす adalah kipas angin lipat untuk musim panas, bukan penghangat ruangan.",
       "Benar: 暖房[だんぼう] berarti pemanas ruangan (heater) yang dinyalakan di musim dingin.",
@@ -1152,12 +1152,12 @@ window.MNN_N4_BANK[43] = [
       }
     ],
     "answer": 2,
-    "explain": "せんす (扇子) adalah kipas lipat tradisional Jepang yang bisa dilipat dan dibawa dalam tas.",
+    "explain": "せんす (扇子[せんす]) adalah kipas lipat tradisional Jepang yang bisa dilipat dan dibawa dalam tas.",
     "quickAnswer": "Kipas lipat tradisional Jepang yang bisa masuk tas disebut せんす.",
     "optionExplains": [
       "Salah: 暖房[だんぼう] adalah pemanas ruangan untuk musim dingin.",
       "Salah: バラ adalah bunga mawar.",
-      "Benar: せんす (扇子) adalah kipas lipat tradisional Jepang untuk musim panas.",
+      "Benar: せんす (扇子[せんす]) adalah kipas lipat tradisional Jepang untuk musim panas.",
       "Salah: 火[ひ] berarti api."
     ]
   },
@@ -1169,7 +1169,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 今にも",
+    "badge": "Bab 43 · Kosakata 今[いま]にも",
     "prompt": "空[そら]が 真[ま]っ暗[くら]です。＿＿＿＿ 雨[あめ]が 降[ふ]りそうです。",
     "promptRomaji": "Sora ga makkura desu. ____ ame ga furisou desu.",
     "sub": "Pilih kata keterangan Bab 43 yang berarti 'sebentar lagi / kapan saja bisa terjadi' bersama ～そうです.",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "今[いま]にも sering berpasangan dengan 「V-ます + そうです」 untuk menekankan kejadian yang sudah hampir sekali terjadi.",
-    "quickAnswer": "Langit gelap dan hampir sekali turun hujan → keterangan 今にも + 降りそうです.",
+    "quickAnswer": "Langit gelap dan hampir sekali turun hujan → keterangan 今[いま]にも + 降[ふ]りそうです.",
     "optionExplains": [
       "Salah: わあ adalah kata seru kekaguman ('Wah!'), tidak mendampingi predikat hujan 降[ふ]りそうです.",
       "Salah: なかなか berarti 'tidak kunjung/susah' (biasanya dengan bentuk negatif).",
@@ -1273,7 +1273,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "バラ berarti bunga mawar.",
-    "quickAnswer": "Buket bunga mawar merah (赤い ～ の 花束) memakai kosakata バラ.",
+    "quickAnswer": "Buket bunga mawar merah (赤[あか]い ～ の 花束[はなたば]) memakai kosakata バラ.",
     "optionExplains": [
       "Benar: バラ berarti bunga mawar (赤[あか]い バラの 花束[はなたば] = buket mawar merah).",
       "Salah: せんす berarti kipas lipat.",
@@ -1289,7 +1289,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 元気を出します",
+    "badge": "Bab 43 · Kosakata 元気[げんき]を出[だ]します",
     "prompt": "試合[しあい]に 負[ま]けて がっかりしている 友[とも]だちに「＿＿＿＿ ください」と 言[い]いました。",
     "promptRomaji": "Shiai ni makete gakkari shite iru tomodachi ni \"____ kudasai\" to iimashita.",
     "sub": "Pilih ungkapan Bab 43 untuk menyemangati teman ('bangkitkan semangat!').",
@@ -1313,7 +1313,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "元気[げんき]を 出[だ]します berarti membangkitkan semangat (元気[げんき]を 出[だ]してください = Semangat ya!).",
-    "quickAnswer": "Menyemangati teman yang sedih kalah lomba memakai 元気を 出して ください.",
+    "quickAnswer": "Menyemangati teman yang sedih kalah lomba memakai 元気[げんき]を 出[だ]して ください.",
     "optionExplains": [
       "Salah: 気[き]が 切[き]れて bukan ungkapan penyemangat (切[き]れます berarti putus/habis).",
       "Salah: 力[ちから]が 落[お]ちて berarti tenaga melemah/merosot.",
@@ -1329,7 +1329,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kosakata 元気を出します",
+    "badge": "Bab 43 · Kosakata 元気[げんき]を出[だ]します",
     "prompt": "失敗[しっぱい]して 悲[かな]しいとき、自分[じぶん]に 「もっと ＿＿＿＿」と 言[い]い聞[き]かせます。",
     "promptRomaji": "Shippai shite kanashii toki, jibun ni \"motto ____\" to iikikasemasu.",
     "sub": "Pilih kalimat ajakan semangat yang tepat memakai ungkapan Bab 43.",
@@ -1353,7 +1353,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "元気[げんき]を 出[だ]します memakai partikel を dan kata kerja 出[だ]します (bentuk ajakan: 元気[げんき]を 出[だ]そう).",
-    "quickAnswer": "Ungkapan ajakan penyemangat diri memakai を + 出します → 元気を 出そう.",
+    "quickAnswer": "Ungkapan ajakan penyemangat diri memakai を + 出[だ]します → 元気[げんき]を 出[だ]そう.",
     "optionExplains": [
       "Salah: 元気[げんき]が 減[へ]ろう berarti 'mari kurangi semangat', bertolak belakang.",
       "Benar: 元気[げんき]を 出[だ]します (bentuk ajakan: 元気[げんき]を 出[だ]そう) berarti 'ayo semangat!'.",
@@ -1368,7 +1368,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kosakata 鈴木さんの日記 (Ed. 2)",
+    "badge": "Bab 43 · Kosakata 鈴木[すずき]さんの日記[にっき] (Ed. 2)",
     "prompt": "『みんなの 日本語[にほんご] II 第[だい]2版[はん]』 第[だい]43課[か]に 登場[とうじょう]する 読[よ]み 物[もの]の タイトルは どれですか。",
     "promptRomaji": "\"Minna no Nihongo II Dai-ni-han\" Dai-yonjuusanka ni toujou suru yomimono no taitoru wa dore desu ka.",
     "sub": "Pilih judul bacaan resmi Edisi 2 pada Bab 43.",
@@ -1392,7 +1392,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "Pada Minna no Nihongo II Edisi 2 Bab 43, judul bacaannya menggunakan penyebutan netral 「鈴木[すずき]さんの 日記[にっき]」.",
-    "quickAnswer": "Judul bacaan resmi Minna no Nihongo II Ed. 2 Bab 43 adalah 鈴木さんの 日記.",
+    "quickAnswer": "Judul bacaan resmi Minna no Nihongo II Ed. 2 Bab 43 adalah 鈴木[すずき]さんの 日記[にっき].",
     "optionExplains": [
       "Benar: Di Minna no Nihongo II Edisi 2 Bab 43, bacaannya berjudul 「鈴木[すずき]さんの 日記[にっき]」.",
       "Salah: 田中[たなか]さんの 旅行[りょこう] bukan judul bacaan Bab 43.",
@@ -1432,7 +1432,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "Untuk menyatakan kesan visual 'hampir saja terjadi', buang 「ます」 dari kata kerja lalu tambahkan 「そうです」: 折[お]れます → 折[お]れそうです.",
-    "quickAnswer": "Dugaan visual 'hampir patah' (折れます) = akar V-ます + そうです → 折れそうです.",
+    "quickAnswer": "Dugaan visual 'hampir patah' (折[お]れます) = akar V-ます + そうです → 折[お]れそうです.",
     "optionExplains": [
       "Salah: 折[お]れるそうです (bentuk kamus + そうです) bermakna kabar berita ('katanya akan patah'), bukan penglihatan langsung.",
       "Salah: 折[お]れてそうです salah memakai bentuk-て sebelum そうです.",
@@ -1472,7 +1472,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "落[お]ちます (Golongan II) membuang 「ます」 menjadi 落[お]ち + そうです = 落[お]ちそうです (tampak hampir jatuh).",
-    "quickAnswer": "Barang tampak hampir jatuh (落ちます) → akar 落ち + そうです = 落ちそうです.",
+    "quickAnswer": "Barang tampak hampir jatuh (落[お]ちます) → akar 落[お]ち + そうです = 落[お]ちそうです.",
     "optionExplains": [
       "Benar: 落[お]ちます membuang ます lalu ditambah そうです → 落[お]ちそうです ('tampak hampir jatuh').",
       "Salah: 落[お]ちるそうです bermakna kabar dari orang lain ('katanya akan jatuh'), bukan melihat tas penuh langsung.",
@@ -1512,7 +1512,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "咲[さ]きます (Golongan I) membuang 「ます」 menjadi 咲[さ]き + そうです = 咲[さ]きそうです (kelihatannya sebentar lagi mekar).",
-    "quickAnswer": "Kuncup besar → sebentar lagi mekar (咲きます) = akar 咲き + そうです → 咲きそうです.",
+    "quickAnswer": "Kuncup besar → sebentar lagi mekar (咲[さ]きます) = akar 咲[さ]き + そうです → 咲[さ]きそうです.",
     "optionExplains": [
       "Salah: 咲[さ]くそうです adalah kabar berita ('katanya mekar'), bukan kesan dari melihat kuncup bunga langsung.",
       "Salah: 咲[さ]いてそうです salah menyambung bentuk-て dengan そうです.",
@@ -1528,7 +1528,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (今にも)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (今[いま]にも)",
     "prompt": "赤[あか]ちゃんの 顔[かお]が 真[ま]っ赤[か]に なって、今[いま]にも ＿＿＿＿。",
     "promptRomaji": "Akachan no kao ga makka ni natte, ima ni mo ____.",
     "sub": "Lengkapi dengan bentuk dugaan visual dari 「泣[な]きます」 (menangis).",
@@ -1552,7 +1552,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "泣[な]きます menjadi 泣[な]きそうです (kelihatannya sebentar lagi akan menangis).",
-    "quickAnswer": "Wajah bayi memerah → hampir menangis (泣きます) = 泣きそうです.",
+    "quickAnswer": "Wajah bayi memerah → hampir menangis (泣[な]きます) = 泣[な]きそうです.",
     "optionExplains": [
       "Salah: 泣[な]くそうです bermakna kabar berita ('katanya menangis'), tidak cocok dengan 今[いま]にも.",
       "Salah: 泣[な]きますそうです salah mempertahankan ます di depan そうです.",
@@ -1608,7 +1608,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (壊れます)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (壊[こわ]れます)",
     "prompt": "あの 古[ふる]い いすは グラグラして います。座[すわ]ったら ＿＿＿＿。",
     "promptRomaji": "Ano furui isu wa guragura shite imasu. Suwattara ____.",
     "sub": "Pilih bentuk 「～そうです」 dari kata kerja 「壊[こわ]れます」 (rusak/patah).",
@@ -1632,7 +1632,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "壊[こわ]れます (Golongan II) menjadi 壊[こわ]れそうです (kelihatannya hampir rusak/roboh).",
-    "quickAnswer": "Kursi goyang-goyang → tampak hampir rusak (壊れます) = 壊れそうです.",
+    "quickAnswer": "Kursi goyang-goyang → tampak hampir rusak (壊[こわ]れます) = 壊[こわ]れそうです.",
     "optionExplains": [
       "Salah: 壊[こわ]れるそうです adalah kabar berita ('katanya rusak'), bukan kesan langsung melihat kursi goyang.",
       "Salah: 壊[こわ]れてそうです salah memakai bentuk-て.",
@@ -1648,7 +1648,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (止まります)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (止[と]まります)",
     "prompt": "腕時計[うでどけい]の 針[はり]が とても 遅[おそ]く なりました。電池[でんち]が 切[き]れて 今[いま]にも ＿＿＿＿。",
     "promptRomaji": "Udedokei no hari ga totemo osoku narimashita. Denchi ga kirete ima ni mo ____.",
     "sub": "Pilih bentuk dugaan visual dari 「止[と]まります」 (berhenti).",
@@ -1672,7 +1672,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "止[と]まります membuang 「ます」 menjadi 止[と]まりそうです (sebentar lagi hampir berhenti).",
-    "quickAnswer": "Jarum jam melambat → hampir berhenti (止まります) = 止まりそうです.",
+    "quickAnswer": "Jarum jam melambat → hampir berhenti (止[と]まります) = 止[と]まりそうです.",
     "optionExplains": [
       "Benar: 止[と]まります membuang ます menjadi 止[と]まりそうです ('kelihatannya hampir berhenti').",
       "Salah: 止[と]まるそうです bermakna kabar dari orang lain, bukan pengamatan langsung bersama 今[いま]にも.",
@@ -1688,7 +1688,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (遅れます)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (遅[おく]れます)",
     "prompt": "道[みち]が とても 混[こ]んで いますから、10時[じ]の 会議[かいぎ]に ＿＿＿＿。",
     "promptRomaji": "Michi ga totemo konde imasu kara, juuji no kaigi ni ____.",
     "sub": "Pilih dugaan berdasarkan kondisi macet yang dilihat langsung (「遅[おく]れます」).",
@@ -1712,7 +1712,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "遅[おく]れます menjadi 遅[おく]れそうです (kelihatannya akan terlambat).",
-    "quickAnswer": "Jalan macet → tampak akan terlambat (遅れます) = 遅れそうです.",
+    "quickAnswer": "Jalan macet → tampak akan terlambat (遅[おく]れます) = 遅[おく]れそうです.",
     "optionExplains": [
       "Salah: 遅[おく]れるそうです adalah informasi kabar berita ('katanya terlambat'), bukan perkiraan visual dari kemacetan.",
       "Salah: 遅[おく]れてそうです salah memakai bentuk-て.",
@@ -1728,7 +1728,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (倒れます)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (倒[たお]れます)",
     "prompt": "台風[たいふう]の 風[かぜ]で 公園[こうえん]の 木[き]が 傾[かたむ]いて、今[いま]にも ＿＿＿＿。",
     "promptRomaji": "Taifuu no kaze de kouen no ki ga katamuite, ima ni mo ____.",
     "sub": "Lengkapi dengan bentuk dugaan visual dari 「倒[たお]れます」 (tumbang/jatuh).",
@@ -1752,7 +1752,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "倒[たお]れます (Golongan II) menjadi 倒[たお]れそうです (tampak hampir tumbang).",
-    "quickAnswer": "Pohon miring tertiup angin → hampir tumbang (倒れます) = 倒れそうです.",
+    "quickAnswer": "Pohon miring tertiup angin → hampir tumbang (倒[たお]れます) = 倒[たお]れそうです.",
     "optionExplains": [
       "Salah: 倒[たお]れるそうです bermakna kabar dari sumber lain ('katanya tumbang'), bukan melihat langsung.",
       "Benar: 倒[たお]れます (Golongan II) membuang ます menjadi 倒[たお]れそうです ('tampak hampir tumbang').",
@@ -1768,7 +1768,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (消えます)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (消[き]えます)",
     "prompt": "ろうそくの 火[ひ]が だんだん 小[ちい]さく なって、もうすぐ ＿＿＿＿。",
     "promptRomaji": "Rousoku no hi ga dandan chiisaku natte, mousugu ____.",
     "sub": "Pilih bentuk 「～そうです」 dari 「消[き]えます」 (padam/mati).",
@@ -1792,7 +1792,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "消[き]えます menjadi 消[き]えそうです (kelihatannya sebentar lagi padam).",
-    "quickAnswer": "Api lilin mengecil → sebentar lagi padam (消えます) = 消えそうです.",
+    "quickAnswer": "Api lilin mengecil → sebentar lagi padam (消[き]えます) = 消[き]えそうです.",
     "optionExplains": [
       "Salah: 消[き]えるそうです bermakna kabar berita, tidak cocok dengan pengamatan langsung api mengecil dan もうすぐ.",
       "Benar: 消[き]えます membuang ます menjadi 消[き]えそうです ('kelihatannya sebentar lagi padam').",
@@ -1808,7 +1808,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-ます + そうです (切れます)",
+    "badge": "Bab 43 · Bunpou V-ます + そうです (切[き]れます)",
     "prompt": "犬[いぬ]が 強[つよ]く 引[ひ]っ張[ぱ]って いるので、リードが 今[いま]にも ＿＿＿＿。",
     "promptRomaji": "Inu ga tsuyoku hippatte iru node, riido ga ima ni mo ____.",
     "sub": "Pilih bentuk dugaan visual dari 「切[き]れます」 (putus).",
@@ -1832,7 +1832,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "切[き]れます menjadi 切[き]れそうです (kelihatannya kapan saja bisa putus).",
-    "quickAnswer": "Tali ditarik anjing → hampir putus (切れます) = 切れそうです.",
+    "quickAnswer": "Tali ditarik anjing → hampir putus (切[き]れます) = 切[き]れそうです.",
     "optionExplains": [
       "Salah: 切[き]れるそうです bermakna kabar berita, tidak sesuai konteks melihat langsung bersama 今[いま]にも.",
       "Salah: 切[き]れてそうです salah memakai bentuk-て.",
@@ -1888,7 +1888,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-い + そうです (楽しい)",
+    "badge": "Bab 43 · Bunpou KS-い + そうです (楽[たの]しい)",
     "prompt": "みんな 笑[わら]って 写真[しゃしん]を 撮[と]って います。旅行[りょこう]は とても ＿＿＿＿ ですね。",
     "promptRomaji": "Minna waratte shashin o totte imasu. Ryokou wa totemo ____ desu ne.",
     "sub": "Pilih bentuk kesan visual yang benar dari kata sifat-い 「楽[たの]しい」.",
@@ -1912,7 +1912,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "楽[たの]しい membuang 「い」 menjadi 楽[たの]し + そうです = 楽[たの]しそうです.",
-    "quickAnswer": "KS-い 楽しい + そうです (buang い) → 楽しそう.",
+    "quickAnswer": "KS-い 楽[たの]しい + そうです (buang い) → 楽[たの]しそう.",
     "optionExplains": [
       "Salah: 楽[たの]しいそう berarti kabar dari orang lain ('katanya menyenangkan'), bukan kesan melihat mereka tertawa.",
       "Salah: 楽[たの]しくそう salah mengubah い menjadi く.",
@@ -1928,7 +1928,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-い + そうです (重い)",
+    "badge": "Bab 43 · Bunpou KS-い + そうです (重[おも]い)",
     "prompt": "その 段[だん]ボールの 箱[はこ]は とても ＿＿＿＿ ですね。一[ひと]つ 持[も]ちましょうか。",
     "promptRomaji": "Sono danbooru no hako wa totemo ____ desu ne. Hitotsu mochimashou ka.",
     "sub": "Gabungkan 「重[おも]い」 dengan 「～そうです」 untuk menyatakan 'kelihatannya berat'.",
@@ -1952,7 +1952,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "重[おも]い membuang 「い」 menjadi 重[おも]そう (kelihatannya berat).",
-    "quickAnswer": "KS-い 重い + そうです (buang い) → 重そう.",
+    "quickAnswer": "KS-い 重[おも]い + そうです (buang い) → 重[おも]そう.",
     "optionExplains": [
       "Benar: 重[おも]い membuang い terakhir menjadi 重[おも]そうです ('kelihatannya berat').",
       "Salah: 重[おも]いそう bermakna kabar ('katanya berat'), bukan kesan saat melihat kotak kardus.",
@@ -1968,7 +1968,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-い + そうです (寒い)",
+    "badge": "Bab 43 · Bunpou KS-い + そうです (寒[さむ]い)",
     "prompt": "外[そと]は 風[かぜ]も 強[つよ]くて 雪[ゆき]も 降[ふ]って います。すごく ＿＿＿＿ ですね。",
     "promptRomaji": "Soto wa kaze mo tsuyokute yuki mo futte imasu. Sugoku ____ desu ne.",
     "sub": "Pilih bentuk kesan visual yang benar dari 「寒[さむ]い」.",
@@ -1992,7 +1992,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "寒[さむ]い membuang 「い」 menjadi 寒[さむ]そうです (kelihatannya dingin).",
-    "quickAnswer": "KS-い 寒い + そうです (buang い) → 寒そう.",
+    "quickAnswer": "KS-い 寒[さむ]い + そうです (buang い) → 寒[さむ]そう.",
     "optionExplains": [
       "Salah: 寒[さむ]いそう berarti kabar berita ('katanya dingin'), bukan kesan melihat salju dan angin di luar.",
       "Benar: 寒[さむ]い membuang い terakhir menjadi 寒[さむ]そうです ('kelihatannya dingin').",
@@ -2008,7 +2008,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-い + そうです (忙しい)",
+    "badge": "Bab 43 · Bunpou KS-い + そうです (忙[いそが]しい)",
     "prompt": "机[つくえ]の 上[うえ]に 書類[しょるい]が 山[やま]のように 積[つ]んで あります。佐藤[さとう]さんは ＿＿＿＿ ですね。",
     "promptRomaji": "Tsukue no ue ni shorui ga yama no you ni tsunde arimasu. Satou-san wa ____ desu ne.",
     "sub": "Pilih bentuk kesan visual dari 「忙[いそが]しい」.",
@@ -2032,7 +2032,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "忙[いそが]しい membuang 「い」 terakhir menjadi 忙[いそが]しそうです (kelihatannya sibuk).",
-    "quickAnswer": "KS-い 忙しい + そうです (buang い) → 忙しそう.",
+    "quickAnswer": "KS-い 忙[いそが]しい + そうです (buang い) → 忙[いそが]しそう.",
     "optionExplains": [
       "Salah: 忙[いそが]しいそう berarti kabar dari orang lain ('katanya sibuk'), bukan kesan melihat tumpukan berkas.",
       "Salah: 忙[いそが]しくそう salah mengubah い menjadi く.",
@@ -2048,7 +2048,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-い + そうです (高い)",
+    "badge": "Bab 43 · Bunpou KS-い + そうです (高[たか]い)",
     "prompt": "とても 高級[こうきゅう]な レストランですね。料理[りょうり]の 値段[ねだん]が ＿＿＿＿ ですね。",
     "promptRomaji": "Totemo koukyuu na resutoran desu ne. Ryouri no nedan ga ____ desu ne.",
     "sub": "Pilih bentuk kesan visual dari 「高[たか]い」 (mahal).",
@@ -2072,7 +2072,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "高[たか]い membuang 「い」 menjadi 高[たか]そうです (kelihatannya mahal).",
-    "quickAnswer": "KS-い 高い + そうです (buang い) → 高そう.",
+    "quickAnswer": "KS-い 高[たか]い + そうです (buang い) → 高[たか]そう.",
     "optionExplains": [
       "Salah: 高[たか]いそう bermakna kabar berita ('katanya mahal'), bukan kesan melihat restoran mewah.",
       "Salah: 高[たか]さそう salah menambahkan sisipan さ.",
@@ -2128,7 +2128,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-な + そうです (元気)",
+    "badge": "Bab 43 · Bunpou KS-な + そうです (元気[げんき])",
     "prompt": "昨日[きのう]まで 風邪[かぜ]で 寝[ね]て いましたが、今日[きょう]は 顔色[かおいろ]も よくて ＿＿＿＿ ですね。",
     "promptRomaji": "Kinou made kaze de nete imashita ga, kyou wa kaoiro mo yokute ____ desu ne.",
     "sub": "Gabungkan kata sifat-な 「元気[げんき]な」 dengan 「～そうです」.",
@@ -2152,7 +2152,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "Kata sifat-な wajib membuang 「な」 sebelum ditambah 「そうです」: 元気[げんき]な → 元気[げんき]そうです.",
-    "quickAnswer": "KS-な + そうです wajib buang な → 元気な → 元気そう.",
+    "quickAnswer": "KS-な + そうです wajib buang な → 元気[げんき]な → 元気[げんき]そう.",
     "optionExplains": [
       "Salah: 元気[げんき]なそう salah mempertahankan な sebelum そうです.",
       "Salah: 元気[げんき]さそう salah menyisipkan さ pada kata sifat-な.",
@@ -2168,7 +2168,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-な + そうです (暇)",
+    "badge": "Bab 43 · Bunpou KS-な + そうです (暇[ひま])",
     "prompt": "今[いま]、店[みせ]に お 客[きゃく]さんが 一人[ひとり]も いませんね。店員[てんいん]さんも ＿＿＿＿ ですね。",
     "promptRomaji": "Ima, mise ni o-kyakusan ga hitori mo imasen ne. Ten'in-san mo ____ desu ne.",
     "sub": "Pilih bentuk kesan visual yang benar dari kata sifat-な 「暇[ひま]な」.",
@@ -2192,7 +2192,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "暇[ひま]な membuang 「な」 menjadi 暇[ひま]そうです (kelihatannya sedang senggang).",
-    "quickAnswer": "KS-な 暇な + そうです (buang な) → 暇そう.",
+    "quickAnswer": "KS-な 暇[ひま]な + そうです (buang な) → 暇[ひま]そう.",
     "optionExplains": [
       "Salah: 暇[ひま]なそう salah mempertahankan partikel な.",
       "Benar: 暇[ひま]な membuang な menjadi 暇[ひま]そうです ('kelihatannya sedang senggang').",
@@ -2208,7 +2208,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-な + そうです (丈夫)",
+    "badge": "Bab 43 · Bunpou KS-な + そうです (丈夫[じょうぶ])",
     "prompt": "この リュックサックは 生地[きじ]が 厚[あつ]くて、とても ＿＿＿＿ ですよ。",
     "promptRomaji": "Kono ryukkusakku wa kiji ga atsukute, totemo ____ desu yo.",
     "sub": "Pilih bentuk kesan visual dari kata sifat-な 「丈夫[じょうぶ]な」 (kuat/awet).",
@@ -2232,7 +2232,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "丈夫[じょうぶ]な membuang 「な」 menjadi 丈夫[じょうぶ]そうです (kelihatannya kuat/kokoh).",
-    "quickAnswer": "KS-な 丈夫な + そうです (buang な) → 丈夫そう.",
+    "quickAnswer": "KS-な 丈夫[じょうぶ]な + そうです (buang な) → 丈夫[じょうぶ]そう.",
     "optionExplains": [
       "Benar: 丈夫[じょうぶ]な membuang な menjadi 丈夫[じょうぶ]そうです ('kelihatannya kuat/awet').",
       "Salah: 丈夫[じょうぶ]なそう salah mempertahankan な di depan そうです.",
@@ -2248,7 +2248,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-な + そうです (幸せ)",
+    "badge": "Bab 43 · Bunpou KS-な + そうです (幸[しあわ]せ)",
     "prompt": "結婚[けっこん]した ばかりの 二人[ふたり]は 手[て]を つないで 笑[わら]って います。本当[ほんとう]に ＿＿＿＿ ですね。",
     "promptRomaji": "Kekkon shita bakari no futari wa te o tsunaide waratte imasu. Hontou ni ____ desu ne.",
     "sub": "Pilih bentuk kesan visual dari kata sifat-な 「幸[しあわ]せな」 (bahagia).",
@@ -2272,7 +2272,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "幸[しあわ]せな membuang 「な」 menjadi 幸[しあわ]せそうです (kelihatannya bahagia).",
-    "quickAnswer": "KS-な 幸せな + そうです (buang な) → 幸せそう.",
+    "quickAnswer": "KS-な 幸[しあわ]せな + そうです (buang な) → 幸[しあわ]せそう.",
     "optionExplains": [
       "Salah: 幸[しあわ]せなそう salah mempertahankan な.",
       "Salah: 幸[しあわ]せさそう salah menyisipkan さ pada KS-な.",
@@ -2288,7 +2288,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-な + そうです (便利)",
+    "badge": "Bab 43 · Bunpou KS-な + そうです (便利[べんり])",
     "prompt": "この 新[あたら]しい アプリは 機能[きのう]が たくさん あって、とても ＿＿＿＿ ですね。",
     "promptRomaji": "Kono atarashii apuri wa kinou ga takusan atte, totemo ____ desu ne.",
     "sub": "Pilih bentuk kesan visual dari kata sifat-な 「便利[べんり]な」 (praktis).",
@@ -2312,7 +2312,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "便利[べんり]な membuang 「な」 menjadi 便利[べんり]そうです (kelihatannya praktis).",
-    "quickAnswer": "KS-な 便利な + そうです (buang な) → 便利そう.",
+    "quickAnswer": "KS-な 便利[べんり]な + そうです (buang な) → 便利[べんり]そう.",
     "optionExplains": [
       "Salah: 便利[べんり]なそう salah mempertahankan な.",
       "Salah: 便利[べんり]さそう salah menambahkan さ pada KS-な.",
@@ -2328,7 +2328,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou KS-な + そうです (静か)",
+    "badge": "Bab 43 · Bunpou KS-な + そうです (静[しず]か)",
     "prompt": "あの ホテルは 森[もり]の 中[なか]に あって、とても ＿＿＿＿ ですね。",
     "promptRomaji": "Ano hoteru wa mori no naka ni atte, totemo ____ desu ne.",
     "sub": "Pilih bentuk kesan visual dari kata sifat-な 「静[しず]かな」 (tenang/sepi).",
@@ -2352,7 +2352,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "静[しず]かな membuang 「な」 menjadi 静[しず]かそうです (kelihatannya tenang).",
-    "quickAnswer": "KS-な 静かな + そうです (buang な) → 静かそう.",
+    "quickAnswer": "KS-な 静[しず]かな + そうです (buang な) → 静[しず]かそう.",
     "optionExplains": [
       "Benar: 静[しず]かな membuang な menjadi 静[しず]かそうです ('kelihatannya tenang').",
       "Salah: 静[しず]かなそう salah mempertahankan な.",
@@ -2431,13 +2431,13 @@ window.MNN_N4_BANK[43] = [
       }
     ],
     "answer": 3,
-    "explain": "「天気が いい」 jika diubah menjadi kesan visual 'kelihatannya cuacanya bagus' adalah 「天気が よさそうです」.",
-    "quickAnswer": "Langit biru tak berawan → cuaca tampak bagus (いい) = 天気が よさそう.",
+    "explain": "「天気[てんき]が いい」 jika diubah menjadi kesan visual 'kelihatannya cuacanya bagus' adalah 「天気[てんき]が よさそうです」.",
+    "quickAnswer": "Langit biru tak berawan → cuaca tampak bagus (いい) = 天気[てんき]が よさそう.",
     "optionExplains": [
       "Salah: いそう adalah bentuk kata kerja います ('tampak ada'), bukan dari いい.",
       "Salah: いいそう bermakna kabar ('katanya bagus'), bukan pengamatan langsung langit biru.",
       "Salah: よくそう salah memakai bentuk keterangan よく.",
-      "Benar: 「天気が いい」 dalam bentuk kesan visual Bab 43 wajib memakai よさそうです."
+      "Benar: 「天気[てんき]が いい」 dalam bentuk kesan visual Bab 43 wajib memakai よさそうです."
     ]
   },
   {
@@ -2472,7 +2472,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "「いい」 memakai sisipan 「さ」 menjadi 「よさそうです」. Ingat juga bahwa 「いそうです」 berasal dari kata kerja 「います」 (tampak ada orang/hewan)!",
-    "quickAnswer": "Sepatu tampak ringan dan bagus (いい) → 軽くて よさそう.",
+    "quickAnswer": "Sepatu tampak ringan dan bagus (いい) → 軽[かる]くて よさそう.",
     "optionExplains": [
       "Salah: いそう berasal dari います ('tampak ada'), bukan dari kata sifat いい.",
       "Benar: Kata sifat いい berubah menjadi よさそうです dengan sisipan さ.",
@@ -2672,7 +2672,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "Bentuk negatif dari 「V-ます + そうです」 adalah 「V-ます + そうに ありません」 (atau そうも ありません).",
-    "quickAnswer": "Negatif setelah akar kata kerja (動き) memakai そうに ありません.",
+    "quickAnswer": "Negatif setelah akar kata kerja (動[うご]き) memakai そうに ありません.",
     "optionExplains": [
       "Salah: そうじゃ ありません bukan bentuk negatif baku untuk dugaan visual verba.",
       "Benar: Akar V-ます + そうに ありません → 動[うご]きそうに ありません ('tampaknya tidak akan segera bergerak').",
@@ -2712,7 +2712,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "Bentuk negatif KS-な + そうです adalah 「KS-な(-な) + じゃ／では なさそうです」 → 「元気[げんき]じゃ なさそうです」.",
-    "quickAnswer": "Negatif visual KS-な: 元気な → 元気じゃ なさそう.",
+    "quickAnswer": "Negatif visual KS-な: 元気[げんき]な → 元気[げんき]じゃ なさそう.",
     "optionExplains": [
       "Salah: 元気[げんき]ないそう tidak gramatikal untuk kata sifat-な.",
       "Salah: 元気[げんき]く なさそう salah mengkonjugasikan KS-な dengan akhiran く milik KS-い.",
@@ -2792,7 +2792,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "Buang 「い」 dari うれしい lalu sambung dengan 「そうな + 顔[かお]」 → 「うれしそうな 顔[かお]」.",
-    "quickAnswer": "Menerangkan kata benda 顔 memakai ～そうな → うれしそうな 顔.",
+    "quickAnswer": "Menerangkan kata benda 顔[かお] memakai ～そうな → うれしそうな 顔[かお].",
     "optionExplains": [
       "Benar: Buang い dari うれしい lalu tambah そうな sebelum kata benda 顔[かお] → うれしそうな 顔[かお].",
       "Salah: うれしいそうな salah mempertahankan huruf い sebelum そう.",
@@ -2832,7 +2832,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "KS-な membuang 「な」 menjadi 丈夫[じょうぶ]そう, lalu memakai 「な」 sebelum kata benda: 「丈夫[じょうぶ]そうな 登山靴[とざんぐつ]」.",
-    "quickAnswer": "KS-な 丈夫な membuang な dulu lalu ditambah そうな + N → 丈夫そうな.",
+    "quickAnswer": "KS-な 丈夫[じょうぶ]な membuang な dulu lalu ditambah そうな + N → 丈夫[じょうぶ]そうな.",
     "optionExplains": [
       "Salah: 丈夫[じょうぶ]なそうな salah karena な asli KS-な harus dibuang sebelum そう.",
       "Salah: 丈夫[じょうぶ]そうの salah memakai の sebelum kata benda 登山靴[とざんぐつ].",
@@ -2872,7 +2872,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "Karena 「～そう」 berperilaku seperti KS-な, sebelum kata kerja ia memakai partikel 「に」: 「楽[たの]しそうに 遊[あそ]んでいます」 (bermain dengan tampak riang).",
-    "quickAnswer": "Menerangkan kata kerja (遊んで います) memakai ～そうに → 楽しそうに.",
+    "quickAnswer": "Menerangkan kata kerja (遊[あそ]んで います) memakai ～そうに → 楽[たの]しそうに.",
     "optionExplains": [
       "Salah: 楽[たの]しそうな hanya dipakai jika diikuti kata benda, bukan kata kerja 遊[あそ]んで います.",
       "Benar: Karena ～そう bertindak seperti KS-な, sebelum kata kerja ia memakai partikel に → 楽[たの]しそうに.",
@@ -2912,10 +2912,10 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "V-ます(tanpa ます) + そうな + N: 「今[いま]にも 落[お]ちそうな 古[ふる]い 看板[かんばん]」 (papan nama tua yang tampak hampir jatuh).",
-    "quickAnswer": "V-ます(tanpa ます) + そうな + N → 落ちそうな 古い 看板.",
+    "quickAnswer": "V-ます(tanpa ます) + そうな + N → 落[お]ちそうな 古[ふる]い 看板[かんばん].",
     "optionExplains": [
       "Salah: 落[お]ちるそうな salah memakai bentuk kamus 落[お]ちる alih-alih akar V-ます.",
-      "Benar: Akar 落[お]ち + そうな + 名詞 → 落[お]ちそうな 古[ふる]い 看板[かんばん] ('papan tua yang tampak hampir jatuh').",
+      "Benar: Akar 落[お]ち + そうな + 名詞[めいし] → 落[お]ちそうな 古[ふる]い 看板[かんばん] ('papan tua yang tampak hampir jatuh').",
       "Salah: 落[お]ちそうの salah memakai の sebelum kata benda.",
       "Salah: 落[お]ちそうに memakai に yang hanya menerangkan kata kerja, bukan kata benda 看板[かんばん]."
     ]
@@ -2928,7 +2928,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-て 来ます (買って来ます)",
+    "badge": "Bab 43 · Bunpou V-て 来[き]ます (買[か]って来[き]ます)",
     "prompt": "「すみません、ちょっと コンビニで 飲[の]み 物[もの]を ＿＿＿＿。」",
     "promptRomaji": "\"Sumimasen, chotto konbini de nomimono o ____.\"",
     "sub": "Pilih pola Bab 43 untuk menyatakan pergi membeli sesuatu sebentar lalu kembali.",
@@ -2952,7 +2952,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "「V-て 来[き]ます」 berarti pergi ke suatu tempat untuk melakukan V sebentar lalu kembali ke tempat semula.",
-    "quickAnswer": "Pergi membeli sebentar lalu kembali lagi memakai V-て 来ます → 買って 来ます.",
+    "quickAnswer": "Pergi membeli sebentar lalu kembali lagi memakai V-て 来[き]ます → 買[か]って 来[き]ます.",
     "optionExplains": [
       "Benar: 「買[か]って 来[き]ます」 (V-て 来[き]ます) berarti pergi membeli minuman sebentar lalu kembali ke tempat semula.",
       "Salah: 買[か]いに 来[き]ます berarti 'datang ke sini untuk membeli', arah pergerakannya menuju pembicara.",
@@ -2968,7 +2968,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-て 来ます (取って来ます)",
+    "badge": "Bab 43 · Bunpou V-て 来[き]ます (取[と]って来[き]ます)",
     "prompt": "「あ、会議室[かいぎしつ]に ノートを 忘[わす]れました。すぐ ＿＿＿＿。」",
     "promptRomaji": "\"A, kaigishitsu ni nooto o wasuremashita. Sugu ____.\"",
     "sub": "Lengkapi kalimat untuk menyatakan 'pergi mengambil sebentar lalu kembali'.",
@@ -2992,7 +2992,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "取[と]ります (mengambil) dalam bentuk て menjadi 取[と]って + 来[き]ます = 取[と]って 来[き]ます.",
-    "quickAnswer": "Pergi mengambil sebentar lalu kembali: 取ります → 取って 来ます.",
+    "quickAnswer": "Pergi mengambil sebentar lalu kembali: 取[と]ります → 取[と]って 来[き]ます.",
     "optionExplains": [
       "Salah: 取[と]り 来[き]ます salah memakai akar ます tanpa bentuk-て.",
       "Salah: 取[と]る 来[き]ます salah memakai bentuk kamus sebelum 来[き]ます.",
@@ -3008,7 +3008,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-て 来ます (洗って来ます)",
+    "badge": "Bab 43 · Bunpou V-て 来[き]ます (洗[あら]って来[き]ます)",
     "prompt": "「すみません、手[て]が 汚[よご]れたので、ちょっと ＿＿＿＿。ここで 待[ま]って いて ください。」",
     "promptRomaji": "\"Sumimasen, te ga yogoreta node, chotto ____. Koko de matte ite kudasai.\"",
     "sub": "Pilih ungkapan 'pergi mencuci tangan sebentar lalu kembali'.",
@@ -3032,7 +3032,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "洗[あら]います menjadi bentuk て「洗[あら]って」 + 来[き]ます → pergi mencuci lalu kembali ke tempat lawan bicara menunggu.",
-    "quickAnswer": "Pergi mencuci tangan lalu kembali ke sini: 洗います → 洗って 来ます.",
+    "quickAnswer": "Pergi mencuci tangan lalu kembali ke sini: 洗[あら]います → 洗[あら]って 来[き]ます.",
     "optionExplains": [
       "Salah: 洗[あら]い 来[き]ます salah menggunakan akar ます alih-alih bentuk-て.",
       "Salah: 洗[あら]う 来[き]ます salah memakai bentuk kamus.",
@@ -3048,7 +3048,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Bunpou V-て 来ます (Makna)",
+    "badge": "Bab 43 · Bunpou V-て 来[き]ます (Makna)",
     "prompt": "「ちょっと 駅[えき]で 切符[きっぷ]を 買[か]って 来[き]ます」と 言[い]った 人[ひと]は、あとで どう しますか。",
     "promptRomaji": "\"Chotto eki de kippu o katte kimasu\" to itta hito wa, ato de dou shimasu ka.",
     "sub": "Pahami arti pergerakan pada pola 「V-て 来[き]ます」 di Bab 43.",
@@ -3072,7 +3072,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "Pola 「V-て 来[き]ます」 selalu mengandung arti pergi ke tempat lain untuk melakukan V, lalu kembali lagi ke tempat asal saat berbicara.",
-    "quickAnswer": "「買って 来ます」 selalu berarti pergi membeli ke tempat lain lalu kembali ke sini.",
+    "quickAnswer": "「買[か]って 来[き]ます」 selalu berarti pergi membeli ke tempat lain lalu kembali ke sini.",
     "optionExplains": [
       "Salah: V-て 来[き]ます tidak berarti langsung pulang dari stasiun, melainkan kembali ke tempat asal berbicara.",
       "Salah: Pelakunya adalah pembicara sendiri yang pergi ke stasiun lalu kembali, bukan orang lain yang datang.",
@@ -3091,7 +3091,7 @@ window.MNN_N4_BANK[43] = [
     "badge": "Bab 43 · Bunpou Kontras Visual vs Hearsay",
     "prompt": "空[そら]の 黒[くろ]い 雲[くも]を 見[み]て 言[い]います。「あ、今[いま]にも 雨[あめ]が ＿＿＿＿！」",
     "promptRomaji": "Sora no kuroi kumo o mite iimasu. \"A, ima ni mo ame ga ____!\"",
-    "sub": "Bedakan dugaan visual langsung (V-ます + そうです) dari kabar berita (V-辞書形 + そうです).",
+    "sub": "Bedakan dugaan visual langsung (V-ます + そうです) dari kabar berita (V-辞書形[じしょけい] + そうです).",
     "options": [
       {
         "jp": "降[ふ]るそうです",
@@ -3111,8 +3111,8 @@ window.MNN_N4_BANK[43] = [
       }
     ],
     "answer": 1,
-    "explain": "Karena pembicara melihat langsung awan hitam dan memakai 「今[いま]にも」, gunakan dugaan visual Bab 43: 「降[ふ]りそうです」 (bukan 「降るそうです」).",
-    "quickAnswer": "Melihat awan hitam langsung (+ 今にも) → dugaan visual 降りそうです.",
+    "explain": "Karena pembicara melihat langsung awan hitam dan memakai 「今[いま]にも」, gunakan dugaan visual Bab 43: 「降[ふ]りそうです」 (bukan 「降[ふ]るそうです」).",
+    "quickAnswer": "Melihat awan hitam langsung (+ 今[いま]にも) → dugaan visual 降[ふ]りそうです.",
     "optionExplains": [
       "Salah: 降[ふ]るそうです adalah kabar berita dari orang/media ('katanya hujan'), bertentangan dengan melihat awan dan 今[いま]にも.",
       "Benar: Pengamatan visual langsung dengan 今[いま]にも wajib memakai V-ます + そうです → 降[ふ]りそうです.",
@@ -3152,9 +3152,9 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "「ニュースに よると」 (menurut berita) menandakan informasi tidak langsung/kabar berita, sehingga memakai bentuk kamus 「降[ふ]るそうです」 (katanya akan hujan), berbeda dengan visual 「降[ふ]りそうです」.",
-    "quickAnswer": "Berdasarkan berita (ニュースによると) → hearsay bentuk kamus + そうです = 降るそうです.",
+    "quickAnswer": "Berdasarkan berita (ニュースによると) → hearsay bentuk kamus + そうです = 降[ふ]るそうです.",
     "optionExplains": [
-      "Benar: 「ニュースに よると」 menandakan kabar berita (bukan melihat langsung), sehingga memakai V-普通形 + そうです → 降[ふ]るそうです.",
+      "Benar: 「ニュースに よると」 menandakan kabar berita (bukan melihat langsung), sehingga memakai V-普通形[ふつうけい] + そうです → 降[ふ]るそうです.",
       "Salah: 降[ふ]りそうです menyatakan kesan visual saat ini ('kelihatannya hampir hujan'), tidak cocok dengan ramalan berita besok.",
       "Salah: 降[ふ]らそうです tidak gramatikal (mencampur akar negatif dengan そうです).",
       "Salah: 降[ふ]れそうです berasal dari bentuk potensial 降[ふ]れる, tidak bermakna ramalan hujan."
@@ -3192,7 +3192,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "「V-ます + そうです」 (落[お]ちそうです) menyatakan kesan visual langsung saat ini. Tiga kalimat lain memakai bentuk kamus + そうです (kabar/informasi).",
-    "quickAnswer": "Kesan visual langsung memakai V-ます + そうです (落ちそうです), bukan V-辞書形 + そうです.",
+    "quickAnswer": "Kesan visual langsung memakai V-ます + そうです (落[お]ちそうです), bukan V-辞書形[じしょけい] + そうです.",
     "optionExplains": [
       "Salah: 上[あ]がるそうです (bentuk kamus + そうです) adalah kabar/informasi ('katanya harga akan naik').",
       "Salah: できるそうです (bentuk kamus + そうです) adalah kabar berita ('katanya tahun depan dibangun RS').",
@@ -3207,7 +3207,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "田中[たなか]：「あら、シュミットさん、いい 写真[しゃしん]ですね。息子[むすこ]さんの ハンスくんは 毎日[まいにち] ＿＿＿＿ ね。」",
     "promptRomaji": "Tanaka: \"Ara, Shumitto-san, ii shashin desu ne. Musukosan no Hansu-kun wa mainichi ____ ne.\"",
     "sub": "Lengkapi komentar pembuka Ibu Tanaka saat melihat foto putra Pak Schmidt di Kaiwa Bab 43.",
@@ -3231,7 +3231,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "Sesuai judul Kaiwa Bab 43 (「毎日[まいにち] 楽[たの]しそうです」), Ibu Tanaka memuji foto Hans yang tampak ceria setiap hari.",
-    "quickAnswer": "Judul dan kalimat Kaiwa Bab 43: Ibu Tanaka memuji 「毎日 楽しそうですね」.",
+    "quickAnswer": "Judul dan kalimat Kaiwa Bab 43: Ibu Tanaka memuji 「毎日[まいにち] 楽[たの]しそうですね」.",
     "optionExplains": [
       "Benar: Ibu Tanaka memuji foto Hans dengan 「毎日[まいにち] 楽[たの]しそうですね」 ('tampak gembira setiap hari').",
       "Salah: つまらなそうです berarti tampak membosankan, bertentangan dengan pujian 「いい 写真[しゃしん]ですね」.",
@@ -3246,7 +3246,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "シュミット：「ええ。日本[にほん]の 小学校[しょうがっこう]にも ＿＿＿＿、友[とも]だちと サッカーを するのが うまそうに 見[み]えます。」",
     "promptRomaji": "Shumitto: \"Ee. Nihon no shougakkou ni mo ____, tomodachi to sakkaa o suru no ga umasou ni miemasu.\"",
     "sub": "Lengkapi jawaban Pak Schmidt tentang penyesuaian Hans di SD Jepang.",
@@ -3270,7 +3270,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "Pak Schmidt menjawab bahwa Hans sudah terbiasa (慣[な]れて) dengan SD di Jepang dan tampak mahir bermain sepak bola.",
-    "quickAnswer": "Di Kaiwa Bab 43, Hans sudah terbiasa (慣れて) dengan SD di Jepang.",
+    "quickAnswer": "Di Kaiwa Bab 43, Hans sudah terbiasa (慣[な]れて) dengan SD di Jepang.",
     "optionExplains": [
       "Salah: 遅[おく]れて berarti terlambat, tidak sesuai dengan konteks Hans senang bermain bola.",
       "Benar: Pak Schmidt menjawab putranya sudah terbiasa dengan SD Jepang (小学校[しょうがっこう]にも 慣[な]れて).",
@@ -3285,7 +3285,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "会話[かいわ]で、田中[たなか]さんは 写真[しゃしん]の ハンスくんを 見[み]て 何[なん]と ほめましたか。",
     "promptRomaji": "Kaiwa de, Tanaka-san wa shashin no Hansu-kun o mite nan to homemashita ka.",
     "sub": "Ingat ungkapan 「～そうな + N」 yang diucapkan Ibu Tanaka dalam Kaiwa Bab 43.",
@@ -3309,7 +3309,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "Ibu Tanaka berkata: 「本当[ほんとう]に 幸[しあわ]せそうな 顔[かお]を していますよ。」 (Wajahnya benar-benar tampak bahagia lho).",
-    "quickAnswer": "Pujian Ibu Tanaka melihat foto Hans: 「本当に 幸せそうな 顔を していますよ」.",
+    "quickAnswer": "Pujian Ibu Tanaka melihat foto Hans: 「本当[ほんとう]に 幸[しあわ]せそうな 顔[かお]を していますよ」.",
     "optionExplains": [
       "Salah: Ibu Tanaka tidak menyebut tampak pintar (頭[あたま]が よさそうな 顔[かお]).",
       "Salah: Tidak menyebut wajah tampak mengantuk (眠[ねむ]そうな 顔[かお]).",
@@ -3324,7 +3324,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "田中[たなか]：「あ、シュミットさん、上着[うわぎ]の ボタンが ＿＿＿＿ よ。」",
     "promptRomaji": "Tanaka: \"A, Shumitto-san, uwagi no botan ga ____ yo.\"",
     "sub": "Pilih peringatan Ibu Tanaka tentang kancing jas Pak Schmidt di Kaiwa Bab 43.",
@@ -3348,7 +3348,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "Untuk kancing yang hampir copot/lepas, Ibu Tanaka menggunakan: 「上着[うわぎ]の ボタンが 取[と]れそうですよ。」",
-    "quickAnswer": "Peringatan Ibu Tanaka tentang kancing jas Pak Schmidt: ボタンが 取れそうですよ.",
+    "quickAnswer": "Peringatan Ibu Tanaka tentang kancing jas Pak Schmidt: ボタンが 取[と]れそうですよ.",
     "optionExplains": [
       "Salah: 落[お]ちそうです berarti hampir jatuh, sedangkan kancing yang lepas dari benangnya memakai 取[と]れます.",
       "Salah: 減[へ]りそうです berarti hampir berkurang.",
@@ -3363,7 +3363,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "シュミット：「おっと、いけません。糸[いと]が ＿＿＿＿ ね。教[おし]えて くれて ありがとう。」",
     "promptRomaji": "Shumitto: \"Otto, ikemasen. Ito ga ____ ne. Oshiete kurete arigatou.\"",
     "sub": "Lengkapi reaksi Pak Schmidt setelah melihat benang kancing jasnya.",
@@ -3387,7 +3387,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "Pak Schmidt menjawab: 「糸[いと]が 今[いま]にも 切[き]れそうですね。」 (Benangnya kelihatannya kapan saja bisa putus ya).",
-    "quickAnswer": "Reaksi Pak Schmidt melihat benang kancingnya: 糸が 今にも 切れそうですね.",
+    "quickAnswer": "Reaksi Pak Schmidt melihat benang kancingnya: 糸[いと]が 今[いま]にも 切[き]れそうですね.",
     "optionExplains": [
       "Salah: 増[ふ]えそうです berarti hampir bertambah, tidak masuk akal untuk benang kancing.",
       "Benar: Benang yang hampir putus memakai 切[き]れます → 「糸[いと]が 今[いま]にも 切[き]れそうですね」.",
@@ -3402,7 +3402,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "田中[たなか]：「外[そと]も 雲[くも]が 黒[くろ]くて、今[いま]にも 雨[あめ]が ＿＿＿＿、気[き]をつけて くださいね。」",
     "promptRomaji": "Tanaka: \"Soto mo kumo ga kurokute, ima ni mo ame ga ____, ki o tsukete kudasai ne.\"",
     "sub": "Lengkapi kalimat alasan peringatan Ibu Tanaka tentang cuaca di luar.",
@@ -3426,7 +3426,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "Ibu Tanaka melihat awan hitam lalu memperingatkan: 「今[いま]にも 雨[あめ]が 降[ふ]りそうですから、気[き]をつけて くださいね。」",
-    "quickAnswer": "Melihat awan hitam di luar, Ibu Tanaka berkata 今にも 雨が 降りそうですから.",
+    "quickAnswer": "Melihat awan hitam di luar, Ibu Tanaka berkata 今[いま]にも 雨[あめ]が 降[ふ]りそうですから.",
     "optionExplains": [
       "Salah: 降[ふ]るそうですから menyatakan kabar berita, padahal Ibu Tanaka melihat awan hitam langsung.",
       "Salah: 降[ふ]って いますから berarti 'sedang turun hujan', bertentangan dengan 今[いま]にも (hampir terjadi).",
@@ -3441,7 +3441,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "シュミット：「わかりました。じゃあ、ちょっと 自動販売機[じどうはんばいき]で コーヒーを ＿＿＿＿。田中[たなか]さんも どうですか。」",
     "promptRomaji": "Shumitto: \"Wakarimashita. Jaa, chotto jidouhanbaiki de koohii o ____. Tanaka-san mo dou desu ka.\"",
     "sub": "Lengkapi rencana Pak Schmidt menggunakan pola pergi-kembali Bab 43.",
@@ -3465,7 +3465,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "Pak Schmidt pergi sebentar membeli kopi di mesin otomatis lalu kembali lagi: 「コーヒーを 買[か]って 来[き]ます。」",
-    "quickAnswer": "Pergi beli kopi di mesin otomatis lalu kembali → 買って 来ます.",
+    "quickAnswer": "Pergi beli kopi di mesin otomatis lalu kembali → 買[か]って 来[き]ます.",
     "optionExplains": [
       "Salah: 飲[の]んで みます berarti 'mencoba minum', bukan pergi membeli sebentar lalu kembali.",
       "Salah: 買[か]って おきます berarti 'membeli untuk persiapan sebelumnya'.",
@@ -3480,7 +3480,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "シュミットさんに 「田中[たなか]さんも どうですか」と 聞[き]かれて、田中[たなか]さんは 何[なに]を お 願[ねが]いしましたか。",
     "promptRomaji": "Shumitto-san ni \"Tanaka-san mo dou desu ka\" to kikarete, Tanaka-san wa nani o o-negai shimashita ka.",
     "sub": "Ingat jawaban penutup Ibu Tanaka pada Kaiwa Bab 43.",
@@ -3504,7 +3504,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "Ibu Tanaka menjawab: 「ありがとうございます。じゃ、冷[つめ]たい コーヒーを お 願[ねが]いします。」",
-    "quickAnswer": "Dalam Kaiwa Bab 43, Ibu Tanaka meminta kopi dingin (冷たい コーヒー).",
+    "quickAnswer": "Dalam Kaiwa Bab 43, Ibu Tanaka meminta kopi dingin (冷[ひ]たい コーヒー).",
     "optionExplains": [
       "Benar: Ibu Tanaka menjawab 「じゃ、冷[つめ]たい コーヒーを お願[ねが]いします」.",
       "Salah: Ibu Tanaka tidak meminta kopi hangat (温[あたた]かい コーヒー).",
@@ -3519,7 +3519,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "会話[かいわ]の 中[なか]で、ハンスくんが 友[とも]だちと 一緒[いっしょ]に 上手[じょうず]に して いる スポーツは 何[なん]ですか。",
     "promptRomaji": "Kaiwa no naka de, Hansu-kun ga tomodachi to issho ni jouzu ni shite iru supootsu wa nan desu ka.",
     "sub": "Identifikasi aktivitas olahraga putra Pak Schmidt dalam Kaiwa Bab 43.",
@@ -3558,7 +3558,7 @@ window.MNN_N4_BANK[43] = [
     "ed": [
       2
     ],
-    "badge": "Bab 43 · Kaiwa 毎日 楽しそうです",
+    "badge": "Bab 43 · Kaiwa 毎日[まいにち] 楽[たの]しそうです",
     "prompt": "田中[たなか]さんが シュミットさんに 「気[き]をつけて くださいね」と 注意[ちゅうい]した 理由[りゆう]は どれですか。",
     "promptRomaji": "Tanaka-san ga Shumitto-san ni \"ki o tsukete kudasai ne\" to chuui shita riyuu wa dore desu ka.",
     "sub": "Pahami konteks kalimat peringatan Ibu Tanaka di akhir Kaiwa Bab 43.",
@@ -3598,10 +3598,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 増",
+    "badge": "Bab 43 · Kanji 増[ふ]",
     "prompt": "「増えます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"増えます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「増」 (bertambah).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「増[ふ]」 (bertambah).",
     "options": [
       {
         "jp": "ふえます",
@@ -3621,8 +3621,8 @@ window.MNN_N4_BANK[43] = [
       }
     ],
     "answer": 0,
-    "explain": "Kanji 「増」 dalam 「増[ふ]えます」 dibaca ふえます (Golongan II, bertambah).",
-    "quickAnswer": "「増えます」 dibaca ふえます (kun'yomi dari 増 = ふ).",
+    "explain": "Kanji 「増[ふ]」 dalam 「増[ふ]えます」 dibaca ふえます (Golongan II, bertambah).",
+    "quickAnswer": "「増[ふ]えます」 dibaca ふえます (kun'yomi dari 増[ふ] = ふ).",
     "optionExplains": [
       "Benar: 「増[ふ]えます」 dibaca ふえます (bertambah).",
       "Salah: へります adalah bacaan untuk 減[へ]ります (berkurang).",
@@ -3638,10 +3638,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 減",
+    "badge": "Bab 43 · Kanji 減[へ]",
     "prompt": "「減ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"減ります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「減」 (berkurang).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「減[へ]」 (berkurang).",
     "options": [
       {
         "jp": "ふります",
@@ -3661,8 +3661,8 @@ window.MNN_N4_BANK[43] = [
       }
     ],
     "answer": 1,
-    "explain": "Kanji 「減」 dalam 「減[へ]ります」 dibaca へります (on'yomi: ゲン).",
-    "quickAnswer": "「減ります」 dibaca へります (kun'yomi dari 減 = へ).",
+    "explain": "Kanji 「減[へ]」 dalam 「減[へ]ります」 dibaca へります (on'yomi: ゲン).",
+    "quickAnswer": "「減[へ]ります」 dibaca へります (kun'yomi dari 減[へ] = へ).",
     "optionExplains": [
       "Salah: ふります adalah bacaan untuk 降[ふ]ります (turun hujan/salju).",
       "Benar: 「減[へ]ります」 dibaca へります (berkurang).",
@@ -3678,10 +3678,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 上・下",
+    "badge": "Bab 43 · Kanji 上[うえ]・下[した]",
     "prompt": "「上がります」と 「下がります」の 正[ただ]しい 読[よ]み 方[かた]の ペアは どれですか。",
     "promptRomaji": "\"上がります\" to \"下がります\" no tadashii yomikata no pea wa dore desu ka.",
-    "sub": "Pilih pasangan bacaan kanji 「上」 (naik) dan 「下」 (turun) yang tepat.",
+    "sub": "Pilih pasangan bacaan kanji 「上[うえ]」 (naik) dan 「下[した]」 (turun) yang tepat.",
     "options": [
       {
         "jp": "のぼります・おります",
@@ -3702,7 +3702,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 3,
     "explain": "「上[あ]がります」 (あがります = naik) dan 「下[さ]がります」 (さがります = turun) adalah pasangan kata kerja intransitif Bab 43.",
-    "quickAnswer": "「上がります」 dibaca あがります dan 「下がります」 dibaca さがります.",
+    "quickAnswer": "「上[あ]がります」 dibaca あがります dan 「下[さ]がります」 dibaca さがります.",
     "optionExplains": [
       "Salah: のぼります・おります adalah bacaan untuk 登[のぼ]ります・降[お]ります (mendaki/turun kendaraan).",
       "Salah: あげます・さげます adalah bentuk transitif 上[あ]げます・下[さ]げます (menaikkan/menurunkan).",
@@ -3718,10 +3718,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 切・取",
+    "badge": "Bab 43 · Kanji 切[き]・取[と]",
     "prompt": "「切れます」と 「取れます」の 正[ただ]しい 読[よ]み 方[かた]の ペアは どれですか。",
     "promptRomaji": "\"切れます\" to \"取れます\" no tadashii yomikata no pea wa dore desu ka.",
-    "sub": "Pilih pasangan bacaan yang benar untuk 「切」 (putus) dan 「取」 (lepas).",
+    "sub": "Pilih pasangan bacaan yang benar untuk 「切[き]」 (putus) dan 「取[と]」 (lepas).",
     "options": [
       {
         "jp": "きれます・とれます",
@@ -3742,7 +3742,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "「切[き]れます」 dibaca きれます (putus/habis) dan 「取[と]れます」 dibaca とれます (lepas/copot).",
-    "quickAnswer": "「切れます」 dibaca きれます dan 「取れます」 dibaca とれます.",
+    "quickAnswer": "「切[き]れます」 dibaca きれます dan 「取[と]れます」 dibaca とれます.",
     "optionExplains": [
       "Benar: 「切[き]れます」 dibaca きれます dan 「取[と]れます」 dibaca とれます.",
       "Salah: せつれます・しゅれます salah menggunakan on'yomi せつ/しゅ.",
@@ -3758,10 +3758,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 落",
+    "badge": "Bab 43 · Kanji 落[お]",
     "prompt": "「落ちます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"落ちます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「落」 (jatuh).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「落[お]」 (jatuh).",
     "options": [
       {
         "jp": "たちます",
@@ -3781,8 +3781,8 @@ window.MNN_N4_BANK[43] = [
       }
     ],
     "answer": 1,
-    "explain": "Kanji 「落」 dalam 「落[お]ちます」 dibaca おちます (intransitif, jatuh; sedangkan transitifnya 落[お]とします).",
-    "quickAnswer": "「落ちます」 dibaca おちます (kun'yomi intransitif dari 落).",
+    "explain": "Kanji 「落[お]」 dalam 「落[お]ちます」 dibaca おちます (intransitif, jatuh; sedangkan transitifnya 落[お]とします).",
+    "quickAnswer": "「落[お]ちます」 dibaca おちます (kun'yomi intransitif dari 落[お]).",
     "optionExplains": [
       "Salah: たちます adalah bacaan untuk 立[た]ちます (berdiri).",
       "Benar: 「落[お]ちます」 dibaca おちます (jatuh).",
@@ -3798,10 +3798,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 変",
+    "badge": "Bab 43 · Kanji 変[か]",
     "prompt": "「変な」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"変な\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan on'yomi yang tepat untuk kata sifat-な 「変な」 (aneh).",
+    "sub": "Pilih bacaan on'yomi yang tepat untuk kata sifat-な 「変[か]な」 (aneh).",
     "options": [
       {
         "jp": "かわな",
@@ -3822,7 +3822,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "「変[へん]な」 dibaca へんな (on'yomi: ヘン, artinya aneh/ganjil).",
-    "quickAnswer": "「変な」 dibaca へんな (on'yomi dari 変 = ヘン).",
+    "quickAnswer": "「変[か]な」 dibaca へんな (on'yomi dari 変[か] = ヘン).",
     "optionExplains": [
       "Salah: かわな keliru mengambil akar kun'yomi dari 変[か]わります.",
       "Salah: べんな salah memberi tenten pada ヘ sehingga tertukar dengan 便[べん].",
@@ -3838,10 +3838,10 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Kanji 幸・元",
+    "badge": "Bab 43 · Kanji 幸[しあわ]・元[もと]",
     "prompt": "「幸せな」と 「元気」の 正[ただ]しい 読[よ]み 方[かた]の ペアは どれですか。",
     "promptRomaji": "\"幸せな\" to \"元気\" no tadashii yomikata no pea wa dore desu ka.",
-    "sub": "Pilih pasangan bacaan kanji 「幸」 (bahagia) dan 「元」 (semangat/sehat) yang tepat.",
+    "sub": "Pilih pasangan bacaan kanji 「幸[しあわ]」 (bahagia) dan 「元[もと]」 (semangat/sehat) yang tepat.",
     "options": [
       {
         "jp": "こうせな・もとき",
@@ -3862,7 +3862,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 1,
     "explain": "「幸[しあわ]せな」 dibaca しあわせな (bahagia) dan 「元気[げんき]」 dibaca げんき (sehat/semangat).",
-    "quickAnswer": "「幸せな」 dibaca しあわせな dan 「元気」 dibaca げんき.",
+    "quickAnswer": "「幸[しあわ]せな」 dibaca しあわせな dan 「元気[げんき]」 dibaca げんき.",
     "optionExplains": [
       "Salah: こうせな dan もとき keliru mencampur on'yomi コウ dan kun'yomi もと.",
       "Benar: 「幸[しあわ]せな」 dibaca しあわせな dan 「元気[げんき]」 dibaca げんき.",
@@ -3921,7 +3921,7 @@ window.MNN_N4_BANK[43] = [
     "badge": "Bab 43 · Jebakan N4 Visual vs Kamus + そうです",
     "prompt": "Jebakan JLPT N4: Anda melihat langsung pot bunga bergoyang di tepi balkon. Kalimat mana yang BENAR untuk menyatakan pot itu tampak hampir jatuh?",
     "promptRomaji": "Jebakan JLPT N4: Anda melihat langsung pot bunga bergoyang di tepi balkon. Kalimat mana yang benar?",
-    "sub": "Jangan tertukar antara dugaan visual langsung 「V-ます + そうです」 dan kabar berita 「V-辞書形 + そうです」.",
+    "sub": "Jangan tertukar antara dugaan visual langsung 「V-ます + そうです」 dan kabar berita 「V-辞書形[じしょけい] + そうです」.",
     "options": [
       {
         "jp": "今[いま]にも 花[はな]の 鉢[はち]が 落[お]ちるそうです。",
@@ -3942,7 +3942,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 2,
     "explain": "Pengamatan visual langsung kejadian yang hampir terjadi (apalagi bersama 「今[いま]にも」) wajib memakai akar 「V-ます + そうです」: 「落[お]ちそうです」.",
-    "quickAnswer": "Melihat pot bergoyang langsung (+ 今にも) → V-ます + そうです = 落ちそうです.",
+    "quickAnswer": "Melihat pot bergoyang langsung (+ 今[いま]にも) → V-ます + そうです = 落[お]ちそうです.",
     "optionExplains": [
       "Salah: 落[お]ちるそうです berarti kabar dari orang lain ('katanya akan jatuh'), bukan melihat langsung.",
       "Salah: 落[お]ちたそうです berarti kabar lampau ('katanya sudah jatuh').",
@@ -3958,7 +3958,7 @@ window.MNN_N4_BANK[43] = [
       1,
       2
     ],
-    "badge": "Bab 43 · Jebakan N4 Sambungan そうです & て来ます",
+    "badge": "Bab 43 · Jebakan N4 Sambungan そうです & て来[き]ます",
     "prompt": "Jebakan JLPT N4: Pilih kalimat yang TIDAK mengandung kesalahan tata bahasa Bab 43!",
     "promptRomaji": "Jebakan JLPT N4: Pilih kalimat yang bebas dari kesalahan tata bahasa Bab 43!",
     "sub": "Periksa aturan penyambungan kata benda / kata sifat sebelum 「～そうです」 serta pola 「V-て 来[き]ます」.",
@@ -3982,7 +3982,7 @@ window.MNN_N4_BANK[43] = [
     ],
     "answer": 0,
     "explain": "Opsi A benar sempurna (V-ます + そうです + V-て 来[き]ます). Opsi B salah karena KS-な tidak memakai さ (harus 親切[しんせつ]そう); Opsi C salah karena Kata Benda (日本人[にほんじん]) tidak bisa ditempeli kesan visual ～そうです; Opsi D salah karena な harus dibuang (大変[たいへん]そうです).",
-    "quickAnswer": "Kesan visual V-ます + そうです + pergi-kembali V-て 来ます adalah pasangan yang benar.",
+    "quickAnswer": "Kesan visual V-ます + そうです + pergi-kembali V-て 来[き]ます adalah pasangan yang benar.",
     "optionExplains": [
       "Benar: 降[ふ]りそうです (dugaan visual) + 取[と]って 来[き]ます (pergi ambil lalu kembali) tepat secara tata bahasa.",
       "Salah: KS-な 親切[しんせつ] tidak memakai sisipan さ (seharusnya 親切[しんせつ]そうです).",

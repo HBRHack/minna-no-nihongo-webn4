@@ -33,9 +33,9 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "いただきます adalah bentuk merendah/hormat (謙譲語[けんじょうご]) dari もらいます saat pembicara menerima sesuatu dari atasan seperti 学長[がくちょう] (Rektor).",
-    "quickAnswer": "Menerima dari atasan (学長から) memakai いただきました (bentuk hormat もらいます).",
+    "quickAnswer": "Menerima dari atasan (学長[がくちょう]から) memakai いただきました (bentuk hormat もらいます).",
     "optionExplains": [
-      "Benar: いただきました adalah bentuk merendah (謙譲語) dari もらいます saat menerima dari atasan seperti 学長[がくちょう] (rektor).",
+      "Benar: いただきました adalah bentuk merendah (謙譲語[けんじょうご]) dari もらいます saat menerima dari atasan seperti 学長[がくちょう] (rektor).",
       "Salah: くださいました dipakai jika pemberinya menjadi subjek (学長[がくちょう]が), bukan ditandai から.",
       "Salah: やりました berarti memberi ke bawahan, anak, hewan, atau tanaman — arah dan tingkat kesopanannya salah.",
       "Salah: 上[あ]げました berarti memberi kepada orang setara (atau menaikkan), bukan menerima dari atasan."
@@ -73,11 +73,11 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "くださいます adalah bentuk hormat (尊敬語[そんけいご]) dari くれます, dipakai ketika subjek pemberinya adalah atasan (社長[しゃちょう]).",
-    "quickAnswer": "Atasan sebagai subjek pemberi (社長が) memakai くださいました (bentuk hormat くれます).",
+    "quickAnswer": "Atasan sebagai subjek pemberi (社長[しゃちょう]が) memakai くださいました (bentuk hormat くれます).",
     "optionExplains": [
       "Salah: いただきました menuntut penerimanya (わたし/社員[しゃいん]) sebagai subjek, sedangkan di sini subjeknya 社長[しゃちょう]が.",
       "Salah: やりました dipakai saat kita memberi ke bawahan/anak/hewan, tidak bisa dipakai untuk 社長[しゃちょう] yang memberi.",
-      "Benar: くださいました adalah bentuk hormat (尊敬語) dari くれます ketika subjek pemberinya atasan (社長[しゃちょう]が) kepada kita.",
+      "Benar: くださいました adalah bentuk hormat (尊敬語[そんけいご]) dari くれます ketika subjek pemberinya atasan (社長[しゃちょう]が) kepada kita.",
       "Salah: 下[さ]げました berarti 'menurunkan' (suhu/suara/harga), bukan memberi barang."
     ]
   },
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "やります dipakai saat memberi kepada anak kecil, bawahan, hewan peliharaan, atau menyiram tanaman seperti 花[はな] dan バラ.",
-    "quickAnswer": "Menyiram tanaman (バラに 水を) wajib memakai やります.",
+    "quickAnswer": "Menyiram tanaman (バラに 水[みず]を) wajib memakai やります.",
     "optionExplains": [
       "Salah: いただきます berarti menerima dari atasan, tidak cocok untuk menyiram mawar di taman.",
       "Benar: やります dipakai saat memberi ke bawahan/anak/hewan atau menyiram tanaman (バラに 水[みず]を やります).",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 上げます",
+    "badge": "Bab 41 · Kosakata 上[あ]げます",
     "prompt": "部屋[へや]が 寒[さむ]いので、エアコンの 温度[おんど]を 2度[にど] ＿＿＿＿。",
     "promptRomaji": "Heya ga samui node, eakon no ondo o nido ____.",
     "sub": "Pilih kata kerja transitif Bab 41 yang berarti 'menaikkan' suhu atau level.",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "上[あ]げます berarti 'menaikkan' (suhu, suara, harga). Karena ruangan dingin, suhu AC dinaikkan.",
-    "quickAnswer": "Kamar dingin → menaikkan suhu AC (温度を) memakai 上げます.",
+    "quickAnswer": "Kamar dingin → menaikkan suhu AC (温度[おんど]を) memakai 上[あ]げます.",
     "optionExplains": [
       "Salah: 下[さ]げます berarti menurunkan/mengecilkan; jika ruangan dingin, suhu AC tidak diturunkan.",
       "Salah: やります berarti memberi ke bawahan/hewan/tanaman, bukan menaikkan angka suhu.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 下げます",
+    "badge": "Bab 41 · Kosakata 下[さ]げます",
     "prompt": "テレビの 音[おと]が 大[おお]きすぎますから、もう少し ＿＿＿＿ ください。",
     "promptRomaji": "Terebi no oto ga ookisugimasu kara, mou sukoshi ____ kudasai.",
     "sub": "Pilih kata kerja Bab 41 yang berarti 'menurunkan' atau mengecilkan volume.",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "下[さ]げます adalah lawan kata dari 上[あ]げます, berarti 'menurunkan' volume suara, suhu, atau harga.",
-    "quickAnswer": "Suara TV terlalu keras → mengecilkan/menurunkan volume memakai 下げて ください.",
+    "quickAnswer": "Suara TV terlalu keras → mengecilkan/menurunkan volume memakai 下[さ]げて ください.",
     "optionExplains": [
       "Salah: 上[あ]げて berarti menaikkan; suara TV sudah terlalu keras sehingga tidak dinaikkan lagi.",
       "Benar: 下[さ]げます (bentuk て: 下[さ]げて) berarti menurunkan volume suara, suhu, atau harga.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 親切にします",
+    "badge": "Bab 41 · Kosakata 親切[しんせつ]にします",
     "prompt": "困[こま]って いる お 年寄[としよ]りに ＿＿＿＿ ことが 大切[たいせつ]です。",
     "promptRomaji": "Komatte iru o-toshiyori ni ____ koto ga taisetsu desu.",
     "sub": "Pilih ungkapan Bab 41 yang berarti 'berbuat baik / bersikap ramah kepada'.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "「[orang] に 親切[しんせつ]にします」 berarti bersikap ramah dan berbuat baik kepada orang tersebut.",
-    "quickAnswer": "Berbuat baik/ramah kepada orang lain memakai pola 「Nに 親切にします」.",
+    "quickAnswer": "Berbuat baik/ramah kepada orang lain memakai pola 「Nに 親切[しんせつ]にします」.",
     "optionExplains": [
       "Salah: 珍[めずら]しくする berarti membuat jadi langka/aneh, tidak cocok untuk sikap kepada lansia.",
       "Salah: かわいそうにする berarti membuat orang lain tampak kasihan/menderita, berlawanan makna.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 珍しい",
+    "badge": "Bab 41 · Kosakata 珍[めずら]しい",
     "prompt": "北海道[ほっかいどう]の お 土産[みやげ]に、あまり 見[み]た ことが ない ＿＿＿＿ お 菓子[かし]を もらいました。",
     "promptRomaji": "Hokkaidou no o-miyage ni, amari mita koto ga nai ____ o-kashi o moraimashita.",
     "sub": "Pilih kata sifat-い Bab 41 yang berarti 'langka / unik / jarang ditemui'.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "珍[めずら]しい berarti 'langka, unik, jarang ditemukan', cocok dengan keterangan あまり 見[み]た ことが ない.",
-    "quickAnswer": "Jarang dilihat (あまり 見たことがない) → kue yang langka/unik memakai 珍しい.",
+    "quickAnswer": "Jarang dilihat (あまり 見[み]たことがない) → kue yang langka/unik memakai 珍[めずら]しい.",
     "optionExplains": [
       "Salah: かわいい berarti lucu/imut, tidak secara khusus menjelaskan hal yang jarang dilihat.",
       "Salah: 親切[しんせつ]な berarti ramah/baik hati (sifat orang), tidak dipakai untuk rasa/jenis kue.",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata お祝い",
+    "badge": "Bab 41 · Kosakata お祝[いわ]い",
     "prompt": "大学[だいがく]に 合格[ごうかく]した いとこに、万年筆[まんねんひつ]を ＿＿＿＿ に あげました。",
     "promptRomaji": "Daigaku ni goukaku shita itoko ni, mannenhitsu o ____ ni agemashita.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'hadiah ucapan selamat / perayaan'.",
@@ -353,7 +353,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "お 祝[いわ]い berarti perayaan atau hadiah ucapan selamat (kelulusan, pernikahan, kelahiran). Jangan tertukar dengan お 見舞[みま]い (besuk sakit).",
-    "quickAnswer": "Hadiah ucapan selamat kelulusan memakai kata benda 「お祝い」.",
+    "quickAnswer": "Hadiah ucapan selamat kelulusan memakai kata benda 「お祝[いわ]い」.",
     "optionExplains": [
       "Salah: お見舞[みま]い dipakai untuk menjenguk orang sakit atau terkena musibah, bukan lulus kuliah.",
       "Salah: お年玉[としだま] adalah uang angpao khusus Tahun Baru untuk anak-anak.",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata お年玉",
+    "badge": "Bab 41 · Kosakata お年玉[としだま]",
     "prompt": "お 正月[しょうがつ]に 祖父[そふ]と 祖母[そぼ]から ＿＿＿＿ を もらって、子[こ]どもたちは 大喜[おおよろこ]びでした。",
     "promptRomaji": "O-shougatsu ni sofu to sobo kara ____ o moratte, kodomotachi wa ooyorokobi deshita.",
     "sub": "Pilih istilah Bab 41 untuk uang hadiah Tahun Baru yang diberikan kepada anak-anak.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "お 年玉[としだま] adalah tradisi pemberian uang Tahun Baru Jepang (semacam angpao) dari orang dewasa kepada anak-anak.",
-    "quickAnswer": "Uang hadiah Tahun Baru (お正月) dari kakek-nenek untuk anak disebut お年玉.",
+    "quickAnswer": "Uang hadiah Tahun Baru (お正月[しょうがつ]) dari kakek-nenek untuk anak disebut お年玉[としだま].",
     "optionExplains": [
       "Benar: お年玉[としだま] adalah uang hadiah Tahun Baru dari orang dewasa kepada anak-anak.",
       "Salah: お見舞[みま]い adalah bingkisan atau kunjungan menjenguk orang sakit.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata お見舞い",
+    "badge": "Bab 41 · Kosakata お見舞[みま]い",
     "prompt": "入院[にゅういん]して いる 部長[ぶちょう]の ＿＿＿＿ に、きれいな 花[はな]を 持[も]って 行[い]きました。",
     "promptRomaji": "Nyuuin shite iru buchou no ____ ni, kirei na hana o motte ikimashita.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'menjenguk orang sakit / bingkisan besuk'.",
@@ -433,7 +433,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "お 見舞[みま]い digunakan khusus untuk menjenguk orang sakit atau memberi bingkisan/simpati saat ada musibah.",
-    "quickAnswer": "Menjenguk orang dirawat di RS (入院している) memakai 「お見舞い」.",
+    "quickAnswer": "Menjenguk orang dirawat di RS (入院[にゅういん]している) memakai 「お見舞[みま]い」.",
     "optionExplains": [
       "Salah: お祝[いわ]い dipakai untuk kabar gembira/perayaan, bukan untuk orang yang sedang dirawat sakit.",
       "Salah: お年玉[としだま] adalah uang hadiah Tahun Baru untuk anak-anak.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 興味",
+    "badge": "Bab 41 · Kosakata 興味[きょうみ]",
     "prompt": "わたしは 昔[むかし]から 日本[にほん]の 歴史[れきし]や 文化[ぶんか]に ＿＿＿＿ が あります。",
     "promptRomaji": "Watashi wa mukashi kara Nihon no rekishi ya bunka ni ____ ga arimasu.",
     "sub": "Pilih kata benda Bab 41 yang berpasangan dengan 「～に ・・・が あります」 untuk menyatakan minat.",
@@ -473,7 +473,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "「[hal] に 興味[きょうみ]が あります」 berarti 'memiliki minat/ketertarikan terhadap [hal]'.",
-    "quickAnswer": "Memiliki ketertarikan pada sesuatu memakai pola 「～に 興味が あります」.",
+    "quickAnswer": "Memiliki ketertarikan pada sesuatu memakai pola 「～に 興味[きょうみ]が あります」.",
     "optionExplains": [
       "Salah: 情報[じょうほう] berarti informasi; minat/ketertarikan terhadap sejarah memakai 興味[きょうみ].",
       "Benar: 「歴史[れきし]や 文化[ぶんか]に 興味[きょうみ]が あります」 berarti memiliki minat pada sejarah dan budaya.",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 情報",
+    "badge": "Bab 41 · Kosakata 情報[じょうほう]",
     "prompt": "インターネットで 旅行先[りょこうさき]の 天気[てんき]や ホテルの ＿＿＿＿ を 調[しら]べます。",
     "promptRomaji": "Intaanetto de ryokousaki no tenki ya hoteru no ____ o shirabemasu.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'informasi'.",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "情報[じょうほう] berarti 'informasi' (misalnya informasi wisata, berita, atau data di internet).",
-    "quickAnswer": "Mencari data cuaca dan hotel di internet memakai kata 「情報」 (informasi).",
+    "quickAnswer": "Mencari data cuaca dan hotel di internet memakai kata 「情報[じょうほう]」 (informasi).",
     "optionExplains": [
       "Salah: 文法[ぶんぽう] berarti tata bahasa, bukan informasi cuaca tujuan wisata.",
       "Salah: 発音[はつおん] berarti pelafalan/pengucapan bunyi bahasa.",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 文法",
+    "badge": "Bab 41 · Kosakata 文法[ぶんぽう]",
     "prompt": "N4の 試験[しけん]の ために、漢字[かんじ]だけでなく 助詞[じょし]や ＿＿＿＿ も 復習[ふくしゅう]します。",
     "promptRomaji": "N4 no shiken no tame ni, kanji dake de naku joshi ya ____ mo fukushuu shimasu.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'tata bahasa'.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "文法[ぶんぽう] berarti 'tata bahasa' (文[ぶん] = kalimat, 法[ほう] = aturan).",
-    "quickAnswer": "Selain kanji dan partikel (助詞), mengulas tata bahasa memakai 「文法」.",
+    "quickAnswer": "Selain kanji dan partikel (助詞[じょし]), mengulas tata bahasa memakai 「文法[ぶんぽう]」.",
     "optionExplains": [
       "Salah: 発音[はつおん] berarti pelafalan lisan, sedangkan ujian tulis N4 menguji partikel dan tata bahasa.",
       "Benar: 文法[ぶんぽう] berarti tata bahasa, pasangan alami dari 漢字[かんじ] dan 助詞[じょし] dalam persiapan ujian.",
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 発音",
+    "badge": "Bab 41 · Kosakata 発音[はつおん]",
     "prompt": "CDを よく 聞[き]いて、日本語[にほんご]の きれいな ＿＿＿＿ を 練習[れんしゅう]して います。",
     "promptRomaji": "CD o yoku kiite, Nihongo no kirei na ____ o renshuu shite imasu.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'pelafalan / pengucapan'.",
@@ -593,7 +593,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "発音[はつおん] berarti 'pelafalan / pengucapan' suara kata dalam bahasa.",
-    "quickAnswer": "Mendengarkan CD untuk melatih pelafalan bahasa Jepang memakai 「発音」.",
+    "quickAnswer": "Mendengarkan CD untuk melatih pelafalan bahasa Jepang memakai 「発音[はつおん]」.",
     "optionExplains": [
       "Salah: 文法[ぶんぽう] berarti tata bahasa (aturan kalimat), bukan pelafalan bunyi dari CD.",
       "Salah: 情報[じょうほう] berarti informasi, tidak berpasangan dengan きれいな ～ を 練習[れんしゅう]します.",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 猿",
+    "badge": "Bab 41 · Kosakata 猿[さる]",
     "prompt": "冬[ふゆ]に 温泉[おんせん]に 入[はい]る ＿＿＿＿ の 写真[しゃしん]は、外国[がいこく]の 人[ひと]にも 人気[にんき]が あります。",
     "promptRomaji": "Fuyu ni onsen ni hairu ____ no shashin wa, gaikoku no hito ni mo ninki ga arimasu.",
     "sub": "Pilih nama hewan pada daftar kosakata Bab 41 yang berarti 'monyet'.",
@@ -633,7 +633,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "猿[さる] berarti 'monyet'. Monyet salju Jepang yang berendam di onsen Nagano terkenal di seluruh dunia.",
-    "quickAnswer": "Hewan khas yang berendam di onsen saat musim dingin adalah 猿 (monyet).",
+    "quickAnswer": "Hewan khas yang berendam di onsen saat musim dingin adalah 猿[さる] (monyet).",
     "optionExplains": [
       "Benar: 猿[さる] berarti 'monyet' (dalam kosakata Bab 41, terkenal foto monyet salju berendam di onsen).",
       "Salah: えさ berarti pakan hewan, bukan nama hewan yang masuk ke onsen.",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 絵本",
+    "badge": "Bab 41 · Kosakata 絵本[えほん]",
     "prompt": "毎晩[まいばん] 寝[ね]る 前[まえ]に、まだ 字[じ]が 読[よ]めない 娘[むすめ]に ＿＿＿＿ を 読[よ]んで やります。",
     "promptRomaji": "Maiban neru mae ni, mada ji ga yomenai musume ni ____ o yonde yarimasu.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'buku bergambar' untuk anak.",
@@ -753,10 +753,10 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "絵本[えほん] (絵[え] = gambar + 本[ほん] = buku) adalah buku bergambar untuk anak-anak.",
-    "quickAnswer": "Buku bergambar yang dibacakan untuk anak sebelum tidur adalah 「絵本」.",
+    "quickAnswer": "Buku bergambar yang dibacakan untuk anak sebelum tidur adalah 「絵本[えほん]」.",
     "optionExplains": [
       "Salah: 絵[え]はがき berarti kartu pos bergambar (untuk dikirim), bukan buku cerita anak.",
-      "Benar: 絵本[えほん] (絵=gambar + 本=buku) berarti buku bergambar khusus anak-anak.",
+      "Benar: 絵本[えほん] (絵[え]=gambar + 本[ほん]=buku) berarti buku bergambar khusus anak-anak.",
       "Salah: おもちゃ berarti mainan, tidak cocok dengan kata kerja 読[よ]んで やります (membacakan).",
       "Salah: ハンカチ berarti saputangan."
     ]
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 絵はがき",
+    "badge": "Bab 41 · Kosakata 絵[え]はがき",
     "prompt": "京都[きょうと]へ 旅行[りょこう]した とき、きれいな お 寺[てら]の ＿＿＿＿ を 買[か]って 友[とも]だちに 送[おく]りました。",
     "promptRomaji": "Kyouto e ryokou shita toki, kirei na o-tera no ____ o katte tomodachi ni okurimashita.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'kartu pos bergambar'.",
@@ -793,7 +793,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "絵[え]はがき berarti 'kartu pos bergambar', sering dibeli sebagai suvenir wisata atau dikirim sebagai ucapan selamat.",
-    "quickAnswer": "Kartu pos bergambar kuil yang dibeli saat wisata dan dikirim ke teman adalah 絵はがき.",
+    "quickAnswer": "Kartu pos bergambar kuil yang dibeli saat wisata dan dikirim ke teman adalah 絵[え]はがき.",
     "optionExplains": [
       "Salah: 絵本[えほん] adalah buku bergambar anak-anak, bukan kartu pos suvenir.",
       "Salah: お見舞[みま]い berarti kunjungan/bingkisan besuk orang sakit.",
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 靴下",
+    "badge": "Bab 41 · Kosakata 靴下[くつした]",
     "prompt": "靴[くつ]を はく 前[まえ]に、あたたかい ウールの ＿＿＿＿ を はきました。",
     "promptRomaji": "Kutsu o haku mae ni, atatakai uuru no ____ o hakimashita.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'kaus kaki'.",
@@ -913,7 +913,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "靴下[くつした] (靴[くつ] = sepatu + 下[した] = bawah) berarti 'kaus kaki', dan memakai kata kerja はきます.",
-    "quickAnswer": "Kaus kaki dari wol yang dipakai sebelum memakai sepatu (はきます) adalah 靴下.",
+    "quickAnswer": "Kaus kaki dari wol yang dipakai sebelum memakai sepatu (はきます) adalah 靴下[くつした].",
     "optionExplains": [
       "Salah: 手袋[てぶくろ] adalah sarung tangan (memakai kata kerja します/はめます, bukan dipakai sebelum sepatu).",
       "Salah: ハンカチ adalah saputangan, tidak memakai kata kerja はきます.",
@@ -929,7 +929,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 手袋",
+    "badge": "Bab 41 · Kosakata 手袋[てぶくろ]",
     "prompt": "雪[ゆき]が 降[ふ]って 手[て]が とても 冷[つめ]たいので、＿＿＿＿ を して 出[で]かけます。",
     "promptRomaji": "Yuki ga futte te ga totemo tsumetai node, ____ o shite dekakemasu.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'sarung tangan'.",
@@ -953,7 +953,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "手袋[てぶくろ] (手[て] = tangan + 袋[ふくろ] = kantong/sarung) berarti 'sarung tangan'.",
-    "quickAnswer": "Sarung tangan agar tangan tidak kedinginan saat bersalju adalah 手袋.",
+    "quickAnswer": "Sarung tangan agar tangan tidak kedinginan saat bersalju adalah 手袋[てぶくろ].",
     "optionExplains": [
       "Salah: 靴下[くつした] adalah kaus kaki untuk menghangatkan kaki, bukan tangan.",
       "Salah: ハンカチ adalah saputangan untuk mengelap, tidak dipakai agar tangan tetap hangat.",
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 幼稚園",
+    "badge": "Bab 41 · Kosakata 幼稚園[ようちえん]",
     "prompt": "4歳[よんさい]の 娘[むすめ]は 毎朝[まいあさ] バスに 乗[の]って 近[ちか]くの ＿＿＿＿ へ 通[かよ]って います。",
     "promptRomaji": "Yonsai no musume wa maiasa basu ni notte chikaku no ____ e kayotte imasu.",
     "sub": "Pilih nama lembaga pendidikan Bab 41 yang berarti 'taman kanak-kanak (TK)'.",
@@ -993,7 +993,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "幼稚園[ようちえん] adalah 'taman kanak-kanak (TK)' untuk anak usia prasekolah (sekitar 3–6 tahun).",
-    "quickAnswer": "Sekolah untuk anak berusia 4 tahun adalah 幼稚園 (taman kanak-kanak).",
+    "quickAnswer": "Sekolah untuk anak berusia 4 tahun adalah 幼稚園[ようちえん] (taman kanak-kanak).",
     "optionExplains": [
       "Salah: 管理人[かんりにん] adalah pengelola/penjaga gedung apartemen, bukan tempat sekolah.",
       "Salah: お宅[たく] adalah rumah orang lain, tidak cocok untuk anak naik bus berangkat sekolah tiap pagi.",
@@ -1009,7 +1009,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 暖房",
+    "badge": "Bab 41 · Kosakata 暖房[だんぼう]",
     "prompt": "冬[ふゆ]に なって 部屋[へや]が 寒[さむ]く なりましたから、＿＿＿＿ を つけましょう。",
     "promptRomaji": "Fuyu ni natte heya ga samuku narimashita kara, ____ o tsukemashou.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'pemanas ruangan' (lawan dari 冷房[れいぼう]).",
@@ -1033,7 +1033,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "暖房[だんぼう] adalah pemanas ruangan untuk musim dingin, sedangkan 冷房[れいぼう] adalah pendingin ruangan (AC) untuk musim panas.",
-    "quickAnswer": "Kamar dingin saat musim dingin → menyalakan pemanas ruangan 暖房.",
+    "quickAnswer": "Kamar dingin saat musim dingin → menyalakan pemanas ruangan 暖房[だんぼう].",
     "optionExplains": [
       "Salah: 冷房[れいぼう] adalah pendingin ruangan (AC dingin), tidak dinyalakan saat ruangan sudah dingin.",
       "Benar: 暖房[だんぼう] berarti pemanas ruangan (heater) yang dinyalakan di musim dingin.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 温度 & 冷房",
+    "badge": "Bab 41 · Kosakata 温度[おんど] & 冷房[れいぼう]",
     "prompt": "夏[なつ]は 冷房[れいぼう]の ＿＿＿＿ を 下[さ]げすぎない ほうが 体[からだ]に いいです。",
     "promptRomaji": "Natsu wa reibou no ____ o sagesuginai hou ga karada ni ii desu.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'suhu / temperatur' ruangan atau AC pendingin.",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "温度[おんど] berarti 'suhu/temperatur', dan 冷房[れいぼう] adalah pendingin ruangan (AC). Mengatur 冷房[れいぼう]の 温度[おんど] berarti mengatur suhu AC.",
-    "quickAnswer": "Mengatur tingkat dingin AC (冷房の ～ を 下げすぎない) memakai kata 温度 (suhu).",
+    "quickAnswer": "Mengatur tingkat dingin AC (冷房[れいぼう]の ～ を 下[さ]げすぎない) memakai kata 温度[おんど] (suhu).",
     "optionExplains": [
       "Salah: 情報[じょうほう] berarti informasi, tidak bisa 'diturunkan' pada AC.",
       "Salah: 文法[ぶんぽう] berarti tata bahasa.",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 祖父・祖母",
+    "badge": "Bab 41 · Kosakata 祖父[そふ]・祖母[そぼ]",
     "prompt": "わたしの 父[ちち]の 父[ちち]は ＿＿＿＿ で、父[ちち]の 母[はは]は 祖母[そぼ]です。",
     "promptRomaji": "Watashi no chichi no chichi wa ____ de, chichi no haha wa sobo desu.",
     "sub": "Pilih istilah merendah Bab 41 untuk 'kakek saya' (berpasangan dengan 祖母[そぼ]).",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "祖父[そふ] (kakek saya) dan 祖母[そぼ] (nenek saya) dipakai saat menyebut kakek-nenek sendiri kepada orang luar.",
-    "quickAnswer": "Ayah dari ayah saya (kakek sendiri) disebut 祖父.",
+    "quickAnswer": "Ayah dari ayah saya (kakek sendiri) disebut 祖父[そふ].",
     "optionExplains": [
       "Benar: 祖父[そふ] adalah sebutan untuk kakek sendiri (berpasangan dengan 祖母[そぼ] untuk nenek sendiri).",
       "Salah: 孫[まご] berarti cucu, kebalikan generasi dari orang tua ayah.",
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 孫",
+    "badge": "Bab 41 · Kosakata 孫[まご]",
     "prompt": "来月[らいげつ] 息子[むすこ]に 赤[あか]ちゃんが 生[う]まれるので、両親[りょうしん]は 初[はじ]めての ＿＿＿＿ を 楽[たの]しみに して います。",
     "promptRomaji": "Raigetsu musuko ni akachan ga umareru node, ryoushin wa hajimete no ____ o tanoshimi ni shite imasu.",
     "sub": "Pilih istilah keluarga Bab 41 yang berarti 'cucu'.",
@@ -1153,7 +1153,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "孫[まご] berarti 'cucu' (anak dari putra/putri kita, atau bagi orang tua kita).",
-    "quickAnswer": "Anak dari putra kita (bagi orang tua kita) disebut 孫 (cucu).",
+    "quickAnswer": "Anak dari putra kita (bagi orang tua kita) disebut 孫[まご] (cucu).",
     "optionExplains": [
       "Salah: 祖父[そふ] berarti kakek, bukan bayi yang baru akan lahir dari putra kita.",
       "Salah: 祖母[そぼ] berarti nenek.",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "おば berarti 'bibi' (saudara perempuan ayah/ibu), sedangkan おじ berarti 'paman' (saudara laki-laki ayah/ibu).",
-    "quickAnswer": "Adik perempuan ayah (父の 妹) disebut おば (bibi).",
+    "quickAnswer": "Adik perempuan ayah (父[ちち]の 妹[いもうと]) disebut おば (bibi).",
     "optionExplains": [
       "Salah: おじ berarti paman (saudara laki-laki ayah/ibu), sedangkan di kalimat adalah 父[ちち]の 妹[いもうと] (perempuan).",
       "Salah: 祖母[そぼ] berarti nenek (ibu dari ayah/ibu).",
@@ -1209,7 +1209,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata 管理人",
+    "badge": "Bab 41 · Kosakata 管理人[かんりにん]",
     "prompt": "マンションの 鍵[かぎ]を なくした とき、1階[いっかい]に いる ＿＿＿＿ に 相談[そうだん]しました。",
     "promptRomaji": "Manshon no kagi o nakushita toki, ikkai ni iru ____ ni soudan shimashita.",
     "sub": "Pilih kata benda Bab 41 yang berarti 'pengelola / penjaga gedung apartemen'.",
@@ -1233,7 +1233,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "管理人[かんりにん] berarti 'pengelola atau penjaga gedung/apartemen' yang bertugas mengurus keamanan dan fasilitas gedung.",
-    "quickAnswer": "Petugas di lantai 1 apartemen yang dihubungi saat kunci hilang adalah 管理人.",
+    "quickAnswer": "Petugas di lantai 1 apartemen yang dihubungi saat kunci hilang adalah 管理人[かんりにん].",
     "optionExplains": [
       "Benar: 管理人[かんりにん] berarti pengelola/penjaga gedung apartemen yang mengurus keamanan dan kunci.",
       "Salah: 祖父[そふ] berarti kakek sendiri, bukan petugas apartemen.",
@@ -1249,7 +1249,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata この間",
+    "badge": "Bab 41 · Kosakata この間[ま]",
     "prompt": "＿＿＿＿ は ごちそうして いただき、本当[ほんとう]に ありがとう ございました。",
     "promptRomaji": "____ wa gochisou shite itadaki, hontou ni arigatou gozaimashita.",
     "sub": "Pilih ungkapan waktu Bab 41 yang berarti 'baru-baru ini / beberapa hari yang lalu'.",
@@ -1273,7 +1273,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "この 間[あいだ] berarti 'baru-baru ini / tempo hari', sangat sering dipakai untuk berterima kasih atau mengucapkan selamat atas kejadian beberapa hari lalu.",
-    "quickAnswer": "Ungkapan waktu 'beberapa hari lalu / tempo hari' saat berterima kasih adalah この間.",
+    "quickAnswer": "Ungkapan waktu 'beberapa hari lalu / tempo hari' saat berterima kasih adalah この間[ま].",
     "optionExplains": [
       "Salah: ひとこと berarti sepatah kata, tidak cocok dengan partikel は untuk merujuk waktu jamuan lalu.",
       "Salah: お宅[たく] berarti rumah orang lain.",
@@ -1329,7 +1329,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata お宅",
+    "badge": "Bab 41 · Kosakata お宅[たく]",
     "prompt": "日曜日[にちようび]の 午後[ごご]、佐藤[さとう]先生[せんせい]の ＿＿＿＿ へ お 邪魔[じゃま]しました。",
     "promptRomaji": "Nichiyoubi no gogo, Satou-sensei no ____ e o-jama shimashita.",
     "sub": "Pilih kata benda sopan Bab 41 untuk menyebut 'rumah / kediaman' orang lain.",
@@ -1353,7 +1353,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "お 宅[たく] adalah sebutan sopan untuk rumah/kediaman lawan bicara atau pihak lain (tidak dipakai untuk rumah sendiri).",
-    "quickAnswer": "Rumah guru/orang lain yang kita kunjungi (お邪魔しました) disebut お宅.",
+    "quickAnswer": "Rumah guru/orang lain yang kita kunjungi (お邪魔[じゃま]しました) disebut お宅[たく].",
     "optionExplains": [
       "Salah: お祝[いわ]い berarti ucapan/hadiah selamat, bukan tempat yang dikunjungi dengan へ お邪魔[じゃま]しました.",
       "Salah: お年玉[としだま] berarti uang Tahun Baru untuk anak-anak.",
@@ -1369,7 +1369,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kosakata どうぞお幸せに",
+    "badge": "Bab 41 · Kosakata どうぞお幸[しあわ]せに",
     "prompt": "結婚[けっこん]する 友[とも]だちへの カードに、「ご 結婚[けっこん] おめでとう ございます。＿＿＿＿。」と 書[か]きました。",
     "promptRomaji": "Kekkon suru tomodachi e no kaado ni, \"Go-kekkon omedetou gozaimasu. ____.\" to kakimashita.",
     "sub": "Pilih ucapan selamat pernikahan Bab 41 yang berarti 'semoga berbahagia selalu'.",
@@ -1393,7 +1393,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "「どうぞ お 幸[しあわ]せに」 adalah ungkapan standar dalam bahasa Jepang untuk mendoakan kebahagiaan pasangan yang menikah.",
-    "quickAnswer": "Doa penutup pada kartu ucapan pernikahan adalah 「どうぞ お幸せに」.",
+    "quickAnswer": "Doa penutup pada kartu ucapan pernikahan adalah 「どうぞ お幸[しあわ]せに」.",
     "optionExplains": [
       "Salah: お気持[きも]ちだけで 十分[じゅうぶん]です dipakai untuk menolak hadiah dengan sopan, bukan doa pernikahan.",
       "Benar: 「どうぞ お幸[しあわ]せに」 berarti 'semoga berbahagia selalu' untuk pasangan pengantin.",
@@ -1433,7 +1433,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Jika subjek penerima adalah わたし dan pemberinya atasan (部長[ぶちょう]に／から), gunakan いただきました.",
-    "quickAnswer": "Subjek penerima わたし + pemberi 部長に → predikat hormat いただきました.",
+    "quickAnswer": "Subjek penerima わたし + pemberi 部長[ぶちょう]に → predikat hormat いただきました.",
     "optionExplains": [
       "Salah: くださいました menuntut pemberi (部長[ぶちょう]) sebagai subjek dengan が/は, bukan わたしは 部長[ぶちょう]に.",
       "Benar: Dengan subjek penerima わたしは dan pemberi atasan 部長[ぶちょう]に, wajib memakai いただきました.",
@@ -1473,7 +1473,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Karena subjek kalimat adalah atasan (学長[がくちょう]が) yang memberi kepada わたしに, wajib memakai くださいました.",
-    "quickAnswer": "Subjek pemberi atasan (学長が) kepada saya (わたしに) → wajib くださいました.",
+    "quickAnswer": "Subjek pemberi atasan (学長[がくちょう]が) kepada saya (わたしに) → wajib くださいました.",
     "optionExplains": [
       "Salah: いただきました memakai penerima (わたしは) sebagai subjek dan pemberi memakai に/から, bukan 学長[がくちょう]が.",
       "Benar: くださいました dipakai ketika subjek kalimat adalah atasan (学長[がくちょう]が) yang memberi kepada kita.",
@@ -1513,7 +1513,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Memberi kepada adik atau anak kecil menggunakan やります (bukan さしあげます yang hanya untuk atasan).",
-    "quickAnswer": "Memberi kepada adik kecil (小さい 弟に) memakai やりました.",
+    "quickAnswer": "Memberi kepada adik kecil (小[ちい]さい 弟[おとうと]に) memakai やりました.",
     "optionExplains": [
       "Salah: いただきました berarti menerima dari atasan, bukan memberi kepada adik.",
       "Salah: くださいました berarti atasan memberi kepada kita.",
@@ -1553,7 +1553,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Penanda から pada pemberi (先生[せんせい]から) menandakan subjek kalimat adalah penerima yang tersembunyi (わたしは), sehingga predikatnya いただきました.",
-    "quickAnswer": "Pemberi ditandai から (林先生から) dan subjek わたし tersirat → いただきました.",
+    "quickAnswer": "Pemberi ditandai から (林[はやし]先生[せんせい]から) dan subjek わたし tersirat → いただきました.",
     "optionExplains": [
       "Salah: くださいました menuntut 先生[せんせい]が (subjek), bukan 先生[せんせい]から.",
       "Salah: やりました berarti memberi ke bawah, berlawanan dengan 先生[せんせい]から.",
@@ -1593,7 +1593,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "課長[かちょう]は わたしに ~ berarti Pak Kepala Seksi memberi kepada saya, sehingga kata kerjanya harus くださいました.",
-    "quickAnswer": "Topik pemberi atasan (課長は わたしに) → kata kerja hormat くださいました.",
+    "quickAnswer": "Topik pemberi atasan (課長[かちょう]は わたしに) → kata kerja hormat くださいました.",
     "optionExplains": [
       "Benar: 課長[かちょう]は adalah pemberi (atasan) dan わたしに adalah penerima, sehingga predikatnya くださいました.",
       "Salah: いただきました terbalik perannya — jika predikatnya いただきました, kalimatnya harus わたしは 課長[かちょう]に.",
@@ -1713,7 +1713,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Karena ada 奥[おく]さんから (dari istri Direktur) dan penerimanya adalah pembicara, gunakan いただきました.",
-    "quickAnswer": "Menerima dari orang terhormat (奥さんから) → pakai いただきました.",
+    "quickAnswer": "Menerima dari orang terhormat (奥[おく]さんから) → pakai いただきました.",
     "optionExplains": [
       "Salah: やりました berarti memberi ke bawahan/hewan/tanaman.",
       "Benar: Penanda 奥[おく]さんから (dari istri direktur) menunjukkan pembicara menerima dari pihak terhormat → いただきました.",
@@ -1753,7 +1753,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Adik kecil berada pada posisi ke bawah dari pembicara, sehingga memberi kepada adik menggunakan やりました.",
-    "quickAnswer": "Memberi mainan kepada adik kecil (小さい 妹に) memakai やりました.",
+    "quickAnswer": "Memberi mainan kepada adik kecil (小[ちい]さい 妹[いもうと]に) memakai やりました.",
     "optionExplains": [
       "Salah: くださいました berarti atasan memberi kepada kita.",
       "Salah: いただきました berarti menerima dari atasan.",
@@ -1793,7 +1793,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Pola 「わたしは [atasan] に V-て いただきます」 berarti saya menerima bantuan aksi dari atasan dengan hormat.",
-    "quickAnswer": "Saya menerima bantuan aksi dari guru (わたしは 先生に V-て) → いただきました.",
+    "quickAnswer": "Saya menerima bantuan aksi dari guru (わたしは 先生[せんせい]に V-て) → いただきました.",
     "optionExplains": [
       "Salah: くださいました membutuhkan pemberi bantuan sebagai subjek (先生[せんせい]が), sedangkan di sini subjeknya わたしは.",
       "Salah: やりました berarti saya melakukan sesuatu untuk bawahan/anak/hewan.",
@@ -1833,7 +1833,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Karena subjek pemberi bantuan adalah atasan (山田[やまだ]部長[ぶちょう]が), wajib memakai V-て くださいました.",
-    "quickAnswer": "Atasan sebagai subjek yang membantu mengantar (部長が 送って) → くださいました.",
+    "quickAnswer": "Atasan sebagai subjek yang membantu mengantar (部長[ぶちょう]が 送[おく]って) → くださいました.",
     "optionExplains": [
       "Salah: いただきました tidak bisa bersubjek pemberi bantuan (山田[やまだ]部長[ぶちょう]が).",
       "Benar: Subjek pemberi bantuan adalah atasan (部長[ぶちょう]が), sehingga memakai V-て くださいました.",
@@ -1873,7 +1873,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Melakukan aksi demi anak sendiri atau bawahan menggunakan pola 「V-て やります」.",
-    "quickAnswer": "Saya membantu anak laki-laki sendiri (息子の 練習を 手伝って) → やりました.",
+    "quickAnswer": "Saya membantu anak laki-laki sendiri (息子[むすこ]の 練習[れんしゅう]を 手伝[てつだ]って) → やりました.",
     "optionExplains": [
       "Benar: Melakukan kebaikan/bantuan untuk anak sendiri memakai pola 「V-て やりました」.",
       "Salah: いただきました berarti menerima bantuan dari atasan, bukan saya membantu anak saya.",
@@ -1913,7 +1913,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Subjek kalimat adalah 管理人[かんりにん]さんが (pihak yang lebih tua/dihormati), jadi gunakan V-て くださいました.",
-    "quickAnswer": "Subjek penolong yang lebih tua/dihormati (管理人さんが 手伝って) → くださいました.",
+    "quickAnswer": "Subjek penolong yang lebih tua/dihormati (管理人[かんりにん]さんが 手伝[てつだ]って) → くださいました.",
     "optionExplains": [
       "Salah: いただきました terbalik subjeknya — di sini 管理人[かんりにん]さんが adalah penolong, bukan penerima.",
       "Salah: やりました berarti memberi ke bawah; subjek penolong di sini adalah penjaga apartemen.",
@@ -1953,7 +1953,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「先生[せんせい]に 説明[せつめい]して いただきました」 berarti 'saya dibantu Pak Guru menjelaskan' (penerima = わたし).",
-    "quickAnswer": "Guru yang ditandai に (先生に 説明して) membantu saya → いただきました.",
+    "quickAnswer": "Guru yang ditandai に (先生[せんせい]に 説明[せつめい]して) membantu saya → いただきました.",
     "optionExplains": [
       "Benar: Pemberi bantuan ditandai 先生[せんせい]に dan penerima tersirat adalah わたし, sehingga memakai 説明[せつめい]して いただきました.",
       "Salah: くださいました menuntut 先生[せんせい]が sebagai subjek, bukan 先生[せんせい]に.",
@@ -1993,7 +1993,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Mengajari adik perempuan yang lebih muda menggunakan 「教[おし]えて やりました」.",
-    "quickAnswer": "Saya mengajari adik perempuan (妹に 教えて) → pakai V-て やりました.",
+    "quickAnswer": "Saya mengajari adik perempuan (妹[いもうと]に 教[おし]えて) → pakai V-て やりました.",
     "optionExplains": [
       "Salah: いただきました berarti menerima bantuan dari atasan, padahal subjeknya わたしは yang mengajari adik.",
       "Benar: Mengajari adik perempuan yang lebih muda memakai pola 「V-て やりました」.",
@@ -2033,7 +2033,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Senior di kantor (先輩[せんぱい]が) melakukan aksi datang menjenguk untuk saya, sehingga memakai 来[き]て くださいました.",
-    "quickAnswer": "Senior sebagai subjek yang menjenguk saya (先輩が 来て) → くださいました.",
+    "quickAnswer": "Senior sebagai subjek yang menjenguk saya (先輩[せんぱい]が 来[き]て) → くださいました.",
     "optionExplains": [
       "Salah: いただきました salah karena subjeknya 先輩[せんぱい]が (pihak yang datang menjenguk), bukan わたしは.",
       "Salah: やりました berarti melakukan aksi untuk bawahan/hewan/tanaman.",
@@ -2073,7 +2073,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Subjek penerima adalah わたしは dan pemberinya 店長[てんちょう]に, jadi predikatnya 直[なお]して いただきました.",
-    "quickAnswer": "Subjek saya + penolong atasan (わたしは 店長に 直して) → いただきました.",
+    "quickAnswer": "Subjek saya + penolong atasan (わたしは 店長[てんちょう]に 直[なお]して) → いただきました.",
     "optionExplains": [
       "Salah: くださいました menuntut 店長[てんちょう]が sebagai subjek, sedangkan subjeknya adalah わたしは.",
       "Salah: やりました berarti saya membetulkan untuk bawahan/anak, terbalik arahnya.",
@@ -2113,7 +2113,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Melakukan tindakan perawatan untuk hewan (anjing kecil) memakai 「V-て やりました」.",
-    "quickAnswer": "Mengelap anjing kecil yang basah (小さい いぬを ふいて) → やりました.",
+    "quickAnswer": "Mengelap anjing kecil yang basah (小[ちい]さい いぬを ふいて) → やりました.",
     "optionExplains": [
       "Salah: いただきました berarti menerima bantuan dari atasan.",
       "Salah: くださいました berarti atasan membantu kita.",
@@ -2153,7 +2153,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "課長[かちょう]が adalah subjek atasan yang membantu saya, maka gunakan コピーして くださいました.",
-    "quickAnswer": "Kepala Seksi sebagai subjek yang membantu memfotokopi (課長が) → くださいました.",
+    "quickAnswer": "Kepala Seksi sebagai subjek yang membantu memfotokopi (課長[かちょう]が) → くださいました.",
     "optionExplains": [
       "Salah: いただきました menuntut penerima (わたし) sebagai subjek, bukan 課長[かちょう]が.",
       "Salah: やりました berarti memberi bantuan ke bawah, bukan atasan membantu kita.",
@@ -2193,7 +2193,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Dengan subjek わたしは dan pemberi bantuan 田中[たなか]先生[せんせい]に, gunakan 書[か]いて いただきました.",
-    "quickAnswer": "Saya dibantu guru menuliskan surat (わたしは 先生に 書いて) → いただきました.",
+    "quickAnswer": "Saya dibantu guru menuliskan surat (わたしは 先生[せんせい]に 書[か]いて) → いただきました.",
     "optionExplains": [
       "Salah: くださいました menuntut 田中[たなか]先生[せんせい]が sebagai subjek, bukan わたしは 先生[せんせい]に.",
       "Benar: Subjek わたしは + penolong 田中[たなか]先生[せんせい]に membentuk pola 書[か]いて いただきました.",
@@ -2233,7 +2233,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「V-て くださいませんか」 adalah bentuk permohonan sangat sopan kepada atasan atau orang yang dihormati ('Sudikah Anda...?').",
-    "quickAnswer": "Memohon dengan sangat sopan kepada Rektor (学長) → V-て くださいませんか.",
+    "quickAnswer": "Memohon dengan sangat sopan kepada Rektor (学長[がくちょう]) → V-て くださいませんか.",
     "optionExplains": [
       "Benar: 「V-て くださいませんか」 adalah bentuk permohonan sangat sopan kepada atasan atau orang terhormat.",
       "Salah: やりませんか berarti 'maukah memberi (ke bawah)?', tidak sopan dan salah arti.",
@@ -2313,7 +2313,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Kepada tamu hotel/kantor, gunakan permohonan halus 「V-て くださいませんか」.",
-    "quickAnswer": "Memohon dengan sopan kepada tamu (お客様) → V-て くださいませんか.",
+    "quickAnswer": "Memohon dengan sopan kepada tamu (お客様[きゃくさま]) → V-て くださいませんか.",
     "optionExplains": [
       "Salah: くれませんか adalah ragam akrab/setara, tidak pantas dipakai kepada tamu/pelanggan (お客[きゃく]様[さま]).",
       "Salah: やりませんか berarti memberi ke bawah, salah makna.",
@@ -2353,7 +2353,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「チェックして くださいませんか」 mengungkapkan permintaan sopan kepada atasan (部長[ぶちょう]).",
-    "quickAnswer": "Memohon kepada atasan (部長) mengecek materi rapat → V-て くださいませんか.",
+    "quickAnswer": "Memohon kepada atasan (部長[ぶちょう]) mengecek materi rapat → V-て くださいませんか.",
     "optionExplains": [
       "Benar: 「チェックして くださいませんか」 adalah permohonan hormat yang tepat kepada Kepala Bagian (部長[ぶちょう]).",
       "Salah: やりましたか berarti 'apakah sudah memberi ke bawah?', tidak sesuai konteks permintaan.",
@@ -2393,7 +2393,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "「上[あ]げて くださいませんか」 adalah permintaan halus agar lawan bicara berkenan menaikkan suhu AC.",
-    "quickAnswer": "Memohon dengan halus agar lawan bicara menaikkan suhu AC → 上げて くださいませんか.",
+    "quickAnswer": "Memohon dengan halus agar lawan bicara menaikkan suhu AC → 上[あ]げて くださいませんか.",
     "optionExplains": [
       "Salah: やりましょうか berarti tawaran kepada bawahan/anak/hewan, bukan meminta lawan bicara menaikkan suhu.",
       "Salah: さしあげませんか berarti tawaran dari kita untuk atasan, bukan meminta lawan bicara bertindak.",
@@ -2473,7 +2473,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「聞[き]いて くださいませんか」 adalah cara sopan memohon Pak/Bu Guru mendengarkan pelafalan pidato kita.",
-    "quickAnswer": "Memohon guru mendengarkan pelafalan pidato → 聞いて くださいませんか.",
+    "quickAnswer": "Memohon guru mendengarkan pelafalan pidato → 聞[き]いて くださいませんか.",
     "optionExplains": [
       "Benar: 「聞[き]いて くださいませんか」 adalah cara sopan memohon guru mendengarkan latihan pidato.",
       "Salah: やりませんか berarti memberi ke bawah, salah arah dan tidak sopan.",
@@ -2513,7 +2513,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Memberi makanan ke hewan (猿[さる]) memakai やります → bentuk て menjadi やって (やっては いけません = tidak boleh memberi).",
-    "quickAnswer": "Larangan memberi makan monyet di taman (猿に ～ は いけません) → やって.",
+    "quickAnswer": "Larangan memberi makan monyet di taman (猿[さる]に ～ は いけません) → やって.",
     "optionExplains": [
       "Salah: さしあげて terlalu hormat; tidak dipakai untuk hewan seperti monyet.",
       "Salah: くださって berarti atasan memberi kepada kita, tidak masuk akal untuk larangan memberi makan monyet.",
@@ -2553,7 +2553,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Untuk menyiram bunga (花[はな]に 水[みず]を やる), kata kerjanya やります, sehingga 'orang yang mau menyiramkan untuk saya' adalah やって くれる 人[ひと].",
-    "quickAnswer": "Menyiram bunga (花に 水を) memakai やります → bentuk て menjadi やって.",
+    "quickAnswer": "Menyiram bunga (花[はな]に 水[みず]を) memakai やります → bentuk て menjadi やって.",
     "optionExplains": [
       "Salah: さしあげて tidak dipakai untuk tanaman karena terlalu tinggi tingkat keigonya.",
       "Benar: Menyiram tanaman memakai やります → 「水[みず]を やって くれる 人[ひと]」 berarti orang yang mau menyiramkan.",
@@ -2593,7 +2593,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Jangan memakai さしあげます (untuk atasan) kepada anjing atau tanaman! Gunakan やります untuk hewan dan tumbuhan.",
-    "quickAnswer": "Memberi makan anjing peliharaan (犬に えさを) wajib memakai やります.",
+    "quickAnswer": "Memberi makan anjing peliharaan (犬[いぬ]に えさを) wajib memakai やります.",
     "optionExplains": [
       "Benar: Untuk hewan peliharaan dan tanaman, kata kerja 'memberi' yang benar adalah やります.",
       "Salah: さしあげます khusus untuk atasan/orang yang dihormati, salah fatal bila dipakai untuk anjing.",
@@ -2633,7 +2633,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Pohon dan bunga (木[き]・花[はな]) menggunakan kata kerja やりました saat disiram air.",
-    "quickAnswer": "Menyiram pohon di halaman (庭の木に 水を) memakai やりました.",
+    "quickAnswer": "Menyiram pohon di halaman (庭[にわ]の木[き]に 水[みず]を) memakai やりました.",
     "optionExplains": [
       "Salah: さしあげました tidak boleh dipakai kepada tumbuhan karena merupakan bentuk merendah kepada atasan.",
       "Salah: くださいました berarti atasan memberi kepada kita.",
@@ -2673,7 +2673,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Kakek memberi kepada cucu (posisi lebih muda/bawah dalam keluarga) menggunakan V-て やりました.",
-    "quickAnswer": "Kakek membelikan buku untuk cucu kecil (孫に 買って) → やりました.",
+    "quickAnswer": "Kakek membelikan buku untuk cucu kecil (孫[まご]に 買[か]って) → やりました.",
     "optionExplains": [
       "Salah: いただきました berarti menerima dari atasan, padahal kakek yang membelikan untuk cucu.",
       "Benar: Kakek pihak keluarga pembicara memberi kepada cucu kecil (posisi lebih muda) memakai V-て やりました.",
@@ -2713,7 +2713,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Mawar di kebun memakai やりました (benar). Memberi さしあげます ke ikan mas atau やります ke kepala bagian adalah kesalahan tingkat sopan santun.",
-    "quickAnswer": "Kalimat yang tepat tingkat kesopanannya: 庭の バラに 水を やりました.",
+    "quickAnswer": "Kalimat yang tepat tingkat kesopanannya: 庭[にわ]の バラに 水[みず]を やりました.",
     "optionExplains": [
       "Salah: Ikan mas (金魚[きんぎょ]) tidak boleh diberi kata hormat さしあげました.",
       "Salah: Bunga di taman (花[はな]に) disiram air memakai やりました, bukan いただきました (menerima).",
@@ -2753,7 +2753,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Pada くださいました, si pemberi (先生[せんせい]) adalah SUBJEK kalimat sehingga ditandai が (atau は), sedangkan penerimanya わたし ditandai に.",
-    "quickAnswer": "Pada くださいました, subjek pemberi (先生) ditandai partikel が.",
+    "quickAnswer": "Pada くださいました, subjek pemberi (先生[せんせい]) ditandai partikel が.",
     "optionExplains": [
       "Salah: に menandai penerima, padahal penerima sudah ditandai わたしに dan predikatnya くださいました.",
       "Benar: Dengan predikat くださいました, atasan pemberi (先生[せんせい]) adalah subjek kalimat bertanda が.",
@@ -2793,7 +2793,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Pada いただきました, subjeknya adalah わたしは, sedangkan pihak atasan yang memberi ditandai に (atau から) → 部長[ぶちょう]に いただきました.",
-    "quickAnswer": "Pada いただきました, pemberi (部長) ditandai partikel に (atau から).",
+    "quickAnswer": "Pada いただきました, pemberi (部長[ぶちょう]) ditandai partikel に (atau から).",
     "optionExplains": [
       "Salah: が menjadikan 部長[ぶちょう] subjek kalimat, yang terlarang dengan いただきました (subjeknya sudah わたしは).",
       "Salah: を menandai objek barang, bukan pihak pemberi.",
@@ -2833,7 +2833,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Jika kata kerjanya いただきました, pemberi TIDAK pernah memakai が, melainkan から atau に (社長[しゃちょう]から いただきました).",
-    "quickAnswer": "Predikat いただきました + pemberi 社長 → pakai から (bukan が).",
+    "quickAnswer": "Predikat いただきました + pemberi 社長[しゃちょう] → pakai から (bukan が).",
     "optionExplains": [
       "Benar: Dengan いただきました, subjek penerima (わたしは) tersirat sehingga pemberi (社長[しゃちょう]) memakai から atau に.",
       "Salah: が menjadikan 社長[しゃちょう] subjek pemberi, yang hanya cocok dengan くださいました (bukan いただきました).",
@@ -2873,7 +2873,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Pada 「[atasan] が わたしに V-て くださいました」, penerimanya (わたし) ditandai oleh partikel に.",
-    "quickAnswer": "Pada 「部長が わたし＿ V-て くださいました」, penerima ditandai に.",
+    "quickAnswer": "Pada 「部長[ぶちょう]が わたし＿ V-て くださいました」, penerima ditandai に.",
     "optionExplains": [
       "Salah: が sudah dipakai pada subjek pemberi (部長[ぶちょう]が).",
       "Salah: から berarti 'dari', sedangkan di sini わたし adalah pihak penerima bantuan.",
@@ -2913,7 +2913,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Subjek わたしは + sumber 先生[せんせい]に + いただきました adalah struktur yang benar. 「先生[せんせい]が わたしに いただきました」 salah fatal!",
-    "quickAnswer": "Struktur benar: わたしは 先生に 地図を いただきました.",
+    "quickAnswer": "Struktur benar: わたしは 先生[せんせい]に 地図[ちず]を いただきました.",
     "optionExplains": [
       "Salah: Subjek pemberi 先生[せんせい]が tidak boleh dipasangkan dengan いただきました (terbalik pemberi/penerima).",
       "Salah: Subjek penerima わたしは tidak boleh dipasangkan dengan くださいました.",
@@ -2953,7 +2953,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Pada くださいました, subjeknya harus pihak atasan (学長[がくちょう]が) dan penerimanya adalah saya/pihak saya (わたしに).",
-    "quickAnswer": "Kalimat くださいました yang benar: 学長が わたしに ～ くださいました.",
+    "quickAnswer": "Kalimat くださいました yang benar: 学長[がくちょう]が わたしに ～ くださいました.",
     "optionExplains": [
       "Benar: Subjek pemberi atasan (学長[がくちょう]が) memberi kepada pembicara (わたしに) tepat memakai くださいました.",
       "Salah: Subjek penerima わたしは tidak bisa memakai くださいました (seharusnya いただきました).",
@@ -3033,7 +3033,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "さしあげます adalah bentuk merendah/hormat saat pembicara memberi kepada atasan, guru, atau orang yang dihormati.",
-    "quickAnswer": "Pembicara memberi hadiah kepada guru (先生に) → pakai さしあげました.",
+    "quickAnswer": "Pembicara memberi hadiah kepada guru (先生[せんせい]に) → pakai さしあげました.",
     "optionExplains": [
       "Salah: やりました merendahkan — hanya untuk anak, bawahan, hewan, atau tanaman.",
       "Benar: さしあげました adalah bentuk merendah (hormat) saat kita memberi kepada guru atau atasan.",
@@ -3073,7 +3073,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Rekan kerja setara (同僚[どうりょう]) memakai 「V-て くれました」, berbeda dengan atasan yang memakai 「V-て くださいました」.",
-    "quickAnswer": "Rekan kerja setara (同僚が) membantu saya → V-て くれました.",
+    "quickAnswer": "Rekan kerja setara (同僚[どうりょう]が) membantu saya → V-て くれました.",
     "optionExplains": [
       "Salah: くださいました hanya untuk atasan atau pihak yang dihormati, sedangkan 同僚[どうりょう] adalah rekan setara.",
       "Salah: いただきました menuntut penerima sebagai subjek (わたしは), bukan ミラーさんが.",
@@ -3113,7 +3113,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Untuk profesor/dosen pembimbing (教授[きょうじゅ]が), gunakan bentuk hormat くださいました, bukan くれました biasa.",
-    "quickAnswer": "Profesor pembimbing (教授が) membantu saya → hormat V-て くださいました.",
+    "quickAnswer": "Profesor pembimbing (教授[きょうじゅ]が) membantu saya → hormat V-て くださいました.",
     "optionExplains": [
       "Salah: くれました terlalu biasa/setara untuk dosen atau profesor pembimbing (教授[きょうじゅ]).",
       "Benar: Profesor pembimbing adalah atasan akademik yang dihormati, sehingga wajib memakai くださいました.",
@@ -3153,7 +3153,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Memberi kepada teman akrab memakai あげます (あげました). さしあげます terlalu kaku/berjarak untuk teman dekat, sedangkan やります untuk anak/hewan/tanaman.",
-    "quickAnswer": "Memberi foto kepada teman akrab (親しい 友だちに) → pakai あげました.",
+    "quickAnswer": "Memberi foto kepada teman akrab (親[した]しい 友[とも]だちに) → pakai あげました.",
     "optionExplains": [
       "Salah: くださいました berarti atasan memberi kepada kita, salah arah dan subjek.",
       "Salah: いただきました berarti menerima, sedangkan di sini saya memberi ke teman (カリナさんに).",
@@ -3193,7 +3193,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Junior atau bawahan yang memberi kepada kita memakai くれました (bukan くださいました yang khusus atasan).",
-    "quickAnswer": "Junior/adik tingkat kantor (後輩が) membelikan kopi untuk saya → くれました.",
+    "quickAnswer": "Junior/adik tingkat kantor (後輩[こうはい]が) membelikan kopi untuk saya → くれました.",
     "optionExplains": [
       "Benar: Junior atau bawahan yang memberi sesuatu kepada kita memakai くれました (bukan くださいました).",
       "Salah: くださいました hanya dipakai jika pemberinya atasan atau pihak yang lebih tinggi/dihormati.",
@@ -3208,7 +3208,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "学長[がくちょう]：「ワットさん、この 間[あいだ]は ご 結婚[けっこん] おめでとう ございます。お 祝[いわ]いに 何[なに]か ＿＿＿＿ んですが、何[なに]が いいですか。」",
     "promptRomaji": "Gakuchou: \"Watto-san, kono aida wa go-kekkon omedetou gozaimasu. Oiwai ni nanika ____ n desu ga, nani ga ii desu ka.\"",
     "sub": "Lengkapi kalimat pembuka Pak Rektor kepada Pak Watt dalam Kaiwa Bab 41.",
@@ -3232,7 +3232,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Dalam Kaiwa Bab 41, Pak Rektor berkata dengan sopan: 「お 祝[いわ]いに 何[なに]か 差[さ]し 上[あ]げたいんですが、何[なに]が いいですか。」",
-    "quickAnswer": "Kaiwa Bab 41: Pak Rektor menawarkan hadiah dengan 「何か 差し上げたいんですが」.",
+    "quickAnswer": "Kaiwa Bab 41: Pak Rektor menawarkan hadiah dengan 「何[なに]か 差[さ]し上[あ]げたいんですが」.",
     "optionExplains": [
       "Benar: Dalam Kaiwa Bab 41, Pak Rektor berkata sopan 「何[なに]か 差[さ]し上[あ]げたいんですが」 (ingin memberi sesuatu).",
       "Salah: いただきたい berarti ingin menerima, kebalikan dari niat Pak Rektor memberi hadiah pernikahan.",
@@ -3247,7 +3247,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "ワット：「ありがとうございます。もう 学長[がくちょう]から 素敵[すてき]な お 言葉[ことば]を ＿＿＿＿ から、お 気持[きも]ちだけで 十分[じゅうぶん]です。」",
     "promptRomaji": "Watto: \"Arigatou gozaimasu. Mou gakuchou kara suteki na o-kotoba o ____ kara, o-kimochi dake de juubun desu.\"",
     "sub": "Lengkapi jawaban rendah hati Pak Watt ketika Pak Rektor menawarkan hadiah.",
@@ -3271,7 +3271,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Pak Watt menerima ucapan dari Pak Rektor (学長[がくちょう]から), sehingga wajib memakai いただきました.",
-    "quickAnswer": "Pak Watt menerima ucapan baik dari Rektor (学長から) → いただきました.",
+    "quickAnswer": "Pak Watt menerima ucapan baik dari Rektor (学長[がくちょう]から) → いただきました.",
     "optionExplains": [
       "Salah: くださいました membutuhkan 学長[がくちょう]が sebagai subjek, bukan 学長[がくちょう]から.",
       "Salah: やりました berarti memberi ke bawah.",
@@ -3286,7 +3286,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "Dalam Kaiwa Bab 41, apa maksud jawaban Pak Watt: 「もう 学長[がくちょう]から 素敵[すてき]な お 言葉[ことば]を いただきましたから、お 気持[きも]ちだけで 十分[じゅうぶん]です」?",
     "promptRomaji": "Dalam Kaiwa Bab 41, apa maksud jawaban Pak Watt: \"Mou gakuchou kara suteki na o-kotoba o itadakimashita kara, o-kimochi dake de juubun desu\"?",
     "sub": "Pahami makna budaya dan maksud ungkapan Pak Watt kepada Pak Rektor.",
@@ -3310,7 +3310,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "「お 気持[きも]ちだけで 十分[じゅうぶん]です」 berarti 'perhatian/niat baik Bapak saja sudah cukup' — cara sopan khas Jepang untuk merendah saat ditawari hadiah.",
-    "quickAnswer": "「お気持ちだけで 十分です」 = menolak hadiah secara halus karena niat baik sudah cukup.",
+    "quickAnswer": "「お気持[きも]ちだけで 十分[じゅうぶん]です」 = menolak hadiah secara halus karena niat baik sudah cukup.",
     "optionExplains": [
       "Salah: Ungkapan itu justru menolak pemberian dengan sopan, bukan meminta hadiah mahal.",
       "Salah: Pak Watt tidak meminta surat ucapan selamat tambahan.",
@@ -3325,7 +3325,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "学長[がくちょう]：「そうですか。じゃ、奥[おく]さんと ＿＿＿＿ で 使[つか]える ものが いいですね。」",
     "promptRomaji": "Gakuchou: \"Sou desu ka. Ja, okusan to ____ de tsukaeru mono ga ii desu ne.\"",
     "sub": "Pilih kata Bab 41 yang diucapkan Pak Rektor tentang barang hadiah untuk Pak Watt dan istrinya.",
@@ -3349,7 +3349,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Pak Rektor menyarankan hadiah yang bisa dipakai berdua (二人[ふたり]で) bersama istri Pak Watt.",
-    "quickAnswer": "Pak Rektor menyarankan hadiah yang bisa dipakai berdua (奥さんと 二人で).",
+    "quickAnswer": "Pak Rektor menyarankan hadiah yang bisa dipakai berdua (奥[おく]さんと 二人[ふたり]で).",
     "optionExplains": [
       "Salah: ひとこと berarti sepatah kata, tidak cocok dengan 奥[おく]さんと ～ で 使[つか]える.",
       "Benar: Pak Rektor mengusulkan barang yang dapat dipakai berdua (二人[ふたり]で) bersama istri Pak Watt.",
@@ -3364,7 +3364,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "学長[がくちょう]：「あ、それから、披露宴[ひろうえん]は どなたが ＿＿＿＿ んですか。」",
     "promptRomaji": "Gakuchou: \"A, sorekara, hirouen wa donata ga ____ n desu ka.\"",
     "sub": "Lengkapi pertanyaan Pak Rektor mengenai siapa yang membantu resepsi pernikahan Pak Watt.",
@@ -3382,13 +3382,13 @@ window.MNN_N4_BANK[41] = [
         "romaji": "tetsudatte yatta"
       },
       {
-        "jp": "手伝[てつだ]って 差し上[あ]げた",
+        "jp": "手伝[てつだ]って 差[さ]し上[あ]げた",
         "romaji": "tetsudatte sashiageta"
       }
     ],
     "answer": 1,
     "explain": "Subjek pertanyaannya adalah どなたが (siapa yang membantu), sehingga memakai bentuk biasa hormat 「手伝[てつだ]って くださったんですか」.",
-    "quickAnswer": "Menanyakan siapa yang membantu resepsi (どなたが) → 手伝って くださった.",
+    "quickAnswer": "Menanyakan siapa yang membantu resepsi (どなたが) → 手伝[てつだ]って くださった.",
     "optionExplains": [
       "Salah: 手伝[てつだ]って いただいた tidak cocok dengan subjek tanya どなたが (siapa yang membantu).",
       "Benar: Subjek どなたが menuntut bentuk hormat 「手伝[てつだ]って くださったんですか」.",
@@ -3403,7 +3403,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "ワット：「同僚[どうりょう]の 鈴木[すずき]さんが 会場[かいじょう]を 予約[よやく]して ＿＿＿＿ し、…」",
     "promptRomaji": "Watto: \"Douryou no Suzuki-san ga kaijou o yoyaku shite ____ shi, ...\"",
     "sub": "Pak Watt menceritakan di depan Pak Rektor bahwa rekan kerjanya Pak Suzuki membantu memesan tempat.",
@@ -3442,7 +3442,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "ワット：「…学生[がくせい]たちも お 祝[いわ]いの 絵[え]はがきを ＿＿＿＿。」",
     "promptRomaji": "Watto: \"...Gakuseitachi mo oiwai no ehagaki o ____.\"",
     "sub": "Lengkapi lanjutan kalimat Pak Watt mengenai para mahasiswanya (bandingkan dengan Pak Suzuki).",
@@ -3466,7 +3466,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "Untuk Pak Suzuki dipakai くださいました, sedangkan untuk mahasiswa (学生[がくせい]たち) Pak Watt memakai くれました karena mahasiswa posisinya di bawah dosen.",
-    "quickAnswer": "Untuk mahasiswa (学生たち), Pak Watt memakai くれました (posisi ke bawah dari dosen).",
+    "quickAnswer": "Untuk mahasiswa (学生[がくせい]たち), Pak Watt memakai くれました (posisi ke bawah dari dosen).",
     "optionExplains": [
       "Salah: くださいました tidak dipakai untuk mahasiswa sendiri karena mahasiswa berposisi di bawah dosen.",
       "Salah: いただきました menuntut penerima sebagai subjek, bukan 学生[がくせい]たちも.",
@@ -3481,7 +3481,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "学長[がくちょう]：「よかったら、今度[こんご]の 休[やす]みに ＿＿＿＿ へ お 邪魔[じゃま]しても いいですか。」",
     "promptRomaji": "Gakuchou: \"Yokattara, kondo no yasumi ni ____ e o-jama shite mo ii desu ka.\"",
     "sub": "Pilih kata sopan yang dipakai Pak Rektor untuk menyebut rumah Pak Watt.",
@@ -3505,7 +3505,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "Pak Rektor menyebut rumah Pak Watt dengan sopan sebagai お 宅[たく] (「お 宅[たく]へ お 邪魔[じゃま]しても いいですか」).",
-    "quickAnswer": "Pak Rektor menyebut kediaman Pak Watt dengan kata sopan 「お宅」.",
+    "quickAnswer": "Pak Rektor menyebut kediaman Pak Watt dengan kata sopan 「お宅[たく]」.",
     "optionExplains": [
       "Benar: お宅[たく] adalah sebutan sopan untuk rumah lawan bicara/orang lain (お宅[たく]へ お邪魔[じゃま]しても いいですか).",
       "Salah: お見舞[みま]い berarti besuk orang sakit.",
@@ -3520,7 +3520,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "ワット：「ぜひ いらして ください。すみませんが、来[き]て くださる 前[まえ]に、お 電話[でんわ]を して ＿＿＿＿。」",
     "promptRomaji": "Watto: \"Zehi irashite kudasai. Sumimasen ga, kite kudasaru mae ni, o-denwa o shite ____.\"",
     "sub": "Lengkapi permohonan sangat sopan Pak Watt agar Pak Rektor menelepon sebelum datang.",
@@ -3559,7 +3559,7 @@ window.MNN_N4_BANK[41] = [
     "ed": [
       2
     ],
-    "badge": "Bab 41 · Kaiwa ご結婚 おめでとう ございます",
+    "badge": "Bab 41 · Kaiwa ご結婚[けっこん] おめでとう ございます",
     "prompt": "学長[がくちょう]：「ええ、わかりました。＿＿＿＿。」",
     "promptRomaji": "Gakuchou: \"Ee, wakarimashita. ____.\"",
     "sub": "Pilih kalimat penutup Pak Rektor saat mengakhiri percakapan selamat pernikahan dengan Pak Watt.",
@@ -3583,7 +3583,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Dialog Kaiwa Bab 41 ditutup oleh Pak Rektor dengan ucapan doa pernikahan: 「どうぞ お 幸[しあわ]せに。」",
-    "quickAnswer": "Ucapan penutup Pak Rektor mendoakan pengantin baru: 「どうぞ お幸せに」.",
+    "quickAnswer": "Ucapan penutup Pak Rektor mendoakan pengantin baru: 「どうぞ お幸[しあわ]せに」.",
     "optionExplains": [
       "Salah: お気持[きも]ちだけで 十分[じゅうぶん]です dipakai saat menolak tawaran hadiah, bukan doa penutup dari rektor.",
       "Benar: Pak Rektor menutup percakapan dengan doa kebahagiaan pernikahan: 「どうぞ お幸[しあわ]せに」.",
@@ -3599,7 +3599,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 祝",
+    "badge": "Bab 41 · Kanji 祝[いわ]",
     "prompt": "「お祝い」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Oiwai\" ni ataru kanji \"お祝い\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata benda berkanji Bab 41 ('hadiah/ucapan selamat').",
@@ -3623,9 +3623,9 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「お 祝[いわ]い」 dibaca おいわい (祝[いわ] = kun'yomi いわ, berasal dari kata kerja 祝[いわ]う).",
-    "quickAnswer": "Kanji 「お祝い」 dibaca おいわい (kun'yomi dari 祝う).",
+    "quickAnswer": "Kanji 「お祝[いわ]い」 dibaca おいわい (kun'yomi dari 祝[いわ]う).",
     "optionExplains": [
-      "Benar: 「お祝[いわ]い」 dibaca おいわい (祝 = いわ).",
+      "Benar: 「お祝[いわ]い」 dibaca おいわい (祝[いわ] = いわ).",
       "Salah: おしゅくい keliru mencampurkan on'yomi しゅく dengan akhiran い.",
       "Salah: おねがい adalah bacaan dari お願[ねが]い (permohonan), bukan お祝[いわ]い.",
       "Salah: おみまい adalah bacaan dari お見舞[みま]い (menjenguk orang sakit)."
@@ -3639,7 +3639,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 興",
+    "badge": "Bab 41 · Kanji 興[きょう]",
     "prompt": "「興味」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"興味\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan bunyi panjang 「きょう」 pada Kanji Bab 41 yang berarti 'minat/ketertarikan'.",
@@ -3663,12 +3663,12 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "「興味[きょうみ]」 dibaca きょうみ (興[きょう] = きょう dengan vokal panjang, 味[み] = み).",
-    "quickAnswer": "Kanji 「興味」 dibaca きょうみ (memakai vokal panjang きょう).",
+    "quickAnswer": "Kanji 「興味[きょうみ]」 dibaca きょうみ (memakai vokal panjang きょう).",
     "optionExplains": [
       "Salah: きょみ kehilangan vokal panjang う pada きょう.",
-      "Salah: こうみ keliru membaca kanji 興 sebagai こう.",
+      "Salah: こうみ keliru membaca kanji 興[きょう] sebagai こう.",
       "Salah: ぎょうみ keliru memberi tenten (ぎょう) pada bunyi awal.",
-      "Benar: 「興味[きょうみ]」 dibaca きょうみ (興 = きょう, 味 = み)."
+      "Benar: 「興味[きょうみ]」 dibaca きょうみ (興[きょう] = きょう, 味[あじ] = み)."
     ]
   },
   {
@@ -3679,7 +3679,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 情・法",
+    "badge": "Bab 41 · Kanji 情[じょう]・法[ほう]",
     "prompt": "「情報」と「文法」の 正[ただ]しい 読[よ]み 方[かた]の ペアは どれですか。",
     "promptRomaji": "\"情報\" to \"文法\" no tadashii yomikata no pea wa dore desu ka.",
     "sub": "Pilih pasangan bacaan yang tepat untuk 'informasi' dan 'tata bahasa'.",
@@ -3703,12 +3703,12 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "「情報[じょうほう]」 dibaca じょうほう (情[じょう] = じょう), sedangkan 「文法[ぶんぽう]」 mengalami perubahan bunyi 法[ほう] → ぽう setelah ん.",
-    "quickAnswer": "「情報」 dibaca じょうほう dan 「文法」 mengalami perubahan bunyi → ぶんぽう.",
+    "quickAnswer": "「情報[じょうほう]」 dibaca じょうほう dan 「文法[ぶんぽう]」 mengalami perubahan bunyi → ぶんぽう.",
     "optionExplains": [
       "Salah: じょほう kurang vokal panjang う, dan ぶんほう tidak mengubah ほう menjadi ぽう.",
       "Salah: しょうほう salah tenten (harus じょう), dan ぶんぼう salah memakai ぼう bukan ぽう.",
-      "Salah: じょうぼ salah baca 報, dan もんぽう salah baca 文.",
-      "Benar: 情報[じょうほう] dibaca じょうほう dan 文法[ぶんぽう] dibaca ぶんぽう (法 menjadi ぽう setelah ん)."
+      "Salah: じょうぼ salah baca 報[ほう], dan もんぽう salah baca 文[ぶん].",
+      "Benar: 情報[じょうほう] dibaca じょうほう dan 文法[ぶんぽう] dibaca ぶんぽう (法[ほう] menjadi ぽう setelah ん)."
     ]
   },
   {
@@ -3719,7 +3719,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 祖・孫",
+    "badge": "Bab 41 · Kanji 祖[そ]・孫[まご]",
     "prompt": "「祖父」と「孫」の 正[ただ]しい 読[よ]み 方[かた]の ペアは どれですか。",
     "promptRomaji": "\"祖父\" to \"孫\" no tadashii yomikata no pea wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk Kanji keluarga Bab 41 ('kakek saya' dan 'cucu').",
@@ -3743,12 +3743,12 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「祖父[そふ]」 dibaca そふ (tanpa tenten pada ふ, beda dengan 祖母[そぼ]), dan 「孫[まご]」 dibaca まご.",
-    "quickAnswer": "「祖父」 dibaca そふ (tanpa tenten pada ふ) dan 「孫」 dibaca まご.",
+    "quickAnswer": "「祖父[そふ]」 dibaca そふ (tanpa tenten pada ふ) dan 「孫[まご]」 dibaca まご.",
     "optionExplains": [
       "Benar: 祖父[そふ] dibaca そふ (berbeda dengan 祖母[そぼ] yang memakai tenten) dan 孫[まご] dibaca まご.",
       "Salah: ぞふ salah tenten di awal, sedangkan そん adalah on'yomi untuk kata majemuk (bukan berdiri sendiri).",
       "Salah: そぶ dan まこ tertukar penggunaan tenten pada ぶ dan こ.",
-      "Salah: おふ keliru membaca kanji 祖 sebagai お."
+      "Salah: おふ keliru membaca kanji 祖[そ] sebagai お."
     ]
   },
   {
@@ -3759,7 +3759,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 温・冷",
+    "badge": "Bab 41 · Kanji 温[あたた]・冷[ひ]",
     "prompt": "「温度」と「冷房」の 正[ただ]しい 読[よ]み 方[かた]の ペアは どれですか。",
     "promptRomaji": "\"温度\" to \"冷房\" no tadashii yomikata no pea wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk 'suhu' dan 'pendingin AC'.",
@@ -3783,12 +3783,12 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "「温度[おんど]」 dibaca おんど (温[おん] = おん, 度[ど] = ど), dan 「冷房[れいぼう]」 dibaca れいぼう (冷[れい] = れい, 房[ぼう] = ぼう).",
-    "quickAnswer": "「温度」 dibaca おんど dan 「冷房」 dibaca れいぼう (on'yomi).",
+    "quickAnswer": "「温度[おんど]」 dibaca おんど dan 「冷房[れいぼう]」 dibaca れいぼう (on'yomi).",
     "optionExplains": [
       "Salah: あたたど dan つめぼう salah mencampur kun'yomi (あたた/つめ) dalam kata majemuk.",
       "Benar: 温度[おんど] dibaca おんど dan 冷房[れいぼう] dibaca れいぼう memakai bacaan on'yomi.",
       "Salah: おんと salah menghilangkan tenten pada 度[ど], dan れいほう salah menghilangkan tenten pada 房[ぼう].",
-      "Salah: おんどう dan れんぼう salah menambahkan panjang う pada 度 dan ん pada 冷."
+      "Salah: おんどう dan れんぼう salah menambahkan panjang う pada 度[ど] dan ん pada 冷[ひ]."
     ]
   },
   {
@@ -3799,7 +3799,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 袋",
+    "badge": "Bab 41 · Kanji 袋[ふくろ]",
     "prompt": "「手袋」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"手袋\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan perubahan bunyi rendaku (ふ → ぶ) pada kata benda 'sarung tangan'.",
@@ -3823,12 +3823,12 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "「手袋[てぶくろ]」 dibaca てぶくろ (手[て] = て, 袋[ふくろ] berubah menjadi ぶくろ karena rendaku).",
-    "quickAnswer": "「手袋」 dibaca てぶくろ (mengalami rendaku ふくろ → ぶくろ).",
+    "quickAnswer": "「手袋[てぶくろ]」 dibaca てぶくろ (mengalami rendaku ふくろ → ぶくろ).",
     "optionExplains": [
       "Salah: てふくろ lupa menerapkan peluluhan bunyi rendaku (ふ → ぶ).",
-      "Salah: てたい keliru membaca 袋 dengan on'yomi たい.",
+      "Salah: てたい keliru membaca 袋[ふくろ] dengan on'yomi たい.",
       "Benar: 手袋[てぶくろ] dibaca てぶくろ dengan rendaku pada ぶくろ.",
-      "Salah: しゅぶくろ keliru membaca 手 dengan on'yomi しゅ."
+      "Salah: しゅぶくろ keliru membaca 手[て] dengan on'yomi しゅ."
     ]
   },
   {
@@ -3839,7 +3839,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Kanji 宅",
+    "badge": "Bab 41 · Kanji 宅[たく]",
     "prompt": "「お宅」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"お宅\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk sebutan sopan rumah orang lain.",
@@ -3863,10 +3863,10 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 0,
     "explain": "「お 宅[たく]」 dibaca おたく (宅[たく] memakai on'yomi たく, tanpa tenten dan bukan vokal panjang).",
-    "quickAnswer": "「お宅」 dibaca おたく (on'yomi たく, tanpa tenten dan vokal pendek).",
+    "quickAnswer": "「お宅[たく]」 dibaca おたく (on'yomi たく, tanpa tenten dan vokal pendek).",
     "optionExplains": [
       "Benar: 「お宅[たく]」 dibaca おたく (たく tanpa tenten dan bukan vokal panjang).",
-      "Salah: おうち adalah bacaan untuk お家[うち], bukan kanji 宅.",
+      "Salah: おうち adalah bacaan untuk お家[うち], bukan kanji 宅[たく].",
       "Salah: おたくう menambahkan vokal panjang う yang tidak ada.",
       "Salah: おだく salah memberi tenten pada た menjadi だ."
     ]
@@ -3879,7 +3879,7 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Jebakan N4 先生が…いただきました",
+    "badge": "Bab 41 · Jebakan N4 先生[せんせい]が…いただきました",
     "prompt": "Jebakan JLPT N4: Mengapa kalimat 「先生[せんせい]が わたしに 辞書[じしょ]を いただきました」 SALAH?",
     "promptRomaji": "Jebakan JLPT N4: Mengapa kalimat \"Sensei ga watashi ni jisho o itadakimashita\" salah?",
     "sub": "Analisis kesalahan paling sering dalam soal memberi-menerima hormat Bab 41.",
@@ -3903,7 +3903,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 2,
     "explain": "Pantangan wajib Bab 41: subjek pada いただきます haruslah si penerima (わたしは), bukan pemberi! Jika subjeknya atasan (先生[せんせい]が), kata kerjanya harus くださいました.",
-    "quickAnswer": "Subjek 先生が adalah pemberi → wajib くださいました, bukan いただきました.",
+    "quickAnswer": "Subjek 先生[せんせい]が adalah pemberi → wajib くださいました, bukan いただきました.",
     "optionExplains": [
       "Salah: Kata benda barang yang diterima (辞書[じしょ]) memang memakai partikel を sebelum いただきました.",
       "Salah: Alasannya bukan soal boleh tidaknya guru menerima, melainkan ketidaksesuaian subjek dan kata kerja.",
@@ -3943,7 +3943,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 1,
     "explain": "Untuk tanaman dan hewan peliharaan, gunakan やります (「花[はな]に 水[みず]を やりました」). Menggunakan さしあげます kepada hewan/tanaman adalah kesalahan fatal tingkat keigo.",
-    "quickAnswer": "Memberi air/makanan ke tanaman atau hewan (庭の花に 水を) wajib memakai やりました.",
+    "quickAnswer": "Memberi air/makanan ke tanaman atau hewan (庭[にわ]の花[はな]に 水[みず]を) wajib memakai やりました.",
     "optionExplains": [
       "Salah: Memberi makan anjing (犬[いぬ]に) memakai さしあげました adalah kesalahan fatal tingkat keigo.",
       "Benar: Menyiram bunga di kebun memakai やりました sudah tepat arah maupun tingkat kesopanannya.",
@@ -3959,8 +3959,8 @@ window.MNN_N4_BANK[41] = [
       1,
       2
     ],
-    "badge": "Bab 41 · Jebakan N4 お宅 & V-て くださいませんか",
-    "prompt": "Jebakan JLPT N4: Pilih kalimat yang PALING TEPAT dan SOPAN saat berbicara kepada dosen (`先生[せんせい]`)!",
+    "badge": "Bab 41 · Jebakan N4 お宅[たく] & V-て くださいませんか",
+    "prompt": "Jebakan JLPT N4: Pilih kalimat yang PALING TEPAT dan SOPAN saat berbicara kepada dosen (先生[せんせい])!",
     "promptRomaji": "Jebakan JLPT N4: Kalimat mana yang paling tepat dan sopan saat berbicara kepada dosen (sensei)?",
     "sub": "Waspadai jebakan pemakaian 「お 宅[たく]」 dan kata kerja hormat pada kalimat percakapan.",
     "options": [
@@ -3983,7 +3983,7 @@ window.MNN_N4_BANK[41] = [
     ],
     "answer": 3,
     "explain": "「お 宅[たく]」 hanya dipakai untuk rumah lawan bicara/orang lain (bukan わたしの お 宅[たく]), dan 「お 邪魔[じゃま]しても いいですか」 adalah ungkapan sopan berkunjung ke rumah guru/atasan.",
-    "quickAnswer": "お宅 untuk rumah orang lain dan meminta izin berkunjung sopan memakai お邪魔しても いいですか.",
+    "quickAnswer": "お宅[たく] untuk rumah orang lain dan meminta izin berkunjung sopan memakai お邪魔[じゃま]しても いいですか.",
     "optionExplains": [
       "Salah: お宅[たく] tidak boleh dipakai untuk rumah sendiri (わたしの お宅[たく]).",
       "Salah: Memakai やります kepada guru (直[なお]して やりますか) sangat tidak sopan dan salah arah.",

@@ -9,7 +9,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 売れます",
+    "badge": "Bab 28 · Kotoba 売[う]れます",
     "prompt": "「この 店[みせ]の パンは よく 売[う]れます」の 「売[う]れます」の 意味[いみ]は どれですか。",
     "promptRomaji": "Kono mise no pan wa yoku uremasu no \"uremasu\" no imi wa dore desu ka.",
     "sub": "Pilih arti kata kerja intransitif yang tepat untuk konteks toko roti ini.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 踊ります",
+    "badge": "Bab 28 · Kotoba 踊[おど]ります",
     "prompt": "パーティーで 音楽[おんがく]に 合[あ]わせて みんなと （　　）。",
     "promptRomaji": "Paatii de ongaku ni awasete minna to ( ).",
     "sub": "Pilih kata kerja Bab 28 yang berarti 'menari'.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 選びます",
+    "badge": "Bab 28 · Kotoba 選[えら]びます",
     "prompt": "母[はは]の 誕生日[たんじょうび]に きれいな 花[はな]を （　　）。",
     "promptRomaji": "Haha no tanjoubi ni kirei na hana o ( ).",
     "sub": "Pilih kata kerja yang berarti 'memilih'.",
@@ -169,10 +169,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kolokasi 通います",
+    "badge": "Bab 28 · Kolokasi 通[とお]います",
     "prompt": "弟[おとうと]は 毎日[まいにち] バスで 大学[だいがく]（　　） 通[かよ]っています。",
     "promptRomaji": "Otouto wa mainichi basu de daigaku ( ) kayotte imasu.",
-    "sub": "Pilih partikel yang tepat untuk kata kerja 通います (pulang-pergi rutin).",
+    "sub": "Pilih partikel yang tepat untuk kata kerja 通[とお]います (pulang-pergi rutin).",
     "options": [
       {
         "jp": "が",
@@ -289,10 +289,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 熱心な",
+    "badge": "Bab 28 · Kotoba 熱心[ねっしん]な",
     "prompt": "「学生[がくせい]たちは 熱心[ねっしん]に 日本語[にほんご]を 勉強[べんきょう]しています」の 「熱心[ねっしん]に」の 意味[いみ]は どれですか。",
     "promptRomaji": "Gakuseitachi wa nesshin ni nihongo o benkyou shite imasu no \"nesshin ni\" no imi wa dore desu ka.",
-    "sub": "Pilih arti kata sifat-な 熱心 (ねっしん) yang tepat.",
+    "sub": "Pilih arti kata sifat-な 熱心[ねっしん] (ねっしん) yang tepat.",
     "options": [
       {
         "jp": "dengan santai",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 優しい",
+    "badge": "Bab 28 · Kotoba 優[やさ]しい",
     "prompt": "佐藤[さとう]先生[せんせい]は いつも 親切[しんせつ]で、とても （　　） 方[かた]です。",
     "promptRomaji": "Satou-sensei wa itsumo shinsetsu de, totemo ( ) kata desu.",
     "sub": "Pilih kata sifat Bab 28 yang berarti 'baik hati / lembut / ramah'.",
@@ -358,7 +358,7 @@ window.MNN_N4_BANK[28] = [
       "Salah: 熱心[ねっしん] adalah KS-な (memerlukan な sebelum 方[かた]) dan berarti tekun/antusias.",
       "Benar: 優[やさ]しい 方[かた] berarti orang yang baik hati dan lembut (serasi dengan 親切[しんせつ]).",
       "Salah: まじめ adalah KS-な (perlu な di depan 方[かた]) dan berarti serius/tekun, bukan lembut.",
-      "Salah: 偉[えら]い berarti hebat/terpuji atas pencapaian atau tokoh besar, kurang tepat berpasangan dengan 親切."
+      "Salah: 偉[えら]い berarti hebat/terpuji atas pencapaian atau tokoh besar, kurang tepat berpasangan dengan 親切[しんせつ]."
     ]
   },
   {
@@ -369,10 +369,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 偉い",
+    "badge": "Bab 28 · Kotoba 偉[えら]い",
     "prompt": "「毎日[まいにち] 働[はたら]きながら 大学[だいがく]に 通[かよ]っているんですか。偉[えら]いですね。」の 「偉[えら]い」の 意味[いみ]は どれですか。",
     "promptRomaji": "Mainichi hatarakinagara daigaku ni kayotte iru n desu ka. Erai desu ne. no \"erai\" no imi wa dore desu ka.",
-    "sub": "Pilih arti 偉い dalam konteks memuji usaha seseorang.",
+    "sub": "Pilih arti 偉[えら]い dalam konteks memuji usaha seseorang.",
     "options": [
       {
         "jp": "hebat / terpuji",
@@ -448,7 +448,7 @@ window.MNN_N4_BANK[28] = [
     "ed": [
       2
     ],
-    "badge": "Bab 28 · Kotoba Ed. 2 美容院",
+    "badge": "Bab 28 · Kotoba Ed. 2 美容院[びよういん]",
     "prompt": "髪[かみ]を 切[き]りに 駅前[えきまえ]の （　　）へ 行[い]きます。",
     "promptRomaji": "Kami o kiri ni ekimae no ( ) e ikimasu.",
     "sub": "Pilih kata benda Bab 28 Edisi 2 yang berarti 'salon kecantikan / potong rambut'.",
@@ -488,7 +488,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 習慣",
+    "badge": "Bab 28 · Kotoba 習慣[しゅうかん]",
     "prompt": "日本[にほん]では 家[いえ]に 入[はい]る とき、靴[くつ]を 脱[ぬ]ぐ （　　）が あります。",
     "promptRomaji": "Nihon de wa ie ni hairu toki, kutsu o nugu ( ) ga arimasu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'kebiasaan / adat'.",
@@ -528,7 +528,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 経験",
+    "badge": "Bab 28 · Kotoba 経験[けいけん]",
     "prompt": "外国[がいこく]で 働[はたら]いた （　　）は とても 役[やく]に 立[た]ちました。",
     "promptRomaji": "Gaikoku de hataraita ( ) wa totemo yaku ni tachimashita.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'pengalaman'.",
@@ -568,10 +568,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 力",
+    "badge": "Bab 28 · Kotoba 力[ちから]",
     "prompt": "「この 荷物[にもつ]は 重[おも]いから、力[ちから]が 要[い]ります」の 「力[ちから]」の 意味[いみ]は どれですか。",
     "promptRomaji": "Kono nimotsu wa omoi kara, chikara ga irimasu no \"chikara\" no imi wa dore desu ka.",
-    "sub": "Pilih arti kata benda 力 (ちから).",
+    "sub": "Pilih arti kata benda 力[ちから] (ちから).",
     "options": [
       {
         "jp": "bentuk",
@@ -608,7 +608,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kolokasi 人気",
+    "badge": "Bab 28 · Kolokasi 人気[にんき]",
     "prompt": "あの 歌手[かしゅ]は 若[わか]い 人[ひと]の 間[あいだ]で とても （　　）が あります。",
     "promptRomaji": "Ano kashu wa wakai hito no aida de totemo ( ) ga arimasu.",
     "sub": "Pilih kata benda untuk kolokasi 「～が あります」 yang berarti 'populer'.",
@@ -648,7 +648,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 形",
+    "badge": "Bab 28 · Kotoba 形[かたち]",
     "prompt": "この かばんは 色[いろ]も きれいだし、（　　）も すてきなので 買[か]いました。",
     "promptRomaji": "Kono kaban wa iro mo kirei da shi, ( ) mo suteki na node kaimashita.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'bentuk / desain'.",
@@ -688,7 +688,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 味",
+    "badge": "Bab 28 · Kotoba 味[あじ]",
     "prompt": "この ラーメン屋[や]は 値段[ねだん]も 安[やす]いし、（　　）も いいので いつも 込[こ]んでいます。",
     "promptRomaji": "Kono raamen-ya wa nedan mo yasui shi, ( ) mo ii node itsumo konde imasu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'rasa (makanan)'.",
@@ -728,7 +728,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 品物",
+    "badge": "Bab 28 · Kotoba 品物[しなもの]",
     "prompt": "あの デパートは （　　）が 多[おお]くて、選[えら]ぶのが 楽[たの]しいです。",
     "promptRomaji": "Ano depaato wa ( ) ga ookute, erabu no ga tanoshii desu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'barang dagangan / produk'.",
@@ -768,10 +768,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 値段",
+    "badge": "Bab 28 · Kotoba 値段[ねだん]",
     "prompt": "「この パソコンは デザインも いいし、値段[ねだん]も ちょうど いいです」の 「値段[ねだん]」の 意味[いみ]は どれですか。",
     "promptRomaji": "Kono pasokon wa dezain mo ii shi, nedan mo choudo ii desu no \"nedan\" no imi wa dore desu ka.",
-    "sub": "Pilih arti kata benda 値段 (ねだん).",
+    "sub": "Pilih arti kata benda 値段[ねだん] (ねだん).",
     "options": [
       {
         "jp": "berat",
@@ -808,7 +808,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 給料",
+    "badge": "Bab 28 · Kotoba 給料[きゅうりょう]",
     "prompt": "この 会社[かいしゃ]は 仕事[しごと]も おもしろいし、（　　）も いいです。",
     "promptRomaji": "Kono kaisha wa shigoto mo omoshiroi shi, ( ) mo ii desu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'gaji'.",
@@ -927,7 +927,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 番組",
+    "badge": "Bab 28 · Kotoba 番組[ばんぐみ]",
     "prompt": "毎晩[まいばん] ごはんを 食[た]べながら、ニュースの （　　）を 見[み]ています。",
     "promptRomaji": "Maiban gohan o tabenagara, nyuusu no ( ) o mite imasu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'acara TV / radio'.",
@@ -967,7 +967,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 歌手",
+    "badge": "Bab 28 · Kotoba 歌手[かしゅ]",
     "prompt": "歌[うた]も 上手[じょうず]だし、踊[おど]りも できる あの （　　）が 大好[だいす]きです。",
     "promptRomaji": "Uta mo jouzu da shi, odori mo dekiru ano ( ) ga daisuki desu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'penyanyi'.",
@@ -990,8 +990,8 @@ window.MNN_N4_BANK[28] = [
       }
     ],
     "answer": 3,
-    "explain": "歌手[かしゅ] (kashu) berarti penyanyi (terdiri dari kanji 歌 'lagu' + 手 'pelaku/tangan ahli').",
-    "quickAnswer": "歌手[かしゅ] (kashu) berarti penyanyi (kanji 歌 'lagu' + 手 'pelaku').",
+    "explain": "歌手[かしゅ] (kashu) berarti penyanyi (terdiri dari kanji 歌[うた] 'lagu' + 手[て] 'pelaku/tangan ahli').",
+    "quickAnswer": "歌手[かしゅ] (kashu) berarti penyanyi (kanji 歌[うた] 'lagu' + 手[て] 'pelaku').",
     "optionExplains": [
       "Salah: 娘[むすめ]さん berarti anak perempuan orang lain, tidak spesifik ke profesi bernyanyi dan menari.",
       "Salah: 息子[むすこ]さん berarti anak laki-laki orang lain, bukan profesi penyanyi.",
@@ -1007,7 +1007,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 小説・小説家",
+    "badge": "Bab 28 · Kotoba 小説[しょうせつ]・小説家[しょうせつか]",
     "prompt": "「小説[しょうせつ]を 書[か]く 仕事[しごと]を している 人[ひと]」を 何[なん]と 言[い]いますか。",
     "promptRomaji": "Shousetsu o kaku shigoto o shite iru hito o nan to iimasu ka.",
     "sub": "Pilih nama profesi Bab 28 untuk penulis novel.",
@@ -1046,10 +1046,10 @@ window.MNN_N4_BANK[28] = [
     "ed": [
       2
     ],
-    "badge": "Bab 28 · Akhiran Ed. 2 ～家",
+    "badge": "Bab 28 · Akhiran Ed. 2 ～家[いえ]",
     "prompt": "「音楽家[おんがくか]」「漫画家[まんがか]」「小説家[しょうせつか]」の 「～家[か]」は どんな 意味[いみ]ですか。",
     "promptRomaji": "Ongakuka, mangaka, shousetsuka no \"~ka\" wa donna imi desu ka.",
-    "sub": "Pilih fungsi akhiran ～家 (～か) yang dipelajari di Bab 28 Edisi 2.",
+    "sub": "Pilih fungsi akhiran ～家[いえ] (～か) yang dipelajari di Bab 28 Edisi 2.",
     "options": [
       {
         "jp": "jenis mesin elektronik",
@@ -1085,10 +1085,10 @@ window.MNN_N4_BANK[28] = [
     "ed": [
       2
     ],
-    "badge": "Bab 28 · Akhiran Ed. 2 ～機",
+    "badge": "Bab 28 · Akhiran Ed. 2 ～機[き]",
     "prompt": "「洗濯機[せんたくき]」「掃除機[そうじき]」「自動販売機[じどうはんばいき]」に 共通[きょうつう]する 「～機[き]」の 意味[いみ]は どれですか。",
     "promptRomaji": "Sentakuki, soujiki, jidouhanbaiki ni kyoutsuu suru \"~ki\" no imi wa dore desu ka.",
-    "sub": "Pilih arti akhiran ～機 (～き) dari daftar kosakata Bab 28 Edisi 2.",
+    "sub": "Pilih arti akhiran ～機[き] (～き) dari daftar kosakata Bab 28 Edisi 2.",
     "options": [
       {
         "jp": "tempat penjualan",
@@ -1109,7 +1109,7 @@ window.MNN_N4_BANK[28] = [
     ],
     "answer": 1,
     "explain": "Akhiran ～機[き] (~ki) berarti mesin atau perangkat mekanis, misalnya 洗濯機[せんたくき] (mesin cuci), 掃除機[そうじき] (penyedot debu), dan 飛行機[ひこうき] (pesawat terbang).",
-    "quickAnswer": "Akhiran ～機[き] (~ki) berarti mesin atau perangkat mekanis (洗濯機, 掃除機, dll).",
+    "quickAnswer": "Akhiran ～機[き] (~ki) berarti mesin atau perangkat mekanis (洗濯機[せんたくき], 掃除機[そうじき], dll).",
     "optionExplains": [
       "Salah: Tempat penjualan memakai akhiran ～場[ば] atau ～店[てん], bukan ～機[き].",
       "Benar: ～機[き] menyatakan mesin atau perangkat mekanis (mesin cuci, penyedot debu, mesin penjual otomatis).",
@@ -1125,7 +1125,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 息子 vs 息子さん",
+    "badge": "Bab 28 · Kotoba 息子[むすこ] vs 息子[むすこ]さん",
     "prompt": "わたしは 友達[ともだち]に 自分[じぶん]の 男[おとこ]の 子[こ]の ことを 話[はな]します。「わたしの （　　）は 今年[ことし] 大学[だいがく]に 入[はい]りました。」",
     "promptRomaji": "Watashi wa tomodachi ni jibun no otoko no ko no koto o hanashimasu. \"Watashi no ( ) wa kotoshi daigaku ni hairimashita.\"",
     "sub": "Pilih panggilan yang tepat untuk anak laki-laki sendiri.",
@@ -1165,7 +1165,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 娘 vs 娘さん",
+    "badge": "Bab 28 · Kotoba 娘[むすめ] vs 娘[むすめ]さん",
     "prompt": "田中[たなか]さんの 女[おんな]の 子[こ]に ついて 聞[き]きます。「田中[たなか]さんの （　　）は おいくつですか。」",
     "promptRomaji": "Tanaka-san no onna no ko ni tsuite kikimasu. \"Tanaka-san no ( ) wa oikutsu desu ka.\"",
     "sub": "Pilih panggilan sopan untuk anak perempuan orang lain.",
@@ -1205,7 +1205,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 会話",
+    "badge": "Bab 28 · Kotoba 会話[かいわ]",
     "prompt": "日本[にほん]の 友達[ともだち]と 日本語[にほんご]の （　　）の 練習[れんしゅう]を しています。",
     "promptRomaji": "Nihon no tomodachi to nihongo no ( ) no renshuu o shite imasu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'percakapan'.",
@@ -1324,7 +1324,7 @@ window.MNN_N4_BANK[28] = [
     "ed": [
       2
     ],
-    "badge": "Bab 28 · Kotoba Ed. 2 実は",
+    "badge": "Bab 28 · Kotoba Ed. 2 実[じつ]は",
     "prompt": "「（　　）、来月[らいげつ] 大阪[おおさか]へ 引[ひ]っ越[こ]すんです。」と 友達[ともだち]に 話[はな]しました。",
     "promptRomaji": "\"( ), raigetsu Oosaka e hikkosu n desu.\" to tomodachi ni hanashimashita.",
     "sub": "Pilih ungkapan pembuka Bab 28 Edisi 2 yang berarti 'sebenarnya...'.",
@@ -1364,7 +1364,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kotoba 出張・無理",
+    "badge": "Bab 28 · Kotoba 出張[しゅっちょう]・無理[むり]",
     "prompt": "今月[こんげつ]は 福岡[ふくおか]や 札幌[さっぽろ]へ の （　　）が 多[おお]くて、とても 忙[いそが]しいです。",
     "promptRomaji": "Kongetsu wa Fukuoka ya Sapporo e no ( ) ga ookute, totemo isogashii desu.",
     "sub": "Pilih kata benda Bab 28 yang berarti 'dinas luar kota'.",
@@ -1427,7 +1427,7 @@ window.MNN_N4_BANK[28] = [
       }
     ],
     "answer": 3,
-    "explain": "Pola V1-ながら V2 selalu menggunakan akar bentuk ます (ます形 tanpa ます). 聞[き]きます → 聞[き]きながら (sambil mendengarkan).",
+    "explain": "Pola V1-ながら V2 selalu menggunakan akar bentuk ます (ます形[けい] tanpa ます). 聞[き]きます → 聞[き]きながら (sambil mendengarkan).",
     "quickAnswer": "Pola V1-ながら V2 memakai akar bentuk ます (tanpa ます): 聞[き]きます → 聞[き]きながら.",
     "optionExplains": [
       "Salah: ながら tidak pernah ditempelkan pada bentuk lampau た (聞[き]いた).",
@@ -1447,7 +1447,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～ながら (Gol. II)",
     "prompt": "朝[あさ]ごはんを （　　） 新聞[しんぶん]を 読[よ]みます。",
     "promptRomaji": "Asagohan o ( ) shinbun o yomimasu.",
-    "sub": "Ubah kata kerja Golongan II 食べます ke bentuk ～ながら.",
+    "sub": "Ubah kata kerja Golongan II 食[た]べます ke bentuk ～ながら.",
     "options": [
       {
         "jp": "食[た]べてながら",
@@ -1487,7 +1487,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～ながら (Gol. III)",
     "prompt": "車[くるま]を （　　） 携帯電話[けいたいでんわ]を 使[つか]っては いけません。",
     "promptRomaji": "Kuruma o ( ) keitaidenwa o tsukatte wa ikemasen.",
-    "sub": "Ubah 運転します (Golongan III) ke bentuk ～ながら.",
+    "sub": "Ubah 運転[うんてん]します (Golongan III) ke bentuk ～ながら.",
     "options": [
       {
         "jp": "運転[うんてん]しながら",
@@ -1710,7 +1710,7 @@ window.MNN_N4_BANK[28] = [
     "explain": "Pada pola V1-ながら V2, pelaku (subjek) V1 dan V2 wajib sama, V1 memakai bentuk ます tanpa ます, dan aksi utamanya berada di V2.",
     "quickAnswer": "Pada pola V1-ながら V2, pelaku (subjek) V1 dan V2 wajib sama.",
     "optionExplains": [
-      "Salah: V1 wajib memakai bentuk ます tanpa ます, bukan bentuk kamus (辞書形).",
+      "Salah: V1 wajib memakai bentuk ます tanpa ます, bukan bentuk kamus (辞書形[じしょけい]).",
       "Salah: Fokus aksi utama selalu berada di V2 (belakang), bukan V1.",
       "Benar: Subjek V1 dan V2 pada pola ～ながら wajib orang/pelaku yang sama.",
       "Salah: Jika subjek V1 dan V2 berbeda orang, pola ～ながら tidak boleh digunakan."
@@ -1725,7 +1725,7 @@ window.MNN_N4_BANK[28] = [
       2
     ],
     "badge": "Bab 28 · Bunpou ～ながら Kalimat Tidak Tepat",
-    "prompt": "次[つぎ]の 中[なか]で、「～ながら」の 使[つか]い 方[かた]が **まちがっている** 文[ぶん]は どれですか。",
+    "prompt": "次[つぎ]の 中[なか]で、「～ながら」の 使[つか]い 方[かた]が まちがっている 文[ぶん]は どれですか。",
     "promptRomaji": "Tsugi no naka de, \"~nagara\" no tsukaikata ga machigatte iru bun wa dore desu ka.",
     "sub": "Temukan satu kalimat yang melanggar aturan pola ～ながら.",
     "options": [
@@ -1807,7 +1807,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～ながら + ないでください",
     "prompt": "危[あぶ]ないですから、スマホを （　　） 自転車[じてんしゃ]に 乗[の]らないで ください。",
     "promptRomaji": "Abunai desu kara, sumaho o ( ) jitensha ni noranaide kudasai.",
-    "sub": "Pilih bentuk ～ながら dari 見ます (melihat).",
+    "sub": "Pilih bentuk ～ながら dari 見[み]ます (melihat).",
     "options": [
       {
         "jp": "見[み]るながら",
@@ -1847,7 +1847,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～ながら Kamus",
     "prompt": "わからない 言葉[ことば]を 辞書[じしょ]で （　　） 小説[しょうせつ]を 読[よ]んでいます。",
     "promptRomaji": "Wakaranai kotoba o jisho de ( ) shousetsu o yonde imasu.",
-    "sub": "Ubah 調べます (memeriksa/mencari di kamus) ke bentuk ～ながら.",
+    "sub": "Ubah 調[しら]べます (memeriksa/mencari di kamus) ke bentuk ～ながら.",
     "options": [
       {
         "jp": "調[しら]びながら",
@@ -1967,7 +1967,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～ながら Bernyanyi & Menari",
     "prompt": "あの 歌手[かしゅ]は いつも （　　） 踊[おど]ります。",
     "promptRomaji": "Ano kashu wa itsumo ( ) odorimasu.",
-    "sub": "Ubah 歌います (bernyanyi, Gol. I) ke bentuk ～ながら.",
+    "sub": "Ubah 歌[うた]います (bernyanyi, Gol. I) ke bentuk ～ながら.",
     "options": [
       {
         "jp": "歌[うた]うながら",
@@ -2031,7 +2031,7 @@ window.MNN_N4_BANK[28] = [
     "quickAnswer": "Di Bab 28, V-ています dipakai bersama penanda rutinitas (毎朝[まいあさ]) untuk kebiasaan berulang.",
     "optionExplains": [
       "Salah: しました hanya menyatakan kejadian lampau satu kali, bukan kebiasaan setiap pagi.",
-      "Salah: しそうです berarti 'kelihatannya akan melakukan', tidak cocok dengan 毎朝.",
+      "Salah: しそうです berarti 'kelihatannya akan melakukan', tidak cocok dengan 毎朝[まいあさ].",
       "Benar: 毎朝[まいあさ] ～ ジョギングを しています menyatakan kebiasaan rutin setiap pagi.",
       "Salah: しながら belum selesai sebagai predikat akhir kalimat."
     ]
@@ -2047,7 +2047,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou V-ています Rutinitas Kursus",
     "prompt": "母[はは]は 毎週[まいしゅう] 水曜日[すいようび]に 料理[りょうり]教室[きょうしつ]へ （　　）。",
     "promptRomaji": "Haha wa maishuu suiyoubi ni ryouri-kyoushitsu e ( ).",
-    "sub": "Ubah 通います menjadi bentuk kebiasaan rutin V-ています.",
+    "sub": "Ubah 通[とお]います menjadi bentuk kebiasaan rutin V-ています.",
     "options": [
       {
         "jp": "通[かよ]いて います",
@@ -2149,10 +2149,10 @@ window.MNN_N4_BANK[28] = [
     "explain": "あまり + bentuk negatif (していません) menyatakan bahwa belakangan ini kebiasaan tersebut jarang/tidak sedang dilakukan.",
     "quickAnswer": "あまり + bentuk negatif V-ていません menyatakan kebiasaan tersebut jarang/tidak dilakukan belakangan ini.",
     "optionExplains": [
-      "Salah: していました adalah bentuk positif lampau, bertentangan dengan あまり (tidak terlalu) dan 最近.",
+      "Salah: していました adalah bentuk positif lampau, bertentangan dengan あまり (tidak terlalu) dan 最近[さいきん].",
       "Salah: しています adalah bentuk positif, tidak boleh berpasangan dengan あまり.",
       "Benar: あまり ゲームを していません memakai bentuk negatif V-ています yang selaras dengan あまり.",
-      "Salah: しました adalah bentuk positif lampau sekali, tidak cocok dengan あまり dan 最近."
+      "Salah: しました adalah bentuk positif lampau sekali, tidak cocok dengan あまり dan 最近[さいきん]."
     ]
   },
   {
@@ -2206,7 +2206,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou Makna V-ています Kebiasaan",
     "prompt": "「父[ちち]は 毎晩[まいばん] ニュースの 番組[ばんぐみ]を 見[み]ています」の 「見[み]ています」は どの 用法[ようほう]ですか。",
     "promptRomaji": "Chichi wa maiban nyuusu no bangumi o mite imasu no \"mite imasu\" wa dono youhou desu ka.",
-    "sub": "Identifikasi fungsi V-ています pada kalimat yang memakai 毎晩 (setiap malam).",
+    "sub": "Identifikasi fungsi V-ています pada kalimat yang memakai 毎晩[まいばん] (setiap malam).",
     "options": [
       {
         "jp": "perintah sopan",
@@ -2285,7 +2285,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou V-ています Menabung",
     "prompt": "将来[しょうらい] 店[みせ]を 開[ひら]く ために、毎月[まいつき] 給料[きゅうりょう]から 少[すこ]しずつ お 金[かね]を （　　）。",
     "promptRomaji": "Shourai mise o hiraku tame ni, maitsuki kyuuryou kara sukoshizutsu okane o ( ).",
-    "sub": "Pilih bentuk kebiasaan rutin yang sesuai dengan 毎月 (setiap bulan).",
+    "sub": "Pilih bentuk kebiasaan rutin yang sesuai dengan 毎月[まいつき] (setiap bulan).",
     "options": [
       {
         "jp": "貯[た]めています",
@@ -2405,7 +2405,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～し、～し (Kata Benda)",
     "prompt": "今日[きょう]は 日曜日[にちようび]（　　）、天気[てんき]も いいし、公園[こうえん]へ 行[い]きましょう。",
     "promptRomaji": "Kyou wa nichiyoubi ( ), tenki mo ii shi, kouen e ikimashou.",
-    "sub": "Sambungkan kata benda 日曜日 dengan し.",
+    "sub": "Sambungkan kata benda 日曜日[にちようび] dengan し.",
     "options": [
       {
         "jp": "だし",
@@ -2465,8 +2465,8 @@ window.MNN_N4_BANK[28] = [
       }
     ],
     "answer": 1,
-    "explain": "Kata kerja di depan し memakai Bentuk Biasa (辞書形 untuk positif non-lampau): わかります → わかるし.",
-    "quickAnswer": "Kata kerja di depan し memakai Bentuk Biasa (辞書形 untuk non-lampau): わかります → わかるし.",
+    "explain": "Kata kerja di depan し memakai Bentuk Biasa (辞書形[じしょけい] untuk positif non-lampau): わかります → わかるし.",
+    "quickAnswer": "Kata kerja di depan し memakai Bentuk Biasa (辞書形[じしょけい] untuk non-lampau): わかります → わかるし.",
     "optionExplains": [
       "Salah: Kata kerja tidak pernah ditempeli だ sebelum し.",
       "Benar: わかるし menggunakan bentuk kamus (Bentuk Biasa) dari わかります sebelum し.",
@@ -2565,7 +2565,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～し (KS-い Negatif)",
     "prompt": "この アパートは あまり （　　）、学校[がっこう]からも 近[ちか]いので 決[き]めました。",
     "promptRomaji": "Kono apaato wa amari ( ), gakkou kara mo chikai node kimemashita.",
-    "sub": "Ubah 高い (mahal) ke Bentuk Biasa negatif + し.",
+    "sub": "Ubah 高[たか]い (mahal) ke Bentuk Biasa negatif + し.",
     "options": [
       {
         "jp": "高[たか]くないし",
@@ -2605,7 +2605,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～し (KS-な Negatif)",
     "prompt": "この 町[まち]は あまり （　　）、品物[しなもの]も 少[すく]ないです。",
     "promptRomaji": "Kono machi wa amari ( ), shinamono mo sukunai desu.",
-    "sub": "Ubah 便利 (praktis, KS-な) ke Bentuk Biasa negatif + し.",
+    "sub": "Ubah 便利[べんり] (praktis, KS-な) ke Bentuk Biasa negatif + し.",
     "options": [
       {
         "jp": "便利[べんり]じゃないし",
@@ -2845,7 +2845,7 @@ window.MNN_N4_BANK[28] = [
     "badge": "Bab 28 · Bunpou ～し Potensial",
     "prompt": "スミスさんは 日本語[にほんご]も 話[はな]せるし、漢字[かんじ]も （　　）、すごいですね。",
     "promptRomaji": "Sumisu-san wa nihongo mo hanaseru shi, kanji mo ( ), sugoi desu ne.",
-    "sub": "Gabungkan bentuk potensial 書ける (bisa menulis) dengan し.",
+    "sub": "Gabungkan bentuk potensial 書[か]ける (bisa menulis) dengan し.",
     "options": [
       {
         "jp": "書[か]けるし",
@@ -3385,7 +3385,7 @@ window.MNN_N4_BANK[28] = [
     ],
     "answer": 1,
     "explain": "Pak Miller menjelaskan alasannya dengan pola ～し、～し: 出張[しゅっちょう]も 多[おお]いし、試験[しけん]も あるし、ちょっと 時間[じかん]が…….",
-    "quickAnswer": "Sesuai judul Kaiwa Bab 28, Miller sibuk banyak dinas (出張) dan juga ada ujian (試験).",
+    "quickAnswer": "Sesuai judul Kaiwa Bab 28, Miller sibuk banyak dinas (出張[しゅっちょう]) dan juga ada ujian (試験[しけん]).",
     "optionExplains": [
       "Salah: Bukan Miller yang pulang ke negaranya pada bulan Agustus.",
       "Benar: Miller beralasan 「出張[しゅっちょう]も 多[おお]いし、試験[しけん]も あるし」.",
@@ -3481,7 +3481,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kaiwa Nuansa お茶でも 飲みながら",
+    "badge": "Bab 28 · Kaiwa Nuansa お茶[ちゃ]でも 飲[の]みながら",
     "prompt": "「お 茶[ちゃ]でも 飲[の]みながら」の 「でも」には どんな ニュアンスが ありますか。",
     "promptRomaji": "\"Ocha demo nominagara\" no \"demo\" ni wa donna nyuansu ga arimasu ka.",
     "sub": "Pahami nuansa partikel でも pada ajakan santai di Kaiwa Bab 28.",
@@ -3601,10 +3601,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kanji Reading 通います",
+    "badge": "Bab 28 · Kanji Reading 通[とお]います",
     "prompt": "「毎日 大学に 通います」の 「通います」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Mainichi daigaku ni kayoimasu\" no kanji no tadashii yomikata wa dore desu ka.",
-    "sub": "Hati-hati dengan bacaan kun'yomi 通る vs 通う!",
+    "sub": "Hati-hati dengan bacaan kun'yomi 通[とお]る vs 通[とお]う!",
     "options": [
       {
         "jp": "とおいます",
@@ -3630,7 +3630,7 @@ window.MNN_N4_BANK[28] = [
       "Salah: とおいます salah; kata kerja 'melewati' adalah とおります (pakai り, bukan い) dan artinya berbeda.",
       "Salah: すすみます adalah bacaan dari 進[すす]みます (maju), bukan 通[かよ]います.",
       "Benar: 通[かよ]います dibaca tepat sebagai かよいます.",
-      "Salah: つういます tidak ada; on-yomi つう dipakai dalam kata majemuk seperti 通勤[つうきん], bukan 通います."
+      "Salah: つういます tidak ada; on-yomi つう dipakai dalam kata majemuk seperti 通勤[つうきん], bukan 通[とお]います."
     ]
   },
   {
@@ -3641,10 +3641,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kanji Reading 熱心な",
+    "badge": "Bab 28 · Kanji Reading 熱心[ねっしん]な",
     "prompt": "「熱心な 先生です」の 「熱心な」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Nesshin na sensei desu\" no kanji no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan on'yomi majemuk yang tepat untuk 熱心.",
+    "sub": "Pilih bacaan on'yomi majemuk yang tepat untuk 熱心[ねっしん].",
     "options": [
       {
         "jp": "ねっしんな",
@@ -3664,13 +3664,13 @@ window.MNN_N4_BANK[28] = [
       }
     ],
     "answer": 0,
-    "explain": "熱心[ねっしん] dibaca ねっしん (dengan konsonan ganda っ): 熱 (ねつ→ねっ) + 心 (しん) = antusias / bersungguh-sungguh.",
+    "explain": "熱心[ねっしん] dibaca ねっしん (dengan konsonan ganda っ): 熱[あつ] (ねつ→ねっ) + 心[こころ] (しん) = antusias / bersungguh-sungguh.",
     "quickAnswer": "熱心[ねっしん] dibaca ねっしん (dengan bunyi ganda っ), berarti antusias/tekun.",
     "optionExplains": [
       "Benar: 熱心[ねっしん] dibaca tepat sebagai ねっしん.",
-      "Salah: 熱 pada gabungan ini memakai on-yomi ねっ, bukan kun-yomi あつ.",
-      "Salah: 心 pada gabungan ini memakai on-yomi しん, bukan kun-yomi こころ.",
-      "Salah: 心 dibaca しん, bukan しゅん."
+      "Salah: 熱[あつ] pada gabungan ini memakai on-yomi ねっ, bukan kun-yomi あつ.",
+      "Salah: 心[こころ] pada gabungan ini memakai on-yomi しん, bukan kun-yomi こころ.",
+      "Salah: 心[こころ] dibaca しん, bukan しゅん."
     ]
   },
   {
@@ -3680,7 +3680,7 @@ window.MNN_N4_BANK[28] = [
     "ed": [
       2
     ],
-    "badge": "Bab 28 · Jebakan N4 Ed. 2 美容院 vs 病院",
+    "badge": "Bab 28 · Jebakan N4 Ed. 2 美容院[びよういん] vs 病院[びょういん]",
     "prompt": "「美容院」と 「病院」の 読[よ]み 方[かた]と 意味[いみ]の 組合[くみあわ]せで 正[ただ]しい ものは どれですか。",
     "promptRomaji": "\"Biyouin\" to \"byouin\" no yomikata to imi no kumiawase de tadashii mono wa dore desu ka.",
     "sub": "Jebakan klasik JLPT N4: panjang vokal dan huruf よ kecil vs besar!",
@@ -3708,8 +3708,8 @@ window.MNN_N4_BANK[28] = [
     "optionExplains": [
       "Salah: Terbalik panjang/kecilnya huruf よ antara salon dan rumah sakit.",
       "Salah: Terbalik arti katanya; びよういん adalah salon, bukan rumah sakit.",
-      "Salah: 美 dibaca び, bukan み.",
-      "Benar: 美容院＝びよういん (salon) dan 病院＝びょういん (rumah sakit)."
+      "Salah: 美[うつく] dibaca び, bukan み.",
+      "Benar: 美容院[びよういん]＝びよういん (salon) dan 病院[びょういん]＝びょういん (rumah sakit)."
     ]
   },
   {
@@ -3720,10 +3720,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kanji Reading 習慣",
+    "badge": "Bab 28 · Kanji Reading 習慣[しゅうかん]",
     "prompt": "「日本の 習慣を 知っていますか」の 「習慣」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Nihon no shuukan o shitte imasu ka\" no kanji no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan yang tepat untuk kanji 習慣 (kebiasaan/adat).",
+    "sub": "Pilih bacaan yang tepat untuk kanji 習慣[しゅうかん] (kebiasaan/adat).",
     "options": [
       {
         "jp": "ならいかん",
@@ -3746,10 +3746,10 @@ window.MNN_N4_BANK[28] = [
     "explain": "習慣[しゅうかん] dibaca しゅうかん (dengan vokal panjang う). Bunyinya sama dengan 週間[しゅうかん] (minggu), jadi selalu perhatikan kanjinya!",
     "quickAnswer": "習慣[しゅうかん] dibaca しゅうかん (vokal panjang しゅう), berarti kebiasaan/adat.",
     "optionExplains": [
-      "Salah: 習 pada gabungan ini memakai on-yomi しゅう, bukan kun-yomi ならい.",
-      "Benar: 習慣 dibaca tepat sebagai しゅうかん.",
-      "Salah: Vokal 習 wajib panjang しゅう, bukan pendek しゅ.",
-      "Salah: 慣 pada 習慣 dibaca かん tanpa dakuten, bukan げん."
+      "Salah: 習[なら] pada gabungan ini memakai on-yomi しゅう, bukan kun-yomi ならい.",
+      "Benar: 習慣[しゅうかん] dibaca tepat sebagai しゅうかん.",
+      "Salah: Vokal 習[なら] wajib panjang しゅう, bukan pendek しゅ.",
+      "Salah: 慣[な] pada 習慣[しゅうかん] dibaca かん tanpa dakuten, bukan げん."
     ]
   },
   {
@@ -3760,10 +3760,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kanji Reading 経験",
+    "badge": "Bab 28 · Kanji Reading 経験[けいけん]",
     "prompt": "「いい 経験に なりました」の 「経験」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Ii keiken ni narimashita\" no kanji no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan on'yomi yang tepat untuk kanji 経験 (pengalaman).",
+    "sub": "Pilih bacaan on'yomi yang tepat untuk kanji 経験[けいけん] (pengalaman).",
     "options": [
       {
         "jp": "けいげん",
@@ -3786,10 +3786,10 @@ window.MNN_N4_BANK[28] = [
     "explain": "経験[けいけん] dibaca けいけん (keiken) yang berarti pengalaman. Perhatikan い pada けい dan tidak ada tenten pada けん.",
     "quickAnswer": "経験[けいけん] dibaca けいけん (keiken), berarti pengalaman.",
     "optionExplains": [
-      "Salah: 験 dibaca けん tanpa dakuten, bukan げん.",
-      "Salah: 経 pada 経験 dibaca けい, bukan きょう.",
-      "Benar: 経験 dibaca tepat sebagai けいけん.",
-      "Salah: Vokal 経 wajib panjang けい, bukan pendek け."
+      "Salah: 験[けん] dibaca けん tanpa dakuten, bukan げん.",
+      "Salah: 経[けい] pada 経験[けいけん] dibaca けい, bukan きょう.",
+      "Benar: 経験[けいけん] dibaca tepat sebagai けいけん.",
+      "Salah: Vokal 経[けい] wajib panjang けい, bukan pendek け."
     ]
   },
   {
@@ -3800,10 +3800,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kanji Reading 値段",
+    "badge": "Bab 28 · Kanji Reading 値段[ねだん]",
     "prompt": "「値段が 安いです」の 「値段」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Nedan ga yasui desu\" no kanji no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kanji 値段 (harga) yang tepat.",
+    "sub": "Pilih bacaan kanji 値段[ねだん] (harga) yang tepat.",
     "options": [
       {
         "jp": "ねたん",
@@ -3826,10 +3826,10 @@ window.MNN_N4_BANK[28] = [
     "explain": "値段[ねだん] dibaca ねだん (nedan = harga). Ini adalah bacaan campuran (yutou-yomi): kun'yomi ね + on'yomi だん.",
     "quickAnswer": "値段[ねだん] dibaca ねだん (nedan = harga), bacaan campuran kun'yomi ね + on'yomi だん.",
     "optionExplains": [
-      "Salah: 段 dibaca だん dengan dakuten, bukan たん.",
-      "Salah: 値 pada 値段 dibaca ね, bukan あたい.",
-      "Benar: 値段 dibaca tepat sebagai ねだん.",
-      "Salah: 値 pada 値段 dibaca kun-yomi ね, bukan on-yomi ち."
+      "Salah: 段[だん] dibaca だん dengan dakuten, bukan たん.",
+      "Salah: 値[ね] pada 値段[ねだん] dibaca ね, bukan あたい.",
+      "Benar: 値段[ねだん] dibaca tepat sebagai ねだん.",
+      "Salah: 値[ね] pada 値段[ねだん] dibaca kun-yomi ね, bukan on-yomi ち."
     ]
   },
   {
@@ -3840,10 +3840,10 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Kanji Reading 息子",
+    "badge": "Bab 28 · Kanji Reading 息子[むすこ]",
     "prompt": "「わたしの 息子は 大学生です」の 「息子」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Watashi no musuko wa daigakusei desu\" no kanji no tadashii yomikata wa dore desu ka.",
-    "sub": "Hati-hati: 息子 adalah bacaan khusus (jukujikun) yang wajib dihafal di JLPT N4!",
+    "sub": "Hati-hati: 息子[むすこ] adalah bacaan khusus (jukujikun) yang wajib dihafal di JLPT N4!",
     "options": [
       {
         "jp": "いきこ",
@@ -3866,10 +3866,10 @@ window.MNN_N4_BANK[28] = [
     "explain": "息子[むすこ] adalah jukujikun yang dibaca むすこ (anak laki-laki), bukan いきこ atau そくし. Sedangkan 娘[むすめ] dibaca むすめ (anak perempuan).",
     "quickAnswer": "息子[むすこ] adalah jukujikun (bacaan khusus) yang dibaca むすこ (anak laki-laki).",
     "optionExplains": [
-      "Salah: いきこ salah menggabungkan kun-yomi 息 (いき) dan 子 (こ) secara harfiah.",
-      "Salah: むすめ adalah bacaan untuk 娘 (anak perempuan), bukan 息子.",
-      "Salah: そくし salah menggabungkan on-yomi; 息子 memakai bacaan khusus むすこ.",
-      "Benar: 息子 dibaca tepat sebagai むすこ."
+      "Salah: いきこ salah menggabungkan kun-yomi 息[いき] (いき) dan 子[こ] (こ) secara harfiah.",
+      "Salah: むすめ adalah bacaan untuk 娘[むすめ] (anak perempuan), bukan 息子[むすこ].",
+      "Salah: そくし salah menggabungkan on-yomi; 息子[むすこ] memakai bacaan khusus むすこ.",
+      "Benar: 息子[むすこ] dibaca tepat sebagai むすこ."
     ]
   },
   {
@@ -3880,7 +3880,7 @@ window.MNN_N4_BANK[28] = [
       1,
       2
     ],
-    "badge": "Bab 28 · Jebakan N4 売ります vs 売れます",
+    "badge": "Bab 28 · Jebakan N4 売[う]ります vs 売[う]れます",
     "prompt": "この 店[みせ]の ケーキは とても おいしいので、毎日[まいにち] 100個[ひゃっこ]ぐらい （　　）。",
     "promptRomaji": "Kono mise no keeki wa totemo oishii node, mainichi hyakko gurai ( ).",
     "sub": "Jebakan transitif vs intransitif: subjek kalimatnya adalah ケーキ (kue), bukan penjualnya!",

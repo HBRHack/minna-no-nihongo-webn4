@@ -33,9 +33,9 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 0,
         quickAnswer: "Jawabannya A (pergi ke rumah guru), karena kalimat pertama dan seluruh isi teks menceritakan kunjungan penulis ke rumah guru.",
-        explain: "Kalimat pertama: 先生のうちへ行きました; seluruh isi bercerita tentang kunjungan itu.",
+        explain: "Kalimat pertama: 先生[せんせい]のうちへ行[い]きました; seluruh isi bercerita tentang kunjungan itu.",
         optionExplains: [
-          "Benar: Kalimat pertama menyebutkan 「先生のうちへ行きました」 dan seluruh paragraf menceritakan pengalaman selama berkunjung ke rumah guru.",
+          "Benar: Kalimat pertama menyebutkan 「先生[せんせい]のうちへ行[い]きました」 dan seluruh paragraf menceritakan pengalaman selama berkunjung ke rumah guru.",
           "Salah: Teks hanya menyebut anjing guru sangat lucu dan diberi air, bukan sedang sakit.",
           "Salah: Stasiun hanya disebut sebagai tujuan saat istri guru mengantar pulang, tidak ada pembahasan tentang toko baru.",
           "Salah: Teks tidak menceritakan perjalanan wisata ke Jepang, melainkan kunjungan ke rumah guru."
@@ -48,12 +48,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
         options: ["ケーキ", "お茶[ちゃ]", "水[みず]", "本[ほん]"],
         optionsId: ["Kue", "Teh", "Air", "Buku"],
         answer: 2,
-        quickAnswer: "Jawabannya C (air), karena pada kalimat kelima tertulis bahwa penulis memberi air kepada anjing guru (犬に水をやりました).",
-        explain: "Kalimat ke-5: 犬に水をやりました.",
+        quickAnswer: "Jawabannya C (air), karena pada kalimat kelima tertulis bahwa penulis memberi air kepada anjing guru (犬[いぬ]に水[みず]をやりました).",
+        explain: "Kalimat ke-5: 犬[いぬ]に水[みず]をやりました.",
         optionExplains: [
           "Salah: Kue diberikan oleh guru kepada penulis, bukan oleh penulis kepada anjing.",
           "Salah: Teh diberikan oleh guru kepada penulis bersama kue, bukan untuk anjing.",
-          "Benar: Kalimat kelima menyatakan secara langsung 「わたしは 犬に 水を やりました」 (saya memberi air kepada anjing).",
+          "Benar: Kalimat kelima menyatakan secara langsung 「わたしは 犬[いぬ]に 水[みず]を やりました」 (saya memberi air kepada anjing).",
           "Salah: Buku Jepang yang lama adalah pemberian guru kepada penulis, bukan diberikan kepada anjing."
         ]
       },
@@ -64,13 +64,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
         options: ["先生[せんせい]の 奥[おく]さん", "友達[ともだち]", "先生[せんせい]の 犬[いぬ]", "先生[せんせい]"],
         optionsId: ["Istri guru", "Teman", "Anjing guru", "Guru"],
         answer: 3,
-        quickAnswer: "Jawabannya D (guru), karena kalimat keempat menyatakan penulis diajari kanji oleh guru (先生に漢字を教えていただきました).",
-        explain: "先生に漢字を教えていただきました = guru yang mengajari.",
+        quickAnswer: "Jawabannya D (guru), karena kalimat keempat menyatakan penulis diajari kanji oleh guru (先生[せんせい]に漢字[かんじ]を教[おし]えていただきました).",
+        explain: "先生[せんせい]に漢字[かんじ]を教[おし]えていただきました = guru yang mengajari.",
         optionExplains: [
           "Salah: Istri guru mengantar penulis ke stasiun dengan mobil saat pulang, bukan mengajari kanji.",
           "Salah: Tidak ada tokoh teman yang disebutkan dalam bacaan ini.",
           "Salah: Anjing guru hanya diberi minum air oleh penulis, bukan yang mengajari kanji.",
-          "Benar: Pada kalimat keempat tertulis 「先生に 漢字を 教えて いただきました」 yang berarti guru yang mengajari kanji."
+          "Benar: Pada kalimat keempat tertulis 「先生[せんせい]に 漢字[かんじ]を 教[おし]えて いただきました」 yang berarti guru yang mengajari kanji."
         ]
       },
       {
@@ -356,11 +356,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Libur dari pekerjaan"
         ],
         answer: 1,
-        quickAnswer: "Jawabannya B (belajar ke Jepang), sesuai kalimat pertama yang menyatakan rencana studi penulis ke Jepang tahun depan (来年、日本へ留学する).",
-        explain: "Kalimat 1: 来年、日本へ留学する.",
+        quickAnswer: "Jawabannya B (belajar ke Jepang), sesuai kalimat pertama yang menyatakan rencana studi penulis ke Jepang tahun depan (来年[らいねん]、日本[にほん]へ留学[りゅうがく]する).",
+        explain: "Kalimat 1: 来年[らいねん]、日本[にほん]へ留学[りゅうがく]する.",
         optionExplains: [
           "Salah: Penulis bekerja di minimarket pada malam hari, bukan membuka minimarket baru.",
-          "Benar: Kalimat pertama menyatakan 「来年、日本へ 留学する ために…」 yang berarti tahun depan penulis akan belajar ke Jepang.",
+          "Benar: Kalimat pertama menyatakan 「来年[らいねん]、日本[にほん]へ 留学[りゅうがく]する ために…」 yang berarti tahun depan penulis akan belajar ke Jepang.",
           "Salah: Bulan lalu penulis membeli kamus baru, bukan membuat kamus.",
           "Salah: Penulis justru giat bekerja di minimarket demi menabung dan tidak disebut akan libur bekerja."
         ]
@@ -382,13 +382,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Mencari kanji"
         ],
         answer: 3,
-        quickAnswer: "Jawabannya D (mencari kanji), karena kalimat keenam menyebut kamus itu praktis untuk mencari kanji (漢字を調べるのに便利です).",
-        explain: "Kalimat 6: 漢字を調べるのに便利です.",
+        quickAnswer: "Jawabannya D (mencari kanji), karena kalimat keenam menyebut kamus itu praktis untuk mencari kanji (漢字[かんじ]を調[しら]べるのに便利[べんり]です).",
+        explain: "Kalimat 6: 漢字[かんじ]を調[しら]べるのに便利[べんり]です.",
         optionExplains: [
           "Salah: Teks tidak menyatakan bahwa kamus berguna untuk bekerja di Jepang.",
           "Salah: Bertemu teman di Jepang adalah hal yang dinantikan penulis, bukan kegunaan kamus.",
           "Salah: Penulis menabung melalui kerja malam di minimarket, bukan dengan kamus.",
-          "Benar: Kalimat keenam menyatakan 「この 辞書は 漢字を 調べる のに 便利です」 (kamus ini praktis untuk mencari kanji)."
+          "Benar: Kalimat keenam menyatakan 「この 辞書[じしょ]は 漢字[かんじ]を 調[しら]べる のに 便利[べんり]です」 (kamus ini praktis untuk mencari kanji)."
         ]
       },
       {
@@ -437,7 +437,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawabannya C, karena penulis membutuhkan banyak uang untuk hidup di Jepang dan bekerja malam demi menabung untuk studi tersebut.",
         explain: "Kalimat 2–4: butuh uang, jadi bekerja demi menabung.",
         optionExplains: [
-          "Salah: Penulis justru mengatakan pekerjaan ini berat (大変), bukan dilakukan karena menyukai minimarket.",
+          "Salah: Penulis justru mengatakan pekerjaan ini berat (大変[たいへん]), bukan dilakukan karena menyukai minimarket.",
           "Salah: Penulis sedang belajar bahasa Jepang untuk kuliah ke Jepang, bukan ingin mengajar bahasa Jepang.",
           "Benar: Kalimat 2–4 menjelaskan hidup di Jepang butuh banyak uang, sehingga penulis bekerja malam demi menabung.",
           "Salah: Teman disebut ada di Jepang dan dinantikan pertemuannya nanti, bukan alasan bekerja di minimarket."
@@ -714,7 +714,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         explain: "Kalimat 1: pergi ke gunung dengan teman, lalu cerita kejadiannya.",
         optionExplains: [
           "Salah: Bacaan menceritakan perjalanan ke gunung, bukan berenang di laut.",
-          "Benar: Kalimat pertama menyebutkan 「友達と 山へ 行きました」 lalu seluruh teks menceritakan kejadian selama hari itu.",
+          "Benar: Kalimat pertama menyebutkan 「友達[ともだち]と 山[やま]へ 行[い]きました」 lalu seluruh teks menceritakan kejadian selama hari itu.",
           "Salah: Kamera hanya disebut di kalimat terakhir karena tertinggal di rumah, dan tidak disebut kamera baru.",
           "Salah: Ramalan cuaca hanya disebut sekilas terkait cuaca siang hari, bukan topik pekerjaan."
         ]
@@ -737,18 +737,18 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 2,
         quickAnswer: "Jawabannya C (di minimarket dekat stasiun), sesuai kalimat keempat yang menyebut penulis membeli minuman di minimarket dekat stasiun.",
-        explain: "Kalimat 4: 駅の近くのコンビニ.",
+        explain: "Kalimat 4: 駅[えき]の近[ちか]くのコンビニ.",
         optionExplains: [
           "Salah: Di puncak gunung penulis dan teman memakan bekal, bukan membeli minuman.",
           "Salah: Rumah teman tidak disebutkan di dalam bacaan.",
-          "Benar: Kalimat keempat menyatakan 「駅の 近くの コンビニへ 行って、飲み物を 買って きました」.",
-          "Salah: Minimarket yang didatangi berada di dekat stasiun (駅の近く), bukan toko di dekat rumah penulis."
+          "Benar: Kalimat keempat menyatakan 「駅[えき]の 近[ちか]くの コンビニへ 行[い]って、飲[の]み物[もの]を 買[か]って きました」.",
+          "Salah: Minimarket yang didatangi berada di dekat stasiun (駅[えき]の近[ちか]く), bukan toko di dekat rumah penulis."
         ]
       },
       {
         id: "d43_3",
         prompt: "「おいしそうな お弁当[べんとう]」は どんな 意味[いみ]ですか。",
-        promptId: "Apa arti 'おいしそうな お弁当'?",
+        promptId: "Apa arti 'おいしそうな お弁当[べんとう]'?",
         options: [
           "食[た]べたら おいしく なかった お弁当[べんとう]",
           "とても 高[たか]い お弁当[べんとう]",
@@ -763,7 +763,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 2,
         quickAnswer: "Jawabannya C, karena akhiran ～そう pada kata sifat おいしい menyatakan kesan dari penampilan bahwa bekalnya terlihat lezat.",
-        explain: "V語幹/Adj+そう = kesan dari penampilan: tampak lezat.",
+        explain: "V語幹[ごかん]/Adj+そう = kesan dari penampilan: tampak lezat.",
         optionExplains: [
           "Salah: Bentuk ～そう tidak bermakna ternyata tidak enak setelah dimakan.",
           "Salah: Teks menyebut bekal itu buatan teman dan tampak lezat, bukan berharga mahal.",
@@ -1100,19 +1100,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Membesarkannya"
         ],
         answer: 3,
-        quickAnswer: "Jawabannya D (membesarkannya), sesuai kalimat kelima yang menyatakan pegawai toko membesarkan sepatu tersebut (靴を大きくしてくれました).",
-        explain: "Kalimat 5: 靴を大きくしてくれました.",
+        quickAnswer: "Jawabannya D (membesarkannya), sesuai kalimat kelima yang menyatakan pegawai toko membesarkan sepatu tersebut (靴[くつ]を大[おお]きくしてくれました).",
+        explain: "Kalimat 5: 靴[くつ]を大[おお]きくしてくれました.",
         optionExplains: [
           "Salah: Sepatu tersebut awalnya justru terlalu kecil, sehingga tidak dikecilkan lagi.",
           "Salah: Harganya disebut terlalu mahal, namun pegawai toko tidak menurunkan harganya.",
           "Salah: Teks tidak menyebutkan pegawai toko membersihkan sepatu tersebut.",
-          "Benar: Kalimat kelima menyatakan 「店の 人に 話したら、靴を 大きく して くれました」 (ia membesarkan sepatunya)."
+          "Benar: Kalimat kelima menyatakan 「店[みせ]の 人[ひと]に 話[はな]したら、靴[くつ]を 大[おお]きく して くれました」 (ia membesarkan sepatunya)."
         ]
       },
       {
         id: "d44_3",
         prompt: "「歩[ある]きにくい」の 意味[いみ]は どれですか。",
-        promptId: "Apa arti 「歩きにくい」?",
+        promptId: "Apa arti 「歩[ある]きにくい」?",
         options: [
           "歩[ある]くのが 難[むずか]しい",
           "歩[ある]くのが 好[す]きだ",
@@ -1127,11 +1127,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 0,
         quickAnswer: "Jawabannya A (sulit untuk berjalan), karena pola kata kerja bentuk ます + にくい menyatakan sesuatu sulit dilakukan.",
-        explain: "V語幹+にくい = sulit melakukan V.",
+        explain: "V語幹[ごかん]+にくい = sulit melakukan V.",
         optionExplains: [
-          "Benar: Akhiran 「～にくい」 berarti sulit dilakukan, sehingga 「歩きにくい」 bermakna sulit dipakai berjalan.",
+          "Benar: Akhiran 「～にくい」 berarti sulit dilakukan, sehingga 「歩[ある]きにくい」 bermakna sulit dipakai berjalan.",
           "Salah: 「～にくい」 menyatakan tingkat kesulitan, bukan rasa suka berjalan.",
-          "Salah: Mudah atau nyaman berjalan adalah arti 「歩きやすい」, kebalikan dari 「歩きにくい」.",
+          "Salah: Mudah atau nyaman berjalan adalah arti 「歩[ある]きやすい」, kebalikan dari 「歩[ある]きにくい」.",
           "Salah: Keharusan dinyatakan dengan pola 「～なければならない」, bukan 「～にくい」."
         ]
       },
@@ -1157,7 +1157,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         optionExplains: [
           "Salah: Penulis baru saja membeli sepatu mahal minggu lalu dan tidak berniat membeli lagi bulan depan.",
           "Salah: Tidak ada pernyataan dalam teks bahwa penulis tidak akan pergi ke toko.",
-          "Benar: Kalimat ketujuh berbunyi 「来月は お金を 使いすぎない ように します」 (berusaha tidak terlalu boros).",
+          "Benar: Kalimat ketujuh berbunyi 「来月[らいげつ]は お金[かね]を 使[つか]いすぎない ように します」 (berusaha tidak terlalu boros).",
           "Salah: Tidak ada rencana untuk berjalan lebih banyak pada bulan depan dalam bacaan."
         ]
       }
@@ -1439,11 +1439,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 2,
         quickAnswer: "Jawabannya C (pekan olahraga kota), karena kalimat pertama dan seluruh pengumuman menjelaskan jadwal serta aturan pekan olahraga kota.",
-        explain: "Kalimat 1: 町の運動会があります.",
+        explain: "Kalimat 1: 町[まち]の運動会[うんどうかい]があります.",
         optionExplains: [
           "Salah: Makan siang memang disiapkan oleh kota, tetapi itu hanya bagian konsumsi acara, bukan acara makan bersama.",
           "Salah: Gempa hanya disebut sebagai kondisi darurat pembatalan acara, bukan latihan gempa.",
-          "Benar: Kalimat pertama mengumumkan 「来週の 土曜日に 町の 運動会が あります」 dan seluruh isi menjelaskan pelaksanaannya.",
+          "Benar: Kalimat pertama mengumumkan 「来週[らいしゅう]の 土曜日[どようび]に 町[まち]の 運動会[うんどうかい]が あります」 dan seluruh isi menjelaskan pelaksanaannya.",
           "Salah: Pengumuman ini milik kota tentang pekan olahraga, tidak berkaitan dengan upacara sekolah."
         ]
       },
@@ -1465,11 +1465,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 1,
         quickAnswer: "Jawabannya B (menelepon paling lambat sehari sebelumnya), sesuai kalimat ketiga yang mewajibkan laporan lewat telepon sebelum hari acara.",
-        explain: "Kalimat 3: 前の日までに電話で連絡してください.",
+        explain: "Kalimat 3: 前[まえ]の日[ひ]までに電話[でんわ]で連絡[れんらく]してください.",
         optionExplains: [
           "Salah: Orang yang berhalangan tidak datang pada hari H dan harus melapor paling lambat sehari sebelumnya.",
-          "Benar: Kalimat ketiga secara jelas berbunyi 「参加できない 場合は、前の 日までに 電話で 連絡して ください」.",
-          "Salah: Pengumuman meminta kontak lewat telepon (電話で連絡), bukan menulis email.",
+          "Benar: Kalimat ketiga secara jelas berbunyi 「参加[さんか]できない 場合[ばあい]は、前[まえ]の 日[ひ]までに 電話[でんわ]で 連絡[れんらく]して ください」.",
+          "Salah: Pengumuman meminta kontak lewat telepon (電話[でんわ]で連絡[れんらく]), bukan menulis email.",
           "Salah: Peserta yang tidak bisa ikut diwajibkan memberi kabar lewat telepon, bukan diam saja."
         ]
       },
@@ -1481,12 +1481,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
         optionsId: ["Hari Jumat", "Hari Sabtu", "Hari Senin", "Hari Minggu"],
         answer: 3,
         quickAnswer: "Jawabannya D (hari Minggu), karena kalimat kedua menetapkan bahwa jika turun hujan, acara diadakan pada hari Minggu.",
-        explain: "Kalimat 2: 雨の場合は日曜日に行います.",
+        explain: "Kalimat 2: 雨[あめ]の場合[ばあい]は日曜日[にちようび]に行[おこな]います.",
         optionExplains: [
           "Salah: Hari Jumat tidak disebutkan di dalam jadwal pengumuman.",
           "Salah: Hari Sabtu adalah jadwal utama saat tidak hujan, bukan jadwal pengganti jika hujan.",
           "Salah: Hari Senin tidak disebutkan sebagai tanggal pengganti acara.",
-          "Benar: Kalimat kedua menyatakan 「雨の 場合は、日曜日に 行います」 (jika hujan, diadakan hari Minggu)."
+          "Benar: Kalimat kedua menyatakan 「雨[あめ]の 場合[ばあい]は、日曜日[にちようび]に 行[おこな]います」 (jika hujan, diadakan hari Minggu)."
         ]
       },
       {
@@ -1509,7 +1509,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawabannya A, karena pola ～のに pada kalimat kelima menyiratkan rasa kecewa bahwa acara gagal digelar karena hujan meski sudah berlatih.",
         explain: "のに menyiratkan kekecewaan: sudah berlatih tetapi batal karena hujan.",
         optionExplains: [
-          "Benar: Kalimat kelima 「去年は みんな 練習した のに、雨で 運動会が できませんでした」 memakai 「のに」 untuk menyiratkan rasa kecewa karena batal meski sudah berlatih.",
+          "Benar: Kalimat kelima 「去年[きょねん]は みんな 練習[れんしゅう]した のに、雨[あめ]で 運動会[うんどうかい]が できませんでした」 memakai 「のに」 untuk menyiratkan rasa kecewa karena batal meski sudah berlatih.",
           "Salah: Pekan olahraga tahun lalu tidak jadi terlaksana akibat hujan, sehingga bukan pengalaman yang menyenangkan.",
           "Salah: Semua peserta sudah berlatih untuk berpartisipasi, tidak ada rasa syukur karena tidak ikut.",
           "Salah: Tahun lalu justru turun hujan sehingga acara tidak bisa diadakan; cuaca bagus adalah harapan untuk tahun ini."

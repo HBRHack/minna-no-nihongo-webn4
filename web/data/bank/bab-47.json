@@ -7,7 +7,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 集まります",
+    "badge": "Bab 47 · Kosakata 集[あつ]まります",
     "prompt": "朝[あさ] 9時[じ]に 駅[えき]の 北口[きたぐち]に みんなで ＿＿＿＿。",
     "promptRomaji": "Asa kuji ni eki no kitaguchi ni minna de ____.",
     "sub": "Pilih kata kerja intransitif Bab 47 yang berarti 'berkumpul'.",
@@ -31,12 +31,12 @@
     ],
     "answer": 0,
     "explain": "集[あつ]まります (Golongan I, intransitif) berarti orang atau benda 'berkumpul' (dengan partikel に/が). Jangan tertukar dengan 集[あつ]めます (transitif, 'mengumpulkan' dengan partikel を).",
-    "quickAnswer": "Intransitif 「集まります」 = orang/benda berkumpul (～に/が).",
+    "quickAnswer": "Intransitif 「集[あつ]まります」 = orang/benda berkumpul (～に/が).",
     "optionExplains": [
-      "Benar: 集まります (intransitif) berarti semua berkumpul di pintu utara stasiun.",
-      "Salah: 集めます adalah transitif ('mengumpulkan'), membutuhkan objek berpartikel を.",
-      "Salah: 別かれます berarti berpisah, berlawanan konteks dengan berkumpul pagi hari.",
-      "Salah: 比べます adalah transitif ('membandingkan'), butuh objek を."
+      "Benar: 集[あつ]まります (intransitif) berarti semua berkumpul di pintu utara stasiun.",
+      "Salah: 集[あつ]めます adalah transitif ('mengumpulkan'), membutuhkan objek berpartikel を.",
+      "Salah: 別[わ]かれます berarti berpisah, berlawanan konteks dengan berkumpul pagi hari.",
+      "Salah: 比[くら]べます adalah transitif ('membandingkan'), butuh objek を."
     ]
   },
   {
@@ -47,7 +47,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 集まります",
+    "badge": "Bab 47 · Kosakata 集[あつ]まります",
     "prompt": "文化祭[ぶんかさい]の 準備[じゅんび]の ため、体育館[たいいくかん]に 生徒[せいと]が 50人[にん]ぐらい ＿＿＿＿ います。",
     "promptRomaji": "Bunkasai no junbi no tame, taiikukan ni seito ga gojuunin gurai ____ imasu.",
     "sub": "Lengkapi kalimat tentang murid-murid yang sedang berkumpul di aula.",
@@ -71,12 +71,12 @@
     ],
     "answer": 2,
     "explain": "生徒[せいと]が 集[あつ]まって います berarti 'para murid sedang berkumpul'. Karena memakai partikel が, wajib memilih bentuk intransitif 集[あつ]まります.",
-    "quickAnswer": "Subjek 「生徒が」 memakai intransitif 「集まって います」 ('berkumpul').",
+    "quickAnswer": "Subjek 「生徒[せいと]が」 memakai intransitif 「集[あつ]まって います」 ('berkumpul').",
     "optionExplains": [
-      "Salah: 別かれて berarti berpisah, tidak cocok dengan konteks persiapan festival di aula.",
-      "Salah: 知り合って berarti saling berkenalan pertama kali.",
-      "Benar: 生徒が 集まって います (intransitif) berarti sekitar 50 murid sedang berkumpul.",
-      "Salah: さして dipakai untuk membuka payung (傘を さす)."
+      "Salah: 別[わ]かれて berarti berpisah, tidak cocok dengan konteks persiapan festival di aula.",
+      "Salah: 知[し]り合[あ]って berarti saling berkenalan pertama kali.",
+      "Benar: 生徒[せいと]が 集[あつ]まって います (intransitif) berarti sekitar 50 murid sedang berkumpul.",
+      "Salah: さして dipakai untuk membuka payung (傘[かさ]を さす)."
     ]
   },
   {
@@ -87,7 +87,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 別れます",
+    "badge": "Bab 47 · Kosakata 別[わ]れます",
     "prompt": "駅[えき]の 改札口[かいさつぐち]で 友達[ともだち]と ＿＿＿＿、それぞれの 家[いえ]へ 帰[かえ]りました。",
     "promptRomaji": "Eki no kaisatsuguchi de tomodachi to ____, sorezore no ie e kaerimashita.",
     "sub": "Pilih kata kerja Bab 47 yang berarti 'berpisah'.",
@@ -111,12 +111,12 @@
     ],
     "answer": 1,
     "explain": "別[わ]かれます (Golongan II) berarti 'berpisah' (dengan teman, rombongan, atau pasangan) dan memakai partikel と.",
-    "quickAnswer": "「～と 別かれます」 = berpisah dengan teman lalu pulang masing-masing.",
+    "quickAnswer": "「～と 別[わ]かれます」 = berpisah dengan teman lalu pulang masing-masing.",
     "optionExplains": [
-      "Salah: 集まって berarti berkumpul, bertentangan dengan pulang ke rumah masing-masing.",
-      "Benar: 別かれて (dari 別かれます, Gol. II) berarti berpisah dengan teman di pintu tiket.",
-      "Salah: 婚約して berarti bertunangan, tidak sesuai konteks berpisah dengan teman.",
-      "Salah: 比べて berarti membandingkan."
+      "Salah: 集[あつ]まって berarti berkumpul, bertentangan dengan pulang ke rumah masing-masing.",
+      "Benar: 別[わ]かれて (dari 別[わ]かれます, Gol. II) berarti berpisah dengan teman di pintu tiket.",
+      "Salah: 婚約[こんやく]して berarti bertunangan, tidak sesuai konteks berpisah dengan teman.",
+      "Salah: 比[くら]べて berarti membandingkan."
     ]
   },
   {
@@ -127,7 +127,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 別れます",
+    "badge": "Bab 47 · Kosakata 別[わ]れます",
     "prompt": "5年[ねん]も 付[つ]き 合[あ]っていた 恋人[こいびと]と、先月[せんげつ] とうとう ＿＿＿＿ そうです。",
     "promptRomaji": "Gonen mo tsukiatte ita koibito to, sengetsu toutou ____ sou desu.",
     "sub": "Pilih kata kerja yang tepat untuk hubungan pacar yang akhirnya putus/berpisah.",
@@ -151,12 +151,12 @@
     ],
     "answer": 3,
     "explain": "恋人[こいびと]と 別[わ]かれます berarti 'putus / berpisah dengan pacar'.",
-    "quickAnswer": "「恋人と 別かれます」 = putus / berpisah dengan pacar.",
+    "quickAnswer": "「恋人[こいびと]と 別[わ]かれます」 = putus / berpisah dengan pacar.",
     "optionExplains": [
-      "Salah: 知り合った berarti berkenalan, tidak sesuai dengan hubungan yang sudah 5 tahun.",
-      "Salah: 集まった berarti berkumpul bersama.",
-      "Salah: 長生きした berarti berumur panjang.",
-      "Benar: 恋人と 別かれた berarti akhirnya putus/berpisah dengan kekasih."
+      "Salah: 知[し]り合[あ]った berarti berkenalan, tidak sesuai dengan hubungan yang sudah 5 tahun.",
+      "Salah: 集[あつ]まった berarti berkumpul bersama.",
+      "Salah: 長生[ながい]きした berarti berumur panjang.",
+      "Benar: 恋人[こいびと]と 別[わ]かれた berarti akhirnya putus/berpisah dengan kekasih."
     ]
   },
   {
@@ -167,7 +167,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 長生きします",
+    "badge": "Bab 47 · Kosakata 長生[ながい]きします",
     "prompt": "祖母[そぼ]は 毎日[まいにち] 野菜[やさい]を たくさん 食[た]べて 運動[うんどう]して いるので、95歳[さい]まで ＿＿＿＿ います。",
     "promptRomaji": "Sobo wa mainichi yasai o takusan tabete undou shite iru node, kyuujuugosai made ____ imasu.",
     "sub": "Pilih ungkapan Bab 47 yang berarti 'berumur panjang / hidup lama'.",
@@ -191,12 +191,12 @@
     ],
     "answer": 0,
     "explain": "長生[ながい]きします berarti 'berumur panjang / hidup panjang umur'. Bentuk-て adalah 長生[ながい]きして.",
-    "quickAnswer": "「長生きします」 = berumur panjang / hidup lama.",
+    "quickAnswer": "「長生[ながい]きします」 = berumur panjang / hidup lama.",
     "optionExplains": [
-      "Benar: 長生きして (dari 長生きします) berarti berumur panjang hingga 95 tahun.",
-      "Salah: 婚約して berarti bertunangan.",
-      "Salah: 実験して berarti melakukan eksperimen.",
-      "Salah: 発表して berarti mengumumkan/mempresentasikan."
+      "Benar: 長生[ながい]きして (dari 長生[ながい]きします) berarti berumur panjang hingga 95 tahun.",
+      "Salah: 婚約[こんやく]して berarti bertunangan.",
+      "Salah: 実験[じっけん]して berarti melakukan eksperimen.",
+      "Salah: 発表[はっぴょう]して berarti mengumumkan/mempresentasikan."
     ]
   },
   {
@@ -207,7 +207,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 音がします",
+    "badge": "Bab 47 · Kosakata 音[おと]がします",
     "prompt": "夜中[よなか]に 台所[だいどころ]の ほうから カタカタと 変[へん]な ＿＿＿＿ が しました。",
     "promptRomaji": "Yonaka ni daidokoro no hou kara katakata to hen na ____ ga shimashita.",
     "sub": "Pilih kata benda Bab 47 untuk bunyi benda atau suara mesin/benda bergerak.",
@@ -231,11 +231,11 @@
     ],
     "answer": 1,
     "explain": "音[おと]が します dipakai untuk bunyi benda, mesin, ketukan, langkah kaki, atau alat musik; sedangkan 声[こえ] khusus untuk suara manusia atau hewan.",
-    "quickAnswer": "「音が します」 = bunyi benda/mesin/ketukan (bukan suara makhluk hidup).",
+    "quickAnswer": "「音[おと]が します」 = bunyi benda/mesin/ketukan (bukan suara makhluk hidup).",
     "optionExplains": [
-      "Salah: 声 khusus untuk suara manusia atau hewan, bukan bunyi benda 'katakata'.",
-      "Benar: 音が します dipakai untuk bunyi benda, mesin, atau ketukan di dapur.",
-      "Salah: 味 berarti rasa makanan/minuman.",
+      "Salah: 声[こえ] khusus untuk suara manusia atau hewan, bukan bunyi benda 'katakata'.",
+      "Benar: 音[おと]が します dipakai untuk bunyi benda, mesin, atau ketukan di dapur.",
+      "Salah: 味[あじ] berarti rasa makanan/minuman.",
       "Salah: におい berarti bau atau aroma."
     ]
   },
@@ -247,7 +247,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 声がします",
+    "badge": "Bab 47 · Kosakata 声[こえ]がします",
     "prompt": "隣[となり]の 部屋[へや]から 赤[あか]ちゃんの 泣[な]く ＿＿＿＿ が します。",
     "promptRomaji": "Tonari no heya kara akachan no naku ____ ga shimasu.",
     "sub": "Pilih kata benda yang tepat untuk suara manusia atau makhluk hidup.",
@@ -271,12 +271,12 @@
     ],
     "answer": 3,
     "explain": "Tangisan bayi (赤[あか]ちゃんの 泣[な]く 声[こえ]) adalah suara manusia/makhluk hidup sehingga memakai 声[こえ]が します.",
-    "quickAnswer": "「声が します」 = suara manusia atau hewan (tangisan bayi).",
+    "quickAnswer": "「声[こえ]が します」 = suara manusia atau hewan (tangisan bayi).",
     "optionExplains": [
-      "Salah: 音 dipakai untuk bunyi benda mati/mesin, bukan suara tangisan bayi.",
-      "Salah: 味 berarti rasa (indera pengecap).",
+      "Salah: 音[おと] dipakai untuk bunyi benda mati/mesin, bukan suara tangisan bayi.",
+      "Salah: 味[あじ] berarti rasa (indera pengecap).",
       "Salah: におい berarti bau/aroma (indera penciuman).",
-      "Benar: Tangisan bayi adalah suara makhluk hidup sehingga memakai 声が します."
+      "Benar: Tangisan bayi adalah suara makhluk hidup sehingga memakai 声[こえ]が します."
     ]
   },
   {
@@ -287,7 +287,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 味がします",
+    "badge": "Bab 47 · Kosakata 味[あじ]がします",
     "prompt": "この ケーキ、少[すこ]し レモンの さわやかな ＿＿＿＿ が して おいしいですね。",
     "promptRomaji": "Kono keeki, sukoshi remon no sawayaka na ____ ga shite oishii desu ne.",
     "sub": "Pilih kata benda Bab 47 yang menyatakan indera pengecap ('rasa').",
@@ -311,12 +311,12 @@
     ],
     "answer": 2,
     "explain": "味[あじ]が します berarti 'terasa rasa ~' (misalnya rasa lemon, asin, manis, atau aneh).",
-    "quickAnswer": "「味が します」 = terasa rasa ~ (indera pengecap).",
+    "quickAnswer": "「味[あじ]が します」 = terasa rasa ~ (indera pengecap).",
     "optionExplains": [
-      "Salah: 音 berarti bunyi benda.",
-      "Salah: 声 berarti suara manusia/hewan.",
-      "Benar: 味が します berarti kue terasa rasa lemon yang segar.",
-      "Salah: 調べ berarti hasil survei/penelitian."
+      "Salah: 音[おと] berarti bunyi benda.",
+      "Salah: 声[こえ] berarti suara manusia/hewan.",
+      "Benar: 味[あじ]が します berarti kue terasa rasa lemon yang segar.",
+      "Salah: 調[しら]べ berarti hasil survei/penelitian."
     ]
   },
   {
@@ -354,9 +354,9 @@
     "quickAnswer": "「においが します」 = tercium bau / aroma ~.",
     "optionExplains": [
       "Benar: においが します menyatakan terciumnya aroma mawar yang harum.",
-      "Salah: 味 berarti rasa makanan saat dicicipi, tidak sesuai konteks masuk pintu.",
-      "Salah: 音 berarti bunyi benda.",
-      "Salah: 声 berarti suara manusia/hewan."
+      "Salah: 味[あじ] berarti rasa makanan saat dicicipi, tidak sesuai konteks masuk pintu.",
+      "Salah: 音[おと] berarti bunyi benda.",
+      "Salah: 声[こえ] berarti suara manusia/hewan."
     ]
   },
   {
@@ -367,7 +367,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata さします（傘を）",
+    "badge": "Bab 47 · Kosakata さします（傘[かさ]を）",
     "prompt": "外[そと]で みんな 傘[かさ]を ＿＿＿＿ います。どうも 雨[あめ]が 降[ふ]って いる ようです。",
     "promptRomaji": "Soto de minna kasa o ____ imasu. Doumo ame ga futte iru you desu.",
     "sub": "Pilih kata kerja Bab 47 yang khusus berpasangan dengan 「傘[かさ]を」 ('memakai/membuka payung').",
@@ -391,12 +391,12 @@
     ],
     "answer": 3,
     "explain": "Untuk payung (傘[かさ]), kata kerja yang benar dalam bahasa Jepang adalah 傘[かさ]を さします (bentuk-て: さして).",
-    "quickAnswer": "Pasangan baku payung adalah 「傘を さします」 (bentuk-て: さして).",
+    "quickAnswer": "Pasangan baku payung adalah 「傘[かさ]を さします」 (bentuk-て: さして).",
     "optionExplains": [
-      "Salah: かぶって dipakai untuk topi (帽子を かぶる), bukan payung.",
-      "Salah: かけて dipakai untuk kacamata (眼鏡を かける).",
-      "Salah: はいて dipakai untuk sepatu/celana (靴・ズボンを はく).",
-      "Benar: Untuk payung (傘), kata kerjanya wajib さします → 傘を さして います."
+      "Salah: かぶって dipakai untuk topi (帽子[ぼうし]を かぶる), bukan payung.",
+      "Salah: かけて dipakai untuk kacamata (眼鏡[めがね]を かける).",
+      "Salah: はいて dipakai untuk sepatu/celana (靴[くつ]・ズボンを はく).",
+      "Benar: Untuk payung (傘[かさ]), kata kerjanya wajib さします → 傘[かさ]を さして います."
     ]
   },
   {
@@ -433,10 +433,10 @@
     "explain": "ひどい (KS-い) berarti 'parah, mengerikan, atau kejam'. Bentuk-て adalah ひどくて.",
     "quickAnswer": "「ひどい」 (KS-い) = parah / mengerikan (bentuk-て: ひどくて).",
     "optionExplains": [
-      "Salah: 怖くて berarti menakutkan, kurang tepat untuk mendeskripsikan parahnya angin dan hujan topan.",
+      "Salah: 怖[こわ]くて berarti menakutkan, kurang tepat untuk mendeskripsikan parahnya angin dan hujan topan.",
       "Salah: うまい berarti enak atau mahir.",
       "Benar: ひどくて berarti angin dan hujan topan sangat parah sehingga kereta berhenti.",
-      "Salah: 優しくて berarti ramah/baik hati atau mudah."
+      "Salah: 優[やさ]しくて berarti ramah/baik hati atau mudah."
     ]
   },
   {
@@ -447,7 +447,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 怖い",
+    "badge": "Bab 47 · Kosakata 怖[こわ]い",
     "prompt": "ホラー 映画[えいが]を 見[み]た あとは、夜[よる] トイレへ 行[い]くのも ＿＿＿＿ んです。",
     "promptRomaji": "Horaa eiga o mita ato wa, yoru toire e iku no mo ____ n desu.",
     "sub": "Pilih kata sifat-い Bab 47 yang berarti 'menakutkan / seram'.",
@@ -471,10 +471,10 @@
     ],
     "answer": 1,
     "explain": "怖[こわ]い (KS-い) berarti 'menakutkan / seram'. Jangan tertukar dengan ひどい ('parah/kejam').",
-    "quickAnswer": "「怖い」 (KS-い) = menakutkan / seram.",
+    "quickAnswer": "「怖[こわ]い」 (KS-い) = menakutkan / seram.",
     "optionExplains": [
       "Salah: ひどい berarti parah/kejam, bukan rasa takut setelah menonton film horor.",
-      "Benar: 怖い berarti menakutkan/seram (takut pergi ke toilet malam hari).",
+      "Benar: 怖[こわ]い berarti menakutkan/seram (takut pergi ke toilet malam hari).",
       "Salah: おかしい berarti aneh atau lucu.",
       "Salah: つまらない berarti membosankan."
     ]
@@ -487,7 +487,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 天気予報",
+    "badge": "Bab 47 · Kosakata 天気予報[てんきよほう]",
     "prompt": "今朝[けさ]の ＿＿＿＿ によると、午後[ごご]から 急[きゅう]に 気温[きおん]が 下[さ]がる そうです。",
     "promptRomaji": "Kesa no ____ ni yoru to, gogo kara kyuu ni kion ga sagaru sou desu.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'prakiraan cuaca'.",
@@ -511,12 +511,12 @@
     ],
     "answer": 0,
     "explain": "天気予報[てんきよほう] berarti 'prakiraan cuaca', sangat sering muncul bersama pola によると ～ そうです.",
-    "quickAnswer": "「天気予報」 = prakiraan cuaca (～によると ～そうです).",
+    "quickAnswer": "「天気予報[てんきよほう]」 = prakiraan cuaca (～によると ～そうです).",
     "optionExplains": [
-      "Benar: 天気予報によると berarti menurut prakiraan cuaca pagi ini, suhu turun.",
-      "Salah: 平均寿命 berarti rata-rata usia harapan hidup.",
-      "Salah: 実験 berarti eksperimen/percobaan ilmiah.",
-      "Salah: 発表 berarti pengumuman/presentasi."
+      "Benar: 天気予報[てんきよほう]によると berarti menurut prakiraan cuaca pagi ini, suhu turun.",
+      "Salah: 平均寿命[へいきんじゅみょう] berarti rata-rata usia harapan hidup.",
+      "Salah: 実験[じっけん] berarti eksperimen/percobaan ilmiah.",
+      "Salah: 発表[はっぴょう] berarti pengumuman/presentasi."
     ]
   },
   {
@@ -527,7 +527,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 発表",
+    "badge": "Bab 47 · Kosakata 発表[はっぴょう]",
     "prompt": "来週[らいしゅう]の 学会[がっかい]で、新[あたら]しい 研究[けんきゅう]の 結果[けっか]を ＿＿＿＿ ことに なりました。",
     "promptRomaji": "Raishuu no gakkai de, atarashii kenkyuu no kekka o ____ koto ni narimashita.",
     "sub": "Pilih kata benda Bab 47 yang berarti 'presentasi / pengumuman' (dipakai dengan する).",
@@ -551,12 +551,12 @@
     ],
     "answer": 2,
     "explain": "発表[はっぴょう] berarti 'pengumuman' atau 'presentasi ilmiah/publik'; bentuk kata kerjanya adalah 発表[はっぴょう]します.",
-    "quickAnswer": "「発表する」 = mempresentasikan / mengumumkan hasil penelitian.",
+    "quickAnswer": "「発表[はっぴょう]する」 = mempresentasikan / mengumumkan hasil penelitian.",
     "optionExplains": [
-      "Salah: 婚約する berarti bertunangan.",
-      "Salah: 賛成する berarti menyetujui (pakai に, bukan を).",
-      "Benar: 発表する berarti mempresentasikan/mengumumkan hasil penelitian di simposium.",
-      "Salah: 反対する berarti menentang (pakai に, bukan を)."
+      "Salah: 婚約[こんやく]する berarti bertunangan.",
+      "Salah: 賛成[さんせい]する berarti menyetujui (pakai に, bukan を).",
+      "Benar: 発表[はっぴょう]する berarti mempresentasikan/mengumumkan hasil penelitian di simposium.",
+      "Salah: 反対[はんたい]する berarti menentang (pakai に, bukan を)."
     ]
   },
   {
@@ -567,7 +567,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 実験",
+    "badge": "Bab 47 · Kosakata 実験[じっけん]",
     "prompt": "大学[だいがく]の 研究室[けんきゅうしつ]で、毎日[まいにち] 薬[くすり]の ＿＿＿＿ を くり 返[かえ]しています。",
     "promptRomaji": "Daigaku no kenkyuushitsu de, mainichi kusuri no ____ o kurikaeshite imasu.",
     "sub": "Pilih kata benda Bab 47 yang berarti 'eksperimen / percobaan'.",
@@ -591,12 +591,12 @@
     ],
     "answer": 3,
     "explain": "実験[じっけん] berarti 'eksperimen / percobaan ilmiah' (実験[じっけん]を します = melakukan eksperimen).",
-    "quickAnswer": "「実験」 = eksperimen / percobaan ilmiah (実験を くり返す).",
+    "quickAnswer": "「実験[じっけん]」 = eksperimen / percobaan ilmiah (実験[じっけん]を くり返[かえ]す).",
     "optionExplains": [
-      "Salah: 化粧 berarti riasan/make-up.",
-      "Salah: 婚約 berarti pertunangan.",
-      "Salah: 人口 berarti jumlah penduduk.",
-      "Benar: 実験 berarti percobaan/eksperimen obat di laboratorium."
+      "Salah: 化粧[けしょう] berarti riasan/make-up.",
+      "Salah: 婚約[こんやく] berarti pertunangan.",
+      "Salah: 人口[じんこう] berarti jumlah penduduk.",
+      "Benar: 実験[じっけん] berarti percobaan/eksperimen obat di laboratorium."
     ]
   },
   {
@@ -607,7 +607,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 人口",
+    "badge": "Bab 47 · Kosakata 人口[じんこう]",
     "prompt": "ニュースによると、この 町[まち]の ＿＿＿＿ は 10年前[ねんまえ]より 少[すこ]し 減[へ]った そうです。",
     "promptRomaji": "Nyuusu ni yoru to, kono machi no ____ wa juunen mae yori sukoshi hetta sou desu.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'jumlah penduduk / populasi'.",
@@ -631,12 +631,12 @@
     ],
     "answer": 1,
     "explain": "人口[じんこう] berarti 'populasi / jumlah penduduk' suatu kota atau negara.",
-    "quickAnswer": "「人口」 = jumlah penduduk / populasi kota atau negara.",
+    "quickAnswer": "「人口[じんこう]」 = jumlah penduduk / populasi kota atau negara.",
     "optionExplains": [
-      "Salah: 相手 berarti lawan atau pasangan.",
-      "Benar: 人口 berarti jumlah penduduk kota yang menurun dibanding 10 tahun lalu.",
-      "Salah: 博士 berarti Doktor/peneliti.",
-      "Salah: 医学 berarti ilmu kedokteran."
+      "Salah: 相手[あいて] berarti lawan atau pasangan.",
+      "Benar: 人口[じんこう] berarti jumlah penduduk kota yang menurun dibanding 10 tahun lalu.",
+      "Salah: 博士[はかせ] berarti Doktor/peneliti.",
+      "Salah: 医学[いがく] berarti ilmu kedokteran."
     ]
   },
   {
@@ -647,7 +647,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 科学",
+    "badge": "Bab 47 · Kosakata 科学[かがく]",
     "prompt": "ロボットや AI など、最近[さいきん]の ＿＿＿＿ の 進歩[しんぽ]は 本当[ほんとう]に すばらしいです。",
     "promptRomaji": "Robotto ya ee-ai nado, saikin no ____ no shinpo wa hontou ni subarashii desu.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'ilmu pengetahuan / sains'.",
@@ -671,12 +671,12 @@
     ],
     "answer": 0,
     "explain": "科学[かがく] berarti 'sains / ilmu pengetahuan alam dan teknologi'.",
-    "quickAnswer": "「科学」 = sains / ilmu pengetahuan alam dan teknologi.",
+    "quickAnswer": "「科学[かがく]」 = sains / ilmu pengetahuan alam dan teknologi.",
     "optionExplains": [
-      "Benar: 科学 berarti sains/ilmu pengetahuan (kemajuan robot dan AI).",
-      "Salah: 文学 berarti sastra.",
-      "Salah: 化粧 berarti make-up/riasan.",
-      "Salah: 恋人 berarti pacar/kekasih."
+      "Benar: 科学[かがく] berarti sains/ilmu pengetahuan (kemajuan robot dan AI).",
+      "Salah: 文学[ぶんがく] berarti sastra.",
+      "Salah: 化粧[けしょう] berarti make-up/riasan.",
+      "Salah: 恋人[こいびと] berarti pacar/kekasih."
     ]
   },
   {
@@ -687,7 +687,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 医学",
+    "badge": "Bab 47 · Kosakata 医学[いがく]",
     "prompt": "医者[いしゃ]に なる ために、大学[だいがく]で ＿＿＿＿ を 勉強[べんきょう]して います。",
     "promptRomaji": "Isha ni naru tame ni, daigaku de ____ o benkyou shite imasu.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'ilmu kedokteran'.",
@@ -711,12 +711,12 @@
     ],
     "answer": 3,
     "explain": "医学[いがく] berarti 'ilmu kedokteran', bidang studi bagi calon dokter.",
-    "quickAnswer": "「医学」 = ilmu kedokteran (untuk menjadi dokter).",
+    "quickAnswer": "「医学[いがく]」 = ilmu kedokteran (untuk menjadi dokter).",
     "optionExplains": [
-      "Salah: 文学 berarti ilmu sastra.",
-      "Salah: 科学 berarti sains umum, kurang spesifik dibanding 医学 untuk calon dokter.",
-      "Salah: 天気予報 berarti prakiraan cuaca.",
-      "Benar: 医学 berarti ilmu kedokteran yang dipelajari untuk menjadi dokter."
+      "Salah: 文学[ぶんがく] berarti ilmu sastra.",
+      "Salah: 科学[かがく] berarti sains umum, kurang spesifik dibanding 医学[いがく] untuk calon dokter.",
+      "Salah: 天気予報[てんきよほう] berarti prakiraan cuaca.",
+      "Benar: 医学[いがく] berarti ilmu kedokteran yang dipelajari untuk menjadi dokter."
     ]
   },
   {
@@ -727,7 +727,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 文学",
+    "badge": "Bab 47 · Kosakata 文学[ぶんがく]",
     "prompt": "日本[にほん]の 小説[しょうせつ]や 詩[し]が 大好[だいす]きなので、大学[だいがく]では 日本[にほん]の ＿＿＿＿ を 研究[けんきゅう]したいです。",
     "promptRomaji": "Nihon no shousetsu ya shi ga daisuki na node, daigaku de wa Nihon no ____ o kenkyuu shitai desu.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'sastra'.",
@@ -751,12 +751,12 @@
     ],
     "answer": 1,
     "explain": "文学[ぶんがく] berarti 'sastra / kesusastraan' (novel, puisi, karya tulis).",
-    "quickAnswer": "「文学」 = ilmu sastra / kesusastraan (novel dan puisi).",
+    "quickAnswer": "「文学[ぶんがく]」 = ilmu sastra / kesusastraan (novel dan puisi).",
     "optionExplains": [
-      "Salah: 医学 berarti ilmu kedokteran.",
-      "Benar: 文学 berarti sastra, cocok dengan minat pada novel dan puisi Jepang.",
-      "Salah: 実験 berarti eksperimen.",
-      "Salah: 脳 berarti otak."
+      "Salah: 医学[いがく] berarti ilmu kedokteran.",
+      "Benar: 文学[ぶんがく] berarti sastra, cocok dengan minat pada novel dan puisi Jepang.",
+      "Salah: 実験[じっけん] berarti eksperimen.",
+      "Salah: 脳[のう] berarti otak."
     ]
   },
   {
@@ -793,10 +793,10 @@
     "explain": "パトカー (dari 'patrol car') berarti 'mobil patroli polisi'.",
     "quickAnswer": "「パトカー」 = mobil patroli polisi.",
     "optionExplains": [
-      "Salah: 救急車 adalah ambulans, bukan mobil polisi (警察の～).",
+      "Salah: 救急車[きゅうきゅうしゃ] adalah ambulans, bukan mobil polisi (警察[けいさつ]の～).",
       "Salah: タクシー adalah taksi umum.",
-      "Benar: パトカー adalah mobil patroli polisi (警察の パトカー).",
-      "Salah: 消防車 adalah mobil pemadam kebakaran."
+      "Benar: パトカー adalah mobil patroli polisi (警察[けいさつ]の パトカー).",
+      "Salah: 消防車[しょうぼうしゃ] adalah mobil pemadam kebakaran."
     ]
   },
   {
@@ -807,7 +807,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 救急車",
+    "badge": "Bab 47 · Kosakata 救急車[きゅうきゅうしゃ]",
     "prompt": "急[きゅう]に 人[ひと]が 倒[たお]れたので、すぐ 119番[ばん]に 電話[でんわ]して ＿＿＿＿ を 呼[よ]びました。",
     "promptRomaji": "Kyuu ni hito ga taoreta node, sugu hyakujuukyuuban ni denwa shite ____ o yobimashita.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'mobil ambulans'.",
@@ -831,10 +831,10 @@
     ],
     "answer": 1,
     "explain": "救急車[きゅうきゅうしゃ] berarti 'mobil ambulans'. Di Jepang nomor darurat ambulans adalah 119番[ばん].",
-    "quickAnswer": "「救急車」 = mobil ambulans (nomor darurat 119 di Jepang).",
+    "quickAnswer": "「救急車[きゅうきゅうしゃ]」 = mobil ambulans (nomor darurat 119 di Jepang).",
     "optionExplains": [
       "Salah: パトカー adalah mobil polisi (nomor 110), bukan untuk orang pingsan.",
-      "Benar: 救急車 adalah mobil ambulans yang dipanggil melalui 119.",
+      "Benar: 救急車[きゅうきゅうしゃ] adalah mobil ambulans yang dipanggil melalui 119.",
       "Salah: バス adalah bus umum.",
       "Salah: トラック adalah truk barang."
     ]
@@ -847,7 +847,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 賛成",
+    "badge": "Bab 47 · Kosakata 賛成[さんせい]",
     "prompt": "部長[ぶちょう]の とても いい 提案[ていあん]に、会議[かいぎ]の メンバーは 全員[ぜんいん] ＿＿＿＿ しました。",
     "promptRomaji": "Buchou no totemo ii teian ni, kaigi no menbaa wa zen'in ____ shimashita.",
     "sub": "Pilih kata benda kerja Bab 47 yang berarti 'setuju / menyetujui'.",
@@ -871,12 +871,12 @@
     ],
     "answer": 3,
     "explain": "賛成[さんせい]します berarti 'setuju / mendukung' usulan (memakai partikel に: 提案[ていあん]に 賛成[さんせい]します).",
-    "quickAnswer": "「提案に 賛成します」 = menyetujui / setuju terhadap usulan.",
+    "quickAnswer": "「提案[ていあん]に 賛成[さんせい]します」 = menyetujui / setuju terhadap usulan.",
     "optionExplains": [
-      "Salah: 反対 berarti menentang, bertentangan dengan とてもいい提案 (usulan sangat bagus).",
-      "Salah: 別れ berarti perpisahan.",
-      "Salah: 婚約 berarti pertunangan.",
-      "Benar: 賛成します berarti semua anggota rapat setuju dengan usulan bagus tersebut."
+      "Salah: 反対[はんたい] berarti menentang, bertentangan dengan とてもいい提案[ていあん] (usulan sangat bagus).",
+      "Salah: 別[わ]れ berarti perpisahan.",
+      "Salah: 婚約[こんやく] berarti pertunangan.",
+      "Benar: 賛成[さんせい]します berarti semua anggota rapat setuju dengan usulan bagus tersebut."
     ]
   },
   {
@@ -887,7 +887,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 反対",
+    "badge": "Bab 47 · Kosakata 反対[はんたい]",
     "prompt": "公園[こうえん]の 木[き]を 切[き]る 計画[けいかく]には、近所[きんじょ]の 人[ひと]たちが みんな ＿＿＿＿ して います。",
     "promptRomaji": "Kouen no ki o kiru keikaku ni wa, kinjo no hitotachi ga minna ____ shite imasu.",
     "sub": "Pilih antonim dari 「賛成[さんせい]」 yang berarti 'menentang / menolak'.",
@@ -911,12 +911,12 @@
     ],
     "answer": 0,
     "explain": "反対[はんたい]します berarti 'menentang / berseberangan pendapat' (計画[けいかく]に 反対[はんたい]します).",
-    "quickAnswer": "Antonim 賛成 adalah 「反対」 = menentang / menolak rencana.",
+    "quickAnswer": "Antonim 賛成[さんせい] adalah 「反対[はんたい]」 = menentang / menolak rencana.",
     "optionExplains": [
-      "Benar: 反対します berarti warga sekitar menentang rencana penebangan pohon taman.",
-      "Salah: 賛成 berarti setuju, bukan antonim yang dimaksud soal.",
-      "Salah: 発表 berarti presentasi/pengumuman.",
-      "Salah: 実験 berarti eksperimen."
+      "Benar: 反対[はんたい]します berarti warga sekitar menentang rencana penebangan pohon taman.",
+      "Salah: 賛成[さんせい] berarti setuju, bukan antonim yang dimaksud soal.",
+      "Salah: 発表[はっぴょう] berarti presentasi/pengumuman.",
+      "Salah: 実験[じっけん] berarti eksperimen."
     ]
   },
   {
@@ -927,7 +927,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 男性・女性",
+    "badge": "Bab 47 · Kosakata 男性[だんせい]・女性[じょせい]",
     "prompt": "日本[にほん]では、＿＿＿＿ より ＿＿＿＿ の ほうが 平均寿命[へいきんじゅみょう]が 長[なが]い そうです。",
     "promptRomaji": "Nihon de wa, ____ yori ____ no hou ga heikin jumyou ga nagai sou desu.",
     "sub": "Lengkapi fakta bacaan Bab 47 tentang perbandingan usia harapan hidup pria dan wanita.",
@@ -951,11 +951,11 @@
     ],
     "answer": 2,
     "explain": "Secara umum (dan dalam materi bacaan Bab 47), rata-rata usia harapan hidup 女性[じょせい] (wanita) lebih panjang daripada 男性[だんせい] (pria).",
-    "quickAnswer": "Fakta bacaan Bab 47: usia harapan hidup 女性 lebih panjang daripada 男性.",
+    "quickAnswer": "Fakta bacaan Bab 47: usia harapan hidup 女性[じょせい] lebih panjang daripada 男性[だんせい].",
     "optionExplains": [
-      "Salah: Pembandingan di sini antara pria (男性) dan wanita (女性), bukan 博士.",
-      "Salah: 恋人 dan 相手 tidak relevan dengan statistik 平均寿命.",
-      "Benar: Urutan 「男性 より 女性 の ほうが」 berarti wanita lebih panjang umur daripada pria.",
+      "Salah: Pembandingan di sini antara pria (男性[だんせい]) dan wanita (女性[じょせい]), bukan 博士[はかせ].",
+      "Salah: 恋人[こいびと] dan 相手[あいて] tidak relevan dengan statistik 平均寿命[へいきんじゅみょう].",
+      "Benar: Urutan 「男性[だんせい] より 女性[じょせい] の ほうが」 berarti wanita lebih panjang umur daripada pria.",
       "Salah: Terbalik jika menyebut pria lebih panjang usia harapan hidupnya dibanding wanita."
     ]
   },
@@ -967,7 +967,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 女性",
+    "badge": "Bab 47 · Kosakata 女性[じょせい]",
     "prompt": "この 化粧品[けしょうひん]は 若[わか]い ＿＿＿＿ に とても 人気[にんき]が ある そうです。",
     "promptRomaji": "Kono keshouhin wa wakai ____ ni totemo ninki ga aru sou desu.",
     "sub": "Pilih kata benda Bab 47 yang berarti 'wanita / kaum perempuan'.",
@@ -991,12 +991,12 @@
     ],
     "answer": 1,
     "explain": "女性[じょせい] berarti 'wanita / perempuan' (lebih formal daripada 女[おんな]の 人[ひと], berpasangan dengan 男性[だんせい]).",
-    "quickAnswer": "「女性」 = wanita / kaum perempuan (pembeli kosmetik).",
+    "quickAnswer": "「女性[じょせい]」 = wanita / kaum perempuan (pembeli kosmetik).",
     "optionExplains": [
-      "Salah: 男性 berarti pria/laki-laki, kurang sesuai untuk produk kosmetik (化粧品) di konteks ini.",
-      "Benar: 女性 berarti wanita/kaum perempuan (若い 女性に 人気が ある).",
-      "Salah: 人口 berarti jumlah penduduk.",
-      "Salah: 相手 berarti lawan/pasangan."
+      "Salah: 男性[だんせい] berarti pria/laki-laki, kurang sesuai untuk produk kosmetik (化粧品[けしょうひん]) di konteks ini.",
+      "Benar: 女性[じょせい] berarti wanita/kaum perempuan (若[わか]い 女性[じょせい]に 人気[にんき]が ある).",
+      "Salah: 人口[じんこう] berarti jumlah penduduk.",
+      "Salah: 相手[あいて] berarti lawan/pasangan."
     ]
   },
   {
@@ -1036,7 +1036,7 @@
       "Benar: どうも berpasangan alami dengan ～ようです untuk dugaan berdasarkan wajah pucat.",
       "Salah: ぜひ berarti 'pasti/mohon sekali' (untuk ajakan/permintaan, bukan dugaan).",
       "Salah: ちょうど berarti 'tepat/pas sekali'.",
-      "Salah: たった今 berarti 'baru saja barusan' (untuk ～たところです)."
+      "Salah: たった今[いま] berarti 'baru saja barusan' (untuk ～たところです)."
     ]
   },
   {
@@ -1087,7 +1087,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 恋人",
+    "badge": "Bab 47 · Kosakata 恋人[こいびと]",
     "prompt": "クリスマスは ＿＿＿＿ と いっしょに レストランで 食事[しょくじ]を する 予定[よてい]です。",
     "promptRomaji": "Kurisumasu wa ____ to issho ni resutoran de shokuji o suru yotei desu.",
     "sub": "Pilih kosakata Bab 47 yang berarti 'pacar / kekasih'.",
@@ -1111,12 +1111,12 @@
     ],
     "answer": 3,
     "explain": "恋人[こいびと] berarti 'pacar / kekasih' (berlaku umum baik laki-laki maupun perempuan).",
-    "quickAnswer": "「恋人」 = pacar / kekasih.",
+    "quickAnswer": "「恋人[こいびと]」 = pacar / kekasih.",
     "optionExplains": [
-      "Salah: 博士 berarti Doktor/peneliti.",
-      "Salah: 人口 berarti populasi.",
-      "Salah: 化粧 berarti riasan/make-up.",
-      "Benar: 恋人 berarti pacar/kekasih yang diajak makan malam Natal bersama."
+      "Salah: 博士[はかせ] berarti Doktor/peneliti.",
+      "Salah: 人口[じんこう] berarti populasi.",
+      "Salah: 化粧[けしょう] berarti riasan/make-up.",
+      "Benar: 恋人[こいびと] berarti pacar/kekasih yang diajak makan malam Natal bersama."
     ]
   },
   {
@@ -1127,7 +1127,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 婚約します",
+    "badge": "Bab 47 · Kosakata 婚約[こんやく]します",
     "prompt": "姉[あね]は 3年[ねん] 付[つ]き 合[あ]った 会社員[かいしゃいん]の 人[ひと]と、先週[せんしゅう] ＿＿＿＿。",
     "promptRomaji": "Ane wa sannen tsukiatta kaishain no hito to, senshuu ____.",
     "sub": "Pilih kata kerja Bab 47 yang berarti 'bertunangan'.",
@@ -1151,12 +1151,12 @@
     ],
     "answer": 1,
     "explain": "婚約[こんやく]します berarti 'bertunangan' (memakai partikel と untuk menyatakan dengan siapa bertunangan).",
-    "quickAnswer": "「婚約します」 = bertunangan (～と 婚約します).",
+    "quickAnswer": "「婚約[こんやく]します」 = bertunangan (～と 婚約[こんやく]します).",
     "optionExplains": [
-      "Salah: 長生きしました berarti berumur panjang.",
-      "Benar: 婚約しました berarti bertunangan dengan orang yang sudah dipacari 3 tahun.",
-      "Salah: 実験しました berarti melakukan eksperimen.",
-      "Salah: 賛成しました berarti menyetujui."
+      "Salah: 長生[ながい]きしました berarti berumur panjang.",
+      "Benar: 婚約[こんやく]しました berarti bertunangan dengan orang yang sudah dipacari 3 tahun.",
+      "Salah: 実験[じっけん]しました berarti melakukan eksperimen.",
+      "Salah: 賛成[さんせい]しました berarti menyetujui."
     ]
   },
   {
@@ -1167,7 +1167,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 相手",
+    "badge": "Bab 47 · Kosakata 相手[あいて]",
     "prompt": "試合[しあい]の ＿＿＿＿ は 去年[きょねん]の チャンピオンなので、かなり 強[つよ]い ようです。",
     "promptRomaji": "Shiai no ____ wa kyonen no chanpion na node, kanari tsuyoi you desu.",
     "sub": "Pilih kata benda Bab 47 yang berarti 'lawan / pasangan tanding / pasangan'.",
@@ -1191,12 +1191,12 @@
     ],
     "answer": 2,
     "explain": "相手[あいて] berarti 'lawan (tanding/bicara)' atau 'pasangan (romantis/mitra)'.",
-    "quickAnswer": "「試合の 相手」 = lawan tanding dalam pertandingan.",
+    "quickAnswer": "「試合[しあい]の 相手[あいて]」 = lawan tanding dalam pertandingan.",
     "optionExplains": [
-      "Salah: 調べ berarti hasil survei.",
-      "Salah: 声 berarti suara.",
-      "Benar: 相手 berarti lawan tanding (試合の 相手 = lawan pertandingan).",
-      "Salah: 脳 berarti otak."
+      "Salah: 調[しら]べ berarti hasil survei.",
+      "Salah: 声[こえ] berarti suara.",
+      "Benar: 相手[あいて] berarti lawan tanding (試合[しあい]の 相手[あいて] = lawan pertandingan).",
+      "Salah: 脳[のう] berarti otak."
     ]
   },
   {
@@ -1207,7 +1207,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 知り合います",
+    "badge": "Bab 47 · Kosakata 知[し]り合[あ]います",
     "prompt": "わたしたちは 3年前[ねんまえ]、ボランティアの 活動[かつどう]で ＿＿＿＿。",
     "promptRomaji": "Watashitachi wa sannen mae, borantia no katsudou de ____.",
     "sub": "Pilih kata kerja Bab 47 yang berarti 'saling berkenalan (untuk pertama kalinya)'.",
@@ -1231,11 +1231,11 @@
     ],
     "answer": 0,
     "explain": "知[し]り 合[あ]います (Golongan I) berarti 'berkenalan / saling mengenal pertama kali'.",
-    "quickAnswer": "「知り 合います」 = saling berkenalan pertama kali.",
+    "quickAnswer": "「知[し]り 合[あ]います」 = saling berkenalan pertama kali.",
     "optionExplains": [
-      "Benar: 知り合いました berarti berkenalan saat kegiatan sukarelawan 3 tahun lalu.",
-      "Salah: 別かれました berarti berpisah.",
-      "Salah: 比べました berarti membandingkan.",
+      "Benar: 知[し]り合[あ]いました berarti berkenalan saat kegiatan sukarelawan 3 tahun lalu.",
+      "Salah: 別[わ]かれました berarti berpisah.",
+      "Salah: 比[くら]べました berarti membandingkan.",
       "Salah: さしました dipakai untuk membuka payung."
     ]
   },
@@ -1247,7 +1247,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 平均寿命",
+    "badge": "Bab 47 · Kosakata 平均寿命[へいきんじゅみょう]",
     "prompt": "医学[いがく]が 進歩[しんぽ]して、昔[むかし]より 人間[にんげん]の ＿＿＿＿ が ずっと 延[の]びました。",
     "promptRomaji": "Igaku ga shinpo shite, mukashi yori ningen no ____ ga zutto nobimashita.",
     "sub": "Pilih istilah Bab 47 yang berarti 'rata-rata usia harapan hidup'.",
@@ -1271,12 +1271,12 @@
     ],
     "answer": 3,
     "explain": "平均寿命[へいきんじゅみょう] berarti 'rata-rata usia harapan hidup' (平均[へいきん] = rata-rata, 寿命[じゅみょう] = umur/masa hidup).",
-    "quickAnswer": "「平均寿命」 = rata-rata usia harapan hidup manusia.",
+    "quickAnswer": "「平均寿命[へいきんじゅみょう]」 = rata-rata usia harapan hidup manusia.",
     "optionExplains": [
-      "Salah: 天気予報 berarti prakiraan cuaca.",
-      "Salah: 化粧品 berarti produk kosmetik.",
-      "Salah: 救急車 berarti mobil ambulans.",
-      "Benar: 平均寿命 berarti rata-rata usia harapan hidup yang makin panjang berkat ilmu kedokteran."
+      "Salah: 天気予報[てんきよほう] berarti prakiraan cuaca.",
+      "Salah: 化粧品[けしょうひん] berarti produk kosmetik.",
+      "Salah: 救急車[きゅうきゅうしゃ] berarti mobil ambulans.",
+      "Benar: 平均寿命[へいきんじゅみょう] berarti rata-rata usia harapan hidup yang makin panjang berkat ilmu kedokteran."
     ]
   },
   {
@@ -1287,7 +1287,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 比べます",
+    "badge": "Bab 47 · Kosakata 比[くら]べます",
     "prompt": "パソコンを 買[か]う 前[まえ]に、A社[しゃ]と B社[しゃ]の 値段[ねだん]を よく ＿＿＿＿ みます。",
     "promptRomaji": "Pasokon o kau mae ni, Eesha to Biisha no nedan o yoku ____ mimasu.",
     "sub": "Pilih kata kerja Bab 47 yang berarti 'membandingkan'.",
@@ -1311,12 +1311,12 @@
     ],
     "answer": 2,
     "explain": "比[くら]べます (Golongan II) berarti 'membandingkan' (Aと Bを 比[くら]べます).",
-    "quickAnswer": "「値段を 比べます」 = membandingkan harga (A dan B).",
+    "quickAnswer": "「値段[ねだん]を 比[くら]べます」 = membandingkan harga (A dan B).",
     "optionExplains": [
-      "Salah: 集まって (intransitif) berarti berkumpul, tidak mengambil objek 値段を.",
-      "Salah: 知り合って berarti saling berkenalan.",
-      "Benar: 比べて (dari 比べます) berarti membandingkan harga antara perusahaan A dan B.",
-      "Salah: 別かれて berarti berpisah."
+      "Salah: 集[あつ]まって (intransitif) berarti berkumpul, tidak mengambil objek 値段[ねだん]を.",
+      "Salah: 知[し]り合[あ]って berarti saling berkenalan.",
+      "Benar: 比[くら]べて (dari 比[くら]べます) berarti membandingkan harga antara perusahaan A dan B.",
+      "Salah: 別[わ]かれて berarti berpisah."
     ]
   },
   {
@@ -1327,7 +1327,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 博士",
+    "badge": "Bab 47 · Kosakata 博士[はかせ]",
     "prompt": "山田[やまだ] ＿＿＿＿ は 長年[ながねん]、人間[にんげん]の 脳[のう]と ホルモンに ついて 研究[けんきゅう]して います。",
     "promptRomaji": "Yamada ____ wa naganen, ningen no nou to horumon ni tsuite kenkyuu shite imasu.",
     "sub": "Pilih gelar akademis Bab 47 yang berarti 'Doktor / Pakar peneliti'.",
@@ -1351,12 +1351,12 @@
     ],
     "answer": 0,
     "explain": "博士[はかせ] (atau 博士[はくし] secara resmi) berarti 'Doktor / pakar ilmuwan'. Dalam bacaan Minna no Nihongo Bab 47 dipakai bersama topik penelitian otak (脳[のう]) dan hormon (ホルモン).",
-    "quickAnswer": "「博士」 = Doktor / pakar peneliti (山田 博士).",
+    "quickAnswer": "「博士[はかせ]」 = Doktor / pakar peneliti (山田[やまだ] 博士[はかせ]).",
     "optionExplains": [
-      "Benar: 博士 adalah gelar Doktor/peneliti yang meneliti otak dan hormon.",
-      "Salah: 恋人 berarti pacar.",
-      "Salah: 相手 berarti lawan/pasangan.",
-      "Salah: 女性 berarti wanita, bukan gelar akademik."
+      "Benar: 博士[はかせ] adalah gelar Doktor/peneliti yang meneliti otak dan hormon.",
+      "Salah: 恋人[こいびと] berarti pacar.",
+      "Salah: 相手[あいて] berarti lawan/pasangan.",
+      "Salah: 女性[じょせい] berarti wanita, bukan gelar akademik."
     ]
   },
   {
@@ -1367,7 +1367,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kosakata 化粧・調べ",
+    "badge": "Bab 47 · Kosakata 化粧[けしょう]・調[しら]べ",
     "prompt": "ある 病院[びょういん]の ＿＿＿＿ によると、よく 笑[わら]う 人[ひと]の ほうが 長生[ながい]きする そうです。",
     "promptRomaji": "Aru byouin no ____ ni yoru to, yoku warau hito no hou ga nagaikisuru sou desu.",
     "sub": "Pilih kata benda Bab 47 yang berarti 'hasil survei / penelitian'.",
@@ -1391,10 +1391,10 @@
     ],
     "answer": 1,
     "explain": "調[しら]べ (nomina dari 調[しら]べます) berarti 'hasil survei / hasil penyelidikan', sering dipakai dalam pola ～の 調[しら]べによると.",
-    "quickAnswer": "「～の 調べによると」 = menurut hasil survei/penelitian ~.",
+    "quickAnswer": "「～の 調[しら]べによると」 = menurut hasil survei/penelitian ~.",
     "optionExplains": [
-      "Salah: 化粧 berarti riasan/make-up.",
-      "Benar: 調べ (nomina) dalam 調べによると berarti hasil survei sebuah rumah sakit.",
+      "Salah: 化粧[けしょう] berarti riasan/make-up.",
+      "Benar: 調[しら]べ (nomina) dalam 調[しら]べによると berarti hasil survei sebuah rumah sakit.",
       "Salah: におい berarti bau/aroma.",
       "Salah: パトカー berarti mobil patroli polisi."
     ]
@@ -1407,7 +1407,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Bunpou V-辞書形 + そうです",
+    "badge": "Bab 47 · Bunpou V-辞書形[じしょけい] + そうです",
     "prompt": "先生[せんせい]の 話[はなし]によると、来週[らいしゅう] 東京[とうきょう]から 特別[とくべつ]な ゲストが ＿＿＿＿ そうです。",
     "promptRomaji": "Sensei no hanashi ni yoru to, raishuu Toukyou kara tokubetsu na gesuto ga ____ sou desu.",
     "sub": "Lengkapi kalimat kabar angin (hearsay) dengan bentuk kata kerja yang benar dari 「来[き]ます」.",
@@ -1431,12 +1431,12 @@
     ],
     "answer": 3,
     "explain": "Pola kabar angin Bab 47 menempel pada Bentuk Biasa (普通形[ふつうけい]): 来[き]ます → 来[く]る + そうです. Kata kerja tidak memakai だ sebelum そうです.",
-    "quickAnswer": "Kabar angin: 「V-辞書形 + そうです」 (tanpa だ/ます).",
+    "quickAnswer": "Kabar angin: 「V-辞書形[じしょけい] + そうです」 (tanpa だ/ます).",
     "optionExplains": [
-      "Salah: Bentuk sopan 来ます tidak dipakai sebelum そうです (wajib bentuk biasa).",
-      "Salah: Bentuk akar 来 tidak dapat disambung langsung ke そうです.",
-      "Salah: Kata kerja tidak boleh ditambah だ sebelum そうです (来るだ salah).",
-      "Benar: Bentuk biasa 来る langsung disambung ke そうです ('katanya akan datang')."
+      "Salah: Bentuk sopan 来[き]ます tidak dipakai sebelum そうです (wajib bentuk biasa).",
+      "Salah: Bentuk akar 来[き] tidak dapat disambung langsung ke そうです.",
+      "Salah: Kata kerja tidak boleh ditambah だ sebelum そうです (来[く]るだ salah).",
+      "Benar: Bentuk biasa 来[く]る langsung disambung ke そうです ('katanya akan datang')."
     ]
   },
   {
@@ -1473,9 +1473,9 @@
     "explain": "Untuk kabar angin negatif, gunakan bentuk-ない biasa: 参加[さんか]しない + そうです ('katanya tidak ikut berpartisipasi').",
     "quickAnswer": "Kabar angin negatif verba: 「V-ない + そうです」.",
     "optionExplains": [
-      "Salah: Bentuk sopan 参加しません tidak bisa diletakkan di depan そうです.",
-      "Salah: 参加しなさ adalah campuran dengan さそう (untuk visual), bukan kabar angin.",
-      "Benar: Bentuk biasa negatif 参加しない + そうです berarti 'katanya tidak ikut'.",
+      "Salah: Bentuk sopan 参加[さんか]しません tidak bisa diletakkan di depan そうです.",
+      "Salah: 参加[さんか]しなさ adalah campuran dengan さそう (untuk visual), bukan kabar angin.",
+      "Benar: Bentuk biasa negatif 参加[さんか]しない + そうです berarti 'katanya tidak ikut'.",
       "Salah: Kata kerja bentuk-ない tidak memakai だ sebelum そうです."
     ]
   },
@@ -1513,10 +1513,10 @@
     "explain": "Kejadian yang sudah terjadi dalam kabar angin memakai bentuk-た: 合格[ごうかく]した + そうです ('katanya sudah lulus').",
     "quickAnswer": "Kabar angin lampau verba: 「V-た + そうです」.",
     "optionExplains": [
-      "Salah: Bentuk sopan 合格しました tidak boleh di depan そうです.",
-      "Benar: Bentuk lampau biasa 合格した + そうです berarti 'katanya sudah lulus'.",
-      "Salah: Bentuk akar 合格し tidak gramatikal sebelum そうです.",
-      "Salah: Bentuk-て (合格して) tidak bisa disambung ke そうです."
+      "Salah: Bentuk sopan 合格[ごうかく]しました tidak boleh di depan そうです.",
+      "Benar: Bentuk lampau biasa 合格[ごうかく]した + そうです berarti 'katanya sudah lulus'.",
+      "Salah: Bentuk akar 合格[ごうかく]し tidak gramatikal sebelum そうです.",
+      "Salah: Bentuk-て (合格[ごうかく]して) tidak bisa disambung ke そうです."
     ]
   },
   {
@@ -1553,10 +1553,10 @@
     "explain": "Bentuk biasa lampau negatif dari 売[う]れます adalah 売[う]れなかった, sehingga menjadi 売[う]れなかった そうです ('katanya tidak begitu laku').",
     "quickAnswer": "Kabar angin lampau negatif verba: 「V-なかった + そうです」.",
     "optionExplains": [
-      "Salah: Bentuk sopan 売れませんでした tidak dipakai sebelum そうです.",
-      "Salah: Tidak ada bentuk 売れないだった; lampau negatif dari 売れない adalah 売れなかった.",
-      "Salah: Sisipan さ (売れなさかった) adalah konjugasi yang salah.",
-      "Benar: Bentuk biasa lampau negatif 売れなかった + そうです ('katanya tidak laku')."
+      "Salah: Bentuk sopan 売[う]れませんでした tidak dipakai sebelum そうです.",
+      "Salah: Tidak ada bentuk 売[う]れないだった; lampau negatif dari 売[う]れない adalah 売[う]れなかった.",
+      "Salah: Sisipan さ (売[う]れなさかった) adalah konjugasi yang salah.",
+      "Benar: Bentuk biasa lampau negatif 売[う]れなかった + そうです ('katanya tidak laku')."
     ]
   },
   {
@@ -1593,10 +1593,10 @@
     "explain": "Pada kabar angin Bab 47, kata sifat-い TETAP mempertahankan huruf い dan tidak boleh ditambah だ: 寒[さむ]い そうです ('katanya dingin').",
     "quickAnswer": "Kabar angin KS-い: 「KS-い + そうです」 (huruf い tetap dipertahankan!).",
     "optionExplains": [
-      "Benar: Pada kabar angin, KS-い mempertahankan い dan tanpa だ → 寒い そうです.",
-      "Salah: Membuang い menjadi 寒そうです bermakna kesan visual ('kelihatannya dingin'), bukan kabar angin.",
-      "Salah: Kata sifat-い tidak pernah memakai だ (寒いだ salah).",
-      "Salah: Bentuk sopan 寒いです tidak boleh berada di depan そうです."
+      "Benar: Pada kabar angin, KS-い mempertahankan い dan tanpa だ → 寒[さむ]い そうです.",
+      "Salah: Membuang い menjadi 寒[さむ]そうです bermakna kesan visual ('kelihatannya dingin'), bukan kabar angin.",
+      "Salah: Kata sifat-い tidak pernah memakai だ (寒[さむ]いだ salah).",
+      "Salah: Bentuk sopan 寒[さむ]いです tidak boleh berada di depan そうです."
     ]
   },
   {
@@ -1633,10 +1633,10 @@
     "explain": "Untuk kabar tentang hal yang sudah lewat, kata sifat-い memakai bentuk-かった: 怖[こわ]かった そうです ('katanya sangat menakutkan').",
     "quickAnswer": "Kabar angin KS-い lampau: 「KS-かった + そうです」.",
     "optionExplains": [
-      "Salah: Bentuk 怖かった tidak boleh ditambah だ sebelum そうです.",
-      "Salah: Bentuk sopan 怖いです tidak gramatikal di depan そうです.",
-      "Benar: Bentuk biasa lampau KS-い 怖かった + そうです ('katanya menakutkan').",
-      "Salah: 怖そうだった berarti 'kelihatannya menakutkan' (visual Bab 43), bukan kabar dari teman."
+      "Salah: Bentuk 怖[こわ]かった tidak boleh ditambah だ sebelum そうです.",
+      "Salah: Bentuk sopan 怖[こわ]いです tidak gramatikal di depan そうです.",
+      "Benar: Bentuk biasa lampau KS-い 怖[こわ]かった + そうです ('katanya menakutkan').",
+      "Salah: 怖[こわ]そうだった berarti 'kelihatannya menakutkan' (visual Bab 43), bukan kabar dari teman."
     ]
   },
   {
@@ -1713,10 +1713,10 @@
     "explain": "Aturan emas Bab 47: kata sifat-な sebelum そうです (kabar angin) WAJIB menyertakan 「だ」 → 静[しず]かだ そうです!",
     "quickAnswer": "Kabar angin KS-な: wajib pakai 「だ」 → 「KS-な + だ + そうです」.",
     "optionExplains": [
-      "Salah: 静か tanpa だ menghasilkan 静かそうです ('kelihatannya tenang', visual Bab 43).",
-      "Salah: 静かな dipakai sebelum ようです atau kata benda, bukan そうです (hearsay).",
-      "Salah: 静かの salah karena 静か adalah KS-な, bukan kata benda, dan bukan sambungan そうです.",
-      "Benar: Kabar angin KS-な wajib memakai だ → 静かだ そうです."
+      "Salah: 静[しず]か tanpa だ menghasilkan 静[しず]かそうです ('kelihatannya tenang', visual Bab 43).",
+      "Salah: 静[しず]かな dipakai sebelum ようです atau kata benda, bukan そうです (hearsay).",
+      "Salah: 静[しず]かの salah karena 静[しず]か adalah KS-な, bukan kata benda, dan bukan sambungan そうです.",
+      "Benar: Kabar angin KS-な wajib memakai だ → 静[しず]かだ そうです."
     ]
   },
   {
@@ -1753,10 +1753,10 @@
     "explain": "Bentuk biasa lampau dari KS-な adalah ～だった, sehingga menjadi 大変[たいへん]だった そうです ('katanya cukup berat/melelahkan').",
     "quickAnswer": "Kabar angin KS-な lampau: 「KS-な + だった + そうです」.",
     "optionExplains": [
-      "Salah: Bentuk sopan 大変でした tidak boleh di depan そうです.",
-      "Benar: Bentuk lampau biasa KS-な memakai だった → 大変だった そうです.",
-      "Salah: 大変な tidak menandai lampau dan tidak disambung ke そうです.",
-      "Salah: 大変だ merujuk waktu non-lampau, bertentangan dengan penanda 昨日の 出張."
+      "Salah: Bentuk sopan 大変[たいへん]でした tidak boleh di depan そうです.",
+      "Benar: Bentuk lampau biasa KS-な memakai だった → 大変[たいへん]だった そうです.",
+      "Salah: 大変[たいへん]な tidak menandai lampau dan tidak disambung ke そうです.",
+      "Salah: 大変[たいへん]だ merujuk waktu non-lampau, bertentangan dengan penanda 昨日[きのう]の 出張[しゅっちょう]."
     ]
   },
   {
@@ -1793,10 +1793,10 @@
     "explain": "Bentuk biasa negatif dari KS-な adalah ～じゃない (atau ～ではない), sehingga menjadi 便利[べんり]じゃない そうです.",
     "quickAnswer": "Kabar angin KS-な negatif: 「KS-な + じゃない + そうです」.",
     "optionExplains": [
-      "Salah: KS-な tidak dikonjugasi dengan -くない (便利くない salah).",
-      "Salah: Bentuk sopan 便利じゃありません tidak boleh di depan そうです.",
-      "Benar: Bentuk biasa negatif KS-な adalah 便利じゃない + そうです.",
-      "Salah: 便利じゃなさ adalah bentuk visual (Bab 43), bukan kabar angin."
+      "Salah: KS-な tidak dikonjugasi dengan -くない (便利[べんり]くない salah).",
+      "Salah: Bentuk sopan 便利[べんり]じゃありません tidak boleh di depan そうです.",
+      "Benar: Bentuk biasa negatif KS-な adalah 便利[べんり]じゃない + そうです.",
+      "Salah: 便利[べんり]じゃなさ adalah bentuk visual (Bab 43), bukan kabar angin."
     ]
   },
   {
@@ -1835,8 +1835,8 @@
     "optionExplains": [
       "Salah: Kata benda tidak boleh menempel langsung ke そうです tanpa だ.",
       "Salah: Partikel の dipakai sebelum ようです/はずです, bukan sebelum そうです (hearsay).",
-      "Salah: 休みな adalah sambungan KS-な sebelum kata benda/ようです, bukan N + そうです.",
-      "Benar: Kata Benda di depan そうです (kabar angin) wajib memakai だ → 休みだ そうです."
+      "Salah: 休[やす]みな adalah sambungan KS-な sebelum kata benda/ようです, bukan N + そうです.",
+      "Benar: Kata Benda di depan そうです (kabar angin) wajib memakai だ → 休[やす]みだ そうです."
     ]
   },
   {
@@ -1873,10 +1873,10 @@
     "explain": "Karena merujuk masa lalu (昔[むかし]), kata benda memakai bentuk biasa lampau だった → 有名[ゆうめい]な 医者[いしゃ]だった そうです.",
     "quickAnswer": "Kabar angin Kata Benda lampau: 「N + だった + そうです」.",
     "optionExplains": [
-      "Salah: 医者の adalah bentuk modifikasi nomina/ようです, bukan lampau untuk そうです.",
-      "Benar: Dengan penanda masa lalu 昔, kata benda menjadi bentuk biasa lampau 医者だった そうです.",
-      "Salah: Bentuk sopan 医者でした tidak dipakai di depan そうです.",
-      "Salah: 医者な salah karena 医者 adalah kata benda, bukan KS-な."
+      "Salah: 医者[いしゃ]の adalah bentuk modifikasi nomina/ようです, bukan lampau untuk そうです.",
+      "Benar: Dengan penanda masa lalu 昔[むかし], kata benda menjadi bentuk biasa lampau 医者[いしゃ]だった そうです.",
+      "Salah: Bentuk sopan 医者[いしゃ]でした tidak dipakai di depan そうです.",
+      "Salah: 医者[いしゃ]な salah karena 医者[いしゃ] adalah kata benda, bukan KS-な."
     ]
   },
   {
@@ -1913,10 +1913,10 @@
     "explain": "Bentuk negatif biasa kata benda adalah N + じゃない (atau ではない), sehingga menjadi 雨[あめ]じゃない そうです.",
     "quickAnswer": "Kabar angin Kata Benda negatif: 「N + じゃない + そうです」.",
     "optionExplains": [
-      "Benar: Bentuk biasa negatif kata benda adalah 雨じゃない + そうです ('katanya bukan hujan').",
-      "Salah: Bentuk sopan 雨じゃありません tidak dipakai sebelum そうです.",
-      "Salah: 雨の bermakna positif dan hanya dipakai sebelum ようです/はずです.",
-      "Salah: Tidak ada bentuk 雨だない; negatif dari だ adalah じゃない/ではない."
+      "Benar: Bentuk biasa negatif kata benda adalah 雨[あめ]じゃない + そうです ('katanya bukan hujan').",
+      "Salah: Bentuk sopan 雨[あめ]じゃありません tidak dipakai sebelum そうです.",
+      "Salah: 雨[あめ]の bermakna positif dan hanya dipakai sebelum ようです/はずです.",
+      "Salah: Tidak ada bentuk 雨[あめ]だない; negatif dari だ adalah じゃない/ではない."
     ]
   },
   {
@@ -1956,7 +1956,7 @@
       "Salah: によって berarti 'oleh / tergantung pada / akibat ~', bukan pengutip kabar angin.",
       "Salah: について berarti 'tentang / mengenai'.",
       "Salah: にとって berarti 'bagi (sudut pandang seseorang)'.",
-      "Benar: 駅員さん によると berarti 'menurut petugas stasiun', pasangan baku ～そうです."
+      "Benar: 駅員[えきいん]さん によると berarti 'menurut petugas stasiun', pasangan baku ～そうです."
     ]
   },
   {
@@ -1991,12 +1991,12 @@
     ],
     "answer": 1,
     "explain": "Jika kalimat diawali ～によると (sumber berita), penutupnya wajib kabar angin ～そうです (bukan ～ようです yang merupakan dugaan pribadi dari indera).",
-    "quickAnswer": "Diawali 「新聞によると」 wajib ditutup kabar angin 「～そうです」.",
+    "quickAnswer": "Diawali 「新聞[しんぶん]によると」 wajib ditutup kabar angin 「～そうです」.",
     "optionExplains": [
-      "Salah: ～ようです adalah dugaan pribadi dari indera, tidak cocok dengan kutipan berita 新聞によると.",
-      "Benar: Kutipan sumber 新聞によると wajib ditutup dengan Bentuk Biasa + そうです → 暑い そうです.",
-      "Salah: 暑そうだ そうです menggabungkan dua そうです secara keliru.",
-      "Salah: 暑いだろう adalah dugaan kasar 'mungkin panas', bukan laporan berita ～によると."
+      "Salah: ～ようです adalah dugaan pribadi dari indera, tidak cocok dengan kutipan berita 新聞[しんぶん]によると.",
+      "Benar: Kutipan sumber 新聞[しんぶん]によると wajib ditutup dengan Bentuk Biasa + そうです → 暑[あつ]い そうです.",
+      "Salah: 暑[あつ]そうだ そうです menggabungkan dua そうです secara keliru.",
+      "Salah: 暑[あつ]いだろう adalah dugaan kasar 'mungkin panas', bukan laporan berita ～によると."
     ]
   },
   {
@@ -2031,12 +2031,12 @@
     ],
     "answer": 2,
     "explain": "Pola dugaan berdasar bukti indera memakai Bentuk Biasa + ようです: 出[で]かけた ようです ('sepertinya sudah keluar rumah').",
-    "quickAnswer": "Dugaan indera: 「V-普通形 + ようです」 (sepertinya sudah keluar).",
+    "quickAnswer": "Dugaan indera: 「V-普通形[ふつうけい] + ようです」 (sepertinya sudah keluar).",
     "optionExplains": [
-      "Salah: Bentuk-て (出かけて) tidak bisa langsung menyambung ke ようです.",
-      "Salah: Bentuk akar 出かけ tidak gramatikal sebelum ようです.",
-      "Benar: Melihat bukti sepatu tidak ada, gunakan bentuk lampau biasa 出かけた + ようです.",
-      "Salah: Kata kerja tidak memakai だ setelah bentuk-た (出かけただ salah)."
+      "Salah: Bentuk-て (出[で]かけて) tidak bisa langsung menyambung ke ようです.",
+      "Salah: Bentuk akar 出[で]かけ tidak gramatikal sebelum ようです.",
+      "Benar: Melihat bukti sepatu tidak ada, gunakan bentuk lampau biasa 出[で]かけた + ようです.",
+      "Salah: Kata kerja tidak memakai だ setelah bentuk-た (出[で]かけただ salah)."
     ]
   },
   {
@@ -2073,9 +2073,9 @@
     "explain": "Sebelum ようです harus bentuk biasa: 起[お]きて います → 起[お]きて いる ようです ('sepertinya masih bangun').",
     "quickAnswer": "Dugaan kondisi berjalan: 「V-ている (bentuk biasa) + ようです」.",
     "optionExplains": [
-      "Benar: Bentuk biasa 起きて いる + ようです menyatakan dugaan 'sepertinya masih bangun'.",
-      "Salah: Bentuk sopan 起きて います tidak boleh berada di depan ようです.",
-      "Salah: Bentuk-て (起きて) tanpa いる tidak menyambung ke ようです.",
+      "Benar: Bentuk biasa 起[お]きて いる + ようです menyatakan dugaan 'sepertinya masih bangun'.",
+      "Salah: Bentuk sopan 起[お]きて います tidak boleh berada di depan ようです.",
+      "Salah: Bentuk-て (起[お]きて) tanpa いる tidak menyambung ke ようです.",
       "Salah: Kata kerja tidak memakai partikel の sebelum ようです."
     ]
   },
@@ -2151,12 +2151,12 @@
     ],
     "answer": 3,
     "explain": "Melihat jalanan basah lalu menyimpulkan telah turun hujan semalam memakai bentuk-た + ようです: 降[ふ]った ようです.",
-    "quickAnswer": "Kesimpulan dari bukti jalan basah: 「V-た + ようです」 (降った ようです).",
+    "quickAnswer": "Kesimpulan dari bukti jalan basah: 「V-た + ようです」 (降[ふ]った ようです).",
     "optionExplains": [
-      "Salah: Bentuk akar 降り tidak bisa disambung ke ようです.",
-      "Salah: Bentuk-て (降って) tidak bisa menempel langsung ke ようです.",
-      "Salah: Bentuk sopan 降ります tidak boleh sebelum ようです.",
-      "Benar: Bukti jalan basah mengarah pada dugaan telah turun hujan → 降った ようです."
+      "Salah: Bentuk akar 降[ふ]り tidak bisa disambung ke ようです.",
+      "Salah: Bentuk-て (降[ふ]って) tidak bisa menempel langsung ke ようです.",
+      "Salah: Bentuk sopan 降[ふ]ります tidak boleh sebelum ようです.",
+      "Benar: Bukti jalan basah mengarah pada dugaan telah turun hujan → 降[ふ]った ようです."
     ]
   },
   {
@@ -2191,9 +2191,9 @@
     ],
     "answer": 0,
     "explain": "Kata sifat-い menempel langsung pada ようです tanpa の atau な: 寒[さむ]い ようです.",
-    "quickAnswer": "KS-い menempel langsung pada 「ようです」 tanpa な/の (寒い ようです).",
+    "quickAnswer": "KS-い menempel langsung pada 「ようです」 tanpa な/の (寒[さむ]い ようです).",
     "optionExplains": [
-      "Benar: KS-い langsung disambung ke ようです → 寒い ようです.",
+      "Benar: KS-い langsung disambung ke ようです → 寒[さむ]い ようです.",
       "Salah: KS-い tidak memakai な sebelum ようです (な hanya untuk KS-な).",
       "Salah: KS-い tidak memakai partikel の sebelum ようです (の hanya untuk Kata Benda).",
       "Salah: KS-い tidak membuang い sebelum ようです (pembuangan い hanya untuk visual Bab 43)."
@@ -2274,9 +2274,9 @@
     "quickAnswer": "KS-な sebelum 「ようです」 wajib memakai 「な」 → 「KS-な + な + ようです」.",
     "optionExplains": [
       "Salah: だ dipakai sebelum そうです (hearsay), bukan sebelum ようです.",
-      "Salah: の dipakai untuk Kata Benda sebelum ようです, sedangkan 元気 adalah KS-な.",
+      "Salah: の dipakai untuk Kata Benda sebelum ようです, sedangkan 元気[げんき] adalah KS-な.",
       "Salah: KS-な tidak boleh tanpa penghubung な sebelum ようです.",
-      "Benar: KS-な di depan ようです wajib memakai な → 元気な ようです."
+      "Benar: KS-な di depan ようです wajib memakai な → 元気[げんき]な ようです."
     ]
   },
   {
@@ -2311,12 +2311,12 @@
     ],
     "answer": 0,
     "explain": "好[す]き adalah kata sifat-な sehingga di depan ようです harus memakai な → 好[す]きな ようです.",
-    "quickAnswer": "KS-な 「好き」 di depan 「ようです」 wajib memakai 「な」 → 好きな ようです.",
+    "quickAnswer": "KS-な 「好[す]き」 di depan 「ようです」 wajib memakai 「な」 → 好[す]きな ようです.",
     "optionExplains": [
-      "Benar: 好き adalah KS-な, sehingga sebelum ようです wajib menjadi 好きな ようです.",
-      "Salah: 好きだ dipakai sebelum そうです (hearsay), bukan ようです.",
-      "Salah: 好きの salah karena の hanya untuk Kata Benda.",
-      "Salah: 好き tanpa な tidak gramatikal sebelum ようです."
+      "Benar: 好[す]き adalah KS-な, sehingga sebelum ようです wajib menjadi 好[す]きな ようです.",
+      "Salah: 好[す]きだ dipakai sebelum そうです (hearsay), bukan ようです.",
+      "Salah: 好[す]きの salah karena の hanya untuk Kata Benda.",
+      "Salah: 好[す]き tanpa な tidak gramatikal sebelum ようです."
     ]
   },
   {
@@ -2353,9 +2353,9 @@
     "explain": "Kata Benda di depan ようです WAJIB memakai 「の」 → 事故[じこ]の ようです ('sepertinya ada kecelakaan').",
     "quickAnswer": "Kata Benda sebelum 「ようです」 wajib memakai 「の」 → 「N + の + ようです」.",
     "optionExplains": [
-      "Salah: 事故だ dipakai sebelum そうです (hearsay), bukan sebelum ようです.",
-      "Salah: 事故な salah karena 事故 adalah Kata Benda, bukan KS-な.",
-      "Benar: Kata Benda di depan ようです wajib memakai の → 事故の ようです.",
+      "Salah: 事故[じこ]だ dipakai sebelum そうです (hearsay), bukan sebelum ようです.",
+      "Salah: 事故[じこ]な salah karena 事故[じこ] adalah Kata Benda, bukan KS-な.",
+      "Benar: Kata Benda di depan ようです wajib memakai の → 事故[じこ]の ようです.",
       "Salah: Kata Benda tidak boleh tanpa partikel の di depan ようです."
     ]
   },
@@ -2391,12 +2391,12 @@
     ],
     "answer": 1,
     "explain": "風邪[かぜ] adalah kata benda sehingga sebelum ようです wajib ditambah の → 風邪[かぜ]の ようです ('sepertinya masuk angin/flu').",
-    "quickAnswer": "Kata Benda 「風邪」 + の + ようです = sepertinya masuk angin.",
+    "quickAnswer": "Kata Benda 「風邪[かぜ]」 + の + ようです = sepertinya masuk angin.",
     "optionExplains": [
-      "Salah: 風邪だ dipakai untuk そうです (hearsay), bukan ようです.",
-      "Benar: 風邪 adalah Kata Benda sehingga wajib memakai の → 風邪の ようです.",
-      "Salah: 風邪な salah karena な khusus untuk KS-な.",
-      "Salah: 風邪 tanpa の tidak gramatikal sebelum ようです."
+      "Salah: 風邪[かぜ]だ dipakai untuk そうです (hearsay), bukan ようです.",
+      "Benar: 風邪[かぜ] adalah Kata Benda sehingga wajib memakai の → 風邪[かぜ]の ようです.",
+      "Salah: 風邪[かぜ]な salah karena な khusus untuk KS-な.",
+      "Salah: 風邪[かぜ] tanpa の tidak gramatikal sebelum ようです."
     ]
   },
   {
@@ -2431,12 +2431,12 @@
     ],
     "answer": 3,
     "explain": "留守[るす] adalah kata benda, sehingga wajib memakai の sebelum ようです → 留守[るす]の ようです.",
-    "quickAnswer": "Kata Benda 「留守」 + の + ようです = sepertinya sedang tidak di rumah.",
+    "quickAnswer": "Kata Benda 「留守[るす]」 + の + ようです = sepertinya sedang tidak di rumah.",
     "optionExplains": [
-      "Salah: 留守だ dipakai di depan そうです (kabar angin), bukan ようです.",
-      "Salah: 留守な keliru karena 留守 adalah Kata Benda, bukan KS-な.",
-      "Salah: 留守 tanpa の tidak bisa langsung menempel pada ようです.",
-      "Benar: Kata Benda 留守 memakai の sebelum ようです → 留守の ようです."
+      "Salah: 留守[るす]だ dipakai di depan そうです (kabar angin), bukan ようです.",
+      "Salah: 留守[るす]な keliru karena 留守[るす] adalah Kata Benda, bukan KS-な.",
+      "Salah: 留守[るす] tanpa の tidak bisa langsung menempel pada ようです.",
+      "Benar: Kata Benda 留守[るす] memakai の sebelum ようです → 留守[るす]の ようです."
     ]
   },
   {
@@ -2473,10 +2473,10 @@
     "explain": "Bentuk negatif biasa 休[やす]みじゃない menempel langsung pada ようです (tanpa の!) menjadi 休[やす]みじゃない ようです.",
     "quickAnswer": "Negatif Kata Benda sebelum ようです: 「N + じゃない + ようです」 (tanpa の).",
     "optionExplains": [
-      "Salah: Tidak boleh menyisipkan の sebelum じゃない (休みの じゃない salah).",
-      "Benar: Bentuk biasa negatif 休みじゃない langsung disambung ke ようです (tanpa の).",
+      "Salah: Tidak boleh menyisipkan の sebelum じゃない (休[やす]みの じゃない salah).",
+      "Benar: Bentuk biasa negatif 休[やす]みじゃない langsung disambung ke ようです (tanpa の).",
       "Salah: Akhiran じゃない tidak ditambah の lagi sebelum ようです.",
-      "Salah: Bentuk sopan 休みじゃありません tidak boleh di depan ようです."
+      "Salah: Bentuk sopan 休[やす]みじゃありません tidak boleh di depan ようです."
     ]
   },
   {
@@ -2553,7 +2553,7 @@
     "explain": "Karena menyimpulkan sendiri dari bukti indera pendengaran (話[はな]し 声[こえ]が します), pola yang tepat adalah ～ようです (誰[だれ]か 中[なか]に いる ようです).",
     "quickAnswer": "Kesimpulan dari suara percakapan yang terdengar langsung memakai 「～ようです」.",
     "optionExplains": [
-      "Benar: Menyimpulkan sendiri dari bukti pendengaran (話し声がします) memakai ～ようです.",
+      "Benar: Menyimpulkan sendiri dari bukti pendengaran (話[はな]し声[こえ]がします) memakai ～ようです.",
       "Salah: いる そうです berarti kabar dari orang lain, bukan kesimpulan dari suara yang didengar.",
       "Salah: いそうです adalah kesan visual mata, sedangkan ruangan gelap dan hanya terdengar suara.",
       "Salah: いない はずです bertentangan dengan fakta terdengar suara percakapan dari dalam."
@@ -2593,7 +2593,7 @@
     "explain": "Ungkapan indera memakai partikel が: 音[おと]が します, 声[こえ]が します, 味[あじ]が します, においが します (bukan を!).",
     "quickAnswer": "Pola panca indera wajib memakai partikel 「が」 (～が します).",
     "optionExplains": [
-      "Salah: Partikel を tidak dipakai dalam ungkapan indera におい・音・声・味が します.",
+      "Salah: Partikel を tidak dipakai dalam ungkapan indera におい・音[おと]・声[こえ]・味[あじ]が します.",
       "Salah: Partikel に tidak menandai subjek sensasi indera yang terasa.",
       "Salah: Partikel で menandai tempat/alat, bukan subjek bau yang tercium.",
       "Benar: Pola sensasi indera Bab 47 selalu memakai partikel が → においが します."
@@ -2607,7 +2607,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Bunpou 音がします",
+    "badge": "Bab 47 · Bunpou 音[おと]がします",
     "prompt": "上[うえ]の 階[かい]から ピアノの きれいな ＿＿＿＿ が します。",
     "promptRomaji": "Ue no kai kara piano no kirei na ____ ga shimasu.",
     "sub": "Pilih kata benda indera yang tepat untuk bunyi alat musik piano.",
@@ -2631,11 +2631,11 @@
     ],
     "answer": 2,
     "explain": "Suara piano adalah bunyi benda/instrumen musik, sehingga wajib memakai 音[おと]が します.",
-    "quickAnswer": "Bunyi alat musik/benda memakai 「音が します」.",
+    "quickAnswer": "Bunyi alat musik/benda memakai 「音[おと]が します」.",
     "optionExplains": [
-      "Salah: 声 khusus untuk suara manusia atau hewan, bukan piano.",
-      "Salah: 味 berarti rasa (indera pengecap).",
-      "Benar: Suara alat musik piano adalah bunyi benda sehingga memakai 音が します.",
+      "Salah: 声[こえ] khusus untuk suara manusia atau hewan, bukan piano.",
+      "Salah: 味[あじ] berarti rasa (indera pengecap).",
+      "Benar: Suara alat musik piano adalah bunyi benda sehingga memakai 音[おと]が します.",
       "Salah: におい berarti bau/aroma."
     ]
   },
@@ -2647,7 +2647,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Bunpou 声がします",
+    "badge": "Bab 47 · Bunpou 声[こえ]がします",
     "prompt": "庭[にわ]の 木[き]の 上[うえ]から 小鳥[ことり]の ＿＿＿＿ が しますよ。",
     "promptRomaji": "Niwa no ki no ue kara kotori no ____ ga shimasu yo.",
     "sub": "Pilih kata benda indera yang tepat untuk kicauan burung atau suara makhluk hidup.",
@@ -2671,12 +2671,12 @@
     ],
     "answer": 0,
     "explain": "Suara burung (小鳥[ことり]) maupun manusia termasuk makhluk hidup ber pita suara sehingga memakai 声[こえ]が します.",
-    "quickAnswer": "Suara burung/makhluk hidup memakai 「声が します」.",
+    "quickAnswer": "Suara burung/makhluk hidup memakai 「声[こえ]が します」.",
     "optionExplains": [
-      "Benar: Kicauan burung (小鳥) termasuk suara makhluk hidup sehingga memakai 声が します.",
-      "Salah: 音 dipakai untuk bunyi benda mati atau instrumen, bukan suara burung.",
+      "Benar: Kicauan burung (小鳥[ことり]) termasuk suara makhluk hidup sehingga memakai 声[こえ]が します.",
+      "Salah: 音[おと] dipakai untuk bunyi benda mati atau instrumen, bukan suara burung.",
       "Salah: におい berarti bau/aroma.",
-      "Salah: 味 berarti rasa."
+      "Salah: 味[あじ] berarti rasa."
     ]
   },
   {
@@ -2687,7 +2687,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Bunpou 味がします",
+    "badge": "Bab 47 · Bunpou 味[あじ]がします",
     "prompt": "この アイスクリームを 食[た]べて みましたか。ちょっと 抹茶[まっちゃ]の ＿＿＿＿ が しますよ。",
     "promptRomaji": "Kono aisukuriimu o tabete mimashita ka. Chotto maccha no ____ ga shimasu yo.",
     "sub": "Pilih kata benda indera yang tepat untuk rasa teh hijau matcha pada es krim.",
@@ -2711,12 +2711,12 @@
     ],
     "answer": 1,
     "explain": "Rasa makanan atau minuman saat dicicipi dinyatakan dengan 味[あじ]が します.",
-    "quickAnswer": "Rasa makanan/minuman memakai 「味が します」.",
+    "quickAnswer": "Rasa makanan/minuman memakai 「味[あじ]が します」.",
     "optionExplains": [
-      "Salah: 音 berarti bunyi, tidak cocok untuk rasa matcha pada es krim.",
-      "Benar: 抹茶の 味が します berarti terasa rasa teh hijau matcha.",
-      "Salah: 声 berarti suara makhluk hidup.",
-      "Salah: 風 berarti angin/gaya, bukan pola indera Bab 47."
+      "Salah: 音[おと] berarti bunyi, tidak cocok untuk rasa matcha pada es krim.",
+      "Benar: 抹茶[まっちゃ]の 味[あじ]が します berarti terasa rasa teh hijau matcha.",
+      "Salah: 声[こえ] berarti suara makhluk hidup.",
+      "Salah: 風[かぜ] berarti angin/gaya, bukan pola indera Bab 47."
     ]
   },
   {
@@ -2753,10 +2753,10 @@
     "explain": "Bau gosong dari dapur sebelum melihat keadaannya dirasakan lewat penciuman: 焦[こ]げた においが します.",
     "quickAnswer": "Bau/aroma gosong memakai 「においが します」.",
     "optionExplains": [
-      "Benar: 焦げた においが します berarti tercium bau sesuatu yang gosong.",
-      "Salah: 味 berarti rasa di lidah, bukan bau yang tercium sebelum mengecek dapur.",
-      "Salah: 音 berarti bunyi.",
-      "Salah: 声 berarti suara manusia/hewan."
+      "Benar: 焦[こ]げた においが します berarti tercium bau sesuatu yang gosong.",
+      "Salah: 味[あじ] berarti rasa di lidah, bukan bau yang tercium sebelum mengecek dapur.",
+      "Salah: 音[おと] berarti bunyi.",
+      "Salah: 声[こえ] berarti suara manusia/hewan."
     ]
   },
   {
@@ -2793,9 +2793,9 @@
     "explain": "Pola baku Bab 47 untuk merasakan bunyi, suara, rasa, dan bau menggunakan kata kerja します: 変[へん]な 音[おと]が します.",
     "quickAnswer": "Pola sensasi panca indera Bab 47 memakai kata kerja 「します」.",
     "optionExplains": [
-      "Salah: 音が なります berarti 'berbunyi' (lebih seperti bel/alarm berdering), bukan pola sensasi Bab 47 di sini.",
-      "Salah: 見えます berarti 'terlihat', bukan untuk bunyi.",
-      "Benar: Pola baku Bab 47 adalah 変な 音が します ('terdengar bunyi aneh').",
+      "Salah: 音[おと]が なります berarti 'berbunyi' (lebih seperti bel/alarm berdering), bukan pola sensasi Bab 47 di sini.",
+      "Salah: 見[み]えます berarti 'terlihat', bukan untuk bunyi.",
+      "Benar: Pola baku Bab 47 adalah 変[か]な 音[おと]が します ('terdengar bunyi aneh').",
       "Salah: あります tidak dipakai untuk menyatakan sensasi indera terasa."
     ]
   },
@@ -2874,8 +2874,8 @@
     "quickAnswer": "Ada sumber majalah (～によると) → pakai hearsay Bab 47 「おいしい そうです」.",
     "optionExplains": [
       "Salah: おいしそうです adalah kesan visual saat melihat makanan langsung, bukan kutipan majalah.",
-      "Benar: Kutipan sumber 雑誌によると memakai Bentuk Biasa Lengkap + そうです → おいしい そうです.",
-      "Salah: ようです adalah dugaan pribadi, tidak berpasangan dengan 雑誌によると.",
+      "Benar: Kutipan sumber 雑誌[ざっし]によると memakai Bentuk Biasa Lengkap + そうです → おいしい そうです.",
+      "Salah: ようです adalah dugaan pribadi, tidak berpasangan dengan 雑誌[ざっし]によると.",
       "Salah: KS-い tidak memakai な sebelum ようです."
     ]
   },
@@ -2911,12 +2911,12 @@
     ],
     "answer": 1,
     "explain": "今[いま]にも + V-ます + そうです (Bab 43) menyatakan sesuatu yang tampak hampir sekali terjadi dari penglihatan awan gelap: 降[ふ]りそうです. Sebaliknya 降[ふ]る そうです adalah kabar dari pihak lain.",
-    "quickAnswer": "「今にも + V-ます + そうです」 (Bab 43) = tampak hampir saja terjadi.",
+    "quickAnswer": "「今[いま]にも + V-ます + そうです」 (Bab 43) = tampak hampir saja terjadi.",
     "optionExplains": [
-      "Salah: 降る そうです adalah kabar berita ('katanya akan turun'), tidak cocok dengan tanda awan gelap & 今にも.",
-      "Benar: 今にも berpasangan dengan kesan visual Bab 43 (V-ます + そうです) → 降りそうです.",
-      "Salah: 降った ようです berarti 'sepertinya sudah turun' (lampau), bertentangan dengan 今にも.",
-      "Salah: 降る ようです tidak membentuk ungkapan 'hampir saja turun saat ini' bersama 今にも."
+      "Salah: 降[ふ]る そうです adalah kabar berita ('katanya akan turun'), tidak cocok dengan tanda awan gelap & 今[いま]にも.",
+      "Benar: 今[いま]にも berpasangan dengan kesan visual Bab 43 (V-ます + そうです) → 降[ふ]りそうです.",
+      "Salah: 降[ふ]った ようです berarti 'sepertinya sudah turun' (lampau), bertentangan dengan 今[いま]にも.",
+      "Salah: 降[ふ]る ようです tidak membentuk ungkapan 'hampir saja turun saat ini' bersama 今[いま]にも."
     ]
   },
   {
@@ -2951,12 +2951,12 @@
     ],
     "answer": 0,
     "explain": "Karena mengutip prakiraan cuaca (天気予報[てんきよほう]によると), gunakan Bentuk Biasa + そうです (Bab 47): 降[ふ]る そうです.",
-    "quickAnswer": "Kutipan 「天気予報によると」 → kabar angin Bab 47 「降る そうです」.",
+    "quickAnswer": "Kutipan 「天気予報[てんきよほう]によると」 → kabar angin Bab 47 「降[ふ]る そうです」.",
     "optionExplains": [
-      "Benar: Sumber resmi 天気予報によると memakai Bentuk Biasa + そうです → 降る そうです.",
-      "Salah: 降りそうです adalah kesan visual mata sendiri, bukan kutipan prakiraan cuaca.",
-      "Salah: 降る ようです adalah dugaan pribadi, tidak cocok dengan ～によると.",
-      "Salah: 降った ようです bermakna lampau dan berupa dugaan pribadi."
+      "Benar: Sumber resmi 天気予報[てんきよほう]によると memakai Bentuk Biasa + そうです → 降[ふ]る そうです.",
+      "Salah: 降[ふ]りそうです adalah kesan visual mata sendiri, bukan kutipan prakiraan cuaca.",
+      "Salah: 降[ふ]る ようです adalah dugaan pribadi, tidak cocok dengan ～によると.",
+      "Salah: 降[ふ]った ようです bermakna lampau dan berupa dugaan pribadi."
     ]
   },
   {
@@ -2991,12 +2991,12 @@
     ],
     "answer": 2,
     "explain": "Kesimpulan pribadi berdasarkan bukti tidak langsung (orang-orang melepas mantel) memakai ～ようです: 暖[あたた]かい ようです ('sepertinya sudah hangat').",
-    "quickAnswer": "Dugaan pribadi dari bukti tidak langsung (orang lepas mantel): 「暖かい ようです」.",
+    "quickAnswer": "Dugaan pribadi dari bukti tidak langsung (orang lepas mantel): 「暖[あたた]かい ようです」.",
     "optionExplains": [
-      "Salah: 暖かそうです adalah kesan visual langsung pada bendanya, kurang pas untuk menyimpulkan suhu luar dari orang lepas mantel.",
-      "Salah: 暖かい そうです berarti kabar dari orang lain ('katanya hangat'), padahal pembicara menyimpulkan sendiri.",
-      "Benar: どうやら + kesimpulan pribadi dari bukti pengamatan memakai ～ようです → 暖かい ようです.",
-      "Salah: KS-い 暖かい tidak boleh ditambah だ (暖かいだ salah)."
+      "Salah: 暖[あたた]かそうです adalah kesan visual langsung pada bendanya, kurang pas untuk menyimpulkan suhu luar dari orang lepas mantel.",
+      "Salah: 暖[あたた]かい そうです berarti kabar dari orang lain ('katanya hangat'), padahal pembicara menyimpulkan sendiri.",
+      "Benar: どうやら + kesimpulan pribadi dari bukti pengamatan memakai ～ようです → 暖[あたた]かい ようです.",
+      "Salah: KS-い 暖[あたた]かい tidak boleh ditambah だ (暖[あたた]かいだ salah)."
     ]
   },
   {
@@ -3031,12 +3031,12 @@
     ],
     "answer": 3,
     "explain": "Untuk KS-な 親切[しんせつ]: (1) Visual = 親切[しんせつ]そうです (tanpa な/だ), (2) Hearsay = 親切[しんせつ]だ そうです (wajib だ), (3) Dugaan = 親切[しんせつ]な ようです (wajib な).",
-    "quickAnswer": "KS-な 親切: Visual 親切そう / Hearsay 親切だそう / Dugaan 親切なよう.",
+    "quickAnswer": "KS-な 親切[しんせつ]: Visual 親切[しんせつ]そう / Hearsay 親切[しんせつ]だそう / Dugaan 親切[しんせつ]なよう.",
     "optionExplains": [
-      "Salah: Urutan tertukar — 親切だそうです adalah hearsay (bukan visual).",
+      "Salah: Urutan tertukar — 親切[しんせつ]だそうです adalah hearsay (bukan visual).",
       "Salah: Urutan kedua dan ketiga tertukar antara ようだ dan hearsay そうだ.",
       "Salah: KS-な tidak memakai な sebelum そうです (visual) dan tidak memakai の sebelum ようです.",
-      "Benar: Visual = 親切そうです, Hearsay = 親切だそうです (pakai だ), Dugaan = 親切なようです (pakai な)."
+      "Benar: Visual = 親切[しんせつ]そうです, Hearsay = 親切[しんせつ]だそうです (pakai だ), Dugaan = 親切[しんせつ]なようです (pakai な)."
     ]
   },
   {
@@ -3047,7 +3047,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kontras KS-な 暇",
+    "badge": "Bab 47 · Kontras KS-な 暇[ひま]",
     "prompt": "秘書[ひしょ]の 話[はなし]によると、社長[しゃちょう]は 今週[こんしゅう] 珍[めずら]しく ＿＿＿＿。",
     "promptRomaji": "Hisho no hanashi ni yoru to, shachou wa konshuu mezurashiku ____.",
     "sub": "Lengkapi kabar dari sekretaris mengenai KS-な 「暇[ひま]」 ('senggang').",
@@ -3071,12 +3071,12 @@
     ],
     "answer": 0,
     "explain": "Karena merupakan kabar angin dari sekretaris (～によると), KS-な 暇[ひま] wajib memakai だ: 暇[ひま]だ そうです.",
-    "quickAnswer": "Kabar angin dari sekretaris untuk KS-な 「暇」: wajib pakai だ → 暇だ そうです.",
+    "quickAnswer": "Kabar angin dari sekretaris untuk KS-な 「暇[ひま]」: wajib pakai だ → 暇[ひま]だ そうです.",
     "optionExplains": [
-      "Benar: Kabar dari sekretaris (秘書の 話によると) untuk KS-な memakai だ → 暇だ そうです.",
-      "Salah: 暇そうです adalah kesan visual ('kelihatannya senggang'), bukan kutipan dari sekretaris.",
-      "Salah: 暇な そうです keliru karena sebelum hearsay そうです memakai だ, bukan な.",
-      "Salah: 暇の ようです salah dua kali: KS-な memakai な sebelum ようです, dan konteks ini kabar berita."
+      "Benar: Kabar dari sekretaris (秘書[ひしょ]の 話[はなし]によると) untuk KS-な memakai だ → 暇[ひま]だ そうです.",
+      "Salah: 暇[ひま]そうです adalah kesan visual ('kelihatannya senggang'), bukan kutipan dari sekretaris.",
+      "Salah: 暇[ひま]な そうです keliru karena sebelum hearsay そうです memakai だ, bukan な.",
+      "Salah: 暇[ひま]の ようです salah dua kali: KS-な memakai な sebelum ようです, dan konteks ini kabar berita."
     ]
   },
   {
@@ -3151,12 +3151,12 @@
     ],
     "answer": 1,
     "explain": "Kata Benda tidak boleh langsung ditempelkan ke visual ～そうです (*風邪[かぜ]そうです salah). Untuk dugaan berdasar gejala/tanda fisik (apalagi dengan どうも), gunakan N + の + ようです → 風邪[かぜ]の ようです.",
-    "quickAnswer": "Kata Benda 「風邪」 tidak bisa memakai visual そう; gunakan 「風邪の ようです」.",
+    "quickAnswer": "Kata Benda 「風邪[かぜ]」 tidak bisa memakai visual そう; gunakan 「風邪[かぜ]の ようです」.",
     "optionExplains": [
-      "Salah: Kata benda tidak boleh disambung ke kesan visual ～そうです (*風邪そうです tidak ada).",
+      "Salah: Kata benda tidak boleh disambung ke kesan visual ～そうです (*風邪[かぜ]そうです tidak ada).",
       "Benar: Dugaan dari gejala fisik (suara serak, wajah merah) + どうも memakai N + の + ようです.",
-      "Salah: だ tidak dipakai sebelum ようです (風邪だ ようです salah).",
-      "Salah: な hanya untuk KS-な, sedangkan 風邪 adalah Kata Benda."
+      "Salah: だ tidak dipakai sebelum ようです (風邪[かぜ]だ ようです salah).",
+      "Salah: な hanya untuk KS-な, sedangkan 風邪[かぜ] adalah Kata Benda."
     ]
   },
   {
@@ -3193,10 +3193,10 @@
     "explain": "Karena pembicara menyimpulkan sendiri dari bau asap dan bunyi sirene (bukan mendengar cerita orang), wajib memakai dugaan ～ようです: 起[お]きた ようです.",
     "quickAnswer": "Menyimpulkan sendiri dari bau asap & bunyi sirene memakai 「～ようです」.",
     "optionExplains": [
-      "Salah: 起きた そうです berarti mendengar kabar dari orang lain, bukan menyimpulkan dari asap & sirene.",
-      "Salah: 起きそうです berarti 'kelihatannya hampir terjadi', padahal bau asap dan sirene menandakan sudah terjadi.",
-      "Benar: Kesimpulan pribadi dari bau asap dan bunyi sirene memakai V-た + ようです → 起きた ようです.",
-      "Salah: 起きる そうです berarti kabar dari pihak lain bahwa akan terjadi kebakaran."
+      "Salah: 起[お]きた そうです berarti mendengar kabar dari orang lain, bukan menyimpulkan dari asap & sirene.",
+      "Salah: 起[お]きそうです berarti 'kelihatannya hampir terjadi', padahal bau asap dan sirene menandakan sudah terjadi.",
+      "Benar: Kesimpulan pribadi dari bau asap dan bunyi sirene memakai V-た + ようです → 起[お]きた ようです.",
+      "Salah: 起[お]きる そうです berarti kabar dari pihak lain bahwa akan terjadi kebakaran."
     ]
   },
   {
@@ -3206,7 +3206,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "高橋[たかはし]：「渡辺[わたなべ]さん、聞[き]きましたか。総務部[そうむぶ]の 鈴木[すずき]さん、先月[せんげつ] ＿＿＿＿。」",
     "promptRomaji": "Takahashi: \"Watanabe-san, kikimashita ka. Soumubu no Suzuki-san, sengetsu ____.\"",
     "sub": "Lengkapi kabar hangat yang disampaikan Takahashi kepada Watanabe di awal Kaiwa Bab 47.",
@@ -3230,10 +3230,10 @@
     ],
     "answer": 1,
     "explain": "Di awal Kaiwa Bab 47, Takahashi berkata: 「総務部[そうむぶ]の 鈴木[すずき]さん、先月[せんげつ] 婚約[こんやく]した そうですよ。」 (katanya bertunangan bulan lalu).",
-    "quickAnswer": "Di Kaiwa Bab 47, Takahashi mengabarkan Suzuki baru bertunangan: 「婚約した そうですよ」.",
+    "quickAnswer": "Di Kaiwa Bab 47, Takahashi mengabarkan Suzuki baru bertunangan: 「婚約[こんやく]した そうですよ」.",
     "optionExplains": [
-      "Salah: Dalam dialog Bab 47 topiknya pertunangan (婚約), bukan kelihatan akan menikah.",
-      "Benar: Takahashi membuka gosip kantor: 「鈴木さん、先月 婚約した そうですよ」.",
+      "Salah: Dalam dialog Bab 47 topiknya pertunangan (婚約[こんやく]), bukan kelihatan akan menikah.",
+      "Benar: Takahashi membuka gosip kantor: 「鈴木[すずき]さん、先月[せんげつ] 婚約[こんやく]した そうですよ」.",
       "Salah: Dalam Kaiwa Bab 47 bukan kabar putus/berpisah, melainkan pertunangan.",
       "Salah: Mengutip kabar yang didengar dari Tanaka memakai そうです, bukan ようです."
     ]
@@ -3245,7 +3245,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "高橋[たかはし]さんから 鈴木[すずき]さんの 婚約[こんやく]の 話[はなし]を 聞[き]いた とき、渡辺[わたなべ]さんは どう 反応[はんのう]しましたか。",
     "promptRomaji": "Takahashi-san kara Suzuki-san no konyaku no hanashi o kiita toki, Watanabe-san wa dou hannou shimashita ka.",
     "sub": "Ingat respons Watanabe saat mendengar berita pertunangan Suzuki di Kaiwa Bab 47.",
@@ -3269,12 +3269,12 @@
     ],
     "answer": 2,
     "explain": "Watanabe terkejut karena sama sekali belum tahu: 「えっ、本当[ほんとう]ですか。全然[ぜんぜん] 知[し]りませんでした。お 相手[あいて]は どんな 人[ひと]なんですか。」",
-    "quickAnswer": "Respons terkejut Watanabe di Kaiwa Bab 47: 「えっ、本当ですか。全然 知りませんでした。」",
+    "quickAnswer": "Respons terkejut Watanabe di Kaiwa Bab 47: 「えっ、本当[ほんとう]ですか。全然[ぜんぜん] 知[し]りませんでした。」",
     "optionExplains": [
       "Salah: Watanabe justru sama sekali belum mengetahui berita pertunangan tersebut.",
       "Salah: Kabarnya adalah pertunangan, bukan perpisahan.",
       "Benar: Sesuai Kaiwa Bab 47, Watanabe terkejut dan berkata belum tahu sama sekali.",
-      "Salah: Watanabe menanyakan 「お 相手は どんな 人なんですか」, bukan langsung menebak direktur."
+      "Salah: Watanabe menanyakan 「お 相手[あいて]は どんな 人[ひと]なんですか」, bukan langsung menebak direktur."
     ]
   },
   {
@@ -3284,7 +3284,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "渡辺[わたなべ]：「全然[ぜんぜん] 知[し]りませんでした。＿＿＿＿ は どんな 人[ひと]なんですか。」",
     "promptRomaji": "Watanabe: \"Zenzen shirimasen deshita. ____ wa donna hito nan desu ka.\"",
     "sub": "Pilih kata benda Bab 47 yang dipakai Watanabe untuk menanyakan pasangan tunangan Suzuki.",
@@ -3308,12 +3308,12 @@
     ],
     "answer": 0,
     "explain": "Watanabe bertanya dengan sopan menggunakan prefiks お: 「お 相手[あいて]は どんな 人[ひと]なんですか。」 ('Pasangannya orang seperti apa?').",
-    "quickAnswer": "Di Kaiwa Bab 47, Watanabe bertanya sopan tentang tunangan dengan 「お 相手」.",
+    "quickAnswer": "Di Kaiwa Bab 47, Watanabe bertanya sopan tentang tunangan dengan 「お 相手[あいて]」.",
     "optionExplains": [
-      "Benar: Watanabe bertanya: 「お 相手は どんな 人なんですか」 ('Pasangannya orang seperti apa?').",
-      "Salah: お客 berarti tamu/pelanggan, bukan pasangan tunangan.",
-      "Salah: お祝い berarti ucapan selamat/perayaan.",
-      "Salah: お礼 berarti ucapan terima kasih."
+      "Benar: Watanabe bertanya: 「お 相手[あいて]は どんな 人[ひと]なんですか」 ('Pasangannya orang seperti apa?').",
+      "Salah: お客[きゃく] berarti tamu/pelanggan, bukan pasangan tunangan.",
+      "Salah: お祝[いわ]い berarti ucapan selamat/perayaan.",
+      "Salah: お礼[れい] berarti ucapan terima kasih."
     ]
   },
   {
@@ -3323,7 +3323,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "高橋[たかはし]：「田中[たなか]さんの 話[はなし]によると、大学[だいがく]の ときに 知[し]り 合[あ]った ＿＿＿＿。」",
     "promptRomaji": "Takahashi: \"Tanaka-san no hanashi ni yoru to, daigaku no toki ni shiriatta ____.\"",
     "sub": "Lengkapi penjelasan Takahashi tentang profesi tunangan Suzuki (perhatikan aturan 「だ」 sebelum そうです!).",
@@ -3347,12 +3347,12 @@
     ],
     "answer": 3,
     "explain": "Dalam dialog Kaiwa Bab 47: 「田中[たなか]さんの 話[はなし]によると、大学[だいがく]の ときに 知[し]り 合[あ]った 先生[せんせい]だ そうです。」 Kata benda 先生[せんせい] wajib memakai だ sebelum そうです.",
-    "quickAnswer": "Di Kaiwa Bab 47, tunangan Suzuki katanya guru: 「先生だ そうです」 (wajib だ).",
+    "quickAnswer": "Di Kaiwa Bab 47, tunangan Suzuki katanya guru: 「先生[せんせい]だ そうです」 (wajib だ).",
     "optionExplains": [
-      "Salah: Kata benda 先生 wajib menyertakan だ sebelum そうです (kabar angin).",
-      "Salah: Karena mengutip cerita Tanaka (田中さんの話によると), harus そうです, bukan ようです.",
-      "Salah: 先生な salah karena kata benda memakai だ sebelum hearsay そうです.",
-      "Benar: Dalam Kaiwa Bab 47, Takahashi berkata: 「大学の ときに 知り合った 先生だ そうです」."
+      "Salah: Kata benda 先生[せんせい] wajib menyertakan だ sebelum そうです (kabar angin).",
+      "Salah: Karena mengutip cerita Tanaka (田中[たなか]さんの話[はなし]によると), harus そうです, bukan ようです.",
+      "Salah: 先生[せんせい]な salah karena kata benda memakai だ sebelum hearsay そうです.",
+      "Benar: Dalam Kaiwa Bab 47, Takahashi berkata: 「大学[だいがく]の ときに 知[し]り合[あ]った 先生[せんせい]だ そうです」."
     ]
   },
   {
@@ -3362,7 +3362,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "Kaiwa Bab 47: Dari siapa Takahashi mendengar informasi tentang tunangan Suzuki, dan di mana Suzuki berkenalan dengan pasangannya?",
     "promptRomaji": "Kaiwa Bab 47: Dari siapa Takahashi mendengar informasi tersebut, dan di mana mereka berkenalan?",
     "sub": "Ingat detail isi percakapan Takahashi dan Watanabe.",
@@ -3386,12 +3386,12 @@
     ],
     "answer": 2,
     "explain": "Takahashi menyebut sumbernya 「田中[たなか]さんの 話[はなし]によると」 dan mereka berkenalan saat masa kuliah: 「大学[だいがく]の ときに 知[し]り 合[あ]った 先生[せんせい]だ そうです」.",
-    "quickAnswer": "Sumber berita adalah 田中さん; Suzuki dan tunangannya berkenalan di 大学.",
+    "quickAnswer": "Sumber berita adalah 田中[たなか]さん; Suzuki dan tunangannya berkenalan di 大学[だいがく].",
     "optionExplains": [
-      "Salah: Bukan dari Watanabe, dan perkenalannya bukan di kantor 総務部.",
+      "Salah: Bukan dari Watanabe, dan perkenalannya bukan di kantor 総務部[そうむぶ].",
       "Salah: Bukan dari Suzuki langsung, dan bukan berkenalan di Kyoto (Kyoto adalah tempat nikahnya).",
-      "Benar: Sesuai dialog, info berasal dari 田中さん dan mereka berkenalan saat masa kuliah di 大学.",
-      "Salah: Direktur perusahaan (社長) tidak disebut sebagai sumber info maupun tempat perkenalan."
+      "Benar: Sesuai dialog, info berasal dari 田中[たなか]さん dan mereka berkenalan saat masa kuliah di 大学[だいがく].",
+      "Salah: Direktur perusahaan (社長[しゃちょう]) tidak disebut sebagai sumber info maupun tempat perkenalan."
     ]
   },
   {
@@ -3401,7 +3401,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "渡辺[わたなべ]：「そうですか。だから 最近[さいきん] 鈴木[すずき]さんは とても ＿＿＿＿ 顔[かお]を しているんですね。」",
     "promptRomaji": "Watanabe: \"Sou desu ka. Dakara saikin Suzuki-san wa totemo ____ kao o shite iru n desu ne.\"",
     "sub": "Lengkapi pengamatan Watanabe mengenai ekspresi wajah Suzuki akhir-akhir ini.",
@@ -3425,11 +3425,11 @@
     ],
     "answer": 0,
     "explain": "Watanabe memakai kesan visual Bab 43 sebagai modifikator kata benda: 「とても 幸[しあわ]せそうな 顔[かお]を しているんですね」 ('pantas wajahnya kelihatan bahagia sekali').",
-    "quickAnswer": "Pengamatan visual wajah Suzuki di Kaiwa Bab 47: 「幸せそうな 顔を している」.",
+    "quickAnswer": "Pengamatan visual wajah Suzuki di Kaiwa Bab 47: 「幸[しあわ]せそうな 顔[かお]を している」.",
     "optionExplains": [
-      "Benar: Kesan visual sebagai pewatas nomina dari KS-な 幸せ memakai そうな → 幸せそうな 顔.",
-      "Salah: Kesan visual Bab 43 tidak memakai だ sebelum そう (幸せだそうな salah).",
-      "Salah: 怖そうな berarti 'wajah kelihatan seram', bertentangan dengan konteks kabar bahagia.",
+      "Benar: Kesan visual sebagai pewatas nomina dari KS-な 幸[しあわ]せ memakai そうな → 幸[しあわ]せそうな 顔[かお].",
+      "Salah: Kesan visual Bab 43 tidak memakai だ sebelum そう (幸[しあわ]せだそうな salah).",
+      "Salah: 怖[こわ]そうな berarti 'wajah kelihatan seram', bertentangan dengan konteks kabar bahagia.",
       "Salah: ひどそうな berarti 'wajah kelihatan parah/kejam'."
     ]
   },
@@ -3440,7 +3440,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "高橋[たかはし]：「ええ。結婚式[けっこんしき]は 来年[らいねん]の 春[はる] らしいですが、＿＿＿＿ 京都[きょうと]で する ようですよ。」",
     "promptRomaji": "Takahashi: \"Ee. Kekkonshiki wa rainen no haru rashii desu ga, ____ Kyouto de suru you desu yo.\"",
     "sub": "Pilih kata keterangan yang dipakai Takahashi sebelum 「京都[きょうと]で する ようですよ」.",
@@ -3464,10 +3464,10 @@
     ],
     "answer": 1,
     "explain": "Takahashi berkata: 「どうも 京都[きょうと]で する ようですよ」 ('sepertinya akan diadakan di Kyoto').",
-    "quickAnswer": "Di Kaiwa Bab 47, Takahashi menduga lokasi pernikahan dengan 「どうも 京都で する ようですよ」.",
+    "quickAnswer": "Di Kaiwa Bab 47, Takahashi menduga lokasi pernikahan dengan 「どうも 京都[きょうと]で する ようですよ」.",
     "optionExplains": [
       "Salah: ちょうど berarti 'pas/tepat sekali', tidak berpasangan dengan dugaan ～ようです.",
-      "Benar: Sesuai dialog Bab 47: 「どうも 京都で する ようですよ」 ('sepertinya diadakan di Kyoto').",
+      "Benar: Sesuai dialog Bab 47: 「どうも 京都[きょうと]で する ようですよ」 ('sepertinya diadakan di Kyoto').",
       "Salah: ぜひ berarti 'pasti/mohon sekali', untuk ajakan atau harapan.",
       "Salah: きっと berarti 'pasti', kurang pas dengan penutup lunak ～ようです dalam dialog asli."
     ]
@@ -3479,7 +3479,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "Kaiwa Bab 47: Menurut Takahashi, kapan dan di mana pesta pernikahan (結婚式[けっこんしき]) Suzuki kemungkinan diadakan?",
     "promptRomaji": "Kaiwa Bab 47: Kapan dan di mana kekkonshiki Suzuki kemungkinan diadakan?",
     "sub": "Periksa waktu dan lokasi pesta pernikahan di dalam dialog.",
@@ -3503,12 +3503,12 @@
     ],
     "answer": 3,
     "explain": "Takahashi menyampaikan: 「結婚式[けっこんしき]は 来年[らいねん]の 春[はる] らしいですが、どうも 京都[きょうと]で する ようですよ。」",
-    "quickAnswer": "Di Kaiwa Bab 47, pernikahan Suzuki kemungkinan musim semi tahun depan (来年の 春) di 京都.",
+    "quickAnswer": "Di Kaiwa Bab 47, pernikahan Suzuki kemungkinan musim semi tahun depan (来年[らいねん]の 春[はる]) di 京都[きょうと].",
     "optionExplains": [
       "Salah: Bukan musim gugur tahun ini dan bukan di Tokyo.",
       "Salah: Bukan bulan depan dan bukan di Osaka.",
       "Salah: Bukan musim panas dan bukan di Kobe.",
-      "Benar: Takahashi berkata: 「結婚式は 来年の 春 らしいですが、どうも 京都で する ようですよ」."
+      "Benar: Takahashi berkata: 「結婚式[けっこんしき]は 来年[らいねん]の 春[はる] らしいですが、どうも 京都[きょうと]で する ようですよ」."
     ]
   },
   {
@@ -3518,7 +3518,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "渡辺[わたなべ]：「あれ、会議室[かいぎしつ]の ほうから 拍手[はくしゅ]の ＿＿＿＿ ね。」",
     "promptRomaji": "Watanabe: \"Are, kaigishitsu no hou kara hakushu no ____ ne.\"",
     "sub": "Lengkapi kalimat Watanabe saat mendengar tepuk tangan dari ruang rapat.",
@@ -3542,12 +3542,12 @@
     ],
     "answer": 0,
     "explain": "Tepuk tangan (拍手[はくしゅ]) termasuk bunyi benda/tepukan sehingga memakai 拍手[はくしゅ]の 音[おと]が しますね.",
-    "quickAnswer": "Tepuk tangan (拍手) memakai partikel が dan 音: 「拍手の 音が します」.",
+    "quickAnswer": "Tepuk tangan (拍手[はくしゅ]) memakai partikel が dan 音[おと]: 「拍手[はくしゅ]の 音[おと]が します」.",
     "optionExplains": [
-      "Benar: Di Kaiwa Bab 47, Watanabe berkata: 「会議室の ほうから 拍手の 音が しますね」.",
-      "Salah: Tepuk tangan adalah bunyi benda/tangan (音), bukan suara vokal (声).",
+      "Benar: Di Kaiwa Bab 47, Watanabe berkata: 「会議室[かいぎしつ]の ほうから 拍手[はくしゅ]の 音[おと]が しますね」.",
+      "Salah: Tepuk tangan adalah bunyi benda/tangan (音[おと]), bukan suara vokal (声[こえ]).",
       "Salah: においがします berarti tercium bau.",
-      "Salah: Pola indera memakai partikel が, bukan を (音をします salah)."
+      "Salah: Pola indera memakai partikel が, bukan を (音[おと]をします salah)."
     ]
   },
   {
@@ -3557,7 +3557,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 47 · Kaiwa 婚約したそうです",
+    "badge": "Bab 47 · Kaiwa 婚約[こんやく]したそうです",
     "prompt": "高橋[たかはし]：「みんな もう ＿＿＿＿ お 祝[いわ]いを している ようです。わたしたちも 行[い]きましょう。」",
     "promptRomaji": "Takahashi: \"Minna mou ____ o-iwai o shite iru you desu. Watashitachi mo ikimashou.\"",
     "sub": "Lengkapi penutup dialog Takahashi dengan kata kerja Bab 47 yang tepat.",
@@ -3581,12 +3581,12 @@
     ],
     "answer": 1,
     "explain": "Mendengar tepuk tangan dari ruang rapat, Takahashi menyimpulkan: 「みんな もう 集[あつ]まって お 祝[いわ]いを している ようです」 ('tampaknya semua sudah berkumpul merayakan ucapan selamat').",
-    "quickAnswer": "Penutup Kaiwa Bab 47: 「みんな もう 集まって お 祝いを している ようです」.",
+    "quickAnswer": "Penutup Kaiwa Bab 47: 「みんな もう 集[あつ]まって お 祝[いわ]いを している ようです」.",
     "optionExplains": [
-      "Salah: 別かれて berarti berpisah, bertentangan dengan suasana pesta ucapan selamat.",
-      "Benar: Takahashi berkata semua orang tampaknya sudah berkumpul (集まって) merayakan di ruang rapat.",
-      "Salah: 比べて berarti membandingkan.",
-      "Salah: 知り合って berarti saling berkenalan."
+      "Salah: 別[わ]かれて berarti berpisah, bertentangan dengan suasana pesta ucapan selamat.",
+      "Benar: Takahashi berkata semua orang tampaknya sudah berkumpul (集[あつ]まって) merayakan di ruang rapat.",
+      "Salah: 比[くら]べて berarti membandingkan.",
+      "Salah: 知[し]り合[あ]って berarti saling berkenalan."
     ]
   },
   {
@@ -3597,10 +3597,10 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 集",
+    "badge": "Bab 47 · Kanji 集[あつ]",
     "prompt": "「集まります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Atsumarimasu\" — pilih bacaan hiragana yang tepat untuk 「集まります」.",
-    "sub": "Perhatikan kun'yomi kanji 「集」 (berkumpul).",
+    "sub": "Perhatikan kun'yomi kanji 「集[あつ]」 (berkumpul).",
     "options": [
       {
         "jp": "あつめます",
@@ -3620,13 +3620,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「集まります」 dibaca あつまります (intransitif, 'berkumpul'). On'yomi-nya adalah シュウ (seperti 集合[しゅうごう]).",
-    "quickAnswer": "「集まります」 dibaca あつまります (intransitif: berkumpul).",
+    "explain": "「集[あつ]まります」 dibaca あつまります (intransitif, 'berkumpul'). On'yomi-nya adalah シュウ (seperti 集合[しゅうごう]).",
+    "quickAnswer": "「集[あつ]まります」 dibaca あつまります (intransitif: berkumpul).",
     "optionExplains": [
-      "Salah: あつめます adalah bacaan untuk transitif 集めます ('mengumpulkan').",
-      "Salah: わかります adalah bacaan untuk 分かります ('mengerti') atau 別れます ('berpisah' = わかれます).",
-      "Salah: しゅう adalah on'yomi kanji 集 (seperti 集合), tidak dipakai pada 集まります.",
-      "Benar: 集まります (intransitif) dibaca あつまります."
+      "Salah: あつめます adalah bacaan untuk transitif 集[あつ]めます ('mengumpulkan').",
+      "Salah: わかります adalah bacaan untuk 分[わ]かります ('mengerti') atau 別[わ]れます ('berpisah' = わかれます).",
+      "Salah: しゅう adalah on'yomi kanji 集[あつ] (seperti 集合[しゅうごう]), tidak dipakai pada 集[あつ]まります.",
+      "Benar: 集[あつ]まります (intransitif) dibaca あつまります."
     ]
   },
   {
@@ -3637,10 +3637,10 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 別",
+    "badge": "Bab 47 · Kanji 別[わ]",
     "prompt": "「別れます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "Pilih bacaan hiragana yang tepat untuk 「別れます」.",
-    "sub": "Perhatikan kun'yomi kanji 「別」 yang berarti 'berpisah'.",
+    "sub": "Perhatikan kun'yomi kanji 「別[わ]」 yang berarti 'berpisah'.",
     "options": [
       {
         "jp": "べつれます",
@@ -3660,13 +3660,13 @@
       }
     ],
     "answer": 2,
-    "explain": "「別れます」 dibaca わかれます ('berpisah'). Hati-hati jangan tertukar dengan わかります ('mengerti').",
-    "quickAnswer": "「別れます」 dibaca わかれます ('berpisah'), jangan tertukar わかります.",
+    "explain": "「別[わ]れます」 dibaca わかれます ('berpisah'). Hati-hati jangan tertukar dengan わかります ('mengerti').",
+    "quickAnswer": "「別[わ]れます」 dibaca わかれます ('berpisah'), jangan tertukar わかります.",
     "optionExplains": [
-      "Salah: べつ adalah on'yomi kanji 別 (seperti 特別), bukan bacaan kata kerja 別れます.",
+      "Salah: べつ adalah on'yomi kanji 別[わ] (seperti 特別[とくべつ]), bukan bacaan kata kerja 別[わ]れます.",
       "Salah: Tidak ada bacaan わかれられます di sini (konjugasi keliru).",
-      "Benar: 別れます dibaca わかれます ('berpisah').",
-      "Salah: はなれます adalah bacaan untuk kanji 離れます ('menjauh/terpisah jarak')."
+      "Benar: 別[わ]れます dibaca わかれます ('berpisah').",
+      "Salah: はなれます adalah bacaan untuk kanji 離[はな]れます ('menjauh/terpisah jarak')."
     ]
   },
   {
@@ -3677,7 +3677,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 音・声・味",
+    "badge": "Bab 47 · Kanji 音[おと]・声[こえ]・味[あじ]",
     "prompt": "「音」「声」「味」の 3つの 漢字[かんじ]の 読[よ]み 方[かた]の 正[ただ]しい 組合[くみあわ]せは どれですか。",
     "promptRomaji": "Kombinasi bacaan yang tepat untuk tiga kanji 音, 声, dan 味 adalah...",
     "sub": "Cocokkan kun'yomi tiga kata benda indera Bab 47 secara berurutan.",
@@ -3701,12 +3701,12 @@
     ],
     "answer": 2,
     "explain": "Dalam ungkapan indera Bab 47: 音[おと]が します (bunyi benda), 声[こえ]が します (suara manusia/hewan), dan 味[あじ]が します (rasa). Sedangkan におい biasanya ditulis hiragana di level N4.",
-    "quickAnswer": "Kun'yomi tiga indera: 音 = おと, 声 = こえ, 味 = あじ.",
+    "quickAnswer": "Kun'yomi tiga indera: 音[おと] = おと, 声[こえ] = こえ, 味[あじ] = あじ.",
     "optionExplains": [
-      "Salah: Urutan pertama dan kedua tertukar antara こえ (声) dan おと (音).",
-      "Salah: におい bukan bacaan kanji 声 (声 dibaca こえ).",
-      "Benar: 音 (おと), 声 (こえ), 味 (あじ) sesuai pola 音が/声が/味が します.",
-      "Salah: おん dan せい adalah bacaan on'yomi dalam kata majemuk (seperti 音楽/音声), bukan saat berdiri sendiri."
+      "Salah: Urutan pertama dan kedua tertukar antara こえ (声[こえ]) dan おと (音[おと]).",
+      "Salah: におい bukan bacaan kanji 声[こえ] (声[こえ] dibaca こえ).",
+      "Benar: 音[おと] (おと), 声[こえ] (こえ), 味[あじ] (あじ) sesuai pola 音[おと]が/声[こえ]が/味[あじ]が します.",
+      "Salah: おん dan せい adalah bacaan on'yomi dalam kata majemuk (seperti 音楽[おんがく]/音声[おんせい]), bukan saat berdiri sendiri."
     ]
   },
   {
@@ -3717,7 +3717,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 怖",
+    "badge": "Bab 47 · Kanji 怖[こわ]",
     "prompt": "「怖い」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "Pilih bacaan hiragana yang tepat untuk 「怖い」.",
     "sub": "Pilih bacaan kun'yomi kata sifat-い Bab 47 ('menakutkan / seram').",
@@ -3740,13 +3740,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「怖い」 dibaca こわい (怖 = こわ, artinya menakutkan / seram).",
-    "quickAnswer": "「怖い」 dibaca こわい ('menakutkan / seram').",
+    "explain": "「怖[こわ]い」 dibaca こわい (怖[こわ] = こわ, artinya menakutkan / seram).",
+    "quickAnswer": "「怖[こわ]い」 dibaca こわい ('menakutkan / seram').",
     "optionExplains": [
-      "Salah: ひどい ditulis hiragana atau 酷い ('parah/kejam'), bukan kanji 怖い.",
-      "Benar: 怖い dibaca こわい (kun'yomi 怖 = こわ).",
-      "Salah: おもい adalah bacaan untuk 重い ('berat') atau 思い.",
-      "Salah: あぶない adalah bacaan untuk 危ない ('berbahaya')."
+      "Salah: ひどい ditulis hiragana atau 酷[ひど]い ('parah/kejam'), bukan kanji 怖[こわ]い.",
+      "Benar: 怖[こわ]い dibaca こわい (kun'yomi 怖[こわ] = こわ).",
+      "Salah: おもい adalah bacaan untuk 重[おも]い ('berat') atau 思[おも]い.",
+      "Salah: あぶない adalah bacaan untuk 危[あぶ]ない ('berbahaya')."
     ]
   },
   {
@@ -3757,7 +3757,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 予",
+    "badge": "Bab 47 · Kanji 予[よ]",
     "prompt": "「天気予報」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "Pilih bacaan hiragana yang tepat untuk 「天気予報」.",
     "sub": "Perhatikan vokal panjang 「ほう」 pada gabungan kanji 'prakiraan cuaca'.",
@@ -3780,13 +3780,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「天気予報」 dibaca てんきよほう (予 = よ pendek, 報 = ほう panjang).",
-    "quickAnswer": "「天気予報」 dibaca てんきよほう (予 = よ pendek, 報 = ほう panjang).",
+    "explain": "「天気予報[てんきよほう]」 dibaca てんきよほう (予[よ] = よ pendek, 報[ほう] = ほう panjang).",
+    "quickAnswer": "「天気予報[てんきよほう]」 dibaca てんきよほう (予[よ] = よ pendek, 報[ほう] = ほう panjang).",
     "optionExplains": [
-      "Salah: 報 memiliki vokal panjang ほう, bukan pendek よほ.",
-      "Salah: 予 memiliki vokal pendek よ, bukan panjang よう.",
-      "Salah: 報 dibaca ほう tanpa tenten (bukan ぼう).",
-      "Benar: 天気予報 dibaca てんきよほう (よ pendek, ほう panjang)."
+      "Salah: 報[ほう] memiliki vokal panjang ほう, bukan pendek よほ.",
+      "Salah: 予[よ] memiliki vokal pendek よ, bukan panjang よう.",
+      "Salah: 報[ほう] dibaca ほう tanpa tenten (bukan ぼう).",
+      "Benar: 天気予報[てんきよほう] dibaca てんきよほう (よ pendek, ほう panjang)."
     ]
   },
   {
@@ -3797,7 +3797,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 賛・反",
+    "badge": "Bab 47 · Kanji 賛[さん]・反[はん]",
     "prompt": "「賛成」と「反対」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "Pilih bacaan hiragana yang tepat untuk 「賛成」 dan 「反対」.",
     "sub": "Perhatikan bunyi panjang/pendek pada pasangan kata 'setuju' dan 'menentang'.",
@@ -3820,13 +3820,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「賛成」 dibaca さんせい (tanpa tenten) dan 「反対」 dibaca はんたい (反 = はん, 対 = たい).",
-    "quickAnswer": "「賛成」 = さんせい; 「反対」 = はんたい.",
+    "explain": "「賛成[さんせい]」 dibaca さんせい (tanpa tenten) dan 「反対[はんたい]」 dibaca はんたい (反[はん] = はん, 対[たい] = たい).",
+    "quickAnswer": "「賛成[さんせい]」 = さんせい; 「反対[はんたい]」 = はんたい.",
     "optionExplains": [
-      "Benar: 賛成 dibaca さんせい (tanpa tenten) dan 反対 dibaca はんたい.",
-      "Salah: 賛 dalam 賛成 tidak memakai tenten (bukan ざん) dan 対 adalah たい (bukan だい).",
-      "Salah: 成 dalam 賛成 dibaca せい (bukan ぜい) dan 反 adalah はん (bukan ばん).",
-      "Salah: 反 dalam 反対 dibaca はん, bukan かん."
+      "Benar: 賛成[さんせい] dibaca さんせい (tanpa tenten) dan 反対[はんたい] dibaca はんたい.",
+      "Salah: 賛[さん] dalam 賛成[さんせい] tidak memakai tenten (bukan ざん) dan 対[たい] adalah たい (bukan だい).",
+      "Salah: 成[せい] dalam 賛成[さんせい] dibaca せい (bukan ぜい) dan 反[はん] adalah はん (bukan ばん).",
+      "Salah: 反[はん] dalam 反対[はんたい] dibaca はん, bukan かん."
     ]
   },
   {
@@ -3837,7 +3837,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Kanji 婚",
+    "badge": "Bab 47 · Kanji 婚[こん]",
     "prompt": "「婚約」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "Pilih bacaan hiragana yang tepat untuk 「婚約」.",
     "sub": "Pilih on'yomi yang tepat untuk kata benda Bab 47 ('pertunangan').",
@@ -3860,13 +3860,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「婚約」 dibaca こんやく (婚 = こん, 約 = やく, artinya pertunangan).",
-    "quickAnswer": "「婚約」 dibaca こんやく ('pertunangan').",
+    "explain": "「婚約[こんやく]」 dibaca こんやく (婚[こん] = こん, 約[やく] = やく, artinya pertunangan).",
+    "quickAnswer": "「婚約[こんやく]」 dibaca こんやく ('pertunangan').",
     "optionExplains": [
-      "Salah: けっこん adalah bacaan untuk 結婚 ('pernikahan'), bukan 婚約.",
-      "Salah: 約 dalam 婚約 dibaca やく lengkap, bukan や.",
-      "Salah: 婚 dibaca こん tanpa tenten (bukan ごん).",
-      "Benar: 婚約 dibaca こんやく (婚 = こん, 約 = やく)."
+      "Salah: けっこん adalah bacaan untuk 結婚[けっこん] ('pernikahan'), bukan 婚約[こんやく].",
+      "Salah: 約[やく] dalam 婚約[こんやく] dibaca やく lengkap, bukan や.",
+      "Salah: 婚[こん] dibaca こん tanpa tenten (bukan ごん).",
+      "Benar: 婚約[こんやく] dibaca こんやく (婚[こん] = こん, 約[やく] = やく)."
     ]
   },
   {
@@ -3903,9 +3903,9 @@
     "explain": "Aturan emas Bab 47: 「～によると」 mengutip sumber pihak lain dan berpasangan dengan kabar angin 「～そうです」 (寒[さむ]い そうです). Pola 「～ようです」 adalah kesimpulan pribadi dari indera pembicara, bukan kutipan berita.",
     "quickAnswer": "「～によると」 mengutip berita (wajib ～そうです), bukan dugaan pribadi 「～ようです」.",
     "optionExplains": [
-      "Benar: ～によると menuntut kabar angin ～そうです (寒いそうです), bukan dugaan pribadi ～ようです.",
-      "Salah: Kata sifat 寒い sangat lazim dipakai dalam konteks prakiraan cuaca.",
-      "Salah: 明日 merujuk masa depan sehingga tidak mungkin memakai bentuk lampau 寒かった.",
+      "Benar: ～によると menuntut kabar angin ～そうです (寒[さむ]いそうです), bukan dugaan pribadi ～ようです.",
+      "Salah: Kata sifat 寒[さむ]い sangat lazim dipakai dalam konteks prakiraan cuaca.",
+      "Salah: 明日[あした] merujuk masa depan sehingga tidak mungkin memakai bentuk lampau 寒[さむ]かった.",
       "Salah: Aturan membuang い hanya untuk kesan visual Bab 43, bukan sebelum ようです."
     ]
   },
@@ -3941,12 +3941,12 @@
     ],
     "answer": 2,
     "explain": "「祝日[しゅくじつ]だ そうです」 benar karena Kata Benda wajib memakai 「だ」 sebelum そうです (hearsay). Opsi 1 salah karena hilang 「だ」 (*暇[ひま]そうです berarti 'kelihatan senggang', bertentangan dengan 話[はなし]によると); opsi 2 salah karena どうも + bukti harus 「ようです」; opsi 4 salah karena sebelum ようです kata benda wajib pakai 「の」 (風邪[かぜ]の ようです).",
-    "quickAnswer": "N + だ + そうです benar (祝日だ そうです); N + の + ようです.",
+    "quickAnswer": "N + だ + そうです benar (祝日[しゅくじつ]だ そうです); N + の + ようです.",
     "optionExplains": [
-      "Salah: Setelah 話によると harusnya pakai だ (暇だそうです); 暇そうです bermakna visual.",
-      "Salah: Penanda どうも + bukti indera menuntut ようです (寝たようです), bukan そうです.",
-      "Benar: ニュースによると + Kata Benda 祝日 wajib memakai だ → 祝日だ そうです.",
-      "Salah: Sebelum ようです, Kata Benda wajib memakai の (風邪のようです), bukan だ."
+      "Salah: Setelah 話[はなし]によると harusnya pakai だ (暇[ひま]だそうです); 暇[ひま]そうです bermakna visual.",
+      "Salah: Penanda どうも + bukti indera menuntut ようです (寝[ね]たようです), bukan そうです.",
+      "Benar: ニュースによると + Kata Benda 祝日[しゅくじつ] wajib memakai だ → 祝日[しゅくじつ]だ そうです.",
+      "Salah: Sebelum ようです, Kata Benda wajib memakai の (風邪[かぜ]のようです), bukan だ."
     ]
   },
   {
@@ -3957,7 +3957,7 @@
       1,
       2
     ],
-    "badge": "Bab 47 · Jebakan N4 Indera 音がします vs 声がします",
+    "badge": "Bab 47 · Jebakan N4 Indera 音[おと]がします vs 声[こえ]がします",
     "prompt": "Jebakan JLPT N4: Pilih kalimat ungkapan panca indera yang BENAR dan ALAMI!",
     "promptRomaji": "Jebakan JLPT N4: Kalimat ungkapan panca indera mana yang benar?",
     "sub": "Perhatikan partikel 「が」 serta perbedaan 「音[おと]」 dan 「声[こえ]」.",
@@ -3981,12 +3981,12 @@
     ],
     "answer": 3,
     "explain": "「足音[あしおと]が します」 memakai partikel が dan 音[おと] untuk bunyi langkah kaki sehingga 100% benar. Opsi 1 salah partikel (*を します); opsi 2 salah karena sirene mobil patroli adalah 音[おと], bukan 声[こえ]; opsi 3 salah karena suara guru adalah 声[こえ], bukan 音[おと].",
-    "quickAnswer": "「足音が します」 benar: partikel が + 音 untuk bunyi langkah kaki.",
+    "quickAnswer": "「足音[あしおと]が します」 benar: partikel が + 音[おと] untuk bunyi langkah kaki.",
     "optionExplains": [
       "Salah: Ungkapan indera wajib memakai partikel が (においがします), bukan を.",
-      "Salah: Bunyi mobil patroli adalah bunyi benda/sirene (音), bukan suara makhluk hidup (声).",
-      "Salah: Suara guru berbicara adalah suara manusia (声), bukan bunyi benda (音).",
-      "Benar: Langkah kaki (足音) memakai 音 dan partikel yang benar adalah が → 足音が します."
+      "Salah: Bunyi mobil patroli adalah bunyi benda/sirene (音[おと]), bukan suara makhluk hidup (声[こえ]).",
+      "Salah: Suara guru berbicara adalah suara manusia (声[こえ]), bukan bunyi benda (音[おと]).",
+      "Benar: Langkah kaki (足音[あしおと]) memakai 音[おと] dan partikel yang benar adalah が → 足音[あしおと]が します."
     ]
   }
 ]

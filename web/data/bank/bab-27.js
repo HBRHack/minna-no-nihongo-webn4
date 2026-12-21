@@ -874,7 +874,7 @@ window.MNN_N4_BANK[27] = [
       "Salah: 前[まえ] berarti sebelum, sedangkan di sini diminta datang lagi 30 menit setelah minum obat.",
       "Benar: 30分[さんじゅっぷん]後[ご]に berarti '30 menit kemudian / setelah 30 menit'.",
       "Salah: 方[かた] berarti arah/cara/orang (sopan), bukan akhiran durasi waktu.",
-      "Salah: 中[ちゅう] berarti sedang berlangsung (mis. 授業中), bukan '30 menit kemudian'."
+      "Salah: 中[ちゅう] berarti sedang berlangsung (mis. 授業中[じゅぎょうちゅう]), bukan '30 menit kemudian'."
     ]
   },
   {
@@ -1028,7 +1028,7 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 1,
-    "explain": "本棚[ほんだな] berarti 'rak buku' (gabungan kanji 本 buku + 棚 rak).",
+    "explain": "本棚[ほんだな] berarti 'rak buku' (gabungan kanji 本[ほん] buku + 棚[たな] rak).",
     "quickAnswer": "本棚[ほんだな] berarti rak buku, tempat menyimpan kamus dan komik.",
     "optionExplains": [
       "Salah: 台所[だいどころ] berarti dapur, bukan tempat menyimpan kamus dan komik.",
@@ -1272,7 +1272,7 @@ window.MNN_N4_BANK[27] = [
     "quickAnswer": "昔[むかし] berarti 'zaman dahulu / masa lalu', cocok dengan predikat lampau ありました.",
     "optionExplains": [
       "Salah: 将来[しょうらい] berarti masa depan, bertentangan dengan bentuk lampau ありました.",
-      "Salah: いつか berarti suatu hari nanti (umumnya masa depan/tak tentu), kurang pas dibanding 昔 untuk cerita masa lalu.",
+      "Salah: いつか berarti suatu hari nanti (umumnya masa depan/tak tentu), kurang pas dibanding 昔[むかし] untuk cerita masa lalu.",
       "Salah: 例[たと]えば berarti misalnya, tidak sesuai konteks keterangan zaman lampau.",
       "Benar: 昔[むかし]、大[おお]きい 森[もり]が ありました berarti 'zaman dahulu ada hutan yang besar'."
     ]
@@ -1328,7 +1328,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kotoba",
     "prompt": "「道具[どうぐ]」の 正[ただ]しい 意味[いみ]は どれですか。",
     "promptRomaji": "'Dougu' no tadashii imi wa dore desu ka.",
-    "sub": "Pilih arti bahasa Indonesia yang tepat untuk 「道具」.",
+    "sub": "Pilih arti bahasa Indonesia yang tepat untuk 「道具[どうぐ]」.",
     "options": [
       {
         "jp": "Perabotan / mebel",
@@ -1408,7 +1408,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "ミラーさんは 漢字[かんじ]が （　） 。（書[か]きます）",
     "promptRomaji": "Miraa-san wa kanji ga ( ). (kakimasu)",
-    "sub": "Ubah 書きます (Gol. I) ke bentuk potensial ('bisa menulis').",
+    "sub": "Ubah 書[か]きます (Gol. I) ke bentuk potensial ('bisa menulis').",
     "options": [
       {
         "jp": "書[か]きます",
@@ -1448,7 +1448,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "わたしは 500メートル （　） 。（泳[およ]ぎます）",
     "promptRomaji": "Watashi wa gohyaku meetoru ( ). (oyogimasu)",
-    "sub": "Ubah 泳ぎます (Gol. I) ke bentuk potensial ('bisa berenang').",
+    "sub": "Ubah 泳[およ]ぎます (Gol. I) ke bentuk potensial ('bisa berenang').",
     "options": [
       {
         "jp": "泳[およ]げます",
@@ -1488,7 +1488,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "マリアさんは 日本語[にほんご]が （　） 。（話[はな]します）",
     "promptRomaji": "Maria-san wa nihongo ga ( ). (hanashimasu)",
-    "sub": "Ubah 話します (Gol. I) ke bentuk potensial ('bisa berbicara').",
+    "sub": "Ubah 話[はな]します (Gol. I) ke bentuk potensial ('bisa berbicara').",
     "options": [
       {
         "jp": "話[はな]しられます",
@@ -1528,7 +1528,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "インターネットで 安[やす]い 航空券[こうくうけん]が （　） 。（買[か]います）",
     "promptRomaji": "Intaanetto de yasui koukuuken ga ( ). (kaimasu)",
-    "sub": "Ubah 買います (Gol. I) ke bentuk potensial ('bisa membeli').",
+    "sub": "Ubah 買[か]います (Gol. I) ke bentuk potensial ('bisa membeli').",
     "options": [
       {
         "jp": "買[か]いられます",
@@ -1568,7 +1568,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "新聞[しんぶん]の 記事[きじ]が まだ ぜんぶ （　） 。（読[よ]みます・negatif）",
     "promptRomaji": "Shinbun no kiji ga mada zenbu ( ). (yomimasu / negatif)",
-    "sub": "Ubah 読みます ke bentuk potensial negatif ('belum bisa membaca semuanya').",
+    "sub": "Ubah 読[よ]みます ke bentuk potensial negatif ('belum bisa membaca semuanya').",
     "options": [
       {
         "jp": "読[よ]みません",
@@ -1608,7 +1608,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "ここには 50人[ごじゅうにん]ぐらい （　） か。（待[ま]ちます）",
     "promptRomaji": "Koko ni wa gojuunin gurai ( ) ka. (machimasu)",
-    "sub": "Ubah 待ちます (Gol. I) ke bentuk potensial ('bisa menunggu').",
+    "sub": "Ubah 待[ま]ちます (Gol. I) ke bentuk potensial ('bisa menunggu').",
     "options": [
       {
         "jp": "待[ま]てます",
@@ -1648,7 +1648,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "生[なま]の 魚[さかな]が （　） か。（食[た]べます）",
     "promptRomaji": "Nama no sakana ga ( ) ka. (tabemasu)",
-    "sub": "Ubah 食べます (Gol. II) ke bentuk potensial ('bisa makan').",
+    "sub": "Ubah 食[た]べます (Gol. II) ke bentuk potensial ('bisa makan').",
     "options": [
       {
         "jp": "食[た]べます",
@@ -1668,7 +1668,7 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 1,
-    "explain": "Kata kerja Gol. II mengganti ます dengan られます: 食[た]べます → 食[た]べられます. Dalam standar JLPT, jangan memakai bentuk singkat ra-nuki (食べれます).",
+    "explain": "Kata kerja Gol. II mengganti ます dengan られます: 食[た]べます → 食[た]べられます. Dalam standar JLPT, jangan memakai bentuk singkat ra-nuki (食[た]べれます).",
     "quickAnswer": "Gol. II mengganti ます dengan られます: 食[た]べます → 食[た]べられます.",
     "optionExplains": [
       "Salah: 食[た]べます adalah bentuk biasa ('makan'), bukan bentuk potensial ('bisa makan').",
@@ -1688,7 +1688,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "1日[いちにち]に 漢字[かんじ]が 10個[じゅっこ]ぐらい （　） 。（覚[おぼ]えます）",
     "promptRomaji": "Ichinichi ni kanji ga jukko gurai ( ). (oboemasu)",
-    "sub": "Ubah 覚えます (Gol. II) ke bentuk potensial ('bisa menghafal').",
+    "sub": "Ubah 覚[さ]えます (Gol. II) ke bentuk potensial ('bisa menghafal').",
     "options": [
       {
         "jp": "覚[おぼ]えます",
@@ -1728,7 +1728,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "あしたの パーティーに （　） か。（来[き]ます）",
     "promptRomaji": "Ashita no paatii ni ( ) ka. (kimasu)",
-    "sub": "Ubah 来ます (Gol. III) ke bentuk potensial ('bisa datang').",
+    "sub": "Ubah 来[き]ます (Gol. III) ke bentuk potensial ('bisa datang').",
     "options": [
       {
         "jp": "来[き]られます",
@@ -1768,7 +1768,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "山田[やまだ]さんは 車[くるま]の 運転[うんてん]が （　） 。（運転[うんてん]します）",
     "promptRomaji": "Yamada-san wa kuruma no unten ga ( ). (unten shimasu)",
-    "sub": "Pilih bentuk potensial yang tepat untuk 運転します (Gol. III).",
+    "sub": "Pilih bentuk potensial yang tepat untuk 運転[うんてん]します (Gol. III).",
     "options": [
       {
         "jp": "できます",
@@ -1788,7 +1788,7 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 0,
-    "explain": "Bentuk potensial dari します (Gol. III) selalu できます. Karena sudah memakai partikel が setelah 運転, cukup できます.",
+    "explain": "Bentuk potensial dari します (Gol. III) selalu できます. Karena sudah memakai partikel が setelah 運転[うんてん], cukup できます.",
     "quickAnswer": "Bentuk potensial dari します (Gol. III) adalah できます.",
     "optionExplains": [
       "Benar: 運転[うんてん]が できます memakai できます sebagai bentuk potensial dari します.",
@@ -1808,7 +1808,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "この 部屋[へや]は 電話[でんわ]で （　） 。（予約[よやく]します）",
     "promptRomaji": "Kono heya wa denwa de ( ). (yoyaku shimasu)",
-    "sub": "Ubah 予約します ke bentuk potensial ('bisa dipesan/direservasi').",
+    "sub": "Ubah 予約[よやく]します ke bentuk potensial ('bisa dipesan/direservasi').",
     "options": [
       {
         "jp": "予約[よやく]しられます",
@@ -1848,7 +1848,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Potensial",
     "prompt": "鳥[とり]のように 空[そら]を （　） たら いいと 思[おも]います。（飛[と]びます）",
     "promptRomaji": "Tori no you ni sora o ( ) tara ii to omoimasu. (tobimasu)",
-    "sub": "Ubah 飛びます (Gol. I) ke bentuk potensial sebelum たら ('andai bisa terbang').",
+    "sub": "Ubah 飛[と]びます (Gol. I) ke bentuk potensial sebelum たら ('andai bisa terbang').",
     "options": [
       {
         "jp": "飛[と]べられ",
@@ -2348,7 +2348,7 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 2,
-    "explain": "Potensial dari 来[き]ます adalah 来[こ]られます (Gol. II), dan bentuk negatif biasanya sebelum と思います adalah 来[こ]られない.",
+    "explain": "Potensial dari 来[き]ます adalah 来[こ]られます (Gol. II), dan bentuk negatif biasanya sebelum と思[おも]います adalah 来[こ]られない.",
     "quickAnswer": "Potensial 来[き]ます adalah 来[こ]られます (Gol. II), bentuk negatif biasanya 来[こ]られない.",
     "optionExplains": [
       "Salah: 来[こ]ない berarti 'tidak datang' (keputusan), bukan 'tidak bisa datang' akibat sibuk.",
@@ -2405,7 +2405,7 @@ window.MNN_N4_BANK[27] = [
       1,
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "天気[てんき]が いい 日[ひ]には、この 部屋[へや]から 富士山[ふじさん]が （　） 。",
     "promptRomaji": "Tenki ga ii hi ni wa, kono heya kara Fujisan ga ( ).",
     "sub": "Pada hari yang cerah, Gunung Fuji terlihat secara alami dari kamar ini.",
@@ -2445,7 +2445,7 @@ window.MNN_N4_BANK[27] = [
       1,
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "この 美術館[びじゅつかん]で ピカソの 絵[え]が （　） 。",
     "promptRomaji": "Kono bijutsukan de Pikaso no e ga ( ).",
     "sub": "Di museum seni ini kita bisa (berkesempatan) melihat lukisan Picasso.",
@@ -2485,7 +2485,7 @@ window.MNN_N4_BANK[27] = [
       1,
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "静[しず]かな 夜[よる]には、波[なみ]の 音[おと]が はっきり （　） 。",
     "promptRomaji": "Shizuka na yoru ni wa, nami no oto ga hakkiri ( ).",
     "sub": "Pada malam yang sunyi, suara ombak terdengar alami dengan jelas.",
@@ -2525,7 +2525,7 @@ window.MNN_N4_BANK[27] = [
       1,
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "この ウェブサイトで 日本[にほん]の ニュースが 毎日[まいにち] （　） 。",
     "promptRomaji": "Kono webusaito de Nihon no nyuusu ga mainichi ( ).",
     "sub": "Di situs web ini kita bisa (sengaja) mendengarkan berita Jepang setiap hari.",
@@ -2564,7 +2564,7 @@ window.MNN_N4_BANK[27] = [
     "ed": [
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "新幹線[しんかんせん]の 窓[まど]から 素晴[すば]らしい 景色[けしき]が （　） よ。",
     "promptRomaji": "Shinkansen no mado kara subarashii keshiki ga ( ) yo.",
     "sub": "Dari jendela Shinkansen terlihat pemandangan luar biasa lho.",
@@ -2604,7 +2604,7 @@ window.MNN_N4_BANK[27] = [
       1,
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "この 映画館[えいがかん]では 昔[むかし]の 日本[にほん]映画[えいが]が （　） 。",
     "promptRomaji": "Kono eigakan de wa mukashi no Nihon-eiga ga ( ).",
     "sub": "Di bioskop ini kita bisa menonton film Jepang zaman dahulu.",
@@ -2644,7 +2644,7 @@ window.MNN_N4_BANK[27] = [
       1,
       2
     ],
-    "badge": "Bab 27 · 見えます/聞こえます",
+    "badge": "Bab 27 · 見[み]えます/聞[き]こえます",
     "prompt": "うしろの 席[せき]なので、先生[せんせい]の 声[こえ]が よく （　） 。",
     "promptRomaji": "Ushiro no seki nanode, sensei no koe ga yoku ( ).",
     "sub": "Karena duduk di kursi belakang, suara guru tidak terdengar dengan jelas.",
@@ -3146,7 +3146,7 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 1,
-    "explain": "Untuk mengontraskan 山 dan 海, partikel が pada keduanya diganti menjadi partikel kontras は.",
+    "explain": "Untuk mengontraskan 山[やま] dan 海[うみ], partikel が pada keduanya diganti menjadi partikel kontras は.",
     "quickAnswer": "Saat mengontraskan dua hal yang terlihat/tidak, partikel が diganti dengan は (海[うみ]は).",
     "optionExplains": [
       "Salah: 見[み]えません tidak memakai partikel objek を.",
@@ -3566,7 +3566,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kaiwa",
     "prompt": "会話[かいわ]の 中[なか]で 「天気[てんき]が いい 日[ひ]には 海[うみ]が 見[み]えるんです」と 言[い]う とき、なぜ 「見[み]られる」ではなく 「見[み]える」を 使[つか]いますか。",
     "promptRomaji": "Kaiwa no naka de 'Tenki ga ii hi ni wa umi ga mieru n desu' to iu toki, naze 'mirareru' de wa naku 'mieru' o tsukaimasu ka.",
-    "sub": "Mengapa Miller memakai 見える bukan 見られる pada dialog tersebut?",
+    "sub": "Mengapa Miller memakai 見[み]える bukan 見[み]られる pada dialog tersebut?",
     "options": [
       {
         "jp": "Karena laut otomatis masuk ke pandangan dari kamar tanpa usaha khusus",
@@ -3577,11 +3577,11 @@ window.MNN_N4_BANK[27] = [
         "romaji": ""
       },
       {
-        "jp": "Karena 見られる tidak punya bentuk biasa",
+        "jp": "Karena 見[み]られる tidak punya bentuk biasa",
         "romaji": ""
       },
       {
-        "jp": "Karena 見える adalah bentuk sopan dari 見ます",
+        "jp": "Karena 見[み]える adalah bentuk sopan dari 見[み]ます",
         "romaji": ""
       }
     ],
@@ -3605,7 +3605,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kanji Ed. 2",
     "prompt": "「景色」の 正[ただ]しい 読[よ]み方[かた]は どれですか。",
     "promptRomaji": "Kanji Bab 27 Ed. 2 — pilih bacaan hiragana yang tepat.",
-    "sub": "Pilih cara baca kanji 「景色」 (pemandangan).",
+    "sub": "Pilih cara baca kanji 「景色[けしき]」 (pemandangan).",
     "options": [
       {
         "jp": "けいしょく",
@@ -3625,13 +3625,13 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 1,
-    "explain": "景色 dibaca けしき (keshiki) dan berarti 'pemandangan'. Kosakata ini termasuk materi aktif Bab 27 Edisi 2.",
-    "quickAnswer": "景色 dibaca けしき (keshiki) yang berarti pemandangan.",
+    "explain": "景色[けしき] dibaca けしき (keshiki) dan berarti 'pemandangan'. Kosakata ini termasuk materi aktif Bab 27 Edisi 2.",
+    "quickAnswer": "景色[けしき] dibaca けしき (keshiki) yang berarti pemandangan.",
     "optionExplains": [
-      "Salah: 色 dibaca しき dalam kata 景色, bukan しょく, dan 景 dibaca け.",
-      "Benar: 景色 dibaca tepat sebagai けしき.",
-      "Salah: かげ adalah kun-yomi 影 dan いろ adalah kun-yomi 色, bukan bacaan 景色.",
-      "Salah: 景 pada 景色 dibaca け (tanpa い atau き), bukan き."
+      "Salah: 色[いろ] dibaca しき dalam kata 景色[けしき], bukan しょく, dan 景[けい] dibaca け.",
+      "Benar: 景色[けしき] dibaca tepat sebagai けしき.",
+      "Salah: かげ adalah kun-yomi 影[えい] dan いろ adalah kun-yomi 色[いろ], bukan bacaan 景色[けしき].",
+      "Salah: 景[けい] pada 景色[けしき] dibaca け (tanpa い atau き), bukan き."
     ]
   },
   {
@@ -3644,7 +3644,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kanji Ed. 2",
     "prompt": "「台所」の 正[ただ]しい 読[よ]み方[かた]は どれですか。",
     "promptRomaji": "Kanji Bab 27 Ed. 2 — pilih bacaan hiragana yang tepat untuk 台所.",
-    "sub": "Pilih cara baca kanji 「台所」 (dapur).",
+    "sub": "Pilih cara baca kanji 「台所[だいどころ]」 (dapur).",
     "options": [
       {
         "jp": "たいしょ",
@@ -3664,13 +3664,13 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 2,
-    "explain": "台所 dibaca だいどころ (daidokoro, dengan rendaku ところ → どころ) yang berarti 'dapur'.",
-    "quickAnswer": "台所 dibaca だいどころ (daidokoro, mengalami rendaku ところ → どころ).",
+    "explain": "台所[だいどころ] dibaca だいどころ (daidokoro, dengan rendaku ところ → どころ) yang berarti 'dapur'.",
+    "quickAnswer": "台所[だいどころ] dibaca だいどころ (daidokoro, mengalami rendaku ところ → どころ).",
     "optionExplains": [
-      "Salah: 台 dibaca だい (dengan dakuten) dan 所 dibaca どころ dalam kata ini.",
-      "Salah: 所 pada kata ini memakai kun-yomi どころ, bukan on-yomi しょ.",
-      "Benar: 台所 dibaca tepat sebagai だいどころ.",
-      "Salah: たい kurang dakuten pada 台, dan と kurang rendaku pada 所."
+      "Salah: 台[だい] dibaca だい (dengan dakuten) dan 所[ところ] dibaca どころ dalam kata ini.",
+      "Salah: 所[ところ] pada kata ini memakai kun-yomi どころ, bukan on-yomi しょ.",
+      "Benar: 台所[だいどころ] dibaca tepat sebagai だいどころ.",
+      "Salah: たい kurang dakuten pada 台[だい], dan と kurang rendaku pada 所[ところ]."
     ]
   },
   {
@@ -3684,7 +3684,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kanji",
     "prompt": "「本棚」の 正[ただ]しい 読[よ]み方[かた]は どれですか。",
     "promptRomaji": "Kanji Bab 27 — pilih bacaan hiragana yang tepat untuk 本棚.",
-    "sub": "Pilih cara baca kanji 「本棚」 (rak buku).",
+    "sub": "Pilih cara baca kanji 「本棚[ほんだな]」 (rak buku).",
     "options": [
       {
         "jp": "ほんたな",
@@ -3704,13 +3704,13 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 3,
-    "explain": "本棚 dibaca ほんだな (hondana). Perhatikan rendaku pada たな → だな.",
-    "quickAnswer": "本棚 dibaca ほんだな (hondana, mengalami rendaku たな → だな).",
+    "explain": "本棚[ほんだな] dibaca ほんだな (hondana). Perhatikan rendaku pada たな → だな.",
+    "quickAnswer": "本棚[ほんだな] dibaca ほんだな (hondana, mengalami rendaku たな → だな).",
     "optionExplains": [
-      "Salah: 棚 mengalami rendaku menjadi だな, bukan たな.",
-      "Salah: 本 pada kata ini dibaca on-yomi ほん, bukan kun-yomi もと.",
-      "Salah: 本 dibaca ほん tanpa dakuten, bukan ぼん.",
-      "Benar: 本棚 dibaca tepat sebagai ほんだな."
+      "Salah: 棚[たな] mengalami rendaku menjadi だな, bukan たな.",
+      "Salah: 本[ほん] pada kata ini dibaca on-yomi ほん, bukan kun-yomi もと.",
+      "Salah: 本[ほん] dibaca ほん tanpa dakuten, bukan ぼん.",
+      "Benar: 本棚[ほんだな] dibaca tepat sebagai ほんだな."
     ]
   },
   {
@@ -3724,7 +3724,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kanji",
     "prompt": "「道具」の 正[ただ]しい 読[よ]み方[かた]は どれですか。",
     "promptRomaji": "Kanji Bab 27 — pilih bacaan hiragana yang tepat untuk 道具.",
-    "sub": "Pilih cara baca kanji 「道具」 (alat/perkakas).",
+    "sub": "Pilih cara baca kanji 「道具[どうぐ]」 (alat/perkakas).",
     "options": [
       {
         "jp": "どうぐ",
@@ -3744,13 +3744,13 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 0,
-    "explain": "道具 dibaca どうぐ (dougu, dengan vokal panjang どう dan bunyi ぐ) yang berarti 'alat / perkakas'.",
-    "quickAnswer": "道具 dibaca どうぐ (dougu, vokal panjang どう dan bunyi ぐ).",
+    "explain": "道具[どうぐ] dibaca どうぐ (dougu, dengan vokal panjang どう dan bunyi ぐ) yang berarti 'alat / perkakas'.",
+    "quickAnswer": "道具[どうぐ] dibaca どうぐ (dougu, vokal panjang どう dan bunyi ぐ).",
     "optionExplains": [
-      "Benar: 道具 dibaca tepat sebagai どうぐ.",
-      "Salah: 道 pada kata ini dibaca on-yomi どう, bukan kun-yomi みち.",
-      "Salah: 道 dan 具 keduanya memakai dakuten (どう dan ぐ), bukan とうく.",
-      "Salah: 具 pada kata 道具 dibaca ぐ dengan dakuten, bukan く."
+      "Benar: 道具[どうぐ] dibaca tepat sebagai どうぐ.",
+      "Salah: 道[みち] pada kata ini dibaca on-yomi どう, bukan kun-yomi みち.",
+      "Salah: 道[みち] dan 具[ぐ] keduanya memakai dakuten (どう dan ぐ), bukan とうく.",
+      "Salah: 具[ぐ] pada kata 道具[どうぐ] dibaca ぐ dengan dakuten, bukan く."
     ]
   },
   {
@@ -3764,7 +3764,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Kanji",
     "prompt": "「不思議」の 正[ただ]しい 読[よ]み方[かた]は どれですか。",
     "promptRomaji": "Kanji Bab 27 — pilih bacaan hiragana yang tepat untuk 不思議.",
-    "sub": "Pilih cara baca kanji 「不思議」 (ajaib/aneh).",
+    "sub": "Pilih cara baca kanji 「不思議[ふしぎ]」 (ajaib/aneh).",
     "options": [
       {
         "jp": "ぶしき",
@@ -3784,13 +3784,13 @@ window.MNN_N4_BANK[27] = [
       }
     ],
     "answer": 1,
-    "explain": "不思議 dibaca ふしぎ (fushigi), kata sifat-な yang berarti 'ajaib, aneh, misterius'.",
-    "quickAnswer": "不思議 dibaca ふしぎ (fushigi) yang berarti ajaib/misterius.",
+    "explain": "不思議[ふしぎ] dibaca ふしぎ (fushigi), kata sifat-な yang berarti 'ajaib, aneh, misterius'.",
+    "quickAnswer": "不思議[ふしぎ] dibaca ふしぎ (fushigi) yang berarti ajaib/misterius.",
     "optionExplains": [
-      "Salah: 不 dibaca ふ (tanpa dakuten) dan 議 dibaca ぎ (dengan dakuten).",
-      "Benar: 不思議 dibaca tepat sebagai ふしぎ.",
-      "Salah: 思 pada 不思議 dibaca し, bukan も.",
-      "Salah: 議 dibaca ぎ (bukan げ)."
+      "Salah: 不[ふ] dibaca ふ (tanpa dakuten) dan 議[ぎ] dibaca ぎ (dengan dakuten).",
+      "Benar: 不思議[ふしぎ] dibaca tepat sebagai ふしぎ.",
+      "Salah: 思[おも] pada 不思議[ふしぎ] dibaca し, bukan も.",
+      "Salah: 議[ぎ] dibaca ぎ (bukan げ)."
     ]
   },
   {
@@ -3804,7 +3804,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Jebakan N4",
     "prompt": "「あした 10時[じゅうじ]に 来られますか」の「来られます」の 正[ただ]しい 読[よ]み方[かた]と 意味[いみ]は どれですか。",
     "promptRomaji": "Jebakan N4 — pilih bacaan dan arti yang tepat untuk 来られます.",
-    "sub": "Bedakan bentuk potensial 来ます dengan 着ます!",
+    "sub": "Bedakan bentuk potensial 来[き]ます dengan 着[き]ます!",
     "options": [
       {
         "jp": "きられます（bisa memakai baju）",
@@ -3844,7 +3844,7 @@ window.MNN_N4_BANK[27] = [
     "badge": "Bab 27 · Jebakan N4",
     "prompt": "足[あし]が 痛[いた]いので、今日[きょう]は 速[はや]く （　） 。（走[はし]ります・potensial negatif）",
     "promptRomaji": "Ashi ga itai node, kyou wa hayaku ( ). (hashirimasu / potensial negatif)",
-    "sub": "Hati-hati golongan kata kerja 走ります!",
+    "sub": "Hati-hati golongan kata kerja 走[はし]ります!",
     "options": [
       {
         "jp": "走[はし]られません",

@@ -7,7 +7,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 答えます",
+    "badge": "Bab 39 · Kosakata 答[こた]えます",
     "prompt": "先生[せんせい]の 質問[しつもん]に 正[ただ]しく ＿＿＿＿。",
     "promptRomaji": "Sensei no shitsumon ni tadashiku ____.",
     "sub": "Pilih kata kerja Bab 39 yang berarti 'menjawab [pertanyaan]'.",
@@ -47,7 +47,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 倒れます",
+    "badge": "Bab 39 · Kosakata 倒[たお]れます",
     "prompt": "大[おお]きい 地震[じしん]が 起[お]きて、古[ふる]い ビルが ＿＿＿＿。",
     "promptRomaji": "Ookii jishin ga okite, furui biru ga ____.",
     "sub": "Pilih kata kerja intransitif yang berarti 'roboh / tumbang'.",
@@ -87,7 +87,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 焼けます",
+    "badge": "Bab 39 · Kosakata 焼[や]けます",
     "prompt": "昨日[きのう]の 火事[かじ]で、駅[えき]の 近[ちか]くの うちが ＿＿＿＿。",
     "promptRomaji": "Kinou no kaji de, eki no chikaku no uchi ga ____.",
     "sub": "Pilih kata kerja intransitif yang berarti 'terbakar'.",
@@ -127,7 +127,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 通ります",
+    "badge": "Bab 39 · Kosakata 通[とお]ります",
     "prompt": "毎朝[まいあさ]、駅[えき]の 前[まえ]の 道[みち]を ＿＿＿＿ 学校[がっこう]へ 行[い]きます。",
     "promptRomaji": "Maiasa, eki no mae no michi o ____ gakkou e ikimasu.",
     "sub": "Pilih kata kerja Bab 39 yang berarti 'melewati [jalan]'.",
@@ -167,7 +167,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 死にます",
+    "badge": "Bab 39 · Kosakata 死[し]にます",
     "prompt": "大切[たいせつ]に 育[そだ]てていた 金魚[きんぎょ]が ＿＿＿＿ しまいました。",
     "promptRomaji": "Taisetsu ni sodatete ita kingyo ga ____ shimaimashita.",
     "sub": "Pilih bentuk て dari kata kerja Bab 39 yang berarti 'mati / meninggal'.",
@@ -195,7 +195,7 @@
     "optionExplains": [
       "Benar: 死[し]にます (akhiran -にます) berubah menjadi bentuk-て 死[し]んで ('mati/meninggal').",
       "Salah konjugasi: Golongan I berakhiran -にます tidak pernah membentuk -にて (死[し]にて salah).",
-      "Salah arti: 焼[や]けて berarti terbakar, tidak cocok untuk ikan mas peliharaan (金魚).",
+      "Salah arti: 焼[や]けて berarti terbakar, tidak cocok untuk ikan mas peliharaan (金魚[きんぎょ]).",
       "Salah arti: 倒[たお]れて berarti tumbang/roboh, tidak lazim untuk ikan mas mati."
     ]
   },
@@ -287,7 +287,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 安心します",
+    "badge": "Bab 39 · Kosakata 安心[あんしん]します",
     "prompt": "病院[びょういん]の 先生[せんせい]に 「もう 大丈夫[だいじょうぶ]です」と 言[い]われて、＿＿＿＿。",
     "promptRomaji": "Byouin no sensei ni \"mou daijoubu desu\" to iwarete, ____.",
     "sub": "Pilih kata kerja Bab 39 yang berarti 'merasa lega'.",
@@ -327,7 +327,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 遅刻します",
+    "badge": "Bab 39 · Kosakata 遅刻[ちこく]します",
     "prompt": "朝[あさ] 寝坊[ねぼう]して、今日[きょう]の 授業[じゅぎょう]に 15分[じゅうごふん] ＿＿＿＿。",
     "promptRomaji": "Asa nebou shite, kyou no jugyou ni juugofun ____.",
     "sub": "Pilih kata kerja yang berarti 'datang terlambat [ke kelas/kantor]'.",
@@ -367,7 +367,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 早退します",
+    "badge": "Bab 39 · Kosakata 早退[そうたい]します",
     "prompt": "午後[ごご]から 熱[ねつ]が 高[たか]く なったので、会社[かいしゃ]を ＿＿＿＿。",
     "promptRomaji": "Gogo kara netsu ga takaku natta node, kaisha o ____.",
     "sub": "Pilih kata kerja yang berarti 'pulang lebih awal [karena izin]'.",
@@ -393,7 +393,7 @@
     "explain": "早退[そうたい]します berarti izin pulang lebih awal sebelum jam kerja atau jam pelajaran berakhir.",
     "quickAnswer": "Demam tinggi sejak siang sehingga izin pulang lebih awal dari kantor → 「早退[そうたい]しました」.",
     "optionExplains": [
-      "Salah konteks: 遅刻[ちこく]しました berarti terlambat datang, sedangkan demam muncul sejak siang (午後から) di kantor.",
+      "Salah konteks: 遅刻[ちこく]しました berarti terlambat datang, sedangkan demam muncul sejak siang (午後[ごご]から) di kantor.",
       "Benar: 早退[そうたい]します berarti izin pulang lebih awal sebelum jam kerja/pelajaran selesai.",
       "Salah arti: 離婚[りこん]しました berarti bercerai, tidak cocok dengan objek 「会社[かいしゃ]を」.",
       "Salah arti: ぶつかりました berarti bertabrakan, tidak nyambung dengan pulang lebih awal."
@@ -447,7 +447,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 離婚します",
+    "badge": "Bab 39 · Kosakata 離婚[りこん]します",
     "prompt": "ニュースで 有名[ゆうめい]な 歌手[かしゅ]が ＿＿＿＿ ことを 知[し]って、おどろきました。",
     "promptRomaji": "Nyuusu de yuumei na kashu ga ____ koto o shitte, odorokimashita.",
     "sub": "Pilih kosakata Bab 39 yang berarti 'bercerai'.",
@@ -487,7 +487,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 複雑な",
+    "badge": "Bab 39 · Kosakata 複雑[ふくざつ]な",
     "prompt": "この パソコンの 設定[せってい]は とても ＿＿＿＿、わたしには わかりません。",
     "promptRomaji": "Kono pasokon no settei wa totemo ____, watashi ni wa wakarimasen.",
     "sub": "Pilih kata sifat-な yang berarti 'rumit / kompleks'.",
@@ -527,7 +527,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 邪魔な",
+    "badge": "Bab 39 · Kosakata 邪魔[じゃま]な",
     "prompt": "廊下[ろうか]に 大[おお]きい 箱[はこ]が 置[お]いて あって、歩[ある]くのに ＿＿＿＿。",
     "promptRomaji": "Rouka ni ookii hako ga oite atte, aruku no ni ____.",
     "sub": "Pilih kata sifat-な yang berarti 'mengganggu / menghalangi'.",
@@ -567,7 +567,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 汚い",
+    "badge": "Bab 39 · Kosakata 汚[よご]い",
     "prompt": "公園[こうえん]で 遊[あそ]んだので、子[こ]どもの 服[ふく]が とても ＿＿＿＿。",
     "promptRomaji": "Kouen de asonda node, kodomo no fuku ga totemo ____.",
     "sub": "Pilih kata sifat-い yang berarti 'kotor'.",
@@ -647,7 +647,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 悲しい",
+    "badge": "Bab 39 · Kosakata 悲[かな]しい",
     "prompt": "仲[なか]が よかった 友[とも]だちが 遠[とお]い 国[くに]へ 帰[かえ]って しまって、＿＿＿＿。",
     "promptRomaji": "Naka ga yokatta tomodachi ga tooi kuni e kaette shimatte, ____.",
     "sub": "Pilih kata sifat-い yang berarti 'sedih'.",
@@ -687,7 +687,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 恥ずかしい",
+    "badge": "Bab 39 · Kosakata 恥[は]ずかしい",
     "prompt": "大勢[おおぜい]の 人[ひと]の 前[まえ]で 転[ころ]んで しまって、とても ＿＿＿＿。",
     "promptRomaji": "Oozei no hito no mae de koronde shimatte, totemo ____.",
     "sub": "Pilih kata sifat-い yang berarti 'malu'.",
@@ -727,7 +727,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 地震",
+    "badge": "Bab 39 · Kosakata 地震[じしん]",
     "prompt": "夜中[よなか]に 大[おお]きい ＿＿＿＿が あって、つくえの 上[うえ]の 本[ほん]が 落[お]ちました。",
     "promptRomaji": "Yonaka ni ookii ____ ga atte, tsukue no ue no hon ga ochimashita.",
     "sub": "Pilih kata benda bencana alam yang berarti 'gempa bumi'.",
@@ -767,7 +767,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 台風",
+    "badge": "Bab 39 · Kosakata 台風[たいふう]",
     "prompt": "強[つよ]い ＿＿＿＿が 近[ちか]づいて いるので、きょうの 飛行機[ひこうき]は 飛[と]びません。",
     "promptRomaji": "Tsuyoi ____ ga chikazuite iru node, kyou no hikouki wa tobimasen.",
     "sub": "Pilih kata benda bencana alam yang berarti 'topan / badai'.",
@@ -807,7 +807,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 火事",
+    "badge": "Bab 39 · Kosakata 火事[かじ]",
     "prompt": "たばこの 火[ひ]が 原因[げんいん]で、アパートで ＿＿＿＿が 起[お]きました。",
     "promptRomaji": "Tabako no hi ga gen'in de, apaato de ____ ga okimashita.",
     "sub": "Pilih kata benda yang berarti 'kebakaran'.",
@@ -847,7 +847,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 事故",
+    "badge": "Bab 39 · Kosakata 事故[じこ]",
     "prompt": "高速[こうそく] 道路[どうろ]で 大[おお]きな ＿＿＿＿が あって、車[くるま]が ぜんぜん 動[うご]きません。",
     "promptRomaji": "Kousoku douro de ookina ____ ga atte, kuruma ga zenzen ugokimasen.",
     "sub": "Pilih kata benda yang berarti 'kecelakaan'.",
@@ -887,7 +887,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata お見合い",
+    "badge": "Bab 39 · Kosakata お見合[みあ]い",
     "prompt": "兄[あに]は 先月[せんげつ]、親戚[しんせき]の 紹介[しょうかい]で ＿＿＿＿を しました。",
     "promptRomaji": "Ani wa sengetsu, shinseki no shoukai de ____ o shimashita.",
     "sub": "Pilih kata benda Bab 39 yang berarti 'perjodohan / pertemuan perkenalan pernikahan'.",
@@ -927,7 +927,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 電話代",
+    "badge": "Bab 39 · Kosakata 電話代[でんわだい]",
     "prompt": "毎日[まいにち] 国[くに]の 彼女[かのじょ]と 長[なが]く 話[はな]したので、今月[こんげつ]の ＿＿＿＿が 高[たか]いです。",
     "promptRomaji": "Mainichi kuni no kanojo to nagaku hanashita node, kongetsu no ____ ga takai desu.",
     "sub": "Pilih kosakata yang berarti 'tagihan / biaya telepon'.",
@@ -950,7 +950,7 @@
       }
     ],
     "answer": 3,
-    "explain": "電話代[でんわだい] berarti biaya atau tagihan telepon (電話 + ～代).",
+    "explain": "電話代[でんわだい] berarti biaya atau tagihan telepon (電話[でんわ] + ～代[だい]).",
     "quickAnswer": "Sering menelepon lama membuat tagihan telepon bulan ini mahal → 「電話代[でんわだい]」.",
     "optionExplains": [
       "Salah konteks: ホテル代[だい] adalah biaya hotel, tidak disebabkan oleh menelepon lama.",
@@ -967,7 +967,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata ～代",
+    "badge": "Bab 39 · Kosakata ～代[だい]",
     "prompt": "毎月[まいつき] 銀行[ぎんこう]で 電気[でんき]の ＿＿＿＿や 水道[すいどう]の ＿＿＿＿を 払[はら]います。",
     "promptRomaji": "Maitsuki ginkou de denki no ____ ya suidou no ____ o haraimasu.",
     "sub": "Pilih akhiran Bab 39 yang berarti 'biaya / ongkos ～'.",
@@ -993,7 +993,7 @@
     "explain": "Akhiran ～代[だい] menyatakan biaya atau ongkos untuk suatu barang/layanan (電気代[でんきだい], 部屋代[へやだい], バス代[だい]).",
     "quickAnswer": "Akhiran untuk menyatakan 'biaya/ongkos' listrik dan air adalah 「～代[だい]」.",
     "optionExplains": [
-      "Benar: Akhiran ～代[だい] menempel pada kata benda untuk menyatakan biaya/tagihan (電気代, 水道代).",
+      "Benar: Akhiran ～代[だい] menempel pada kata benda untuk menyatakan biaya/tagihan (電気代[でんきだい], 水道代[すいどうだい]).",
       "Salah akhiran: ～号室[ごうしつ] adalah penanda nomor kamar, bukan tagihan listrik/air.",
       "Salah akhiran: ～中[じゅう] berarti di seluruh/selama, tidak berarti biaya tagihan.",
       "Salah akhiran: ～製[せい] berarti buatan (negara/bahan), bukan ongkos tagihan."
@@ -1047,7 +1047,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata ～号室",
+    "badge": "Bab 39 · Kosakata ～号室[ごうしつ]",
     "prompt": "田中[たなか]さんの 部屋[へや]は 3階[かい]の 302 ＿＿＿＿です。",
     "promptRomaji": "Tanaka-san no heya wa sankai no sanmaruni ____ desu.",
     "sub": "Pilih akhiran yang digunakan untuk menyebut 'kamar nomor ～'.",
@@ -1074,9 +1074,9 @@
     "quickAnswer": "Menyebutkan nomor kamar (kamar 302) memakai akhiran 「～号室[ごうしつ]」.",
     "optionExplains": [
       "Salah akhiran: ～代[だい] berarti biaya/ongkos, bukan nomor kamar.",
-      "Salah akhiran: ～番[ばん] berarti nomor urut umum, sedangkan nomor kamar spesifik memakai 号室.",
-      "Benar: ～号室[ごうしつ] dipakai khusus untuk menyebutkan nomor kamar hotel/apartemen/RS (302号室).",
-      "Salah akhiran: ～階[かい] berarti lantai gedung (sudah disebut 3階), bukan nomor kamar 302."
+      "Salah akhiran: ～番[ばん] berarti nomor urut umum, sedangkan nomor kamar spesifik memakai 号室[ごうしつ].",
+      "Benar: ～号室[ごうしつ] dipakai khusus untuk menyebutkan nomor kamar hotel/apartemen/RS (302号室[ごうしつ]).",
+      "Salah akhiran: ～階[かい] berarti lantai gedung (sudah disebut 3階[かい]), bukan nomor kamar 302."
     ]
   },
   {
@@ -1087,7 +1087,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 汗をかきます",
+    "badge": "Bab 39 · Kosakata 汗[あせ]をかきます",
     "prompt": "夏[なつ]に 駅[えき]まで 走[はし]ったので、たくさん 汗[あせ]を ＿＿＿＿。",
     "promptRomaji": "Natsu ni eki made hashitta node, takusan ase o ____.",
     "sub": "Pilih kata kerja kolokasi yang tepat untuk 「汗[あせ]を ～」 ('berkeringat').",
@@ -1114,7 +1114,7 @@
     "quickAnswer": "Ungkapan baku 'berkeringat' dalam bahasa Jepang adalah 「汗[あせ]を かきます」.",
     "optionExplains": [
       "Salah kolokasi: 「汗[あせ]を しました」 tidak dipakai dalam bahasa Jepang untuk berkeringat.",
-      "Salah kolokasi: Meski secara harfiah mengeluarkan, kolokasi alami 'berkeringat' adalah かきます, bukan 出します.",
+      "Salah kolokasi: Meski secara harfiah mengeluarkan, kolokasi alami 'berkeringat' adalah かきます, bukan 出[だ]します.",
       "Salah kolokasi: 「汗[あせ]を とりました」 bukan ungkapan baku untuk berkeringat.",
       "Benar: Ungkapan tetap Bab 39 untuk berkeringat adalah 汗[あせ]を かきます (lampau: かきました)."
     ]
@@ -1207,7 +1207,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 大勢",
+    "badge": "Bab 39 · Kosakata 大勢[おおぜい]",
     "prompt": "昨日[きのう]の コンサートには ＿＿＿＿の 人[ひと]が 来[き]て いました。",
     "promptRomaji": "Kinou no konsaato ni wa ____ no hito ga kite imashita.",
     "sub": "Pilih kosakata Bab 39 yang berarti 'banyak sekali [orang]'.",
@@ -1247,7 +1247,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata お疲れさまでした",
+    "badge": "Bab 39 · Kosakata お疲[つか]れさまでした",
     "prompt": "会社[かいしゃ]で 仕事[しごと]が 終[お]わって 帰[かえ]る 同僚[どうりょう]に 挨拶[あいさつ]する とき、何[なん]と 言[い]いますか。",
     "promptRomaji": "Kaisha de shigoto ga owatte kaeru douryou ni aisatsu suru toki, nan to iimasu ka.",
     "sub": "Pilih ungkapan sopan yang berarti 'terima kasih atas kerja kerasnya'.",
@@ -1287,7 +1287,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 伺います",
+    "badge": "Bab 39 · Kosakata 伺[うかが]います",
     "prompt": "あしたの 午後[ごご] 3時[じ]ごろ、先生[せんせい]の 研究室[けんきゅうしつ]へ ＿＿＿＿。",
     "promptRomaji": "Ashita no gogo san-ji goro, sensei no kenkyuushitsu e ____.",
     "sub": "Pilih kata kerja hormat rendah hati untuk 'berkunjung' ke tempat atasan/guru.",
@@ -1367,7 +1367,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kosakata 並びます",
+    "badge": "Bab 39 · Kosakata 並[なら]びます",
     "prompt": "人気[にんき]の ラーメン屋[や]の 前[まえ]に お客[きゃく]さんが たくさん ＿＿＿＿ います。",
     "promptRomaji": "Ninki no raamen-ya no mae ni okyakusan ga takusan ____ imasu.",
     "sub": "Pilih kata kerja intransitif yang berarti 'mengantre / berbaris'.",
@@ -1607,7 +1607,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Sebab-Akibat V-て (Gol III 来る)",
+    "badge": "Bab 39 · Sebab-Akibat V-て (Gol III 来[く]る)",
     "prompt": "日本[にほん]へ ＿＿＿＿、いろいろ 珍[めずら]しい ものを 見[み]て うれしいです。",
     "promptRomaji": "Nihon e ____, iroiro mezurashii mono o mite ureshii desu.",
     "sub": "Pilih bentuk て yang benar untuk 「来[き]ます」 (Golongan III).",
@@ -2275,7 +2275,7 @@
     "optionExplains": [
       "Salah sambungan: KS-い tidak boleh memakai で (忙[いそが]しいで salah).",
       "Benar: KS-い 忙[いそが]しい melepas い dan menambah くて → 忙[いそが]しくて ('karena sibuk').",
-      "Salah makna/konjugasi: Selain bentuknya salah (seharusnya 忙しくなくて), maknanya pun berubah menjadi negatif.",
+      "Salah makna/konjugasi: Selain bentuknya salah (seharusnya 忙[いそが]しくなくて), maknanya pun berubah menjadi negatif.",
       "Salah konjugasi: Bentuk lampau 忙[いそが]しかった tidak dapat ditambah て."
     ]
   },
@@ -2471,7 +2471,7 @@
     ],
     "answer": 2,
     "explain": "Kata benda penyebab kejadian diikuti partikel 「で」 (bukan なで atau ので): 「地震[じしん]で」.",
-    "quickAnswer": "Kata benda penyebab kejadian (地震) langsung diikuti partikel 「で」 → 「地震[じしん]で」.",
+    "quickAnswer": "Kata benda penyebab kejadian (地震[じしん]) langsung diikuti partikel 「で」 → 「地震[じしん]で」.",
     "optionExplains": [
       "Salah partikel: Partikel sebab setelah kata benda adalah で (dengan tenten), bukan て.",
       "Salah sambungan: Kata benda tidak menyisipkan な sebelum で (地震[じしん]なで salah).",
@@ -2807,7 +2807,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Pola [Biasa] + ので (V-辞書形)",
+    "badge": "Bab 39 · Pola [Biasa] + ので (V-辞書形[じしょけい])",
     "prompt": "この あと 大切[たいせつ]な 用事[ようじ]が ＿＿＿＿、お先[さき]に 失礼[しつれい]します。",
     "promptRomaji": "Kono ato taisetsu na youji ga ____, osaki ni shitsurei shimasu.",
     "sub": "Sambungkan kata kerja bentuk kamus dengan 「ので」 untuk berpamitan sopan.",
@@ -2830,7 +2830,7 @@
       }
     ],
     "answer": 3,
-    "explain": "Kata kerja memakai Bentuk Biasa (辞書形) langsung sebelum 「ので」: 「用事[ようじ]が あるので」.",
+    "explain": "Kata kerja memakai Bentuk Biasa (辞書形[じしょけい]) langsung sebelum 「ので」: 「用事[ようじ]が あるので」.",
     "quickAnswer": "Sebelum 「ので」, kata kerja memakai Bentuk Biasa (kamus) → 「あるので」.",
     "optionExplains": [
       "Salah konjugasi: ので tidak menempel pada stem-ます (ありので salah).",
@@ -2887,13 +2887,13 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Pola [Biasa] + ので (V-た形)",
+    "badge": "Bab 39 · Pola [Biasa] + ので (V-た形[けい])",
     "prompt": "さっき 昼[ひる]ごはんを ＿＿＿＿、今[いま] おなかが いっぱいです。",
     "promptRomaji": "Sakki hirugohan o ____, ima onaka ga ippai desu.",
     "sub": "Sambungkan kata kerja bentuk lampau biasa (V-た) dengan 「ので」.",
     "options": [
       {
-        "jp": "食べましたので",
+        "jp": "食[た]べましたので",
         "romaji": "tabemashita node"
       },
       {
@@ -2927,7 +2927,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Pola [Biasa] + ので (V-ない形)",
+    "badge": "Bab 39 · Pola [Biasa] + ので (V-ない形[けい])",
     "prompt": "まだ 漢字[かんじ]が あまり ＿＿＿＿、ふりがなを 書[か]いて いただけませんか。",
     "promptRomaji": "Mada kanji ga amari ____, furigana o kaite itadakemasen ka.",
     "sub": "Sambungkan kata kerja potensial negatif bentuk biasa dengan 「ので」.",
@@ -3110,7 +3110,7 @@
       }
     ],
     "answer": 2,
-    "explain": "Kata Benda di bentuk biasa kini + 「ので」 wajib memakai 「な」: 「病気[びょうき]なので」 (bukan 病気ので atau 病気だので).",
+    "explain": "Kata Benda di bentuk biasa kini + 「ので」 wajib memakai 「な」: 「病気[びょうき]なので」 (bukan 病気[びょうき]ので atau 病気[びょうき]だので).",
     "quickAnswer": "Kata benda bentuk kini sebelum 「ので」 wajib memakai 「な」 → 「病気[びょうき]なので」.",
     "optionExplains": [
       "Salah sambungan: Kata benda tidak boleh langsung bertemu ので tanpa な (病気[びょうき]ので salah).",
@@ -3206,7 +3206,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "ミラーさんは 会議室[かいぎしつ]に 着[つ]いた とき、課長[かちょう]に 最初[さいしょ]に 何[なん]と 言[い]いましたか。",
     "promptRomaji": "Miraa-san wa kaigishitsu ni tsuita toki, Kachou ni saisho ni nan to iimashita ka.",
     "sub": "Ingat kalimat pembuka Miller saat tiba terlambat di Kaiwa Bab 39.",
@@ -3245,7 +3245,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "課長[かちょう]：「＿＿＿＿。」—— ミラーさん：「途中[とちゅう]で バスと トラックが ぶつかって……。」",
     "promptRomaji": "Kachou: \"____.\" -- Miraa-san: \"Tochuu de basu to torakku ga butsukatte....\"",
     "sub": "Lengkapi pertanyaan Kachou untuk menanyakan apa yang terjadi pada Miller.",
@@ -3284,7 +3284,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "ミラーさん：「途中[とちゅう]で バスと ＿＿＿＿が ぶつかって、道路[どうろ]が ぜんぜん 動[うご]かなかったんです。」",
     "promptRomaji": "Miraa-san: \"Tochuu de basu to ____ ga butsukatte, douro ga zenzen ugokanakatta n desu.\"",
     "sub": "Lengkapi kendaraan yang bertabrakan dengan bus menurut penjelasan Miller.",
@@ -3323,7 +3323,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "道路[どうろ]が 動[うご]かなかった あと、ミラーさんは どうやって 来[き]ましたか。",
     "promptRomaji": "Douro ga ugokanakatta ato, Miraa-san wa dou yatte kimashita ka.",
     "sub": "Pilih cara yang dilakukan Miller setelah lalu lintas macet total.",
@@ -3362,7 +3362,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "ミラーさんの 説明[せつめい]を 聞[き]いた あと、課長[かちょう]は 何[なに]を 心配[しんぱい]して 聞[き]きましたか。",
     "promptRomaji": "Miraa-san no setsumei o kiita ato, Kachou wa nani o shinpai shite kikimashita ka.",
     "sub": "Ingat pertanyaan kepedulian Kachou setelah mendengar adanya kecelakaan.",
@@ -3401,7 +3401,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "ミラーさん：「あのう、会議[かいぎ]は もう ＿＿＿＿。」",
     "promptRomaji": "Miraa-san: \"Anou, kaigi wa mou ____.\"",
     "sub": "Lengkapi pertanyaan Miller mengenai status rapat di Kaiwa Bab 39.",
@@ -3440,7 +3440,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "課長[かちょう]に よると、会議[かいぎ]が まだ 始[はじ]まって いない 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Kachou ni yoru to, kaigi ga mada hajimatte inai riyuu wa nan desu ka.",
     "sub": "Pilih alasan tepat mengapa rapat ditunda 10 menit menurut Kachou.",
@@ -3467,7 +3467,7 @@
     "quickAnswer": "Rapat ditunda 10 menit karena hari itu kereta semua orang terlambat → 「電車[でんしゃ]が 遅[おく]れて いるので」.",
     "optionExplains": [
       "Salah fakta dialog: AC ruang rapat tidak rusak dalam Kaiwa Bab 39.",
-      "Salah fakta dialog: Kachou tidak menyebut direktur (社長) belum datang.",
+      "Salah fakta dialog: Kachou tidak menyebut direktur (社長[しゃちょう]) belum datang.",
       "Salah fakta dialog: Tidak ada kendala fotokopi materi rapat di dialog ini.",
       "Benar: Kachou menjelaskan 「今日[きょう]は みんな 電車[でんしゃ]が 遅[おく]れているので、あと 10分[じゅっぷん] してから 始[はじ]める 予定[よてい]です」."
     ]
@@ -3479,7 +3479,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "会議[かいぎ]が あと 10分[じゅっぷん] してから 始[はじ]まると 聞[き]いて、ミラーさんは どう 感[かん]じましたか。",
     "promptRomaji": "Kaigi ga ato juppun shite kara hajimaru to kiite, Miraa-san wa dou kanjimashita ka.",
     "sub": "Pilih reaksi perasaan Miller setelah mendengar rapat belum dimulai.",
@@ -3518,13 +3518,13 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "ミラーさん：「汗[あせ]を かいて しまいましたから、ちょっと ＿＿＿＿ 来[き]ても いいですか。」",
     "promptRomaji": "Miraa-san: \"Ase o kaite shimaimashita kara, chotto ____ kite mo ii desu ka.\"",
     "sub": "Pilih izin yang diminta Miller sebelum masuk ke ruang rapat.",
     "options": [
       {
-        "jp": "水を 飲[の]んで",
+        "jp": "水[みず]を 飲[の]んで",
         "romaji": "mizu o nonde"
       },
       {
@@ -3545,7 +3545,7 @@
     "quickAnswer": "Karena berkeringat, Miller meminta izin mencuci muka sebentar → 「顔[かお]を 洗[あら]って 来[き]ても いいですか」.",
     "optionExplains": [
       "Salah fakta dialog: Miller tidak meminta izin minum air di dialog penutup.",
-      "Benar: Karena berkeringat (汗をかいてしまいました), Miller meminta izin 「ちょっと 顔[かお]を 洗[あら]って 来[き]ても いいですか」.",
+      "Benar: Karena berkeringat (汗[あせ]をかいてしまいました), Miller meminta izin 「ちょっと 顔[かお]を 洗[あら]って 来[き]ても いいですか」.",
       "Salah fakta dialog: Ia tidak pergi membeli handuk di Kaiwa Bab 39.",
       "Salah fakta dialog: Ia tidak meminta izin mengganti atau membeli kemeja."
     ]
@@ -3557,7 +3557,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 39 · Kaiwa 遅れて、すみません",
+    "badge": "Bab 39 · Kaiwa 遅[おく]れて、すみません",
     "prompt": "最後[さいご]に 課長[かちょう]は どこで ミラーさんを 待[ま]っていると 言[い]いましたか。",
     "promptRomaji": "Saigo ni Kachou wa doko de Miraa-san o matte iru to iimashita ka.",
     "sub": "Ingat lokasi yang disebut Kachou di kalimat penutup Kaiwa Bab 39.",
@@ -3584,7 +3584,7 @@
     "quickAnswer": "Di akhir Kaiwa Bab 39, Kachou mengatakan menunggu di ruang rapat → 「会議室[かいぎしつ]」.",
     "optionExplains": [
       "Salah fakta dialog: Kachou tidak menunggu di depan resepsionis (フロント).",
-      "Salah fakta dialog: Bukan di pintu masuk kantor (事務所の入口).",
+      "Salah fakta dialog: Bukan di pintu masuk kantor (事務所[じむしょ]の入口[いりぐち]).",
       "Benar: Kachou menutup percakapan: 「ええ、どうぞ。じゃあ、会議室[かいぎしつ]で 待[ま]っていますよ。」",
       "Salah fakta dialog: Tidak ada pertemuan di samping tangga dalam Kaiwa Bab 39."
     ]
@@ -3597,7 +3597,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kanji 質問",
+    "badge": "Bab 39 · Kanji 質問[しつもん]",
     "prompt": "「質問」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"質問\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata benda Bab 39 ini ('pertanyaan').",
@@ -3620,13 +3620,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「質問」 dibaca しつもん (質 = しつ tanpa tenten, 問 = もん).",
-    "quickAnswer": "「質問」 (pertanyaan) dibaca 「しつもん」.",
+    "explain": "「質問[しつもん]」 dibaca しつもん (質[しつ] = しつ tanpa tenten, 問[と] = もん).",
+    "quickAnswer": "「質問[しつもん]」 (pertanyaan) dibaca 「しつもん」.",
     "optionExplains": [
-      "Salah bacaan: 問 pada 質問 dibaca もん, bukan もの.",
-      "Salah dakuten: 質 dibaca しつ tanpa tenten, bukan じつ.",
+      "Salah bacaan: 問[と] pada 質問[しつもん] dibaca もん, bukan もの.",
+      "Salah dakuten: 質[しつ] dibaca しつ tanpa tenten, bukan じつ.",
       "Salah dakuten: つ pada しつ tidak memakai tenten (しづもん salah).",
-      "Benar: 「質問」 dibaca しつもん (質 = しつ, 問 = もん)."
+      "Benar: 「質問[しつもん]」 dibaca しつもん (質[しつ] = しつ, 問[と] = もん)."
     ]
   },
   {
@@ -3637,7 +3637,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kanji 地震",
+    "badge": "Bab 39 · Kanji 地震[じしん]",
     "prompt": "「地震」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"地震\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk bencana alam Bab 39 ini ('gempa bumi').",
@@ -3660,12 +3660,12 @@
       }
     ],
     "answer": 0,
-    "explain": "「地震」 dibaca じしん (地 = じ dengan tenten, 震 = しん tanpa tenten).",
-    "quickAnswer": "「地震」 (gempa bumi) dibaca 「じしん」 (地 memakai tenten, 震 tanpa tenten).",
+    "explain": "「地震[じしん]」 dibaca じしん (地[じ] = じ dengan tenten, 震[ふる] = しん tanpa tenten).",
+    "quickAnswer": "「地震[じしん]」 (gempa bumi) dibaca 「じしん」 (地[じ] memakai tenten, 震[ふる] tanpa tenten).",
     "optionExplains": [
-      "Benar: 「地震」 dibaca じしん (地 = じ, 震 = しん).",
-      "Salah dakuten: 地 pada 地震 dibaca じ dengan tenten, bukan ち.",
-      "Salah dakuten: 震 pada 地震 dibaca しん tanpa tenten, bukan じん.",
+      "Benar: 「地震[じしん]」 dibaca じしん (地[じ] = じ, 震[ふる] = しん).",
+      "Salah dakuten: 地[じ] pada 地震[じしん] dibaca じ dengan tenten, bukan ち.",
+      "Salah dakuten: 震[ふる] pada 地震[じしん] dibaca しん tanpa tenten, bukan じん.",
       "Salah dakuten: Keduanya salah penempatan tenten; yang benar じしん."
     ]
   },
@@ -3677,7 +3677,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kanji 複雑",
+    "badge": "Bab 39 · Kanji 複雑[ふくざつ]",
     "prompt": "「複雑」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"複雑\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata sifat-な Bab 39 ini ('rumit').",
@@ -3700,13 +3700,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「複雑」 dibaca ふくざつ (複 = ふく, 雑 = ざつ dengan tenten).",
-    "quickAnswer": "「複雑」 (rumit) dibaca 「ふくざつ」 (雑 memakai tenten ざつ).",
+    "explain": "「複雑[ふくざつ]」 dibaca ふくざつ (複[ふく] = ふく, 雑[ざつ] = ざつ dengan tenten).",
+    "quickAnswer": "「複雑[ふくざつ]」 (rumit) dibaca 「ふくざつ」 (雑[ざつ] memakai tenten ざつ).",
     "optionExplains": [
-      "Salah dakuten: 雑 dalam 複雑 dibaca ざつ dengan tenten, bukan さつ.",
-      "Benar: 「複雑」 dibaca ふくざつ (複 = ふく, 雑 = ざつ).",
-      "Salah dakuten: 複 dibaca ふく tanpa tenten, bukan ふぐ.",
-      "Salah bunyi: 複 dibaca ふく, bukan ぷく (handakuten)."
+      "Salah dakuten: 雑[ざつ] dalam 複雑[ふくざつ] dibaca ざつ dengan tenten, bukan さつ.",
+      "Benar: 「複雑[ふくざつ]」 dibaca ふくざつ (複[ふく] = ふく, 雑[ざつ] = ざつ).",
+      "Salah dakuten: 複[ふく] dibaca ふく tanpa tenten, bukan ふぐ.",
+      "Salah bunyi: 複[ふく] dibaca ふく, bukan ぷく (handakuten)."
     ]
   },
   {
@@ -3717,7 +3717,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kanji 邪魔",
+    "badge": "Bab 39 · Kanji 邪魔[じゃま]",
     "prompt": "「邪魔」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"邪魔\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata sifat-な Bab 39 ini ('mengganggu').",
@@ -3740,13 +3740,13 @@
       }
     ],
     "answer": 2,
-    "explain": "「邪魔」 dibaca じゃま (邪 = じゃ dengan tenten, 魔 = ま). Dipakai pada 「邪魔[じゃま]に なります」 atau 「お邪魔[じゃま]します」.",
-    "quickAnswer": "「邪魔」 (mengganggu) dibaca 「じゃま」.",
+    "explain": "「邪魔[じゃま]」 dibaca じゃま (邪[ぜ] = じゃ dengan tenten, 魔[ま] = ま). Dipakai pada 「邪魔[じゃま]に なります」 atau 「お邪魔[じゃま]します」.",
+    "quickAnswer": "「邪魔[じゃま]」 (mengganggu) dibaca 「じゃま」.",
     "optionExplains": [
-      "Salah dakuten: 邪 dalam 邪魔 dibaca じゃ dengan tenten, bukan しゃ.",
-      "Salah bacaan: 魔 dibaca ま, bukan ば.",
-      "Benar: 「邪魔」 dibaca じゃま (邪 = じゃ, 魔 = ま).",
-      "Salah bacaan: やまた bukan bacaan untuk kanji 邪魔."
+      "Salah dakuten: 邪[ぜ] dalam 邪魔[じゃま] dibaca じゃ dengan tenten, bukan しゃ.",
+      "Salah bacaan: 魔[ま] dibaca ま, bukan ば.",
+      "Benar: 「邪魔[じゃま]」 dibaca じゃま (邪[ぜ] = じゃ, 魔[ま] = ま).",
+      "Salah bacaan: やまた bukan bacaan untuk kanji 邪魔[じゃま]."
     ]
   },
   {
@@ -3757,7 +3757,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kanji 遅刻",
+    "badge": "Bab 39 · Kanji 遅刻[ちこく]",
     "prompt": "「遅刻」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"遅刻\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kosakata Bab 39 ini ('terlambat').",
@@ -3780,13 +3780,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「遅刻」 dibaca ちこく (遅 = ち tanpa tenten, 刻 = こく tanpa tenten). Jangan tertukar dengan 時刻[じこく] (waktu).",
-    "quickAnswer": "「遅刻」 (terlambat) dibaca 「ちこく」 (keduanya tanpa tenten).",
+    "explain": "「遅刻[ちこく]」 dibaca ちこく (遅[おく] = ち tanpa tenten, 刻[きざ] = こく tanpa tenten). Jangan tertukar dengan 時刻[じこく] (waktu).",
+    "quickAnswer": "「遅刻[ちこく]」 (terlambat) dibaca 「ちこく」 (keduanya tanpa tenten).",
     "optionExplains": [
-      "Salah bacaan: On'yomi 遅 adalah ち (bukan おそ); selain itu 刻 dibaca こく tanpa tenten.",
-      "Salah dakuten: 刻 dibaca こく tanpa tenten, bukan ごく.",
-      "Salah dakuten: 遅 dibaca ち tanpa tenten; じこく adalah bacaan 時刻 (waktu).",
-      "Benar: 「遅刻」 dibaca ちこく (遅 = ち, 刻 = こく)."
+      "Salah bacaan: On'yomi 遅[おく] adalah ち (bukan おそ); selain itu 刻[きざ] dibaca こく tanpa tenten.",
+      "Salah dakuten: 刻[きざ] dibaca こく tanpa tenten, bukan ごく.",
+      "Salah dakuten: 遅[おく] dibaca ち tanpa tenten; じこく adalah bacaan 時刻[じこく] (waktu).",
+      "Benar: 「遅刻[ちこく]」 dibaca ちこく (遅[おく] = ち, 刻[きざ] = こく)."
     ]
   },
   {
@@ -3797,7 +3797,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Kanji 伺います",
+    "badge": "Bab 39 · Kanji 伺[うかが]います",
     "prompt": "「伺います」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"伺います\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja hormat rendah hati ini.",
@@ -3820,13 +3820,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「伺います」 dibaca うかがいます (berkunjung atau bertanya secara rendah hati).",
-    "quickAnswer": "Kanji 「伺います」 (berkunjung/bertanya hormat) dibaca 「うかがいます」.",
+    "explain": "「伺[うかが]います」 dibaca うかがいます (berkunjung atau bertanya secara rendah hati).",
+    "quickAnswer": "Kanji 「伺[うかが]います」 (berkunjung/bertanya hormat) dibaca 「うかがいます」.",
     "optionExplains": [
-      "Benar: 「伺います」 dibaca うかがいます dan merupakan bentuk kenjougo dari 行く/聞く.",
-      "Salah bacaan: しかいます bukan bacaan kanji 伺います.",
-      "Salah bacaan: おこないます adalah bacaan untuk 行[おこな]います (menyelenggarakan), bukan 伺います.",
-      "Salah bacaan: あつめます adalah bacaan untuk 集[あつ]めます (mengumpulkan), bukan 伺います."
+      "Benar: 「伺[うかが]います」 dibaca うかがいます dan merupakan bentuk kenjougo dari 行[い]く/聞[き]く.",
+      "Salah bacaan: しかいます bukan bacaan kanji 伺[うかが]います.",
+      "Salah bacaan: おこないます adalah bacaan untuk 行[おこな]います (menyelenggarakan), bukan 伺[うかが]います.",
+      "Salah bacaan: あつめます adalah bacaan untuk 集[あつ]めます (mengumpulkan), bukan 伺[うかが]います."
     ]
   },
   {
@@ -3866,7 +3866,7 @@
       "Salah aturan: Kata benda dan KS-な tidak boleh langsung diikuti ので tanpa な.",
       "Benar: Aturan wajib Bab 39: Kata benda dan KS-な bentuk kini memakai な + ので (便利[べんり]なので, 雨[あめ]なので).",
       "Salah bentuk: Bentuk だ wajib berubah menjadi な sebelum ので (だので salah).",
-      "Salah konjugasi: 便利[べんり] adalah KS-な bukan KS-い (tidak ada 便利く), dan kata benda tidak memakai で sebelum ので."
+      "Salah konjugasi: 便利[べんり] adalah KS-な bukan KS-い (tidak ada 便利[べんり]く), dan kata benda tidak memakai で sebelum ので."
     ]
   },
   {
@@ -3917,7 +3917,7 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Jebakan N4 Partikel 通ります & 答えます",
+    "badge": "Bab 39 · Jebakan N4 Partikel 通[とお]ります & 答[こた]えます",
     "prompt": "Jebakan JLPT N4: Pasangan partikel yang TEPAT untuk kedua kata kerja Bab 39 「道[みち]＿ 通[とお]ります」 dan 「質問[しつもん]＿ 答[こた]えます」 adalah…",
     "promptRomaji": "Jebakan JLPT N4: Pasangan partikel yang tepat untuk michi _ toorimasu dan shitsumon _ kotaemasu.",
     "sub": "Hati-hati: kata kerja 'melewati' vs 'menjawab' sering tertukar partikelnya di bahasa Indonesia!",
@@ -3957,10 +3957,10 @@
       1,
       2
     ],
-    "badge": "Bab 39 · Jebakan N4 Konjugasi 来ます (来て vs 来なくて)",
+    "badge": "Bab 39 · Jebakan N4 Konjugasi 来[き]ます (来[き]て vs 来[こ]なくて)",
     "prompt": "Jebakan JLPT N4: Manakah konjugasi sebab-akibat positif (～て) dan negatif (～なくて) yang BENAR untuk kata kerja 「来[き]ます」?",
     "promptRomaji": "Jebakan JLPT N4: Konjugasi sebab-akibat positif dan negatif yang benar untuk kimasu.",
-    "sub": "Perhatikan perubahan bunyi kanji 来 (き vs こ) antara bentuk て dan bentuk なくて!",
+    "sub": "Perhatikan perubahan bunyi kanji 来[き] (き vs こ) antara bentuk て dan bentuk なくて!",
     "options": [
       {
         "jp": "来[き]て ／ 来[き]なくて",
@@ -3983,7 +3983,7 @@
     "explain": "「来[き]ます」 (Gol III) berubah bacaannya menjadi 「来[き]て」 pada bentuk て dan 「来[こ]なくて」 pada bentuk なくて.",
     "quickAnswer": "「来[き]ます」 dibaca 「来[き]て」 pada bentuk-て, tetapi berubah menjadi 「来[こ]なくて」 pada bentuk なくて.",
     "optionExplains": [
-      "Salah bacaan: Pada bentuk negatif なくて, kanji 来 dibaca こ (来[こ]なくて), bukan き.",
+      "Salah bacaan: Pada bentuk negatif なくて, kanji 来[き] dibaca こ (来[こ]なくて), bukan き.",
       "Salah bacaan: Bentuk-て tetap dibaca き (来[き]て), sedangkan bentuk なくて dibaca こ (来[こ]なくて).",
       "Salah bacaan: Bacaan く hanya dipakai untuk bentuk kamus 来[く]る, bukan bentuk て maupun なくて.",
       "Benar: Konjugasi Gol. III 来[き]ます yang tepat adalah bentuk-て 来[き]て dan bentuk negatif 来[こ]なくて."

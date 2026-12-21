@@ -9,7 +9,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 始まります",
+    "badge": "Bab 31 · Kosakata 始[はじ]まります",
     "prompt": "午後[ごご] 1時[いちじ]から 卒業式[そつぎょうしき]が ＿＿＿＿。",
     "promptRomaji": "Gogo ichi-ji kara sotsugyoushiki ga ____.",
     "sub": "Pilih kata kerja intransitif Bab 31 yang berarti upacara dimulai.",
@@ -33,7 +33,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "始[はじ]まります (Golongan I, intransitif) dipasangkan dengan partikel が untuk menyatakan acara atau upacara dimulai: 「式[しき]が 始[はじ]まります」.",
-    "quickAnswer": "「式が始まります」: 始まります (intransitif) berpasangan dengan が.",
+    "quickAnswer": "「式[しき]が始[はじ]まります」: 始[はじ]まります (intransitif) berpasangan dengan が.",
     "optionExplains": [
       "始[はじ]めます adalah transitif ('memulai'), sehingga butuh objek berpartikel を, bukan が.",
       "Benar! 始[はじ]まります adalah kata kerja intransitif Bab 31 yang cocok dengan 卒業式[そつぎょうしき]が ('upacara dimulai').",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 続けます",
+    "badge": "Bab 31 · Kosakata 続[つづ]けます",
     "prompt": "仕事[しごと]が 忙[いそが]しくても、ピアノの 練習[れんしゅう]を ＿＿＿＿ つもりです。",
     "promptRomaji": "Shigoto ga isogashikutemo, piano no renshuu o ____ tsumori desu.",
     "sub": "Pilih kata kerja transitif yang tepat untuk menyatakan melanjutkan latihan.",
@@ -73,7 +73,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "続[つづ]けます (Golongan II, transitif) memakai partikel を dan berarti melanjutkan suatu kegiatan secara berkesinambungan.",
-    "quickAnswer": "「練習を続ける」: 続けます (transitif) berarti melanjutkan latihan dengan を.",
+    "quickAnswer": "「練習[れんしゅう]を続[つづ]ける」: 続[つづ]けます (transitif) berarti melanjutkan latihan dengan を.",
     "optionExplains": [
       "残[のこ]る berarti 'tinggal / tersisa' (intransitif dengan に/が), tidak cocok dengan 練習[れんしゅう]を.",
       "始[はじ]まる berarti 'dimulai' (intransitif), bukan 'melanjutkan' dan tidak memakai objek を.",
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 見つけます",
+    "badge": "Bab 31 · Kosakata 見[み]つけます",
     "prompt": "駅[えき]の 近[ちか]くで 安[やす]くて 静[しず]かな アパートを ＿＿＿＿。",
     "promptRomaji": "Eki no chikaku de yasukute shizuka na apaato o ____.",
     "sub": "Pilih kata kerja yang tepat untuk menyatakan berhasil menemukan apartemen.",
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "見[み]つけます (Golongan II, transitif) berarti menemukan sesuatu yang dicari seperti tempat tinggal, pekerjaan, atau barang yang hilang.",
-    "quickAnswer": "「アパートを見つけました」: 見つけます berarti menemukan apartemen yang dicari.",
+    "quickAnswer": "「アパートを見[み]つけました」: 見[み]つけます berarti menemukan apartemen yang dicari.",
     "optionExplains": [
       "Benar! 見[み]つけます berarti 'menemukan' sesuatu yang dicari (apartemen murah dan tenang di dekat stasiun).",
       "受[う]けました berarti 'mengikuti/menempuh' (ujian) atau 'menerima', bukan menemukan tempat tinggal.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 受けます",
+    "badge": "Bab 31 · Kosakata 受[う]けます",
     "prompt": "来月[らいげつ] 日本語能力試験[にほんごのうりょくしけん]を ＿＿＿＿ 予定[よてい]です。",
     "promptRomaji": "Raigetsu Nihongo Nouryoku Shiken o ____ yotei desu.",
     "sub": "Pilih kata kerja Bab 31 yang tepat untuk menempuh atau mengikuti ujian.",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Kolokasi resmi di Bab 31 adalah 「試験[しけん]を 受[う]けます」, yang berarti mengikuti atau menempuh ujian.",
-    "quickAnswer": "Kolokasi resmi: 「試験を受ける」 (mengikuti/menempuh ujian) sebelum 予定です.",
+    "quickAnswer": "Kolokasi resmi: 「試験[しけん]を受[う]ける」 (mengikuti/menempuh ujian) sebelum 予定[よてい]です.",
     "optionExplains": [
       "入[い]れる berarti 'memasukkan', bukan kolokasi untuk menempuh ujian.",
       "出[だ]す berarti 'mengeluarkan/mengumpulkan', misalnya mengumpulkan PR, bukan mengikuti ujian.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 入学します",
+    "badge": "Bab 31 · Kosakata 入学[にゅうがく]します",
     "prompt": "妹[いもうと]は 来年[らいねん] 東京[とうきょう]の 大学[だいがく]に ＿＿＿＿。",
     "promptRomaji": "Imouto wa rainen Toukyou no daigaku ni ____.",
     "sub": "Pilih kata kerja yang tepat untuk masuk ke universitas.",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "入学[にゅうがく]します berarti masuk sekolah atau universitas dan berpasangan dengan partikel に: 「大学[だいがく]に 入学[にゅうがく]します」.",
-    "quickAnswer": "「大学に入学します」: 入学します (masuk sekolah/kampus) memakai partikel に.",
+    "quickAnswer": "「大学[だいがく]に入学[にゅうがく]します」: 入学[にゅうがく]します (masuk sekolah/kampus) memakai partikel に.",
     "optionExplains": [
       "卒業[そつぎょう]します berarti 'lulus', pasangannya wajib partikel を (大学[だいがく]を), bukan に.",
       "Benar! 入学[にゅうがく]します berarti 'masuk sekolah/universitas' dan selalu berpasangan dengan partikel に.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 卒業します",
+    "badge": "Bab 31 · Kosakata 卒業[そつぎょう]します",
     "prompt": "兄[あに]は 先月[せんげつ] 大学院[だいがくいん]を ＿＿＿＿。",
     "promptRomaji": "Ani wa sengetsu daigakuin o ____.",
     "sub": "Pilih kata kerja yang tepat untuk lulus dari sekolah pascasarjana.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "卒業[そつぎょう]します berarti lulus dari lembaga pendidikan dan selalu memakai partikel を: 「大学院[だいがくいん]を 卒業[そつぎょう]します」.",
-    "quickAnswer": "「大学院を卒業しました」: 卒業します (lulus) selalu memakai partikel を.",
+    "quickAnswer": "「大学院[だいがくいん]を卒業[そつぎょう]しました」: 卒業[そつぎょう]します (lulus) selalu memakai partikel を.",
     "optionExplains": [
       "Benar! 卒業[そつぎょう]します berarti 'lulus' dan menandai institusi yang ditinggalkan dengan partikel を.",
       "入学[にゅうがく]しました berarti 'masuk sekolah', harus memakai partikel に (大学院[だいがくいん]に), bukan を.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 出席します",
+    "badge": "Bab 31 · Kosakata 出席[しゅっせき]します",
     "prompt": "今週[こんしゅう]の 日曜日[にちようび]に 友[とも]だちの 結婚式[けっこんしき]に ＿＿＿＿。",
     "promptRomaji": "Konshuu no nichiyoubi ni tomodachi no kekkonshiki ni ____.",
     "sub": "Pilih kata kerja untuk menghadiri upacara pernikahan.",
@@ -273,7 +273,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "出席[しゅっせき]します berarti menghadiri acara, rapat, atau upacara dan memakai partikel に: 「式[しき]に 出席[しゅっせき]します」.",
-    "quickAnswer": "「結婚式に出席します」: 出席します (menghadiri acara) memakai partikel に.",
+    "quickAnswer": "「結婚式[けっこんしき]に出席[しゅっせき]します」: 出席[しゅっせき]します (menghadiri acara) memakai partikel に.",
     "optionExplains": [
       "卒業[そつぎょう]します berarti 'lulus', hanya dipakai untuk sekolah/universitas dengan partikel を.",
       "休憩[きゅうけい]します berarti 'beristirahat', bukan menghadiri upacara pernikahan.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 休憩します",
+    "badge": "Bab 31 · Kosakata 休憩[きゅうけい]します",
     "prompt": "もう 2時間[にじかん]も 歩[ある]いたので、あの 喫茶店[きっさてん]で 少[すこ]し ＿＿＿＿。",
     "promptRomaji": "Mou ni-jikan mo aruita node, ano kissaten de sukoshi ____.",
     "sub": "Pilih kata kerja yang berarti beristirahat sejenak.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "休憩[きゅうけい]します berarti beristirahat sejenak di tengah perjalanan, kerja, atau belajar.",
-    "quickAnswer": "「喫茶店で休憩しましょう」: 休憩します berarti beristirahat sejenak.",
+    "quickAnswer": "「喫茶店[きっさてん]で休憩[きゅうけい]しましょう」: 休憩[きゅうけい]します berarti beristirahat sejenak.",
     "optionExplains": [
       "出席[しゅっせき]しましょう berarti 'ayo hadir', tidak sesuai setelah berjalan kaki 2 jam.",
       "卒業[そつぎょう]しましょう berarti 'ayo lulus', tidak masuk akal dilakukan di kedai kopi.",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 連休",
+    "badge": "Bab 31 · Kosakata 連休[れんきゅう]",
     "prompt": "5月[ごがつ]の ＿＿＿＿に 家族[かぞく]と 温泉[おんせん]へ 行[い]く つもりです。",
     "promptRomaji": "Gogatsu no ____ ni kazoku to onsen e iku tsumori desu.",
     "sub": "Pilih kata benda Bab 31 yang berarti libur beruntun / libur panjang.",
@@ -353,7 +353,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "連休[れんきゅう] berarti hari libur berurutan selama beberapa hari, misalnya saat akhir pekan panjang atau libur bulan Mei di Jepang.",
-    "quickAnswer": "連休 (れんきゅう) = libur beruntun / libur panjang beberapa hari.",
+    "quickAnswer": "連休[れんきゅう] (れんきゅう) = libur beruntun / libur panjang beberapa hari.",
     "optionExplains": [
       "作文[さくぶん] berarti 'karangan/esai', bukan periode liburan bulan Mei.",
       "Benar! 連休[れんきゅう] berarti hari libur berturut-turut (seperti Golden Week bulan Mei) untuk berlibur ke onsen.",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 作文",
+    "badge": "Bab 31 · Kosakata 作文[さくぶん]",
     "prompt": "夏休[なつやす]みの 思[おも]い出[で]に ついて 日本語[にほんご]で ＿＿＿＿を 書[か]きました。",
     "promptRomaji": "Natsuyasumi no omoide ni tsuite Nihongo de ____ o kakimashita.",
     "sub": "Pilih kata benda Bab 31 yang berarti karangan atau esai.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "作文[さくぶん] berarti karangan atau esai tertulis dan sering dipasangkan dengan 書[か]きます.",
-    "quickAnswer": "作文 (さくぶん) = karangan/esai yang ditulis (作文を書きます).",
+    "quickAnswer": "作文[さくぶん] (さくぶん) = karangan/esai yang ditulis (作文[さくぶん]を書[か]きます).",
     "optionExplains": [
       "Benar! 作文[さくぶん] berarti karangan atau esai, sangat pas dengan 「書[か]きました」 tentang kenangan libur musim panas.",
       "展覧会[てんらんかい] berarti 'pameran', kegiatan melihat karya, bukan sesuatu yang ditulis.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 展覧会",
+    "badge": "Bab 31 · Kosakata 展覧会[てんらんかい]",
     "prompt": "今週[こんしゅう] 市[し]の 美術館[びじゅつかん]で 日本画[にほんが]の ＿＿＿＿が あります。",
     "promptRomaji": "Konshuu shi no bijutsukan de Nihonga no ____ ga arimasu.",
     "sub": "Pilih kata benda yang tepat untuk pameran lukisan di museum seni.",
@@ -433,7 +433,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "展覧会[てんらんかい] berarti pameran (lukisan, foto, karya seni) yang biasanya diadakan di museum atau galeri.",
-    "quickAnswer": "展覧会 (てんらんかい) = pameran seni (lukisan/foto) di museum.",
+    "quickAnswer": "展覧会[てんらんかい] (てんらんかい) = pameran seni (lukisan/foto) di museum.",
     "optionExplains": [
       "お 葬式[そうしき] berarti 'upacara pemakaman', tidak diadakan untuk lukisan Jepang di museum seni.",
       "支店[してん] berarti 'kantor cabang', tidak bermakna acara pameran lukisan.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 結婚式",
+    "badge": "Bab 31 · Kosakata 結婚式[けっこんしき]",
     "prompt": "「結婚式[けっこんしき]」の 意味[いみ]は どれですか。",
     "promptRomaji": "\"Kekkonshiki\" no imi wa dore desu ka.",
     "sub": "Pilih arti yang tepat untuk kosakata Bab 31 ini.",
@@ -473,7 +473,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "結婚式[けっこんしき] terdiri dari 結婚[けっこん] (menikah) dan 式[しき] (upacara), sehingga berarti upacara pernikahan.",
-    "quickAnswer": "結婚式 (けっこんしき) = upacara pernikahan (結婚 menikah + 式 upacara).",
+    "quickAnswer": "結婚式[けっこんしき] (けっこんしき) = upacara pernikahan (結婚[けっこん] menikah + 式[しき] upacara).",
     "optionExplains": [
       "Upacara pemakaman dalam bahasa Jepang adalah お 葬式[そうしき], bukan 結婚式[けっこんしき].",
       "Upacara kelulusan adalah 卒業式[そつぎょうしき], berbeda kanjinya dengan 結婚[けっこん].",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata お葬式",
+    "badge": "Bab 31 · Kosakata お葬式[そうしき]",
     "prompt": "昨日[きのう] 社長[しゃちょう]の お 父[とう]さんの ＿＿＿＿が ありました。",
     "promptRomaji": "Kinou shachou no otousan no ____ ga arimashita.",
     "sub": "Pilih kata benda Bab 31 yang berarti upacara pemakaman.",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "お 葬式[そうしき] berarti upacara pemakaman. Awalan お dipakai sebagai bentuk kesopanan yang lazim dalam percakapan.",
-    "quickAnswer": "お葬式 (おそうしき) = upacara pemakaman.",
+    "quickAnswer": "お葬式[そうしき] (おそうしき) = upacara pemakaman.",
     "optionExplains": [
       "展覧会[てんらんかい] berarti 'pameran seni', tidak sesuai dengan konteks ayah direktur yang wafat.",
       "Benar! お 葬式[そうしき] berarti upacara pemakaman (awalan お memberi nuansa sopan).",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 式",
+    "badge": "Bab 31 · Kosakata 式[しき]",
     "prompt": "朝[あさ] 9時[くじ]から 体育館[たいいくかん]で 入学[にゅうがく]の ＿＿＿＿が 始[はじ]まります。",
     "promptRomaji": "Asa ku-ji kara taiikukan de nyuugaku no ____ ga hajimarimasu.",
     "sub": "Pilih kata benda yang berarti upacara atau seremoni.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "式[しき] berarti upacara atau seremoni resmi, seperti 入学[にゅうがく]の 式[しき] (upacara penerimaan siswa baru).",
-    "quickAnswer": "式 (しき) = upacara/seremoni, misalnya 入学の式.",
+    "quickAnswer": "式[しき] (しき) = upacara/seremoni, misalnya 入学[にゅうがく]の式[しき].",
     "optionExplains": [
       "Benar! 式[しき] berarti upacara resmi (入学[にゅうがく]の 式[しき] = upacara masuk sekolah di gimnasium).",
       "村[むら] berarti 'desa', tidak bisa 'dimulai' di gimnasium pukul 9 pagi.",
@@ -569,10 +569,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 本社",
+    "badge": "Bab 31 · Kosakata 本社[ほんしゃ]",
     "prompt": "「本社[ほんしゃ]」と 反対[はんたい]の 意味[いみ]の ことばは どれですか。",
     "promptRomaji": "\"Honsha\" to hantai no imi no kotoba wa dore desu ka.",
-    "sub": "Pilih antonim dari 本社 (kantor pusat).",
+    "sub": "Pilih antonim dari 本社[ほんしゃ] (kantor pusat).",
     "options": [
       {
         "jp": "大学院[だいがくいん]",
@@ -593,7 +593,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "本社[ほんしゃ] berarti kantor pusat perusahaan, sedangkan lawannya adalah 支店[してん] yang berarti kantor cabang.",
-    "quickAnswer": "Antonim 本社 (kantor pusat) adalah 支店 (kantor cabang).",
+    "quickAnswer": "Antonim 本社[ほんしゃ] (kantor pusat) adalah 支店[してん] (kantor cabang).",
     "optionExplains": [
       "大学院[だいがくいん] berarti 'sekolah pascasarjana', bukan lawan kata kantor pusat perusahaan.",
       "映画館[えいがかん] berarti 'bioskop', tidak berlawanan makna dengan 本社[ほんしゃ].",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 支店",
+    "badge": "Bab 31 · Kosakata 支店[してん]",
     "prompt": "わたしの 会社[かいしゃ]は 東京[とうきょう]に 本社[ほんしゃ]が あって、福岡[ふくおか]に ＿＿＿＿が あります。",
     "promptRomaji": "Watashi no kaisha wa Toukyou ni honsha ga atte, Fukuoka ni ____ ga arimasu.",
     "sub": "Pilih kata benda untuk kantor cabang di daerah.",
@@ -633,7 +633,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "支店[してん] adalah kantor cabang sebuah perusahaan atau bank di luar kantor pusat (本社[ほんしゃ]).",
-    "quickAnswer": "支店 (してん) = kantor cabang di daerah di luar 本社 (kantor pusat).",
+    "quickAnswer": "支店[してん] (してん) = kantor cabang di daerah di luar 本社[ほんしゃ] (kantor pusat).",
     "optionExplains": [
       "温泉[おんせん] berarti 'pemandian air panas', bukan unit kantor perusahaan di Fukuoka.",
       "作文[さくぶん] berarti 'karangan/esai', tidak sesuai untuk fasilitas kantor perusahaan.",
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 教会",
+    "badge": "Bab 31 · Kosakata 教会[きょうかい]",
     "prompt": "あの 白[しろ]い 建物[たてもの]は 100年[ひゃくねん] 前[まえ]に 建[た]てられた ＿＿＿＿です。",
     "promptRomaji": "Ano shiroi tatemono wa hyaku-nen mae ni taterareta ____ desu.",
     "sub": "Pilih kosakata tempat ibadah Bab 31.",
@@ -673,7 +673,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "教会[きょうかい] berarti gereja, salah satu kata benda tempat pada Bab 31.",
-    "quickAnswer": "教会 (きょうかい) = gereja (bangunan putih yang dibangun 100 tahun lalu).",
+    "quickAnswer": "教会[きょうかい] (きょうかい) = gereja (bangunan putih yang dibangun 100 tahun lalu).",
     "optionExplains": [
       "都会[とかい] berarti 'kota besar', bukan sebuah bangunan putih tunggal yang dibangun 100 tahun lalu.",
       "Benar! 教会[きょうかい] berarti gereja, cocok dengan gambaran bangunan putih berusia 100 tahun.",
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 大学院",
+    "badge": "Bab 31 · Kosakata 大学院[だいがくいん]",
     "prompt": "大学[だいがく]を 卒業[そつぎょう]したら、もっと 研究[けんきゅう]するために ＿＿＿＿へ 進[すす]む つもりです。",
     "promptRomaji": "Daigaku o sotsugyou shitara, motto kenkyuu suru tame ni ____ e susumu tsumori desu.",
     "sub": "Pilih lembaga pendidikan lanjutan setelah lulus S1.",
@@ -713,7 +713,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "大学院[だいがくいん] berarti sekolah pascasarjana (program S2/S3) untuk melanjutkan penelitian setelah lulus dari 大学[だいがく].",
-    "quickAnswer": "大学院 (だいがくいん) = sekolah pascasarjana (S2/S3) setelah lulus 大学.",
+    "quickAnswer": "大学院[だいがくいん] (だいがくいん) = sekolah pascasarjana (S2/S3) setelah lulus 大学[だいがく].",
     "optionExplains": [
       "Benar! 大学院[だいがくいん] adalah program pascasarjana untuk melakukan penelitian lanjutan setelah lulus S1.",
       "動物園[どうぶつえん] berarti 'kebun binatang', bukan jenjang pendidikan riset setelah universitas.",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 動物園",
+    "badge": "Bab 31 · Kosakata 動物園[どうぶつえん]",
     "prompt": "日曜日[にちようび]に パンダや ゾウを 見[み]に 上野[うえの]の ＿＿＿＿へ 行[い]きます。",
     "promptRomaji": "Nichiyoubi ni panda ya zou o mi ni Ueno no ____ e ikimasu.",
     "sub": "Pilih tempat yang tepat untuk melihat panda dan gajah.",
@@ -753,7 +753,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "動物園[どうぶつえん] berarti kebun binatang, gabungan 動物[どうぶつ] (hewan) dan 園[えん] (taman).",
-    "quickAnswer": "動物園 (どうぶつえん) = kebun binatang (tempat melihat panda dan gajah).",
+    "quickAnswer": "動物園[どうぶつえん] (どうぶつえん) = kebun binatang (tempat melihat panda dan gajah).",
     "optionExplains": [
       "展覧会[てんらんかい] adalah 'pameran seni', bukan tempat melihat panda dan gajah hidup.",
       "本社[ほんしゃ] adalah 'kantor pusat perusahaan', bukan tempat wisata satwa di Ueno.",
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 温泉",
+    "badge": "Bab 31 · Kosakata 温泉[おんせん]",
     "prompt": "寒[さむ]い 冬[ふゆ]は ＿＿＿＿に ゆっくり 入[はい]ると、体[からだ]が 温[あたた]まりますね。",
     "promptRomaji": "Samui fuyu wa ____ ni yukkuri hairu to, karada ga atatamarimasu ne.",
     "sub": "Pilih kosakata pemandian air panas alami di Bab 31.",
@@ -793,7 +793,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "温泉[おんせん] berarti sumber atau pemandian air panas alami yang sangat populer di Jepang.",
-    "quickAnswer": "温泉 (おんせん) = pemandian air panas alami yang menghangatkan tubuh.",
+    "quickAnswer": "温泉[おんせん] (おんせん) = pemandian air panas alami yang menghangatkan tubuh.",
     "optionExplains": [
       "作文[さくぶん] berarti 'karangan', tidak bisa dimasuki untuk menghangatkan tubuh saat musim dingin.",
       "インターネット berarti 'internet', bukan tempat berendam air panas.",
@@ -809,7 +809,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata お客さん",
+    "badge": "Bab 31 · Kosakata お客[きゃく]さん",
     "prompt": "今日[きょう]の 午後[ごご] 3時[さんじ]ごろ、会社[かいしゃ]に 大事[だいじ]な ＿＿＿＿が いらっしゃいます。",
     "promptRomaji": "Kyou no gogo san-ji goro, kaisha ni daiji na ____ ga irasshaimasu.",
     "sub": "Pilih kata benda untuk tamu atau pelanggan yang berkunjung.",
@@ -833,7 +833,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "お 客[きゃく]さん berarti tamu atau pelanggan. Dalam situasi bisnis maupun di rumah, kata ini dipakai dengan sopan.",
-    "quickAnswer": "お客さん (おきゃくさん) = tamu atau pelanggan (cocok dengan いらっしゃいます).",
+    "quickAnswer": "お客[きゃく]さん (おきゃくさん) = tamu atau pelanggan (cocok dengan いらっしゃいます).",
     "optionExplains": [
       "お 葬式[そうしき] adalah acara pemakaman, tidak memakai verba hormat いらっしゃいます untuk orang datang.",
       "Benar! お 客[きゃく]さん berarti tamu/pelanggan penting yang berkunjung ke perusahaan pukul 3 sore.",
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata ～の方",
+    "badge": "Bab 31 · Kosakata ～の方[ほう]",
     "prompt": "田中[たなか]さんは さっき 駅[えき]の 東口[ひがしぐち]＿＿＿＿ 歩[ある]いて 行[い]きましたよ。",
     "promptRomaji": "Tanaka-san wa sakki eki no higashiguchi ____ aruite ikimashita yo.",
     "sub": "Pilih ungkapan arah Bab 31 yang berarti 'ke arah ~'.",
@@ -913,7 +913,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "「N の 方[ほう]へ」 menunjukkan arah atau kawasan sebelah N secara umum, misalnya 「駅[えき]の 方[ほう]へ」 (ke arah stasiun).",
-    "quickAnswer": "「Nの方へ」 = ke arah N (駅の東口の方へ = ke arah pintu timur stasiun).",
+    "quickAnswer": "「Nの方[ほう]へ」 = ke arah N (駅[えき]の東口[ひがしぐち]の方[ほう]へ = ke arah pintu timur stasiun).",
     "optionExplains": [
       "の 連休[れんきゅう]へ berarti 'ke liburan panjang', tidak bermakna penunjuk arah jalan.",
       "の 支店[してん]へ berarti 'ke kantor cabang', tidak nyambung setelah 東口[ひがしぐち] (pintu timur stasiun).",
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 残ります",
+    "badge": "Bab 31 · Kosakata 残[のこ]ります",
     "prompt": "夏休[なつやす]みに 国[くに]へ 帰[かえ]らないで、日本[にほん]に ＿＿＿＿ つもりです。",
     "promptRomaji": "Natsuyasumi ni kuni e kaeranaide, Nihon ni ____ tsumori desu.",
     "sub": "Pilih kata kerja Bab 31 yang berarti tinggal atau tetap berada di suatu tempat.",
@@ -993,7 +993,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "残[のこ]ります (Golongan I) berarti tinggal (tidak ikut pergi) atau tersisa, seperti 「東京[とうきょう]に 残[のこ]ります」.",
-    "quickAnswer": "「日本に残るつもりです」: 残ります = tinggal/tetap berada (tidak pulang).",
+    "quickAnswer": "「日本[にほん]に残[のこ]るつもりです」: 残[のこ]ります = tinggal/tetap berada (tidak pulang).",
     "optionExplains": [
       "集[あつ]まる berarti 'berkumpul', memerlukan subjek jamak dan bukan berarti tetap tinggal di Jepang.",
       "Benar! 残[のこ]る (bentuk kamus 残[のこ]ります) berarti tetap tinggal di Jepang selama liburan tanpa pulang ke negara asal.",
@@ -1009,7 +1009,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 月に～",
+    "badge": "Bab 31 · Kosakata 月[つき]に～",
     "prompt": "健康[けんこう]の ために、＿＿＿＿ 4回[よんかい]ぐらい プールで 泳[およ]いでいます。",
     "promptRomaji": "Kenkou no tame ni, ____ yon-kai gurai puuru de oyoide imasu.",
     "sub": "Pilih partikel yang tepat untuk menyatakan frekuensi per bulan.",
@@ -1033,7 +1033,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "Untuk menyatakan frekuensi dalam satu periode waktu, digunakan pola 「月[つき]に ～回[かい]」 dengan partikel に.",
-    "quickAnswer": "Pola frekuensi: 「Periode + に + Jumlah + 回」 → 月に 4回.",
+    "quickAnswer": "Pola frekuensi: 「Periode + に + Jumlah + 回[まわ]」 → 月[つき]に 4回[まわ].",
     "optionExplains": [
       "Benar! Partikel に wajib dipakai setelah satuan waktu untuk menyatakan frekuensi per periode: 「月[つき]に 4回[よんかい]」.",
       "Partikel で menyatakan tempat atau cara, bukan penanda frekuensi dalam periode waktu.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 普通の",
+    "badge": "Bab 31 · Kosakata 普通[ふつう]の",
     "prompt": "この 電車[でんしゃ]は 特急[とっきゅう]ではなく、＿＿＿＿ 電車[でんしゃ]だから、どの 駅[えき]にも 止[と]まります。",
     "promptRomaji": "Kono densha wa tokkyuu dewa naku, ____ densha dakara, dono eki ni mo tomarimasu.",
     "sub": "Pilih kata yang berarti 'biasa / normal' untuk menerangkan kata benda.",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "普通[ふつう]の dipakai sebelum kata benda untuk menyatakan hal yang biasa atau standar, misalnya 普通[ふつう]の 電車[でんしゃ] (kereta biasa/lokal).",
-    "quickAnswer": "普通の (ふつうの) + KB = biasa/lokal (bukan kereta ekspres 特急).",
+    "quickAnswer": "普通[ふつう]の (ふつうの) + KB = biasa/lokal (bukan kereta ekspres 特急[とっきゅう]).",
     "optionExplains": [
       "嫌[いや]な berarti 'tidak disukai/menyebalkan', bukan lawan kata kereta ekspres 特急[とっきゅう].",
       "美[うつく]しい berarti 'indah', tidak menjelaskan jenis kereta yang berhenti di semua stasiun.",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "インターネット (internet) muncul dalam daftar kosakata Bab 31. Pada Edisi 2, percakapan utamanya diubah ke rencana belajar memasak, namun kata ini tetap dipelajari.",
-    "quickAnswer": "インターネットで調べます = mencari informasi tempat & tarif lewat internet.",
+    "quickAnswer": "インターネットで調[しら]べます = mencari informasi tempat & tarif lewat internet.",
     "optionExplains": [
       "温泉[おんせん] berarti 'pemandian air panas', bukan alat untuk mencari info hotel.",
       "連休[れんきゅう] berarti 'libur panjang', bukan media pencari lokasi dan tarif hotel.",
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 都会・村",
+    "badge": "Bab 31 · Kosakata 都会[とかい]・村[むら]",
     "prompt": "高[たか]い ビルや 店[みせ]が 多[おお]い にぎやかな 町[まち]を 日本語[にほんご]で ＿＿＿＿と 言[い]います。",
     "promptRomaji": "Takai biru ya mise ga ooi nigiyaka na machi o Nihongo de ____ to iimasu.",
     "sub": "Pilih kata benda Bab 31 yang berarti kota besar / perkotaan.",
@@ -1153,7 +1153,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "都会[とかい] berarti kota besar atau daerah perkotaan yang ramai, berlawanan nuansanya dengan 村[むら] (desa kecil).",
-    "quickAnswer": "都会 (とかい) = kota besar/perkotaan yang ramai dan banyak gedung tinggi.",
+    "quickAnswer": "都会[とかい] (とかい) = kota besar/perkotaan yang ramai dan banyak gedung tinggi.",
     "optionExplains": [
       "村[むら] berarti 'desa kecil', kebalikan dari kota ramai ber-gedung tinggi.",
       "Benar! 都会[とかい] berarti daerah perkotaan/kota besar yang ramai dengan gedung tinggi dan toko.",
@@ -1169,7 +1169,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 映画館",
+    "badge": "Bab 31 · Kosakata 映画館[えいがかん]",
     "prompt": "今度[こんど]の 日曜日[にちようび]、駅前[えきまえ]の 新[あたら]しい ＿＿＿＿で アニメを 見[み]ようと 思[おも]っています。",
     "promptRomaji": "Kondo no nichiyoubi, ekimae no atarashii ____ de anime o miyou to omotte imasu.",
     "sub": "Pilih kata benda tempat untuk menonton film di layar lebar.",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "映画館[えいがかん] berarti gedung bioskop, tempat menayangkan film.",
-    "quickAnswer": "映画館 (えいがかん) = gedung bioskop (tempat menonton anime).",
+    "quickAnswer": "映画館[えいがかん] (えいがかん) = gedung bioskop (tempat menonton anime).",
     "optionExplains": [
       "Benar! 映画館[えいがかん] adalah gedung bioskop di depan stasiun, tempat yang tepat untuk menonton film anime.",
       "動物園[どうぶつえん] berarti 'kebun binatang', bukan tempat memutar film anime.",
@@ -1209,7 +1209,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 嫌な",
+    "badge": "Bab 31 · Kosakata 嫌[いや]な",
     "prompt": "わたしは うそを つく ＿＿＿＿ 人[ひと]とは 友[とも]だちに なりたくありません。",
     "promptRomaji": "Watashi wa uso o tsuku ____ hito to wa tomodachi ni naritaku arimasen.",
     "sub": "Pilih kata sifat-な Bab 31 yang berarti tidak disukai / menyebalkan.",
@@ -1233,7 +1233,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "嫌[いや]［な］ adalah kata sifat-な yang berarti tidak suka atau tidak menyenangkan. Saat menerangkan kata benda menjadi 嫌[いや]な 人[ひと].",
-    "quickAnswer": "嫌な (いやな) + KB = yang menyebalkan/tidak disukai (kata sifat-な).",
+    "quickAnswer": "嫌[いや]な (いやな) + KB = yang menyebalkan/tidak disukai (kata sifat-な).",
     "optionExplains": [
       "普通[ふつう]の berarti 'biasa', tidak cocok dengan konteks orang pembohong yang tidak ingin dijadikan teman.",
       "自由[じゆう]な berarti 'bebas', bernuansa positif/netral dan tidak tepat menggambarkan pembohong.",
@@ -1249,7 +1249,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 閉じます",
+    "badge": "Bab 31 · Kosakata 閉[と]じます",
     "prompt": "疲[つか]れたときは 少[すこ]し 目[め]を ＿＿＿＿、静[しず]かな 音楽[おんがく]を 聴[き]くのが いいですよ。",
     "promptRomaji": "Tsukareta toki wa sukoshi me o ____, shizuka na ongaku o kiku no ga ii desu yo.",
     "sub": "Pilih kata kerja Bab 31 yang berarti memejamkan atau menutup mata.",
@@ -1273,7 +1273,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "閉[と]じます (Golongan II) dipakai untuk menutup mata (目[め]を 閉[と]じます) atau menutup buku.",
-    "quickAnswer": "目を閉じる (めをとじる) = memejamkan/menutup mata (Golongan II → 閉じて).",
+    "quickAnswer": "目[め]を閉[と]じる (めをとじる) = memejamkan/menutup mata (Golongan II → 閉[と]じて).",
     "optionExplains": [
       "残[のこ]って berasal dari 残[のこ]ります ('tinggal/tersisa'), tidak berkolokasi dengan 目[め]を.",
       "集[あつ]まって berasal dari 集[あつ]まります ('berkumpul'), tidak cocok dengan objek 目[め]を.",
@@ -1289,7 +1289,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 子どもたち・自由に",
+    "badge": "Bab 31 · Kosakata 子[こ]どもたち・自由[じゆう]に",
     "prompt": "広[ひろ]い 公園[こうえん]の 青[あお]い 空[そら]の 下[した]で、子[こ]どもたちが ＿＿＿＿ 遊[あそ]んでいます。",
     "promptRomaji": "Hiroi kouen no aoi sora no shita de, kodomotachi ga ____ asonde imasu.",
     "sub": "Pilih kata keterangan yang berarti 'dengan bebas / leluasa'.",
@@ -1313,7 +1313,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "自由[じゆう]に berasal dari kata sifat-な 自由[じゆう] dan berfungsi sebagai kata keterangan yang berarti 'dengan bebas'. 空[そら] berarti langit, dan 子[こ]どもたち berarti anak-anak.",
-    "quickAnswer": "自由に (じゆうに) = dengan bebas/leluasa (kata sifat-な + に → adverbia).",
+    "quickAnswer": "自由[じゆう]に (じゆうに) = dengan bebas/leluasa (kata sifat-な + に → adverbia).",
     "optionExplains": [
       "普通[ふつう]に berarti 'secara biasa', kurang menggambarkan keceriaan anak bermain di taman luas.",
       "Benar! 自由[じゆう]に adalah bentuk keterangan dari 自由[じゆう]な yang berarti 'bermain dengan bebas/leluasa'.",
@@ -1329,7 +1329,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 世界中・集まります",
+    "badge": "Bab 31 · Kosakata 世界中[せかいじゅう]・集[あつ]まります",
     "prompt": "この 国際会議[こくさいかいぎ]には、世界中[せかいじゅう]から たくさんの 研究者[けんきゅうしゃ]が ＿＿＿＿。",
     "promptRomaji": "Kono kokusaikaigi ni wa, sekaijuu kara takusan no kenkyuusha ga ____.",
     "sub": "Pilih kata kerja intransitif yang berarti 'berkumpul'.",
@@ -1353,7 +1353,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "集[あつ]まります (Golongan I, intransitif) berarti berkumpul, sehingga subjeknya memakai が. 世界中[せかいじゅう] berarti di seluruh dunia.",
-    "quickAnswer": "「研究者が集まります」: 集まります (intransitif) = berkumpul dengan partikel が.",
+    "quickAnswer": "「研究者[けんきゅうしゃ]が集[あつ]まります」: 集[あつ]まります (intransitif) = berkumpul dengan partikel が.",
     "optionExplains": [
       "Benar! 集[あつ]まります adalah intransitif ('berkumpul'), cocok dengan subjek 研究者[けんきゅうしゃ]が dari seluruh dunia.",
       "残[のこ]ります berarti 'tinggal/tersisa', tidak sesuai dengan datangnya peneliti dari seluruh dunia ke konferensi.",
@@ -1369,7 +1369,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kosakata 自然・気がつきます",
+    "badge": "Bab 31 · Kosakata 自然[しぜん]・気[き]がつきます",
     "prompt": "静[しず]かな 村[むら]へ 行[い]って、初[はじ]めて 美[うつく]しい 自然[しぜん]の 素晴[すば]らしさに ＿＿＿＿。",
     "promptRomaji": "Shizuka na mura e itte, hajimete utsukushii shizen no subarashisa ni ____.",
     "sub": "Pilih ungkapan Bab 31 yang berarti 'menyadari / tersadar akan ~'.",
@@ -1393,11 +1393,11 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "「N に 気[き]が つきます」 berarti menyadari atau tersadar akan sesuatu (seperti keindahan alam = 美[うつく]しい 自然[しぜん]の 素晴[すば]らしさ). Jangan tertukar dengan 気[き]を つけます (berhati-hati).",
-    "quickAnswer": "「Nに気がつきます」 = menyadari/tersadar akan N (bukan 気をつけます).",
+    "quickAnswer": "「Nに気[き]がつきます」 = menyadari/tersadar akan N (bukan 気[き]をつけます).",
     "optionExplains": [
       "気[き]を つけました berarti 'berhati-hati' dan memakai partikel に untuk objek kewaspadaan (seperti mobil), bukan menyadari keindahan alam.",
       "気[き]に なりました berarti 'menjadi kepikiran/khawatir' atau 'ingin tahu', tidak tepat untuk tersadar akan indahnya alam.",
-      "気[き]に 入[い]りました berarti 'menyukai/cocok di hati' dan berpartikel が (～が 気に入りました), bukan に.",
+      "気[き]に 入[い]りました berarti 'menyukai/cocok di hati' dan berpartikel が (～が 気[き]に入[はい]りました), bukan に.",
       "Benar! 「N に 気[き]が つきました」 berarti 'baru menyadari/tersadar akan (keindahan alam yang luar biasa)'."
     ]
   },
@@ -1409,10 +1409,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "「書[か]きます」の 意向形[いこうけい]（bentuk maksud）は どれですか。",
     "promptRomaji": "\"Kakimasu\" no ikoukei wa dore desu ka.",
-    "sub": "Ubah kata kerja Golongan I ke Bentuk Maksud (意向形).",
+    "sub": "Ubah kata kerja Golongan I ke Bentuk Maksud (意向形[いこうけい]).",
     "options": [
       {
         "jp": "書[か]けよう",
@@ -1433,7 +1433,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Pada kata kerja Golongan I, bunyi vokal -i sebelum ます diubah menjadi deret -o lalu ditambah う: き → こう, sehingga 書[か]きます menjadi 書[か]こう.",
-    "quickAnswer": "書きます (Gol. I, き) → 書こう (vokal -i ke -o + う).",
+    "quickAnswer": "書[か]きます (Gol. I, き) → 書[か]こう (vokal -i ke -o + う).",
     "optionExplains": [
       "書[か]けよう salah karena memakai vokal -e + よう (pola potensial/salah konjugasi Golongan II).",
       "書[か]くよう bukan Bentuk Maksud; Bentuk Kamus + よう menyatakan tujuan/upaya ('agar menulis').",
@@ -1449,7 +1449,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "仕事[しごと]が 終[お]わったから、カフェで コーヒーを ＿＿＿＿。",
     "promptRomaji": "Shigoto ga owatta kara, kafe de koohii o ____.",
     "sub": "Lengkapi ajakan santai yang setara dengan 「飲[の]みましょう」.",
@@ -1473,7 +1473,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "飲[の]みます adalah Golongan I berakhiran み, sehingga み berubah menjadi も + う → 飲[の]もう (bentuk santai dari 飲[の]みましょう).",
-    "quickAnswer": "飲みます (Gol. I, み) → 飲もう (み → も + う).",
+    "quickAnswer": "飲[の]みます (Gol. I, み) → 飲[の]もう (み → も + う).",
     "optionExplains": [
       "Benar! 飲[の]みます adalah Golongan I berakhiran み, sehingga berubah menjadi も + う → 飲[の]もう.",
       "飲[の]みよう salah menempelkan よう pada stem bentuk ます; pola itu hanya untuk Golongan II.",
@@ -1489,7 +1489,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "「買[か]います」の 意向形[いこうけい]として 正[ただ]しいのは どれですか。",
     "promptRomaji": "\"Kaimasu\" no ikoukei toshite tadashii no wa dore desu ka.",
     "sub": "Perhatikan perubahan bunyi い → お pada Golongan I!",
@@ -1513,7 +1513,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Pada kata kerja Golongan I berakhiran い seperti 買[か]います, bunyi い berubah menjadi お lalu ditambah う: 買[か]います → 買[か]おう.",
-    "quickAnswer": "買います (Gol. I, い) → 買おう (い → お + う).",
+    "quickAnswer": "買[か]います (Gol. I, い) → 買[か]おう (い → お + う).",
     "optionExplains": [
       "買[か]よう salah karena menghilangkan bunyi い tanpa mengubahnya ke お.",
       "Benar! Pada Golongan I berakhiran い (買[か]います), bunyi い berubah menjadi お + う → 買[か]おう.",
@@ -1529,7 +1529,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "「話[はな]します」の 意向形[いこうけい]は どれですか。",
     "promptRomaji": "\"Hanashimasu\" no ikoukei wa dore desu ka.",
     "sub": "Hati-hati membedakan Golongan I (-します) dengan Golongan III (します)!",
@@ -1553,7 +1553,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "話[はな]します adalah kata kerja Golongan I (bukan kata kerja します Golongan III), sehingga し berubah menjadi そ + う → 話[はな]そう.",
-    "quickAnswer": "話します (Gol. I, し) → 話そう (し → そ + う, bukan しよう).",
+    "quickAnswer": "話[はな]します (Gol. I, し) → 話[はな]そう (し → そ + う, bukan しよう).",
     "optionExplains": [
       "話[はな]しよう salah mengira 話[はな]します sebagai Golongan III (～します); padahal ini Golongan I.",
       "話[はな]せよう memakai vokal -e (せ), bukan perubahan ke deret -o yang benar.",
@@ -1569,10 +1569,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
-    "prompt": "電車[でんしゃ]が 遅[おそ]れているから、ここで もう 少[すこ]し ＿＿＿＿。",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
+    "prompt": "電車[でんしゃ]が 遅[おく]れているから、ここで もう 少[すこ]し ＿＿＿＿。",
     "promptRomaji": "Densha ga okurete iru kara, koko de mou sukoshi ____.",
-    "sub": "Pilih Bentuk Maksud (意向形) dari 待[ま]ちます.",
+    "sub": "Pilih Bentuk Maksud (意向形[いこうけい]) dari 待[ま]ちます.",
     "options": [
       {
         "jp": "待[ま]とう",
@@ -1593,7 +1593,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "待[ま]ちます (Golongan I) berakhiran ち. Dalam deret た・ち・つ・て・と, bunyi ち berubah menjadi と + う → 待[ま]とう.",
-    "quickAnswer": "待ちます (Gol. I, ち) → 待とう (ち → と + う).",
+    "quickAnswer": "待[ま]ちます (Gol. I, ち) → 待[ま]とう (ち → と + う).",
     "optionExplains": [
       "Benar! 待[ま]ちます adalah Golongan I berakhiran ち, sehingga ち berubah menjadi と + う → 待[ま]とう.",
       "待[ま]ちよう salah menempelkan よう pada stem ち (cara Golongan II).",
@@ -1609,7 +1609,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "時間[じかん]が ないから、駅[えき]まで ＿＿＿＿。",
     "promptRomaji": "Jikan ga nai kara, eki made ____.",
     "sub": "Pilih Bentuk Maksud dari 急[いそ]ぎます (bergesa-gesa).",
@@ -1633,7 +1633,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "急[いそ]ぎます adalah Golongan I berakhiran ぎ, sehingga ぎ berubah menjadi ご + う → 急[いそ]ごう.",
-    "quickAnswer": "急ぎます (Gol. I, ぎ) → 急ごう (ぎ → ご + う).",
+    "quickAnswer": "急[いそ]ぎます (Gol. I, ぎ) → 急[いそ]ごう (ぎ → ご + う).",
     "optionExplains": [
       "急[いそ]ぎよう salah karena menempelkan よう ke stem ぎ tanpa mengubah ke deret -o.",
       "急[いそ]ぐよう adalah bentuk kamus + よう, bukan konjugasi Bentuk Maksud.",
@@ -1649,7 +1649,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "もう 暗[くら]くなったね。そろそろ うちへ ＿＿＿＿。",
     "promptRomaji": "Mou kuraku natta ne. Sorosoro uchi e ____.",
     "sub": "Pilih Bentuk Maksud dari 帰[かえ]ります (Golongan I).",
@@ -1673,7 +1673,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Meskipun berakhiran -ります, 帰[かえ]ります adalah pengecualian Golongan I, sehingga bentuk maksudnya adalah 帰[かえ]ろう (bukan 帰[かえ]よう).",
-    "quickAnswer": "帰ります (pengecualian Gol. I, り) → 帰ろう (り → ろ + う).",
+    "quickAnswer": "帰[かえ]ります (pengecualian Gol. I, り) → 帰[かえ]ろう (り → ろ + う).",
     "optionExplains": [
       "帰[かえ]よう salah mengira 帰[かえ]ります sebagai Golongan II; akhiran -ります pada kata ini termasuk Golongan I.",
       "Benar! 帰[かえ]ります adalah pengecualian Golongan I, sehingga り berubah menjadi ろ + う → 帰[かえ]ろう.",
@@ -1689,7 +1689,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "おなかが すいたね。あそこの レストランで ラーメンを ＿＿＿＿。",
     "promptRomaji": "Onaka ga suita ne. Asoko no resutoran de raamen o ____.",
     "sub": "Pilih Bentuk Maksud dari 食[た]べます (Golongan II).",
@@ -1713,7 +1713,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "Untuk kata kerja Golongan II, cukup buang ます dan tambahkan よう: 食[た]べます → 食[た]べよう.",
-    "quickAnswer": "食べます (Gol. II) → 食べよう (buang ます + よう).",
+    "quickAnswer": "食[た]べます (Gol. II) → 食[た]べよう (buang ます + よう).",
     "optionExplains": [
       "食[た]ぼう salah mengonjugasikan kata kerja Golongan II dengan aturan Golongan I.",
       "食[た]べろう salah menambahkan ろう; akhiran -ろう hanya muncul pada Golongan I berakhiran り.",
@@ -1729,7 +1729,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "今度[こんど]の 土曜日[どようび]、いっしょに 動物園[どうぶつえん]の パンダを ＿＿＿＿。",
     "promptRomaji": "Kondo no doyoubi, issho ni doubutsuen no panda o ____.",
     "sub": "Pilih Bentuk Maksud dari 見[み]ます (Golongan II).",
@@ -1753,7 +1753,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "見[み]ます adalah kata kerja Golongan II, sehingga ます diganti menjadi よう → 見[み]よう.",
-    "quickAnswer": "見ます (Gol. II) → 見よう (buang ます + よう).",
+    "quickAnswer": "見[み]ます (Gol. II) → 見[み]よう (buang ます + よう).",
     "optionExplains": [
       "Benar! 見[み]ます termasuk Golongan II (khusus 1 suku kata), sehingga Bentuk Maksudnya 見[み]よう.",
       "見[み]ろう salah menambahkan ろう karena 見[み]ます bukan Golongan I berakhiran り.",
@@ -1769,7 +1769,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "「続[つづ]けます」の 意向形[いこうけい]は どれですか。",
     "promptRomaji": "\"Tsuzukemasu\" no ikoukei wa dore desu ka.",
     "sub": "Perhatikan golongan kata kerja 続[つづ]けます.",
@@ -1793,7 +1793,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "続[つづ]けます memiliki vokal -e sebelum ます sehingga termasuk Golongan II: 続[つづ]けます → 続[つづ]けよう.",
-    "quickAnswer": "続けます (Gol. II, vokal -e) → 続けよう (buang ます + よう).",
+    "quickAnswer": "続[つづ]けます (Gol. II, vokal -e) → 続[つづ]けよう (buang ます + よう).",
     "optionExplains": [
       "続[つづ]こう salah menerapkan aturan Golongan I; kata ini memiliki vokal -e (け) sebelum ます (Golongan II).",
       "続[つづ]けろう salah menyisipkan ろ sebelum う pada kata kerja Golongan II.",
@@ -1809,7 +1809,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "来月[らいげつ]の N4 試験[しけん]の ために、今日[きょう]から もっと ＿＿＿＿。",
     "promptRomaji": "Raigetsu no N4 shiken no tame ni, kyou kara motto ____.",
     "sub": "Pilih Bentuk Maksud dari 勉強[べんきょう]します (Golongan III).",
@@ -1833,7 +1833,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Kata kerja Golongan III berakhiran します selalu berubah menjadi しよう: 勉強[べんきょう]します → 勉強[べんきょう]しよう.",
-    "quickAnswer": "勉強します (Gol. III) → 勉強しよう (します → しよう).",
+    "quickAnswer": "勉強[べんきょう]します (Gol. III) → 勉強[べんきょう]しよう (します → しよう).",
     "optionExplains": [
       "勉強[べんきょう]そう salah mengubah します dengan pola Golongan I (し → そ + う).",
       "Benar! Semua kata kerja Golongan III berakhiran します berubah menjadi しよう → 勉強[べんきょう]しよう.",
@@ -1849,10 +1849,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 意向形",
+    "badge": "Bab 31 · Tata Bahasa 意向形[いこうけい]",
     "prompt": "「来[き]ます」の 意向形[いこうけい]として 正[ただ]しいのは どれですか。",
     "promptRomaji": "\"Kimasu\" no ikoukei toshite tadashii no wa dore desu ka.",
-    "sub": "Waspadai perubahan bunyi tak beraturan pada 来ます (Golongan III)!",
+    "sub": "Waspadai perubahan bunyi tak beraturan pada 来[き]ます (Golongan III)!",
     "options": [
       {
         "jp": "来[き]よう",
@@ -1873,9 +1873,9 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "来[き]ます adalah kata kerja tak beraturan Golongan III. Bentuk maksudnya bukan きよう maupun くよう, melainkan 来[こ]よう (koyou).",
-    "quickAnswer": "来ます (Gol. III tak beraturan) → 来よう (こよう, bukan きよう).",
+    "quickAnswer": "来[き]ます (Gol. III tak beraturan) → 来[こ]よう (こよう, bukan きよう).",
     "optionExplains": [
-      "来[き]よう salah membaca kanji 来 dengan き; bunyinya berubah menjadi こ pada Bentuk Maksud.",
+      "来[き]よう salah membaca kanji 来[き] dengan き; bunyinya berubah menjadi こ pada Bentuk Maksud.",
       "来[く]よう salah memakai vokal く (yang hanya dipakai pada bentuk kamus 来[く]る).",
       "来[こ]ろう salah menyisipkan ろ; konjugasi yang benar langsung こ + よう.",
       "Benar! 来[き]ます (Golongan III) berubah bunyi secara tak beraturan menjadi 来[こ]よう (koyou)."
@@ -1889,10 +1889,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "来年[らいねん] 東京[とうきょう]の 大学院[だいがくいん]へ ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Rainen Toukyou no daigakuin e ____ to omotte imasu.",
-    "sub": "Lengkapi pola rencana yang sudah dipikirkan (V-意向形 + と思っています).",
+    "sub": "Lengkapi pola rencana yang sudah dipikirkan (V-意向形[いこうけい] + と思[おも]っています).",
     "options": [
       {
         "jp": "行[い]く",
@@ -1912,11 +1912,11 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 1,
-    "explain": "Pola 「V-意向形 + と 思[おも]っています」 menyatakan niat atau rencana yang sudah dipikirkan pembicara sejak beberapa waktu lalu.",
-    "quickAnswer": "Pola niat yang sudah dipikirkan: V-意向形 + と思っています → 行こう.",
+    "explain": "Pola 「V-意向形[いこうけい] + と 思[おも]っています」 menyatakan niat atau rencana yang sudah dipikirkan pembicara sejak beberapa waktu lalu.",
+    "quickAnswer": "Pola niat yang sudah dipikirkan: V-意向形[いこうけい] + と思[おも]っています → 行[い]こう.",
     "optionExplains": [
       "行[い]く (bentuk kamus) + と 思[おも]っています berarti dugaan bahwa seseorang akan pergi, bukan niat diri sendiri.",
-      "Benar! 「V-意向形 + と 思[おも]っています」 memakai Bentuk Maksud 行[い]こう untuk rencana yang sudah dipikirkan.",
+      "Benar! 「V-意向形[いこうけい] + と 思[おも]っています」 memakai Bentuk Maksud 行[い]こう untuk rencana yang sudah dipikirkan.",
       "行[い]った (bentuk lampau) tidak cocok menyatakan rencana masuk pascasarjana tahun depan.",
       "行[い]き (stem ます) tidak bisa langsung disambung ke と 思[おも]っています."
     ]
@@ -1929,10 +1929,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "夏休[なつやす]みに 北海道[ほっかいどう]の 温泉[おんせん]に ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Natsuyasumi ni Hokkaidou no onsen ni ____ to omotte imasu.",
-    "sub": "Pilih bentuk kata kerja yang tepat sebelum 「と 思っています」.",
+    "sub": "Pilih bentuk kata kerja yang tepat sebelum 「と 思[おも]っています」.",
     "options": [
       {
         "jp": "入[はい]ろう",
@@ -1953,7 +1953,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "入[はい]ります adalah pengecualian Golongan I (sama seperti 帰[かえ]ります), sehingga Bentuk Maksudnya adalah 入[はい]ろう → 「入[はい]ろうと 思[おも]っています」.",
-    "quickAnswer": "入ります (pengecualian Gol. I) → 入ろう + と思っています.",
+    "quickAnswer": "入[はい]ります (pengecualian Gol. I) → 入[はい]ろう + と思[おも]っています.",
     "optionExplains": [
       "Benar! 入[はい]ります adalah pengecualian Golongan I, sehingga Bentuk Maksudnya 入[はい]ろう sebelum と 思[おも]っています.",
       "入[はい]る (bentuk kamus) sebelum と 思[おも]っています bermakna dugaan, bukan niat/rencana.",
@@ -1969,7 +1969,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "来週[らいしゅう]の 展覧会[てんらんかい]に カメラを 持[も]って ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Raishuu no tenrankai ni kamera o motte ____ to omotte imasu.",
     "sub": "Pilih bentuk maksud dari 出[で]かけます (Golongan II).",
@@ -1993,7 +1993,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "出[で]かけます adalah Golongan II, sehingga Bentuk Maksudnya adalah 出[で]かけよう → 「出[で]かけようと 思[おも]っています」.",
-    "quickAnswer": "出かけます (Gol. II) → 出かけよう + と思っています.",
+    "quickAnswer": "出[で]かけます (Gol. II) → 出[で]かけよう + と思[おも]っています.",
     "optionExplains": [
       "出[で]かけろう salah menambahkan ろう pada kata kerja Golongan II.",
       "出[で]かこう salah menerapkan aturan Golongan I pada kata kerja bervokal -e.",
@@ -2009,7 +2009,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "今度[こんど]の 日曜日[にちようび]は どこへも 行[い]かないで、家[いえ]で ゆっくり ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Kondo no nichiyoubi wa doko e mo ikanaide, ie de yukkuri ____ to omotte imasu.",
     "sub": "Lengkapi dengan Bentuk Maksud dari 休[やす]みます.",
@@ -2033,7 +2033,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "休[やす]みます adalah Golongan I berakhiran み, sehingga Bentuk Maksudnya menjadi 休[やす]もう → 「休[やす]もうと 思[おも]っています」.",
-    "quickAnswer": "休みます (Gol. I, み) → 休もう + と思っています.",
+    "quickAnswer": "休[やす]みます (Gol. I, み) → 休[やす]もう + と思[おも]っています.",
     "optionExplains": [
       "休[やす]む (bentuk kamus) menyatakan dugaan, bukan rencana beristirahat di rumah.",
       "休[やす]みよう salah memakai pola Golongan II pada kata kerja Golongan I 休[やす]みます.",
@@ -2049,7 +2049,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "大学[だいがく]を 卒業[そつぎょう]したら、日本[にほん]の 会社[かいしゃ]で 仕事[しごと]を ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Daigaku o sotsugyou shitara, Nihon no kaisha de shigoto o ____ to omotte imasu.",
     "sub": "Pilih Bentuk Maksud dari 見[み]つけます (menemukan).",
@@ -2073,7 +2073,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "見[み]つけます adalah kata kerja Golongan II, sehingga Bentuk Maksudnya adalah 見[み]つけよう.",
-    "quickAnswer": "見つけます (Gol. II) → 見つけよう + と思っています.",
+    "quickAnswer": "見[み]つけます (Gol. II) → 見[み]つけよう + と思[おも]っています.",
     "optionExplains": [
       "見[み]つけろう salah menambahkan ろう pada kata kerja Golongan II.",
       "Benar! 見[み]つけます (Golongan II) menjadi 見[み]つけよう sebelum と 思[おも]っています untuk niat mencari kerja.",
@@ -2089,7 +2089,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "日本[にほん]から 帰国[きこく]しても、日本語[にほんご]の 会話[かいわ]を ずっと ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Nihon kara kikoku shitemo, Nihongo no kaiwa o zutto ____ to omotte imasu.",
     "sub": "Lengkapi dengan Bentuk Maksud dari 続[つづ]けます.",
@@ -2113,7 +2113,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "続[つづ]けます (Golongan II) diubah menjadi 続[つづ]けよう sebelum と 思[おも]っています.",
-    "quickAnswer": "続けます (Gol. II) → 続けよう + と思っています.",
+    "quickAnswer": "続[つづ]けます (Gol. II) → 続[つづ]けよう + と思[おも]っています.",
     "optionExplains": [
       "Benar! 続[つづ]けます adalah Golongan II, sehingga menjadi 続[つづ]けよう sebelum と 思[おも]っています.",
       "続[つづ]こう salah menganggap 続[つづ]けます sebagai Golongan I.",
@@ -2129,7 +2129,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思います vs 思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]います vs 思[おも]っています",
     "prompt": "Ａ：「今[いま]から 昼[ひる]ご飯[はん]ですね。何[なに]を 食[た]べますか。」\nＢ：「そうですね……、あの 店[みせ]で カレーを ＿＿＿＿。」",
     "promptRomaji": "A: \"Ima kara hirugohan desu ne. Nani o tabemasu ka.\" B: \"Sou desu ne......, ano mise de karee o ____.\"",
     "sub": "Pilih ungkapan keputusan spontan yang baru diputuskan saat berbicara.",
@@ -2152,12 +2152,12 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 2,
-    "explain": "「V-意向形 + と 思[おも]います」 digunakan untuk niat atau keputusan spontan yang baru muncul saat berbicara, sedangkan 「～と 思[おも]っています」 untuk niat yang sudah dipikirkan sebelumnya.",
-    "quickAnswer": "Keputusan spontan saat berbicara: V-意向形 + と思います → 食べようと思います.",
+    "explain": "「V-意向形[いこうけい] + と 思[おも]います」 digunakan untuk niat atau keputusan spontan yang baru muncul saat berbicara, sedangkan 「～と 思[おも]っています」 untuk niat yang sudah dipikirkan sebelumnya.",
+    "quickAnswer": "Keputusan spontan saat berbicara: V-意向形[いこうけい] + と思[おも]います → 食[た]べようと思[おも]います.",
     "optionExplains": [
       "食[た]べる 予定[よてい]でした ('tadinya dijadwalkan makan') menyatakan jadwal masa lalu, bukan keputusan spontan.",
       "食[た]べようと 思[おも]って いません bentuk negatifnya tidak lazim dan bertentangan dengan memilih kari.",
-      "Benar! 「V-意向形 + と 思[おも]います」 dipakai untuk keputusan spontan yang baru muncul saat berbicara.",
+      "Benar! 「V-意向形[いこうけい] + と 思[おも]います」 dipakai untuk keputusan spontan yang baru muncul saat berbicara.",
       "食[た]べた つもりです berarti 'merasa seolah-olah sudah makan', tidak masuk akal untuk memesan makan siang."
     ]
   },
@@ -2193,11 +2193,11 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "Untuk menyatakan rencana atau niat orang ketiga (seperti 山田[やまだ]さん), wajib memakai 「～ようと 思[おも]っています」, bukan 「～ようと 思[おも]います」.",
-    "quickAnswer": "Niat/rencana orang ketiga (山田さん): wajib ～ようと思っています.",
+    "quickAnswer": "Niat/rencana orang ketiga (山田[やまだ]さん): wajib ～ようと思[おも]っています.",
     "optionExplains": [
       "思[おも]います hanya dipakai untuk pembicara sendiri ('saya'), tidak bisa langsung untuk niat orang ketiga (山田[やまだ]さん).",
       "思[おも]いましたか adalah kalimat tanya lampau tanpa subjek yang sesuai konteks pernyataan tentang Yamada.",
-      "思[おも]いません tidak gramatikal untuk menyatakan ketidakniatan dalam pola 意向形 + と 思[おも]いません.",
+      "思[おも]いません tidak gramatikal untuk menyatakan ketidakniatan dalam pola 意向形[いこうけい] + と 思[おも]いません.",
       "Benar! Untuk menyatakan rencana/niat orang ketiga seperti 山田[やまだ]さん, wajib memakai 「～と 思[おも]っています」."
     ]
   },
@@ -2209,7 +2209,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "今度[こんど]の 連休[れんきゅう]は どこへ ＿＿＿＿と 思[おも]っていますか。",
     "promptRomaji": "Kondo no renkyuu wa doko e ____ to omotte imasu ka.",
     "sub": "Pilih bentuk kata kerja untuk menanyakan rencana liburan lawan bicara.",
@@ -2233,7 +2233,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Dalam kalimat tanya 「どこへ 行[い]こうと 思[おも]っていますか」, kata kerja sebelum と 思[おも]っています tetap wajib memakai Bentuk Maksud positif (行[い]こう).",
-    "quickAnswer": "Menanyakan rencana lawan bicara: V-意向形 + と思っていますか → 行こう.",
+    "quickAnswer": "Menanyakan rencana lawan bicara: V-意向形[いこうけい] + と思[おも]っていますか → 行[い]こう.",
     "optionExplains": [
       "行[い]く (bentuk kamus) + と 思[おも]っていますか menanyakan perkiraan/pendapat, bukan rencana liburan.",
       "Benar! Pola pertanyaan rencana adalah 「どこへ 行[い]こうと 思[おも]っていますか」 memakai Bentuk Maksud 行[い]こう.",
@@ -2249,7 +2249,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "ボーナスが 出[で]たら、新[あたら]しい パソコンを ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Boonasu ga detara, atarashii pasokon o ____ to omotte imasu.",
     "sub": "Pilih Bentuk Maksud dari 買[か]います.",
@@ -2273,7 +2273,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "買[か]います (Golongan I berakhiran い) berubah menjadi 買[か]おう sebelum と 思[おも]っています.",
-    "quickAnswer": "買います (Gol. I, い) → 買おう + と思っています.",
+    "quickAnswer": "買[か]います (Gol. I, い) → 買[か]おう + と思[おも]っています.",
     "optionExplains": [
       "Benar! 買[か]います (Golongan I, い) berubah menjadi 買[か]おう sebelum と 思[おも]っています.",
       "買[か]う (bentuk kamus) sebelum と 思[おも]っています bermakna dugaan, bukan niat membeli PC baru.",
@@ -2289,7 +2289,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "あした 図書館[としょかん]で 日本語[にほんご]の 作文[さくぶん]を ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Ashita toshokan de Nihongo no sakubun o ____ to omotte imasu.",
     "sub": "Hati-hati memilih bentuk kata kerja yang tepat untuk menyatakan rencana sendiri!",
@@ -2313,7 +2313,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Jika memakai bentuk kamus (書[か]くと 思[おも]っています), artinya berubah menjadi dugaan bahwa seseorang akan menulis. Untuk menyatakan rencana/niat, gunakan Bentuk Maksud: 書[か]こうと 思[おも]っています.",
-    "quickAnswer": "Niat menulis besok: 書こう + と思っています (bukan bentuk kamus 書く).",
+    "quickAnswer": "Niat menulis besok: 書[か]こう + と思[おも]っています (bukan bentuk kamus 書[か]く).",
     "optionExplains": [
       "書[か]く + と 思[おも]っています bermakna dugaan ('saya kira akan menulis'), bukan niat sendiri.",
       "書[か]いた (bentuk lampau) salah waktu karena kalimat merujuk besok (あした).",
@@ -2329,10 +2329,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa ～ようと思っています",
+    "badge": "Bab 31 · Tata Bahasa ～ようと思[おも]っています",
     "prompt": "この 村[むら]の 自然[しぜん]が とても 美[うつく]しいので、来年[らいねん] また ＿＿＿＿と 思[おも]っています。",
     "promptRomaji": "Kono mura no shizen ga totemo utsukushii node, rainen mata ____ to omotte imasu.",
-    "sub": "Pilih Bentuk Maksud dari 来[き]ます sebelum 「と 思っています」.",
+    "sub": "Pilih Bentuk Maksud dari 来[き]ます sebelum 「と 思[おも]っています」.",
     "options": [
       {
         "jp": "来[き]よう",
@@ -2353,7 +2353,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "来[き]ます menjadi 来[こ]よう (koyou) dalam Bentuk Maksud, sehingga menjadi 「また 来[こ]ようと 思[おも]っています」.",
-    "quickAnswer": "来ます (Gol. III tak beraturan) → 来よう (こよう) + と思っています.",
+    "quickAnswer": "来[き]ます (Gol. III tak beraturan) → 来[こ]よう (こよう) + と思[おも]っています.",
     "optionExplains": [
       "来[き]よう salah baca (き seharusnya menjadi こ pada Bentuk Maksud 来[き]ます).",
       "来[く]よう salah baca (く hanya untuk bentuk kamus 来[く]る, bukan Bentuk Maksud).",
@@ -2372,7 +2372,7 @@ window.MNN_N4_BANK[31] = [
     "badge": "Bab 31 · Tata Bahasa Niat Negatif",
     "prompt": "「明日[あした] 雨[あめ]が 降[ふ]ったら、出[で]かけない」という 気持[きも]ちを 表[あらわ]す 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "\"Ashita ame ga futtara, dekakenai\" to iu kimochi o arawasu tadashii bun wa dore desu ka.",
-    "sub": "Pola 「～ようと思っています」 hanya memakai bentuk positif. Bagaimana menyatakan niat TIDAK melakukan?",
+    "sub": "Pola 「～ようと思[おも]っています」 hanya memakai bentuk positif. Bagaimana menyatakan niat TIDAK melakukan?",
     "options": [
       {
         "jp": "雨[あめ]が 降[ふ]ったら、出[で]かけないようと 思[おも]っています。",
@@ -2392,8 +2392,8 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 1,
-    "explain": "Bentuk Maksud tidak memiliki bentuk negatif. Untuk menyatakan niat untuk TIDAK melakukan sesuatu, Bab 31 menggunakan pola 「V-ない形 + つもりです」.",
-    "quickAnswer": "Niat TIDAK melakukan: V-ない形 + つもりです (bukan -ないようと思います).",
+    "explain": "Bentuk Maksud tidak memiliki bentuk negatif. Untuk menyatakan niat untuk TIDAK melakukan sesuatu, Bab 31 menggunakan pola 「V-ない形[けい] + つもりです」.",
+    "quickAnswer": "Niat TIDAK melakukan: V-ない形[けい] + つもりです (bukan -ないようと思[おも]います).",
     "optionExplains": [
       "出[で]かけないよう tidak ada dalam tata bahasa sebagai Bentuk Maksud negatif.",
       "Benar! Karena Bentuk Maksud tidak punya bentuk negatif, niat tidak pergi dinyatakan dengan 「V-ない + つもりです」.",
@@ -2432,8 +2432,8 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 0,
-    "explain": "Pola 「V-辞書形 + つもりです」 menyatakan niat tegas pembicara. Bentuk yang disambung adalah Bentuk Kamus (入学[にゅうがく]する), bukan Bentuk Maksud atau ます.",
-    "quickAnswer": "Pola tekad pribadi: V-辞書形 (bentuk kamus) + つもりです → 入学する.",
+    "explain": "Pola 「V-辞書形[じしょけい] + つもりです」 menyatakan niat tegas pembicara. Bentuk yang disambung adalah Bentuk Kamus (入学[にゅうがく]する), bukan Bentuk Maksud atau ます.",
+    "quickAnswer": "Pola tekad pribadi: V-辞書形[じしょけい] (bentuk kamus) + つもりです → 入学[にゅうがく]する.",
     "optionExplains": [
       "Benar! Sebelum つもりです wajib memakai Bentuk Kamus (入学[にゅうがく]する) untuk menyatakan tekad/niat masa depan.",
       "入学[にゅうがく]しよう adalah Bentuk Maksud, yang berpasangan dengan と 思[おも]っています, bukan つもりです.",
@@ -2472,8 +2472,8 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 2,
-    "explain": "Sebelum つもりです untuk rencana masa depan wajib memakai Bentuk Kamus (持[も]つ). Jika memakai bentuk た (持ったつもり), artinya berubah menjadi 'menganggap seolah-olah sudah punya'.",
-    "quickAnswer": "V-辞書形 + つもりです: 持つつもりです (berniat memiliki di masa depan).",
+    "explain": "Sebelum つもりです untuk rencana masa depan wajib memakai Bentuk Kamus (持[も]つ). Jika memakai bentuk た (持[も]ったつもり), artinya berubah menjadi 'menganggap seolah-olah sudah punya'.",
+    "quickAnswer": "V-辞書形[じしょけい] + つもりです: 持[も]つつもりです (berniat memiliki di masa depan).",
     "optionExplains": [
       "持[も]ち (stem ます) tidak dapat disambung langsung ke つもりです.",
       "持[も]って (bentuk て) tidak gramatikal sebelum つもりです.",
@@ -2512,11 +2512,11 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 1,
-    "explain": "Untuk menyatakan niat tidak melakukan suatu tindakan, gunakan 「V-ない形 + つもりです」: 買[か]わない つもりです.",
-    "quickAnswer": "Niat TIDAK membeli: V-ない形 + つもりです → 買わない つもりです.",
+    "explain": "Untuk menyatakan niat tidak melakukan suatu tindakan, gunakan 「V-ない形[けい] + つもりです」: 買[か]わない つもりです.",
+    "quickAnswer": "Niat TIDAK membeli: V-ない形[けい] + つもりです → 買[か]わない つもりです.",
     "optionExplains": [
       "買[か]いません adalah bentuk sopan; sebelum つもりです wajib memakai bentuk biasa 買[か]わない.",
-      "Benar! Pola tekad negatif adalah 「V-ない形 + つもりです」 → 買[か]わない つもりです.",
+      "Benar! Pola tekad negatif adalah 「V-ない形[けい] + つもりです」 → 買[か]わない つもりです.",
       "買[か]わなかった (negatif lampau) tidak cocok dengan tekad untuk tahun ini yang sedang berjalan.",
       "買[か]わなくて (bentuk て negatif) tidak bisa menyambung langsung ke つもりです."
     ]
@@ -2553,7 +2553,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "Bentuk ない dari 飲[の]みます adalah 飲[の]まない, sehingga menjadi 「飲[の]まない つもりです」 (berniat tidak minum).",
-    "quickAnswer": "飲まない つもりです (V-ない形 + つもりです = berniat tidak minum).",
+    "quickAnswer": "飲[の]まない つもりです (V-ない形[けい] + つもりです = berniat tidak minum).",
     "optionExplains": [
       "飲[の]みません adalah bentuk ます negatif, tidak bisa mendahului つもりです.",
       "飲[の]もう adalah Bentuk Maksud positif ('ayo minum'), bertolak belakang dengan konteks ada ujian pagi.",
@@ -2593,7 +2593,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "見[み]ます (Golongan II) bentuk ない-nya adalah 見[み]ない → 「テレビを 見[み]ない つもりです」.",
-    "quickAnswer": "見ない つもりです (Gol. II 見ます → 見ない + つもりです).",
+    "quickAnswer": "見[み]ない つもりです (Gol. II 見[み]ます → 見[み]ない + つもりです).",
     "optionExplains": [
       "Benar! Bentuk ない dari 見[み]ます (Golongan II) adalah 見[み]ない → 「テレビを 見[み]ない つもりです」.",
       "見[み]ません adalah bentuk sopan; つもりです menuntut bentuk biasa (見[み]ない).",
@@ -2609,10 +2609,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 予定です",
+    "badge": "Bab 31 · Tata Bahasa 予定[よてい]です",
     "prompt": "今日[きょう]の 会議[かいぎ]は 午後[ごご] 4時[よじ]に ＿＿＿＿ 予定[よてい]です。",
     "promptRomaji": "Kyou no kaigi wa gogo yo-ji ni ____ yotei desu.",
-    "sub": "Lengkapi pola jadwal resmi 「V-辞書形 + 予定です」.",
+    "sub": "Lengkapi pola jadwal resmi 「V-辞書形[じしょけい] + 予定[よてい]です」.",
     "options": [
       {
         "jp": "終[お]わって",
@@ -2633,7 +2633,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Sebelum 予定[よてい]です, kata kerja wajib memakai Bentuk Kamus (終[お]わる): 「4時[よじ]に 終[お]わる 予定[よてい]です」 (dijadwalkan selesai jam 4).",
-    "quickAnswer": "Pola jadwal tetap: V-辞書形 + 予定です → 終わる 予定です.",
+    "quickAnswer": "Pola jadwal tetap: V-辞書形[じしょけい] + 予定[よてい]です → 終[お]わる 予定[よてい]です.",
     "optionExplains": [
       "終[お]わって (bentuk て) tidak dapat disambung langsung sebelum 予定[よてい]です.",
       "終[お]わろう (Bentuk Maksud) tidak dipakai sebelum 予定[よてい]です.",
@@ -2649,7 +2649,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 予定です",
+    "badge": "Bab 31 · Tata Bahasa 予定[よてい]です",
     "prompt": "部長[ぶちょう]は 来週[らいしゅう]の 月曜日[げつようび]に 大阪[おおさか]支店[してん]へ ＿＿＿＿ 予定[よてい]です。",
     "promptRomaji": "Buchou wa raishuu no getsuyoubi ni Oosaka shiten e ____ yotei desu.",
     "sub": "Pilih bentuk kata kerja yang tepat untuk jadwal dinas kepala bagian.",
@@ -2673,10 +2673,10 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Untuk menyatakan jadwal tetap pada 「予定[よてい]です」, pakai Bentuk Kamus (出張[しゅっちょう]する).",
-    "quickAnswer": "Jadwal dinas: V-辞書形 + 予定です → 出張する 予定です.",
+    "quickAnswer": "Jadwal dinas: V-辞書形[じしょけい] + 予定[よてい]です → 出張[しゅっちょう]する 予定[よてい]です.",
     "optionExplains": [
       "出張[しゅっちょう]しよう adalah Bentuk Maksud, tidak bisa disambung ke 予定[よてい]です.",
-      "Benar! 「V-辞書形 + 予定[よてい]です」 memakai Bentuk Kamus 出張[しゅっちょう]する untuk jadwal dinas Senin depan.",
+      "Benar! 「V-辞書形[じしょけい] + 予定[よてい]です」 memakai Bentuk Kamus 出張[しゅっちょう]する untuk jadwal dinas Senin depan.",
       "出張[しゅっちょう]して adalah bentuk て, tidak dapat langsung diikuti 予定[よてい]です.",
       "出張[しゅっちょう]します adalah bentuk sopan ます; sebelum 予定[よてい]です harus bentuk kamus."
     ]
@@ -2689,10 +2689,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa N の予定です",
+    "badge": "Bab 31 · Tata Bahasa N の予定[よてい]です",
     "prompt": "7月[しちがつ]の 終[お]わりに 友[とも]だちと 旅行[りょこう]＿＿＿＿ 予定[よてい]です。",
     "promptRomaji": "Shichigatsu no owari ni tomodachi to ryokou ____ yotei desu.",
-    "sub": "Pilih partikel yang menyambungkan kata benda 旅行 ke 予定です.",
+    "sub": "Pilih partikel yang menyambungkan kata benda 旅行[りょこう] ke 予定[よてい]です.",
     "options": [
       {
         "jp": "を",
@@ -2713,7 +2713,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "Jika sebelum 予定[よてい]です berupa Kata Benda (seperti 旅行[りょこう] atau 出張[しゅっちょう]), wajib disambung dengan partikel の: 「旅行[りょこう]の 予定[よてい]です」.",
-    "quickAnswer": "Kata Benda + の + 予定です → 旅行の予定です.",
+    "quickAnswer": "Kata Benda + の + 予定[よてい]です → 旅行[りょこう]の予定[よてい]です.",
     "optionExplains": [
       "Partikel を tidak bisa menghubungkan kata benda 旅行[りょこう] dengan kata benda 予定[よてい].",
       "Partikel が menandai subjek, bukan penghubung dua kata benda 旅行[りょこう] dan 予定[よてい].",
@@ -2729,10 +2729,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa N の予定です",
+    "badge": "Bab 31 · Tata Bahasa N の予定[よてい]です",
     "prompt": "来月[らいげつ] 10日[とおか]に 新[あたら]しい 本社[ほんしゃ]で 会議[かいぎ]＿＿＿＿ 予定[よてい]です。",
     "promptRomaji": "Raigetsu tooka ni atarashii honsha de kaigi ____ yotei desu.",
-    "sub": "Pilih partikel penghubung kata benda yang tepat sebelum 予定です.",
+    "sub": "Pilih partikel penghubung kata benda yang tepat sebelum 予定[よてい]です.",
     "options": [
       {
         "jp": "の",
@@ -2753,7 +2753,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "Kata benda 会議[かいぎ] + の + 予定[よてい]です berarti 'terjadwal ada rapat'.",
-    "quickAnswer": "Kata Benda + の + 予定です → 会議の予定です.",
+    "quickAnswer": "Kata Benda + の + 予定[よてい]です → 会議[かいぎ]の予定[よてい]です.",
     "optionExplains": [
       "Benar! 会議[かいぎ] (Kata Benda) disambung dengan partikel の sebelum 予定[よてい]です ('terjadwal ada rapat').",
       "Partikel に menandai waktu/tempat, bukan penghubung kata benda 会議[かいぎ] ke 予定[よてい].",
@@ -2769,10 +2769,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa つもり vs 予定",
+    "badge": "Bab 31 · Tata Bahasa つもり vs 予定[よてい]",
     "prompt": "「来月[らいげつ] 引[ひ]っ越[こ]し＿＿ 予定[よてい]です」と 「来月[らいげつ] 引[ひ]っ越[こ]す ＿＿です」、正[ただ]しい 組合[くみあわ]せは どれですか。",
     "promptRomaji": "\"Raigetsu hikkoshi __ yotei desu\" to \"Raigetsu hikkosu __ desu\", tadashii kumiawase wa dore desu ka.",
-    "sub": "Perhatikan bentuk sambung Kata Benda vs Kata Kerja untuk 予定 dan つもり.",
+    "sub": "Perhatikan bentuk sambung Kata Benda vs Kata Kerja untuk 予定[よてい] dan つもり.",
     "options": [
       {
         "jp": "を ／ 予定[よてい]",
@@ -2792,12 +2792,12 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 2,
-    "explain": "引[ひ]っ越[こ]し (Kata Benda) disambung dengan の sebelum 予定[よてい]です, sedangkan 引[ひ]っ越[こ]す (V-辞書形) langsung diikuti つもりです.",
-    "quickAnswer": "KB + の 予定です (引っ越しの予定) vs V-辞書形 + つもりです (引っ越すつもり).",
+    "explain": "引[ひ]っ越[こ]し (Kata Benda) disambung dengan の sebelum 予定[よてい]です, sedangkan 引[ひ]っ越[こ]す (V-辞書形[じしょけい]) langsung diikuti つもりです.",
+    "quickAnswer": "KB + の 予定[よてい]です (引[ひ]っ越[こ]しの予定[よてい]) vs V-辞書形[じしょけい] + つもりです (引[ひ]っ越[こ]すつもり).",
     "optionExplains": [
-      "を salah menghubungkan KB 引[ひ]っ越[こ]し ke 予定[よてい] (wajib の), dan 予定[よてい] langsung setelah V-辞書形 bukan fokus perbedaan opsi ini.",
+      "を salah menghubungkan KB 引[ひ]っ越[こ]し ke 予定[よてい] (wajib の), dan 予定[よてい] langsung setelah V-辞書形[じしょけい] bukan fokus perbedaan opsi ini.",
       "が tidak dipakai menyambung 引[ひ]っ越[こ]し ke 予定[よてい]です.",
-      "Benar! 引[ひ]っ越[こ]し (Kata Benda) memakai の sebelum 予定[よてい]です, sedangkan 引[ひ]っ越[こ]す (V-辞書形) langsung diikuti つもりです.",
+      "Benar! 引[ひ]っ越[こ]し (Kata Benda) memakai の sebelum 予定[よてい]です, sedangkan 引[ひ]っ越[こ]す (V-辞書形[じしょけい]) langsung diikuti つもりです.",
       "だ tidak dipakai menyambung kata benda ke kata benda 予定[よてい] (kopula だ tidak menggantikan の)."
     ]
   },
@@ -2809,7 +2809,7 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa 予定です",
+    "badge": "Bab 31 · Tata Bahasa 予定[よてい]です",
     "prompt": "春[はる]の 展覧会[てんらんかい]は 4月[しがつ] 1日[ついたち]から ＿＿＿＿ 予定[よてい]です。",
     "promptRomaji": "Haru no tenrankai wa shigatsu tsuitachi kara ____ yotei desu.",
     "sub": "Lengkapi jadwal pembukaan pameran pada 予定[よてい]です.",
@@ -2833,7 +2833,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Karena subjeknya 展覧会[てんらんかい] (hal tak bernyawa / acara), digunakan kata kerja intransitif 始[はじ]まる dalam Bentuk Kamus sebelum 予定[よてい]です.",
-    "quickAnswer": "Subjek acara (展覧会) + 始まる 予定です (bentuk kamus intransitif).",
+    "quickAnswer": "Subjek acara (展覧会[てんらんかい]) + 始[はじ]まる 予定[よてい]です (bentuk kamus intransitif).",
     "optionExplains": [
       "始[はじ]まって (bentuk て) tidak bisa langsung mendahului 予定[よてい]です.",
       "Benar! Karena subjeknya acara (展覧会[てんらんかい]), digunakan Bentuk Kamus intransitif 始[はじ]まる sebelum 予定[よてい]です.",
@@ -2849,10 +2849,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Tata Bahasa Nuansa 予定 vs つもり",
+    "badge": "Bab 31 · Tata Bahasa Nuansa 予定[よてい] vs つもり",
     "prompt": "会社[かいしゃ]の スケジュールとして すでに 決[き]まっている 出張[しゅっちょう]を 伝[つた]えるとき、最[もっと]も 自然[しぜん]な 文[ぶん]は どれですか。",
     "promptRomaji": "Kaisha no sukejuuru toshite sudeni kimatte iru shucchou o tsutaeru toki, mottomo shizen na bun wa dore desu ka.",
-    "sub": "Bedakan jadwal tetap/kalender (予定) dari tekad pribadi (つもり).",
+    "sub": "Bedakan jadwal tetap/kalender (予定[よてい]) dari tekad pribadi (つもり).",
     "options": [
       {
         "jp": "来週[らいしゅう] 大阪[おおさか]へ 出張[しゅっちょう]しようと 思[おも]います。",
@@ -2873,7 +2873,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "「～予定[よてい]です」 dipakai untuk menyampaikan jadwal resmi yang sudah ditetapkan kalender, perusahaan, atau rencana bersama.",
-    "quickAnswer": "Jadwal resmi perusahaan yang sudah ditetapkan kalender: ～する 予定です.",
+    "quickAnswer": "Jadwal resmi perusahaan yang sudah ditetapkan kalender: ～する 予定[よてい]です.",
     "optionExplains": [
       "～しようと 思[おも]います menyatakan keputusan pribadi yang baru terpikir saat berbicara, bukan jadwal resmi kantor.",
       "～しない つもりです menyatakan tekad pribadi untuk TIDAK berangkat, bertentangan dengan konteks jadwal dinas.",
@@ -2913,7 +2913,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "Untuk menjawab pertanyaan dengan 「もう ～ましたか」 bahwa tindakan tersebut masih belum terlaksana hingga saat ini, gunakan 「いいえ、まだ V-ていません」.",
-    "quickAnswer": "Menjawab 'sudah ~?' dengan 'belum ~': まだ + V-ていません → 書いていません.",
+    "quickAnswer": "Menjawab 'sudah ~?' dengan 'belum ~': まだ + V-ていません → 書[か]いていません.",
     "optionExplains": [
       "Benar! Pertanyaan 「もう ～ましたか」 dijawab 'belum' dengan 「いいえ、まだ V-ていません」 → 書[か]いて いません.",
       "書[か]きません berarti 'tidak akan menulis' (kebiasaan/penolakan), tidak cocok dengan まだ ('masih belum').",
@@ -2953,7 +2953,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "まだ dipasangkan dengan V-ていません (始[はじ]まって いません) untuk menyatakan suatu peristiwa yang diharapkan belum terjadi.",
-    "quickAnswer": "「まだ 始まっていません」 = masih belum dimulai (まだ + V-ていません).",
+    "quickAnswer": "「まだ 始[はじ]まっていません」 = masih belum dimulai (まだ + V-ていません).",
     "optionExplains": [
       "始[はじ]まりません berarti 'tidak mulai', tidak sesuai dengan まだ untuk peristiwa yang sedang ditunggu.",
       "始[はじ]まりませんでした adalah negatif lampau ('tidak dimulai'), tidak berpasangan dengan まだ.",
@@ -2972,7 +2972,7 @@ window.MNN_N4_BANK[31] = [
     "badge": "Bab 31 · Tata Bahasa まだ～ていません",
     "prompt": "銀行[ぎんこう]は 9時[くじ]からですから、8時半[はちじはん]には まだ ＿＿＿＿。",
     "promptRomaji": "Ginkou wa ku-ji kara desu kara, hachiji-han ni wa mada ____.",
-    "sub": "Lengkapi dengan pola 'masih belum buka' (開きます → ていません).",
+    "sub": "Lengkapi dengan pola 'masih belum buka' (開[ひら]きます → ていません).",
     "options": [
       {
         "jp": "開[あ]きませんでした",
@@ -2993,7 +2993,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "銀行[ぎんこう]が 開[あ]きます (intransitif) dalam pola 'belum buka' menjadi まだ 開[あ]いて いません.",
-    "quickAnswer": "「まだ 開いていません」 = masih belum buka (開きます intransitif → 開いていません).",
+    "quickAnswer": "「まだ 開[ひら]いていません」 = masih belum buka (開[ひら]きます intransitif → 開[ひら]いていません).",
     "optionExplains": [
       "開[あ]きませんでした (lampau negatif) tidak cocok dengan kata keterangan まだ untuk kondisi pukul 8:30.",
       "Benar! 銀行[ぎんこう]が 開[あ]きます (intransitif) dalam pola 'masih belum buka' menjadi まだ 開[あ]いて いません.",
@@ -3033,7 +3033,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "「まだ 決[き]めて いません」 berarti 'saya masih belum memutuskannya' — jawaban yang sangat umum ketika ditanya tentang rencana.",
-    "quickAnswer": "「まだ 決めていません」 = masih belum memutuskan (まだ + V-ていません).",
+    "quickAnswer": "「まだ 決[き]めていません」 = masih belum memutuskan (まだ + V-ていません).",
     "optionExplains": [
       "決[き]めません berarti 'tidak memutuskan' (penolakan/kebiasaan), tidak berpasangan dengan まだ.",
       "決[き]めようと 思[おも]います berarti 'berniat akan memutuskan', tidak pas digabung dengan まだ di sini.",
@@ -3073,7 +3073,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "見[み]つけます (Golongan II) menjadi 「まだ 見[み]つけて いません」 untuk menyatakan sampai saat ini masih belum menemukannya.",
-    "quickAnswer": "「まだ 見つけていません」 = masih belum menemukan (見つけます → ていません).",
+    "quickAnswer": "「まだ 見[み]つけていません」 = masih belum menemukan (見[み]つけます → ていません).",
     "optionExplains": [
       "Benar! 「いいえ、まだ 見[み]つけて いません」 menyatakan sampai saat ini masih belum menemukan apartemen baru.",
       "見[み]つけませんでした (lampau negatif) tidak dipakai bersama まだ untuk kondisi belum selesai hingga kini.",
@@ -3172,7 +3172,7 @@ window.MNN_N4_BANK[31] = [
     "badge": "Bab 31 · Tata Bahasa まだ～ていません",
     "prompt": "Ａ：「タワポンさんは もう 大学[だいがく]を 卒業[そつぎょう]しましたか。」\nＢ：「いいえ、まだ ＿＿＿＿。来年[らいねん] 卒業[そつぎょう]する 予定[よてい]です。」",
     "promptRomaji": "A: \"Tawapon-san wa mou daigaku o sotsugyou shimashita ka.\" B: \"Iie, mada ____. Rainen sotsugyou suru yotei desu.\"",
-    "sub": "Gabungan pola まだ～ていません dan 予定です.",
+    "sub": "Gabungan pola まだ～ていません dan 予定[よてい]です.",
     "options": [
       {
         "jp": "卒業[そつぎょう]しません",
@@ -3193,7 +3193,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "Karena masih berstatus mahasiswa dan baru dijadwalkan lulus tahun depan, jawabannya adalah 「まだ 卒業[そつぎょう]して いません」.",
-    "quickAnswer": "「まだ 卒業していません」 = masih belum lulus (dijadwalkan lulus tahun depan).",
+    "quickAnswer": "「まだ 卒業[そつぎょう]していません」 = masih belum lulus (dijadwalkan lulus tahun depan).",
     "optionExplains": [
       "卒業[そつぎょう]しません berarti 'tidak akan lulus', bertentangan dengan kalimat kedua bahwa ia dijadwalkan lulus tahun depan.",
       "卒業[そつぎょう]する つもりです berarti 'berniat lulus', tidak bisa menjawab pertanyaan 「もう 卒業[そつぎょう]しましたか」 dengan いいえ、まだ.",
@@ -3208,7 +3208,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "会話[かいわ]で、小川[おがわ]さんが ミラーさんに 「来月[らいげつ]から 独身[どくしん]です」と 言[い]った 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Kaiwa de, Ogawa-san ga Miraa-san ni \"Raigetsu kara dokushin desu\" to itta riyuu wa nan desu ka.",
     "sub": "Pahami konteks mutasi kerja Ogawa dalam Kaiwa Bab 31 Edisi 2.",
@@ -3231,8 +3231,8 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 0,
-    "explain": "Ogawa dimutasi ke Kantor Pusat di Osaka seorang diri (単身赴任), sementara istri dan anaknya tetap tinggal di Tokyo, sehingga ia bercanda menyebut dirinya 'kembali bujangan'.",
-    "quickAnswer": "Ogawa dimutasi ke Kantor Pusat Osaka seorang diri (単身赴任), keluarga di Tokyo.",
+    "explain": "Ogawa dimutasi ke Kantor Pusat di Osaka seorang diri (単身赴任[たんしんふにん]), sementara istri dan anaknya tetap tinggal di Tokyo, sehingga ia bercanda menyebut dirinya 'kembali bujangan'.",
+    "quickAnswer": "Ogawa dimutasi ke Kantor Pusat Osaka seorang diri (単身赴任[たんしんふにん]), keluarga di Tokyo.",
     "optionExplains": [
       "Benar! Dalam Kaiwa Bab 31 Ed. 2, Ogawa dimutasi ke 本社[ほんしゃ] Osaka sendirian sehingga bercanda 'kembali bujangan'.",
       "Ogawa tidak berhenti dari perusahaan maupun masuk sekolah masak; ia hanya ingin kursus masak karena tinggal sendiri.",
@@ -3247,7 +3247,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "小川[おがわ]さんが 「大阪[おおさか]の 本社[ほんしゃ]へ 転勤[てんきん]なんです」と 言[い]ったとき、ミラーさんは まず 何[なん]と 言[い]いましたか。",
     "promptRomaji": "Ogawa-san ga \"Oosaka no honsha e tenkin na n desu\" to itta toki, Miraa-san wa mazu nan to iimashita ka.",
     "sub": "Ingat reaksi sopan Miller di Kaiwa Bab 31 Edisi 2.",
@@ -3271,7 +3271,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Mutasi ke kantor pusat (本社[ほんしゃ]) dianggap promosi/hal baik, sehingga Miller langsung mengucapkan selamat: 「本社[ほんしゃ]ですか。それは おめでとう ございます。」",
-    "quickAnswer": "Reaksi Miller saat dengar mutasi ke 本社: 「本社ですか。それは おめでとうございます。」",
+    "quickAnswer": "Reaksi Miller saat dengar mutasi ke 本社[ほんしゃ]: 「本社[ほんしゃ]ですか。それは おめでとうございます。」",
     "optionExplains": [
       "「それは 残念[ざんねん]ですね」 ('sayang sekali') tidak sopan diucapkan untuk promosi/mutasi ke kantor pusat.",
       "「それは いけませんね」 ('itu gawat/tidak baik') dipakai untuk musibah atau sakit, bukan mutasi ke 本社[ほんしゃ].",
@@ -3286,7 +3286,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "小川[おがわ]さんの 子[こ]どもが 東京[とうきょう]に 残[のこ]る 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Ogawa-san no kodomo ga Toukyou ni nokoru riyuu wa nan desu ka.",
     "sub": "Periksa detail keluarga Ogawa dalam Kaiwa Bab 31 Edisi 2.",
@@ -3325,7 +3325,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "小川[おがわ]さんの 奥[おく]さんも 東京[とうきょう]に 残[のこ]るのは どうしてですか。",
     "promptRomaji": "Ogawa-san no okusan mo Toukyou ni nokoru no wa doushite desu ka.",
     "sub": "Pahami alasan istri Ogawa tetap tinggal di Tokyo.",
@@ -3364,13 +3364,13 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "小川[おがわ]さんは どのぐらい 東京[とうきょう]の 家[いえ]へ 帰[かえ]る つもりですか。",
     "promptRomaji": "Ogawa-san wa donogurai Toukyou no ie e kaeru tsumori desu ka.",
-    "sub": "Ingat frekuensi pulang Ogawa menggunakan pola 月に～ dan つもりです.",
+    "sub": "Ingat frekuensi pulang Ogawa menggunakan pola 月[つき]に～ dan つもりです.",
     "options": [
       {
-        "jp": "月[つき]に 2、3回 週末[しゅうまつ]に 帰[かえ]る つもりです",
+        "jp": "月[つき]に 2、3回[かい] 週末[しゅうまつ]に 帰[かえ]る つもりです",
         "romaji": "Tsuki ni ni, sankai shuumatsu ni kaeru tsumori desu"
       },
       {
@@ -3378,7 +3378,7 @@ window.MNN_N4_BANK[31] = [
         "romaji": "Maishuu nikai Toukyou e kaeru tsumori desu"
       },
       {
-        "jp": "年[とし]に 2、3回 連休[れんきゅう]に 帰[かえ]る つもりです",
+        "jp": "年[とし]に 2、3回[かい] 連休[れんきゅう]に 帰[かえ]る つもりです",
         "romaji": "Toshi ni ni, sankai renkyuu ni kaeru tsumori desu"
       },
       {
@@ -3387,12 +3387,12 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 0,
-    "explain": "Dalam dialog, Ogawa menjawab: 「ええ。月[つき]に 2、3回 週末[しゅうまつ]に 帰[かえ]る つもりです。」 (Saya berniat pulang 2–3 kali sebulan pada akhir pekan).",
-    "quickAnswer": "Ogawa berniat pulang ke Tokyo 2–3 kali sebulan pada akhir pekan (月に 2、3回).",
+    "explain": "Dalam dialog, Ogawa menjawab: 「ええ。月[つき]に 2、3回[まわ] 週末[しゅうまつ]に 帰[かえ]る つもりです。」 (Saya berniat pulang 2–3 kali sebulan pada akhir pekan).",
+    "quickAnswer": "Ogawa berniat pulang ke Tokyo 2–3 kali sebulan pada akhir pekan (月[つき]に 2、3回[まわ]).",
     "optionExplains": [
-      "Benar! Sesuai naskah Kaiwa Bab 31: 「月[つき]に 2、3回 週末[しゅうまつ]に 帰[かえ]る つもりです」.",
+      "Benar! Sesuai naskah Kaiwa Bab 31: 「月[つき]に 2、3回[まわ] 週末[しゅうまつ]に 帰[かえ]る つもりです」.",
       "Bukan 2 kali setiap minggu (毎週[まいしゅう] 2回[にかい]), melainkan 2–3 kali per bulan.",
-      "Bukan hanya 2–3 kali setahun (年[とし]に 2、3回) saat libur panjang.",
+      "Bukan hanya 2–3 kali setahun (年[とし]に 2、3回[まわ]) saat libur panjang.",
       "Ogawa tidak berniat menunda pulang sampai upacara kelulusan tahun depan."
     ]
   },
@@ -3403,7 +3403,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "会話[かいわ]の 最後[さいご]で、小川[おがわ]さんは 今度[こんど]の 土曜日[どようび]から 何[なに]を 始[はじ]めようと 思[おも]っていますか。",
     "promptRomaji": "Kaiwa no saigo de, Ogawa-san wa kondo no doyoubi kara nani o hajimeyou to omotte imasu ka.",
     "sub": "Pilih rencana khas Kaiwa Bab 31 Edisi 2 (berbeda dari Edisi 1).",
@@ -3427,7 +3427,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Di Edisi 2, judul dan inti dialognya adalah 「料理[りょうり]を 習[なら]おうと 思[おも]っています」 karena Ogawa akan hidup sendiri (ひとり 暮[ぐ]らし).",
-    "quickAnswer": "Inti Kaiwa Bab 31 Ed. 2: Ogawa akan mulai belajar memasak (料理を習おうと思っています).",
+    "quickAnswer": "Inti Kaiwa Bab 31 Ed. 2: Ogawa akan mulai belajar memasak (料理[りょうり]を習[なら]おうと思[おも]っています).",
     "optionExplains": [
       "インターネットを 始[はじ]めよう bukan rencana akhir Ogawa pada Edisi 2 (topik internet hanya di Edisi 1).",
       "Ogawa akan tinggal sendiri (ひとり 暮[ぐ]らし), bukan menginap di hotel setiap hari.",
@@ -3442,7 +3442,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "ミラー：「じゃ、＿＿＿＿ 住[す]むんですか。」\n小川[おがわ]：「ええ。月[つき]に 2、3回 週末[しゅうまつ]に 帰[かえ]る つもりです。」",
     "promptRomaji": "Miraa: \"Ja, ____ sumu n desu ka.\" Ogawa: \"Ee. Tsuki ni ni, sankai shuumatsu ni kaeru tsumori desu.\"",
     "sub": "Lengkapi pertanyaan Miller dalam dialog Kaiwa Bab 31 Edisi 2.",
@@ -3466,7 +3466,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 1,
     "explain": "Miller memastikan dengan bertanya: 「じゃ、別々[べつべつ]に 住[す]むんですか。」 (Berarti kalian tinggal terpisah ya?).",
-    "quickAnswer": "Miller bertanya: 「じゃ、別々に住むんですか。」 (Jadi tinggal terpisah ya?).",
+    "quickAnswer": "Miller bertanya: 「じゃ、別々[べつべつ]に住[す]むんですか。」 (Jadi tinggal terpisah ya?).",
     "optionExplains": [
       "いっしょに berarti 'bersama-sama', bertentangan dengan kenyataan anak dan istri tetap di Tokyo.",
       "Benar! Miller memastikan dengan bertanya 「別々[べつべつ]に 住[す]むんですか」 ('tinggal terpisah ya?').",
@@ -3481,7 +3481,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "ミラー：「ひとり 暮[ぐ]らしは 大変[たいへん]ですね。」\n小川[おがわ]：「ええ。ですから、今度[こんど]の 土曜日[どようび]から 料理[りょうり]を ＿＿＿＿と 思[おも]っています。」",
     "promptRomaji": "Miraa: \"Hitori-gurashi wa taihen desu ne.\" Ogawa: \"Ee. Desu kara, kondo no doyoubi kara ryouri o ____ to omotte imasu.\"",
     "sub": "Lengkapi Bentuk Maksud dari 習[なら]います dalam naskah Kaiwa Bab 31.",
@@ -3505,7 +3505,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 3,
     "explain": "習[なら]います adalah Golongan I berakhiran い, sehingga Bentuk Maksudnya adalah 習[なら]おう → 「料理[りょうり]を 習[なら]おうと 思[おも]っています」.",
-    "quickAnswer": "習います (Gol. I, い) → 習おう + と思っています (Kaiwa Bab 31).",
+    "quickAnswer": "習[なら]います (Gol. I, い) → 習[なら]おう + と思[おも]っています (Kaiwa Bab 31).",
     "optionExplains": [
       "習[なら]う (bentuk kamus) sebelum と 思[おも]っています menyatakan dugaan, bukan rencana belajar masak.",
       "習[なら]よう salah mengonjugasikan 習[なら]います dengan aturan Golongan II.",
@@ -3520,7 +3520,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "小川[おがわ]：「実[じつ]は 大阪[おおさか]の ＿＿＿＿へ 転勤[てんきん]なんです。」\nミラー：「＿＿＿＿ですか。それは おめでとう ございます。」",
     "promptRomaji": "Ogawa: \"Jitsu wa Oosaka no ____ e tenkin na n desu.\" Miraa: \"____ desu ka. Sore wa omedetou gozaimasu.\"",
     "sub": "Lengkapi tempat tujuan mutasi Ogawa di Osaka.",
@@ -3544,7 +3544,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 0,
     "explain": "Ogawa mendapat mutasi ke Kantor Pusat di Osaka (大阪[おおさか]の 本社[ほんしゃ]), sehingga Miller memberi selamat.",
-    "quickAnswer": "Mutasi Ogawa ke 本社 (kantor pusat) di Osaka.",
+    "quickAnswer": "Mutasi Ogawa ke 本社[ほんしゃ] (kantor pusat) di Osaka.",
     "optionExplains": [
       "Benar! Ogawa dimutasi ke 大阪[おおさか]の 本社[ほんしゃ], sehingga Miller langsung memberi ucapan selamat.",
       "支店[してん] berarti kantor cabang; dalam dialog Ogawa dipindah ke kantor pusat (本社[ほんしゃ]), bukan cabang.",
@@ -3559,7 +3559,7 @@ window.MNN_N4_BANK[31] = [
     "ed": [
       2
     ],
-    "badge": "Bab 31 · Kaiwa 料理を習おうと思っています",
+    "badge": "Bab 31 · Kaiwa 料理[りょうり]を習[なら]おうと思[おも]っています",
     "prompt": "小川[おがわ]さんが 「料理[りょうり]を 習[なら]おうと 思[おも]っています」と 言[い]ったあと、ミラーさんは 何[なん]と 応援[おうえん]しましたか。",
     "promptRomaji": "Ogawa-san ga \"Ryouri o naraou to omotte imasu\" to itta ato, Miraa-san wa nan to ouen shimashita ka.",
     "sub": "Ingat kalimat penutup Miller pada Kaiwa Bab 31 Edisi 2.",
@@ -3583,7 +3583,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Miller menutup percakapan dengan menyemangati Ogawa: 「そうですか。それも いいですね。頑張[がんば]って ください。」",
-    "quickAnswer": "Penutup Miller: 「そうですか。それも いいですね。頑張ってください。」",
+    "quickAnswer": "Penutup Miller: 「そうですか。それも いいですね。頑張[がんば]ってください。」",
     "optionExplains": [
       "「やめた ほうが いいですよ」 ('sebaiknya berhenti saja') tidak sopan dan bertolak belakang dengan dukungan Miller.",
       "Miller tidak mengatakan akan ikut pergi ke Osaka bersama Ogawa.",
@@ -3599,10 +3599,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 卒業",
+    "badge": "Bab 31 · Kanji 卒業[そつぎょう]",
     "prompt": "「卒業」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"卒業\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 卒業 (lulus).",
+    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 卒業[そつぎょう] (lulus).",
     "options": [
       {
         "jp": "そつきょう",
@@ -3622,13 +3622,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 1,
-    "explain": "卒業 dibaca そつぎょう (sotsugyou), dengan 卒 dibaca そつ dan 業 dibaca ぎょう (suara g keras/dakuten).",
-    "quickAnswer": "卒業 dibaca そつぎょう (sotsugyou), dengan 業 berbunyi dakuten ぎょう.",
+    "explain": "卒業[そつぎょう] dibaca そつぎょう (sotsugyou), dengan 卒[そつ] dibaca そつ dan 業[ぎょう] dibaca ぎょう (suara g keras/dakuten).",
+    "quickAnswer": "卒業[そつぎょう] dibaca そつぎょう (sotsugyou), dengan 業[ぎょう] berbunyi dakuten ぎょう.",
     "optionExplains": [
-      "そつきょう salah karena bunyi 業 pada 卒業 memakai dakuten (ぎょう), bukan きょう.",
-      "Benar! 卒業 dibaca そつぎょう (卒 = そつ, 業 = ぎょう).",
-      "ぞつぎょう salah karena 卒 dibaca そつ tanpa dakuten.",
-      "しょつぎょう salah membaca 卒 (そつ, bukan しょつ)."
+      "そつきょう salah karena bunyi 業[ぎょう] pada 卒業[そつぎょう] memakai dakuten (ぎょう), bukan きょう.",
+      "Benar! 卒業[そつぎょう] dibaca そつぎょう (卒[そつ] = そつ, 業[ぎょう] = ぎょう).",
+      "ぞつぎょう salah karena 卒[そつ] dibaca そつ tanpa dakuten.",
+      "しょつぎょう salah membaca 卒[そつ] (そつ, bukan しょつ)."
     ]
   },
   {
@@ -3639,10 +3639,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 出席",
+    "badge": "Bab 31 · Kanji 出席[しゅっせき]",
     "prompt": "「出席」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"出席\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Hati-hati pada perubahan bunyi konsonan ganda (っ) saat 出 bertemu 席!",
+    "sub": "Hati-hati pada perubahan bunyi konsonan ganda (っ) saat 出[で] bertemu 席[せき]!",
     "options": [
       {
         "jp": "しゅっせき",
@@ -3662,13 +3662,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 0,
-    "explain": "出席 dibaca しゅっせき (shusseki). Bunyi しゅつ dari kanji 出 mengalami peluluhan menjadi konsonan ganda しゅっ sebelum せき.",
-    "quickAnswer": "出席 dibaca しゅっせき (shusseki), bunyi しゅつ meluluh jadi しゅっ.",
+    "explain": "出席[しゅっせき] dibaca しゅっせき (shusseki). Bunyi しゅつ dari kanji 出[で] mengalami peluluhan menjadi konsonan ganda しゅっ sebelum せき.",
+    "quickAnswer": "出席[しゅっせき] dibaca しゅっせき (shusseki), bunyi しゅつ meluluh jadi しゅっ.",
     "optionExplains": [
-      "Benar! 出席 dibaca しゅっせき (しゅつ + せき mengalami asimilasi konsonan ganda っ).",
+      "Benar! 出席[しゅっせき] dibaca しゅっせき (しゅつ + せき mengalami asimilasi konsonan ganda っ).",
       "しゅつせき salah karena tidak meluluhkan つ menjadi っ sebelum せ.",
-      "しゅっせく salah membaca 席 (せき, bukan せく).",
-      "じゅっせき salah karena 出 dibaca しゅ (tanpa dakuten), bukan じゅ."
+      "しゅっせく salah membaca 席[せき] (せき, bukan せく).",
+      "じゅっせき salah karena 出[で] dibaca しゅ (tanpa dakuten), bukan じゅ."
     ]
   },
   {
@@ -3679,10 +3679,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 休憩",
+    "badge": "Bab 31 · Kanji 休憩[きゅうけい]",
     "prompt": "「休憩」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"休憩\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Perhatikan vokal panjang pada kedua kanji kata 休憩 (istirahat).",
+    "sub": "Perhatikan vokal panjang pada kedua kanji kata 休憩[きゅうけい] (istirahat).",
     "options": [
       {
         "jp": "きゅうかい",
@@ -3702,13 +3702,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 3,
-    "explain": "休憩 dibaca きゅうけい (kyuukei), dengan vokal panjang きゅう pada 休 dan けい pada 憩.",
-    "quickAnswer": "休憩 dibaca きゅうけい (kyuukei), kedua kanji bervokal panjang.",
+    "explain": "休憩[きゅうけい] dibaca きゅうけい (kyuukei), dengan vokal panjang きゅう pada 休[やす] dan けい pada 憩[けい].",
+    "quickAnswer": "休憩[きゅうけい] dibaca きゅうけい (kyuukei), kedua kanji bervokal panjang.",
     "optionExplains": [
-      "きゅうかい salah membaca 憩 (けい, bukan かい).",
-      "きゅけい salah karena 休 memiliki vokal panjang きゅう, bukan pendek きゅ.",
-      "くけい salah membaca 休 (きゅう, bukan く).",
-      "Benar! 休憩 dibaca きゅうけい (休 = きゅう, 憩 = けい)."
+      "きゅうかい salah membaca 憩[けい] (けい, bukan かい).",
+      "きゅけい salah karena 休[やす] memiliki vokal panjang きゅう, bukan pendek きゅ.",
+      "くけい salah membaca 休[やす] (きゅう, bukan く).",
+      "Benar! 休憩[きゅうけい] dibaca きゅうけい (休[やす] = きゅう, 憩[けい] = けい)."
     ]
   },
   {
@@ -3719,10 +3719,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 展覧会",
+    "badge": "Bab 31 · Kanji 展覧会[てんらんかい]",
     "prompt": "「展覧会」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"展覧会\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kanji 展覧会 (pameran) yang benar.",
+    "sub": "Pilih bacaan kanji 展覧会[てんらんかい] (pameran) yang benar.",
     "options": [
       {
         "jp": "てらんかい",
@@ -3742,13 +3742,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 2,
-    "explain": "展覧会 dibaca てんらんかい (tenrankai): 展 (てん) + 覧 (らん) + 会 (かい, tanpa rendaku).",
-    "quickAnswer": "展覧会 dibaca てんらんかい (tenrankai, tanpa rendaku pada 会).",
+    "explain": "展覧会[てんらんかい] dibaca てんらんかい (tenrankai): 展[てん] (てん) + 覧[らん] (らん) + 会[かい] (かい, tanpa rendaku).",
+    "quickAnswer": "展覧会[てんらんかい] dibaca てんらんかい (tenrankai, tanpa rendaku pada 会[かい]).",
     "optionExplains": [
-      "てらんかい salah karena menghilangkan ん pada 展 (てん).",
-      "でんらんかい salah karena 展 dibaca てん tanpa dakuten.",
-      "Benar! 展覧会 dibaca てんらんかい: 展 (てん) + 覧 (らん) + 会 (かい).",
-      "てんらんがい salah memberi rendaku がい pada 会 dalam kata 展覧会."
+      "てらんかい salah karena menghilangkan ん pada 展[てん] (てん).",
+      "でんらんかい salah karena 展[てん] dibaca てん tanpa dakuten.",
+      "Benar! 展覧会[てんらんかい] dibaca てんらんかい: 展[てん] (てん) + 覧[らん] (らん) + 会[かい] (かい).",
+      "てんらんがい salah memberi rendaku がい pada 会[かい] dalam kata 展覧会[てんらんかい]."
     ]
   },
   {
@@ -3759,10 +3759,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 結婚式",
+    "badge": "Bab 31 · Kanji 結婚式[けっこんしき]",
     "prompt": "「結婚式」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"結婚式\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Perhatikan konsonan ganda っ dan ada tidaknya dakuten pada 式.",
+    "sub": "Perhatikan konsonan ganda っ dan ada tidaknya dakuten pada 式[しき].",
     "options": [
       {
         "jp": "けこんしき",
@@ -3782,13 +3782,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 1,
-    "explain": "結婚式 dibaca けっこんしき (kekkonshiki). Bunyi しき tidak mengalami rendaku pada kata ini.",
-    "quickAnswer": "結婚式 dibaca けっこんしき (kekkonshiki, pakai っ dan tanpa dakuten pada 式).",
+    "explain": "結婚式[けっこんしき] dibaca けっこんしき (kekkonshiki). Bunyi しき tidak mengalami rendaku pada kata ini.",
+    "quickAnswer": "結婚式[けっこんしき] dibaca けっこんしき (kekkonshiki, pakai っ dan tanpa dakuten pada 式[しき]).",
     "optionExplains": [
-      "けこんしき salah karena menghilangkan konsonan ganda っ pada 結 (けっ).",
-      "Benar! 結婚式 dibaca けっこんしき (結 = けっ, 婚 = こん, 式 = しき).",
-      "けっこんじき salah memberi dakuten pada 式 (tetap しき, bukan じき).",
-      "けっごんしき salah memberi dakuten pada 婚 (tetap こん, bukan ごん)."
+      "けこんしき salah karena menghilangkan konsonan ganda っ pada 結[むす] (けっ).",
+      "Benar! 結婚式[けっこんしき] dibaca けっこんしき (結[むす] = けっ, 婚[こん] = こん, 式[しき] = しき).",
+      "けっこんじき salah memberi dakuten pada 式[しき] (tetap しき, bukan じき).",
+      "けっごんしき salah memberi dakuten pada 婚[こん] (tetap こん, bukan ごん)."
     ]
   },
   {
@@ -3799,10 +3799,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 残ります",
+    "badge": "Bab 31 · Kanji 残[のこ]ります",
     "prompt": "「残ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"残ります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun-yomi yang tepat untuk 残ります (tinggal / tersisa).",
+    "sub": "Pilih bacaan kun-yomi yang tepat untuk 残[のこ]ります (tinggal / tersisa).",
     "options": [
       {
         "jp": "のかります",
@@ -3822,13 +3822,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 3,
-    "explain": "残ります dibaca のこります (nokorimasu). Kanji 残 juga muncul dalam kata 残業[ざんぎょう] (lembur) dengan on-yomi ざん.",
-    "quickAnswer": "残ります dibaca のこります (nokorimasu).",
+    "explain": "残[のこ]ります dibaca のこります (nokorimasu). Kanji 残[のこ] juga muncul dalam kata 残業[ざんぎょう] (lembur) dengan on-yomi ざん.",
+    "quickAnswer": "残[のこ]ります dibaca のこります (nokorimasu).",
     "optionExplains": [
       "のかります salah vokal pada suku kata kedua (こ, bukan か).",
       "ざんります salah mencampur on-yomi ざん ke kata kerja kun-yomi のこります.",
-      "あがります adalah bacaan untuk 上[あ]がります ('naik'), bukan 残ります.",
-      "Benar! Kun-yomi kata kerja 残ります adalah のこります ('tinggal/tersisa')."
+      "あがります adalah bacaan untuk 上[あ]がります ('naik'), bukan 残[のこ]ります.",
+      "Benar! Kun-yomi kata kerja 残[のこ]ります adalah のこります ('tinggal/tersisa')."
     ]
   },
   {
@@ -3839,10 +3839,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 自然",
+    "badge": "Bab 31 · Kanji 自然[しぜん]",
     "prompt": "「自然」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"自然\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan yang benar untuk kanji 自然 (alam).",
+    "sub": "Pilih bacaan yang benar untuk kanji 自然[しぜん] (alam).",
     "options": [
       {
         "jp": "じぜん",
@@ -3862,13 +3862,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 3,
-    "explain": "自然 dibaca しぜん (shizen), dengan 自 dibaca し (bukan じ seperti pada 自分) dan 然 dibaca ぜん.",
-    "quickAnswer": "自然 dibaca しぜん (shizen), 自 dibaca し (bukan じ).",
+    "explain": "自然[しぜん] dibaca しぜん (shizen), dengan 自[じ] dibaca し (bukan じ seperti pada 自分[じぶん]) dan 然[ぜん] dibaca ぜん.",
+    "quickAnswer": "自然[しぜん] dibaca しぜん (shizen), 自[じ] dibaca し (bukan じ).",
     "optionExplains": [
-      "じぜん salah karena 自 dalam 自然 dibaca し, berbeda dengan 自分[じぶん].",
-      "しねん salah membaca 然 (ぜん, bukan ねん).",
-      "しせん salah karena 然 memakai dakuten ぜん, bukan せん.",
-      "Benar! 自然 dibaca しぜん (自 = し, 然 = ぜん)."
+      "じぜん salah karena 自[じ] dalam 自然[しぜん] dibaca し, berbeda dengan 自分[じぶん].",
+      "しねん salah membaca 然[ぜん] (ぜん, bukan ねん).",
+      "しせん salah karena 然[ぜん] memakai dakuten ぜん, bukan せん.",
+      "Benar! 自然[しぜん] dibaca しぜん (自[じ] = し, 然[ぜん] = ぜん)."
     ]
   },
   {
@@ -3879,10 +3879,10 @@ window.MNN_N4_BANK[31] = [
       1,
       2
     ],
-    "badge": "Bab 31 · Kanji 都会",
+    "badge": "Bab 31 · Kanji 都会[とかい]",
     "prompt": "「都会」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"都会\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Hati-hati membedakan bacaan 会 pada 都会 dan 会[あ]います!",
+    "sub": "Hati-hati membedakan bacaan 会[かい] pada 都会[とかい] dan 会[あ]います!",
     "options": [
       {
         "jp": "つかい",
@@ -3902,13 +3902,13 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 2,
-    "explain": "都会 dibaca とかい (tokai) yang berarti kota besar / perkotaan. Kanji 都 dibaca と dan 会 dibaca かい.",
-    "quickAnswer": "都会 dibaca とかい (tokai), 都 = と dan 会 = かい.",
+    "explain": "都会[とかい] dibaca とかい (tokai) yang berarti kota besar / perkotaan. Kanji 都[と] dibaca と dan 会[かい] dibaca かい.",
+    "quickAnswer": "都会[とかい] dibaca とかい (tokai), 都[と] = と dan 会[かい] = かい.",
     "optionExplains": [
-      "つかい salah membaca 都 (と, bukan つ; つかい biasanya arti 'utusan/penggunaan').",
-      "どかい salah memberi dakuten pada 都 (tetap と, bukan ど).",
-      "Benar! 都会 dibaca とかい (都 = と, 会 = かい) yang berarti kota besar.",
-      "とえ salah membaca 会 sebagai え (bukan かい)."
+      "つかい salah membaca 都[と] (と, bukan つ; つかい biasanya arti 'utusan/penggunaan').",
+      "どかい salah memberi dakuten pada 都[と] (tetap と, bukan ど).",
+      "Benar! 都会[とかい] dibaca とかい (都[と] = と, 会[かい] = かい) yang berarti kota besar.",
+      "とえ salah membaca 会[かい] sebagai え (bukan かい)."
     ]
   },
   {
@@ -3922,7 +3922,7 @@ window.MNN_N4_BANK[31] = [
     "badge": "Bab 31 · Jebakan N4 Partikel",
     "prompt": "次[つぎ]のうち、助詞[じょし]の 使[つか]い 方[かた]が 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Tsugi no uchi, joshi no tsukaikata ga tadashii bun wa dore desu ka.",
-    "sub": "Waspadai jebakan partikel に dan を pada 入学します・卒業します・出席します!",
+    "sub": "Waspadai jebakan partikel に dan を pada 入学[にゅうがく]します・卒業[そつぎょう]します・出席[しゅっせき]します!",
     "options": [
       {
         "jp": "去年[きょねん] 大学[だいがく]に 卒業[そつぎょう]しました。",
@@ -3943,7 +3943,7 @@ window.MNN_N4_BANK[31] = [
     ],
     "answer": 2,
     "explain": "Pasangan partikel yang benar adalah 「大学[だいがく]を 卒業[そつぎょう]します」 (keluar/lulus memakai を), 「大学[だいがく]に 入学[にゅうがく]します」 (masuk memakai に), dan 「式[しき]に 出席[しゅっせき]します」 (hadir memakai に).",
-    "quickAnswer": "「大学を卒業しました」 benar (卒業 memakai を, 入学/出席 memakai に).",
+    "quickAnswer": "「大学[だいがく]を卒業[そつぎょう]しました」 benar (卒業[そつぎょう] memakai を, 入学[にゅうがく]/出席[しゅっせき] memakai に).",
     "optionExplains": [
       "大学[だいがく]に 卒業[そつぎょう]しました salah partikel: 卒業[そつぎょう]します wajib memakai を (keluar dari sekolah).",
       "大学[だいがく]を 入学[にゅうがく]しました salah partikel: 入学[にゅうがく]します wajib memakai に (masuk ke sekolah).",
@@ -3962,7 +3962,7 @@ window.MNN_N4_BANK[31] = [
     "badge": "Bab 31 · Jebakan N4 Transitif & Intransitif",
     "prompt": "次[つぎ]のうち、動詞[どうし]と 助詞[じょし]の 組合[くみあわ]せが 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Tsugi no uchi, doushi to joshi no kumiawase ga tadashii bun wa dore desu ka.",
-    "sub": "Periksa pasangan partikel pada 始まります, 集まります, dan 気がつきます!",
+    "sub": "Periksa pasangan partikel pada 始[はじ]まります, 集[あつ]まります, dan 気[き]がつきます!",
     "options": [
       {
         "jp": "9時[くじ]に 入学式[にゅうがくしき]が 始[はじ]まります。",
@@ -3982,12 +3982,12 @@ window.MNN_N4_BANK[31] = [
       }
     ],
     "answer": 0,
-    "explain": "始[はじ]まります adalah intransitif sehingga memakai が (式[しき]が 始[はじ]まります). Jebakan lain: 「間違[まちが]いに 気[き]が つきます」 harus memakai に (bukan を), dan 「人[ひと]が 集[あつ]まります」 memakai intransitif 集まります.",
-    "quickAnswer": "「入学式が始まります」 benar (intransitif + が; 気がつきます pakai に).",
+    "explain": "始[はじ]まります adalah intransitif sehingga memakai が (式[しき]が 始[はじ]まります). Jebakan lain: 「間違[まちが]いに 気[き]が つきます」 harus memakai に (bukan を), dan 「人[ひと]が 集[あつ]まります」 memakai intransitif 集[あつ]まります.",
+    "quickAnswer": "「入学式[にゅうがくしき]が始[はじ]まります」 benar (intransitif + が; 気[き]がつきます pakai に).",
     "optionExplains": [
       "Benar! 始[はじ]まります adalah intransitif sehingga subjek acara 入学式[にゅうがくしき] memakai partikel が.",
       "入学式[にゅうがくしき]を 始[はじ]まります salah karena 始[はじ]まります intransitif dan tidak boleh memakai を.",
-      "間違[まちが]いを 気[き]が つきました salah partikel: pola yang benar adalah 「間違い に 気[き]が つきました」.",
+      "間違[まちが]いを 気[き]が つきました salah partikel: pola yang benar adalah 「間違[まちが]い に 気[き]が つきました」.",
       "人[ひと]が 集[あつ]めます salah memadukan partikel が dengan verba transitif 集[あつ]めます (seharusnya intransitif 集[あつ]まります)."
     ]
   }

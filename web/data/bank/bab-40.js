@@ -9,7 +9,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 数えます",
+    "badge": "Bab 40 · Kosakata 数[かぞ]えます",
     "prompt": "参加者[さんかしゃ]が 全部[ぜんぶ]で 何人[なんにん] いるか、人数[にんずう]を ＿＿＿＿。",
     "promptRomaji": "Sankasha ga zenbu de nannin iru ka, ninzuu o ____.",
     "sub": "Pilih kata kerja Bab 40 yang berarti 'menghitung' jumlah orang/benda.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 測ります",
+    "badge": "Bab 40 · Kosakata 測[はか]ります",
     "prompt": "ズボンを 買[か]う 前[まえ]に、長[なが]さを ＿＿＿＿ みました。",
     "promptRomaji": "Zubon o kau mae ni, nagasa o ____ mimashita.",
     "sub": "Pilih kata kerja yang tepat untuk 'mengukur' panjang atau tinggi.",
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 量ります",
+    "badge": "Bab 40 · Kosakata 量[はか]ります",
     "prompt": "空港[くうこう]で スーツケースの 重[おも]さを ＿＿＿＿ もらいました。",
     "promptRomaji": "Kuukou de suutsukeesu no omosa o ____ moraimashita.",
     "sub": "Pilih kanji 「はかります」 yang khusus berarti 'menimbang' berat.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 確かめます",
+    "badge": "Bab 40 · Kosakata 確[たし]かめます",
     "prompt": "出発[しゅっぱつ]の 前[まえ]に、パスポートが かばんに 入[はい]っているかどうか ＿＿＿＿。",
     "promptRomaji": "Shuppatsu no mae ni, pasupooto ga kaban ni haitte iru ka dou ka ____.",
     "sub": "Pilih kata kerja Bab 40 yang berarti 'memastikan / mengecek kebenaran'.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata サイズが 合います",
+    "badge": "Bab 40 · Kosakata サイズが 合[あ]います",
     "prompt": "この シャツは ちょっと 小[ちい]さくて、サイズが ＿＿＿＿。",
     "promptRomaji": "Kono shatsu wa chotto chiisakute, saizu ga ____.",
     "sub": "Lengkapi ungkapan 'ukurannya tidak pas/cocok' dengan kosakata Bab 40.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 出発します",
+    "badge": "Bab 40 · Kosakata 出発[しゅっぱつ]します",
     "prompt": "飛行機[ひこうき]が 何時[なんじ]に 成田[なりた]空港[くうこう]を ＿＿＿＿ か、調[しら]べて ください。",
     "promptRomaji": "Hikouki ga nanji ni Narita kuukou o ____ ka, shirabete kudasai.",
     "sub": "Pilih kata kerja Bab 40 yang berarti 'berangkat' dan cocok dengan partikel を.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[40] = [
     ],
     "answer": 2,
     "explain": "出発[しゅっぱつ]します berarti berangkat; titik keberangkatan memakai partikel を (空港[くうこう]を 出発[しゅっぱつ]します).",
-    "quickAnswer": "Pesawat berangkat dari bandara (成田空港を) memakai 「出発[しゅっぱつ]する」.",
+    "quickAnswer": "Pesawat berangkat dari bandara (成田空港[なりたくうこう]を) memakai 「出発[しゅっぱつ]する」.",
     "optionExplains": [
       "Salah arti/partikel: 到着[とうちゃく]する berarti tiba di tujuan (memakai に), berlawanan dengan titik asal を.",
       "Salah arti: 酔[よ]う berarti mabuk, tidak cocok dengan subjek pesawat dan bandara Narita.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 到着します",
+    "badge": "Bab 40 · Kosakata 到着[とうちゃく]します",
     "prompt": "台風[たいふう]の せいで、列車[れっしゃ]が 駅[えき]に ＿＿＿＿ 時間[じかん]が 遅[おく]れました。",
     "promptRomaji": "Taifuu no sei de, ressha ga eki ni ____ jikan ga okuremashita.",
     "sub": "Pilih kata kerja Bab 40 yang berarti 'tiba / sampai'.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 酔います",
+    "badge": "Bab 40 · Kosakata 酔[よ]います",
     "prompt": "私[わたし]は バスや 船[ふね]に 乗[の]ると、すぐ ＿＿＿＿ しまいます。",
     "promptRomaji": "Watashi wa basu ya fune ni noru to, sugu ____ shimaimasu.",
     "sub": "Pilih kata kerja Bab 40 yang berarti 'mabuk' (kendaraan atau alkohol).",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 危険［な］",
+    "badge": "Bab 40 · Kosakata 危険[きけん]［な］",
     "prompt": "夜[よる] 一人[ひとり]で 暗[くら]い 道[みち]を 歩[ある]くのは ＿＿＿＿ ですから、やめて ください。",
     "promptRomaji": "Yoru hitori de kurai michi o aruku no wa ____ desu kara, yamete kudasai.",
     "sub": "Pilih kata sifat-な Bab 40 yang berarti 'berbahaya'.",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 必要［な］",
+    "badge": "Bab 40 · Kosakata 必要[ひつよう]［な］",
     "prompt": "海外[かいがい]へ 旅行[りょこう]する とき、パスポートと ビザが ＿＿＿＿ かどうか 調[しら]べます。",
     "promptRomaji": "Kaigai e ryokou suru toki, pasupooto to biza ga ____ ka dou ka shirabemasu.",
     "sub": "Pilih kata sifat-な Bab 40 yang berarti 'perlu / dibutuhkan'.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 宇宙",
+    "badge": "Bab 40 · Kosakata 宇宙[うちゅう]",
     "prompt": "「将来[しょうらい]、＿＿＿＿ へ 行[い]って、星[ほし]を 見[み]て みたいです。」",
     "promptRomaji": "\"Shourai, ____ e itte, hoshi o mite mitai desu.\"",
     "sub": "Pilih kata benda Bab 40 yang berarti 'ruang angkasa / luar angkasa'.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 地球",
+    "badge": "Bab 40 · Kosakata 地球[ちきゅう]",
     "prompt": "月[つき]から 見[み]ると、私[わたし]たちが 住[す]んでいる ＿＿＿＿ は 青[あお]く 見[み]えます。",
     "promptRomaji": "Tsuki kara miru to, watashitachi ga sunde iru ____ wa aoku miemasu.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'Bumi'.",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 忘年会",
+    "badge": "Bab 40 · Kosakata 忘年会[ぼうねんかい]",
     "prompt": "12月[がつ]の 終[お]わりに、会社[かいしゃ]の みんなで 1年[ねん]の 疲[つか]れを 忘[わす]れる ＿＿＿＿ を します。",
     "promptRomaji": "Juunigatsu no owari ni, kaisha no minna de ichinen no tsukare o wasureru ____ o shimasu.",
     "sub": "Pilih istilah budaya Jepang Bab 40 untuk 'pesta tutup tahun'.",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 新年会",
+    "badge": "Bab 40 · Kosakata 新年会[しんねんかい]",
     "prompt": "1月[がつ]に なってから、新[あたら]しい 年[とし]を 祝[いわ]う ＿＿＿＿ に 参加[さんか]しました。",
     "promptRomaji": "Ichigatsu ni natte kara, atarashii toshi o iwau ____ ni sanka shimashita.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'pesta tahun baru'.",
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 二次会",
+    "badge": "Bab 40 · Kosakata 二次会[にじかい]",
     "prompt": "忘年会[ぼうねんかい]が 終[お]わった あと、まだ 話[はな]したかったので、カラオケの ＿＿＿＿ へ 行[い]きました。",
     "promptRomaji": "Bounenkai ga owatta ato, mada hanashitakatta node, karaoke no ____ e ikimashita.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'pesta lanjutan / ronde kedua'.",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 大会",
+    "badge": "Bab 40 · Kosakata 大会[たいかい]",
     "prompt": "来月[らいげつ] テニスの ＿＿＿＿ が あるので、毎日[まいにち] 練習[れんしゅう]して います。",
     "promptRomaji": "Raigetsu tenisu no ____ ga aru node, mainichi renshuu shite imasu.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'turnamen / kejuaraan besar'.",
@@ -673,11 +673,11 @@ window.MNN_N4_BANK[40] = [
     ],
     "answer": 3,
     "explain": "マラソン (marason) berarti lomba lari maraton; sering bergabung menjadi マラソン大会[たいかい].",
-    "quickAnswer": "Lomba lari 10 km di kota memakai 「マラソン」 (マラソン大会).",
+    "quickAnswer": "Lomba lari 10 km di kota memakai 「マラソン」 (マラソン大会[たいかい]).",
     "optionExplains": [
       "Salah arti: クラス berarti kelas, tidak membentuk ajang lomba lari 10 km.",
       "Salah arti: ズボン berarti celana panjang, bukan lomba lari.",
-      "Salah kolokasi: コンテスト dipakai untuk kontes pidato/foto/seni, bukan lomba lari 10 km (マラソン大会).",
+      "Salah kolokasi: コンテスト dipakai untuk kontes pidato/foto/seni, bukan lomba lari 10 km (マラソン大会[たいかい]).",
       "Benar: マラソン berarti lomba lari maraton dan berkolokasi menjadi マラソン大会[たいかい]."
     ]
   },
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 表",
+    "badge": "Bab 40 · Kosakata 表[あらわ]",
     "prompt": "はがきの ＿＿＿＿ に 相手[あいて]の 住所[じゅうしょ]と 名前[なまえ]を 書[か]きます。",
     "promptRomaji": "Hagaki no ____ ni aite no juusho to namae o kakimasu.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'sisi depan / bagian muka'.",
@@ -769,10 +769,10 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 裏",
+    "badge": "Bab 40 · Kosakata 裏[うら]",
     "prompt": "この 紙[かみ]の ＿＿＿＿ に メモが 書[か]いて ありますから、ひっくり返[かえ]して 見[み]て ください。",
     "promptRomaji": "Kono kami no ____ ni memo ga kaite arimasu kara, hikkurikaeshite mite kudasai.",
-    "sub": "Pilih lawan kata dari 「表」 yang berarti 'sisi belakang / balik'.",
+    "sub": "Pilih lawan kata dari 「表[あらわ]」 yang berarti 'sisi belakang / balik'.",
     "options": [
       {
         "jp": "表[おもて]",
@@ -809,7 +809,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 返事",
+    "badge": "Bab 40 · Kosakata 返事[へんじ]",
     "prompt": "田中[たなか]さんに メールを 送[おく]りましたが、まだ ＿＿＿＿ が 来[き]ません。",
     "promptRomaji": "Tanaka-san ni meeru o okurimashita ga, mada ____ ga kimasen.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'balasan / jawaban'.",
@@ -849,7 +849,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 申し込み",
+    "badge": "Bab 40 · Kosakata 申[もう]し込[こ]み",
     "prompt": "旅行[りょこう]の ＿＿＿＿ は いつまでか、ホームページで 確[たし]かめて ください。",
     "promptRomaji": "Ryokou no ____ wa itsu made ka, hoomupeegi de tashikamete kudasai.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'pendaftaran / pengajuan'.",
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 本当",
+    "badge": "Bab 40 · Kosakata 本当[ほんとう]",
     "prompt": "その ニュースが ＿＿＿＿ かどうか、まだ わかりません。",
     "promptRomaji": "Sono nyuusu ga ____ ka dou ka, mada wakarimasen.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'kebenaran / fakta sesungguhnya'.",
@@ -929,7 +929,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 間違い",
+    "badge": "Bab 40 · Kosakata 間違[まちが]い",
     "prompt": "レポートを 出[だ]す 前[まえ]に、漢字[かんじ]の ＿＿＿＿ が ないかどうか よく 見[み]ました。",
     "promptRomaji": "Repooto o dasu mae ni, kanji no ____ ga nai ka dou ka yoku mimashita.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'kesalahan'.",
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 傷",
+    "badge": "Bab 40 · Kosakata 傷[きず]",
     "prompt": "インターネットで 買[か]った カメラに ＿＿＿＿ が ないかどうか、箱[はこ]を 開[あ]けて 確[たし]かめました。",
     "promptRomaji": "Intaanetto de katta kamera ni ____ ga nai ka dou ka, hako o akete tashikamemashita.",
     "sub": "Pilih kata benda Bab 40 yang berarti 'goresan / cacat / luka kecil'.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 長さ・高さ",
+    "badge": "Bab 40 · Kosakata 長[なが]さ・高[たか]さ",
     "prompt": "富士山[ふじさん]の ＿＿＿＿ は 3,776メートルです。",
     "promptRomaji": "Fujisan no ____ wa sanzen-nanahyaku-nanajuuroku meetoru desu.",
     "sub": "Pilih nomina ukuran Bab 40 yang berarti 'ketinggian'.",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata 重さ・大きさ",
+    "badge": "Bab 40 · Kosakata 重[おも]さ・大[おお]きさ",
     "prompt": "郵便局[ゆうびんきょく]で 小包[こづつみ]の ＿＿＿＿ を 量[はか]って、切手[きって]を 買[か]いました。",
     "promptRomaji": "Yuubinkyoku de kozutsumi no ____ o hakatte, kitte o kaimashita.",
     "sub": "Pilih nomina ukuran yang cocok dengan kata kerja 「量[はか]ります」.",
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata ～便",
+    "badge": "Bab 40 · Kosakata ～便[びん]",
     "prompt": "大阪[おおさか]行[ゆ]きの 飛行機[ひこうき]は 105＿＿＿＿ ですが、何時[なんじ]に 到着[とうちゃく]しますか。",
     "promptRomaji": "Oosaka-yuki no hikouki wa hyakugo ____ desu ga, nanji ni touchaku shimasu ka.",
     "sub": "Pilih akhiran Bab 40 untuk nomor penerbangan.",
@@ -1169,7 +1169,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata ～号",
+    "badge": "Bab 40 · Kosakata ～号[ごう]",
     "prompt": "のぞみ 25＿＿＿＿ の 新幹線[しんかんせん]が 何番線[なんばんせん]から 出[で]るか 教[おし]えて ください。",
     "promptRomaji": "Nozomi nijuugo ____ no shinkansen ga nanbansen kara deru ka oshiete kudasai.",
     "sub": "Pilih akhiran Bab 40 untuk nomor kereta Shinkansen atau nomor topan.",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[40] = [
     ],
     "answer": 3,
     "explain": "～号[ごう] dipakai untuk nomor kereta ekspres/Shinkansen (のぞみ25号[ごう]) serta nomor topan (台風[たいふう]10号[ごう]).",
-    "quickAnswer": "Akhiran untuk nomor kereta Shinkansen (のぞみ 25号) adalah 「～号[ごう]」.",
+    "quickAnswer": "Akhiran untuk nomor kereta Shinkansen (のぞみ 25号[ごう]) adalah 「～号[ごう]」.",
     "optionExplains": [
       "Salah akhiran: ～便[びん] dipakai untuk nomor penerbangan pesawat, bukan kereta Shinkansen.",
       "Salah akhiran: ～回[かい] berarti kali (frekuensi), bukan nomor seri kereta.",
@@ -1209,7 +1209,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata ～以上",
+    "badge": "Bab 40 · Kosakata ～以上[いじょう]",
     "prompt": "荷物[にもつ]の 重[おも]さが 20キロ ＿＿＿＿ の 場合[ばあい]、別[べつ]の お金[かね]が 必要[ひつよう]です。",
     "promptRomaji": "Nimotsu no omosa ga nijukkiro ____ no baai, betsu no okane ga hitsuyou desu.",
     "sub": "Pilih kata yang berarti '20 kg atau lebih (≥ 20 kg)'.",
@@ -1249,7 +1249,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kosakata ～以下",
+    "badge": "Bab 40 · Kosakata ～以下[いか]",
     "prompt": "この 遊園地[ゆうえんち]の 乗[の]り物[もの]は 身長[しんちょう] 120センチ ＿＿＿＿ の 子[こ]どもは 乗[の]れません。",
     "promptRomaji": "Kono yuuenchi no norimono wa shinchou hyakunijussenchi ____ no kodomo wa noremasen.",
     "sub": "Pilih kata yang berarti '120 cm atau kurang (≤ 120 cm)'.",
@@ -1288,7 +1288,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kosakata 成績 (Ed. 2)",
+    "badge": "Bab 40 · Kosakata 成績[せいせき] (Ed. 2)",
     "prompt": "テストの ＿＿＿＿ が よかったので、両親[りょうしん]が とても 喜[よろこ]んで くれました。",
     "promptRomaji": "Tesuto no ____ ga yokatta node, ryoushin ga totemo yorokonde kuremashita.",
     "sub": "Pilih kosakata Edisi 2 Bab 40 yang berarti 'nilai / hasil prestasi'.",
@@ -1327,7 +1327,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kosakata 様子 (Ed. 2)",
+    "badge": "Bab 40 · Kosakata 様子[ようす] (Ed. 2)",
     "prompt": "最近[さいきん] 元気[げんき]が ない 友[とも]だちの ＿＿＿＿ が 心配[しんぱい]なので、電話[でんわ]して みました。",
     "promptRomaji": "Saikin genki ga nai tomodachi no ____ ga shinpai na node, denwa shite mimashita.",
     "sub": "Pilih kosakata Edisi 2 Bab 40 yang berarti 'kondisi / keadaan / suasana'.",
@@ -1886,7 +1886,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Bunpou [Kata Tanya] + か (何便)",
+    "badge": "Bab 40 · Bunpou [Kata Tanya] + か (何便[なんびん])",
     "prompt": "田中[たなか]さんが ＿＿＿＿ に 乗[の]るか、確[たし]かめて おきます。",
     "promptRomaji": "Tanaka-san ga ____ ni noru ka, tashikamete okimasu.",
     "sub": "Pilih kata tanya Bab 40 untuk menanyakan 'penerbangan nomor berapa'.",
@@ -2512,7 +2512,7 @@ window.MNN_N4_BANK[40] = [
     "explain": "Untuk menguji apakah mesin bekerja dengan benar, dipakai 「使[つか]って みます」 (mencoba memakai).",
     "quickAnswer": "Mencoba memakai mesin untuk mengecek kerjanya menggunakan pola Bab 40 「使[つか]って みます」.",
     "optionExplains": [
-      "Salah makna/tulisan: 「～て 見[み]ています」 memakai kanji 見 (melihat dengan mata), bukan kata bantu mencoba みます.",
+      "Salah makna/tulisan: 「～て 見[み]ています」 memakai kanji 見[み] (melihat dengan mata), bukan kata bantu mencoba みます.",
       "Benar: Pola V-て みます (ditulis dengan hiragana みます) berarti mencoba melakukan untuk mengetahui hasilnya.",
       "Salah pola: ～て しまいます menyatakan selesai tuntas atau penyesalan, bukan mencoba memakai.",
       "Salah pola: ～て おきます berarti melakukan persiapan terlebih dahulu, bukan mencoba memakai."
@@ -2595,7 +2595,7 @@ window.MNN_N4_BANK[40] = [
       "Salah aturan: Ada だ yang terlarang sebelum か pada いつだか.",
       "Salah aturan: Ada だ yang terlarang sebelum か pada どこだか.",
       "Benar: Kata tanya どこ langsung diikuti か tanpa だ maupun です → ミラーさんの 国[くに]は どこか.",
-      "Salah bentuk: Bentuk sopan です tidak boleh dipakai pada klausa pertanyaan sisipan (どこですか、覚えていません salah)."
+      "Salah bentuk: Bentuk sopan です tidak boleh dipakai pada klausa pertanyaan sisipan (どこですか、覚[さ]えていません salah)."
     ]
   },
   {
@@ -2646,7 +2646,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Bunpou Larangan どうか (何時)",
+    "badge": "Bab 40 · Bunpou Larangan どうか (何時[なんじ])",
     "prompt": "Manakah kalimat yang SALAH secara tata bahasa pada pola Bab 40?",
     "promptRomaji": "Manakah kalimat yang salah secara tata bahasa pada pola Bab 40?",
     "sub": "Cari kalimat yang melanggar aturan kata tanya vs 「かどうか」.",
@@ -2686,7 +2686,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Bunpou Larangan だ (本当の事)",
+    "badge": "Bab 40 · Bunpou Larangan だ (本当[ほんとう]の事[じ])",
     "prompt": "「この 話[はなし]が ＿＿＿＿、確[たし]かめて ください。」",
     "promptRomaji": "\"Kono hanashi ga ____, tashikamete kudasai.\"",
     "sub": "Pilih frasa 'apakah benar atau tidak' yang bebas dari kesalahan 「だ」.",
@@ -2870,7 +2870,7 @@ window.MNN_N4_BANK[40] = [
     ],
     "answer": 2,
     "explain": "Bentuk-て dari 出[で]ます adalah 出[で]て, lalu diikuti みました untuk pengalaman mencoba di masa lalu: 出[で]て みました.",
-    "quickAnswer": "Pengalaman mencoba di masa lalu (去年) memakai 「V-て みました」 → 「出[で]て みました」.",
+    "quickAnswer": "Pengalaman mencoba di masa lalu (去年[きょねん]) memakai 「V-て みました」 → 「出[で]て みました」.",
     "optionExplains": [
       "Salah kala: Karena ada keterangan 去年[きょねん] (tahun lalu), penutupnya harus lampau みました, bukan みます.",
       "Salah bentuk: Sebelum みました wajib bentuk-て (出[で]て), bukan stem 出[で].",
@@ -3205,7 +3205,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "先生[せんせい]：「林[はやし]さん、いつも お 世[せ]話[わ]に なっています。一郎[いちろう]くんは 新[あたら]しい クラスに ＿＿＿＿ か。」",
     "promptRomaji": "Sensei: \"Hayashi-san, itsumo osewa ni natte imasu. Ichirou-kun wa atarashii kurasu ni ____ ka.\"",
     "sub": "Lengkapi pertanyaan pembuka Guru kepada Ibu Hayashi di Kaiwa Bab 40.",
@@ -3232,7 +3232,7 @@ window.MNN_N4_BANK[40] = [
     "quickAnswer": "Di Kaiwa Bab 40, Guru membuka percakapan menanyakan apakah Ichiro sudah terbiasa → 「慣[な]れましたか」.",
     "optionExplains": [
       "Benar: Sesuai pembuka Kaiwa Bab 40, Guru bertanya: 「一郎[いちろう]くんは 新[あたら]しい クラスに 慣[な]れましたか。」",
-      "Salah isi dialog: Guru tidak menanyakan apakah Ichiro sudah tiba (到着) di kelas baru.",
+      "Salah isi dialog: Guru tidak menanyakan apakah Ichiro sudah tiba (到着[とうちゃく]) di kelas baru.",
       "Salah konteks: 酔[よ]いました berarti mabuk, tidak cocok dengan kelas baru.",
       "Salah konteks: 数[かぞ]えました berarti menghitung, tidak berpasangan dengan 「クラスに」."
     ]
@@ -3244,7 +3244,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "林[はやし]さん：「それが、あまり 話[はな]してくれないので、友[とも]だちが ＿＿＿＿、心配[しんぱい]なんです。」",
     "promptRomaji": "Hayashi-san: \"Sore ga, amari hanashite kurenai node, tomodachi ga ____, shinpai na n desu.\"",
     "sub": "Lengkapi judul & kalimat inti Ibu Hayashi dalam Kaiwa Bab 40.",
@@ -3283,7 +3283,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "会話[かいわ]で、林[はやし]さんが 「友[とも]だちが できたかどうか 心配[しんぱい]だ」と 思[おも]った 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Kaiwa de, Hayashi-san ga \"tomodachi ga dekita ka dou ka shinpai da\" to omotta riyuu wa nan desu ka.",
     "sub": "Pahami alasan kekhawatiran Ibu Hayashi di awal dialog Bab 40.",
@@ -3322,7 +3322,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "先生[せんせい]に よると、一郎[いちろう]くんは 昼休[ひるやす]みに 何[なに]を していますか。",
     "promptRomaji": "Sensei ni yoru to, Ichirou-kun wa hiruyasumi ni nani o shite imasu ka.",
     "sub": "Pilih aktivitas Ichiro saat jam istirahat siang menurut Guru.",
@@ -3361,7 +3361,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "林[はやし]さん：「そうですか。あと、授業[じゅぎょう]の 様子[ようす]や 成績[せいせき]は ＿＿＿＿。」",
     "promptRomaji": "Hayashi-san: \"Sou desu ka. Ato, jugyou no yousu ya seiseki wa ____.\"",
     "sub": "Lengkapi pertanyaan sopan Ibu Hayashi tentang keadaan pelajaran dan nilai.",
@@ -3400,7 +3400,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "授業[じゅぎょう]の 様子[ようす]に ついて、先生[せんせい]は 一郎[いちろう]くんを どう 評価[ひょうか]しましたか。",
     "promptRomaji": "Jugyou no yousu ni tsuite, sensei wa Ichirou-kun o dou hyouka shimashita ka.",
     "sub": "Pilih laporan Guru tentang sikap belajar Ichiro di kelas.",
@@ -3439,7 +3439,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "先生[せんせい]：「来月[らいげつ]の テストで ＿＿＿＿、見[み]て みましょう。」",
     "promptRomaji": "Sensei: \"Raigetsu no tesuto de ____, mite mimashou.\"",
     "sub": "Lengkapi gabungan pola 「Kata Tanya + Biasa + か」 dalam ucapan Guru.",
@@ -3478,7 +3478,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "林[はやし]さん：「よろしく お 願[ねが]いします。＿＿＿＿、来週[らいしゅう]の 土曜日[どようび]、運動会[うんどうかい]の リレーに 出[で]るんですか。」",
     "promptRomaji": "Hayashi-san: \"Yoroshiku onegaishimasu. ____, raishuu no doyoubi, undoukai no riree ni deru n desu ka.\"",
     "sub": "Pilih kata ganti topik yang diucapkan Ibu Hayashi sebelum menanyakan festival olahraga.",
@@ -3517,7 +3517,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "運動会[うんどうかい]の リレーに ついて、一郎[いちろう]くんは 今[いま] 何[なに]を していますか。",
     "promptRomaji": "Undoukai no riree ni tsuite, Ichirou-kun wa ima nani o shite imasu ka.",
     "sub": "Pilih kegiatan Ichiro bersama teman-temannya menjelang festival olahraga.",
@@ -3556,7 +3556,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kaiwa 友だちが できたかどうか",
+    "badge": "Bab 40 · Kaiwa 友[とも]だちが できたかどうか",
     "prompt": "先生[せんせい]に 「運動会[うんどうかい]の日[ひ]、ぜひ 見[み]に 来[き]て ください」と 言[い]われて、林[はやし]さんは どう 答[こた]えましたか。",
     "promptRomaji": "Sensei ni \"undoukai no hi, zehi mi ni kite kudasai\" to iwarete, Hayashi-san wa dou kotaemashita ka.",
     "sub": "Ingat jawaban penutup Ibu Hayashi di akhir Kaiwa Bab 40.",
@@ -3596,7 +3596,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kanji 確かめます",
+    "badge": "Bab 40 · Kanji 確[たし]かめます",
     "prompt": "「確かめます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"確かめます\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 40 ('memastikan').",
@@ -3619,13 +3619,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 0,
-    "explain": "「確かめます」 dibaca たしかめます (確 = たし, artinya memastikan atau mengecek kebenaran).",
-    "quickAnswer": "Kanji 「確かめます」 (memastikan) dibaca 「たしかめます」.",
+    "explain": "「確[たし]かめます」 dibaca たしかめます (確[たし] = たし, artinya memastikan atau mengecek kebenaran).",
+    "quickAnswer": "Kanji 「確[たし]かめます」 (memastikan) dibaca 「たしかめます」.",
     "optionExplains": [
-      "Benar: 「確かめます」 dibaca たしかめます (確 = たし).",
-      "Salah bacaan: 確 pada 確かめます dibaca たし, bukan かたし (かた adalah akar kata sifat 硬/固).",
-      "Salah bacaan: あつめます adalah bacaan untuk 集[あつ]めます (mengumpulkan), bukan 確かめます.",
-      "Salah bacaan: しらかめます bukan bacaan yang valid untuk kanji 確かめます."
+      "Benar: 「確[たし]かめます」 dibaca たしかめます (確[たし] = たし).",
+      "Salah bacaan: 確[たし] pada 確[たし]かめます dibaca たし, bukan かたし (かた adalah akar kata sifat 硬[かた]/固[かた]).",
+      "Salah bacaan: あつめます adalah bacaan untuk 集[あつ]めます (mengumpulkan), bukan 確[たし]かめます.",
+      "Salah bacaan: しらかめます bukan bacaan yang valid untuk kanji 確[たし]かめます."
     ]
   },
   {
@@ -3636,7 +3636,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kanji 出発",
+    "badge": "Bab 40 · Kanji 出発[しゅっぱつ]",
     "prompt": "「出発」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"出発\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan perubahan bunyi sokuon (っ) dan handakuten (ぱ) pada 'keberangkatan'.",
@@ -3659,13 +3659,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 3,
-    "explain": "「出発」 dibaca しゅっぱつ (しゅっ + ぱつ).",
-    "quickAnswer": "「出発」 (keberangkatan) dibaca 「しゅっぱつ」 (sokuon っ + handakuten ぱ).",
+    "explain": "「出発[しゅっぱつ]」 dibaca しゅっぱつ (しゅっ + ぱつ).",
+    "quickAnswer": "「出発[しゅっぱつ]」 (keberangkatan) dibaca 「しゅっぱつ」 (sokuon っ + handakuten ぱ).",
     "optionExplains": [
-      "Salah perubahan bunyi: Bunyi つ + は pada 出発 berasimilasi menjadi っ + ぱ (しゅつはつ salah).",
-      "Salah bacaan: 出 pada kata majemuk 出発 memakai on'yomi しゅっ, bukan kun'yomi で.",
+      "Salah perubahan bunyi: Bunyi つ + は pada 出発[しゅっぱつ] berasimilasi menjadi っ + ぱ (しゅつはつ salah).",
+      "Salah bacaan: 出[で] pada kata majemuk 出発[しゅっぱつ] memakai on'yomi しゅっ, bukan kun'yomi で.",
       "Salah sokuon: Huruf っ ganda wajib ada sebelum ぱつ (しゅぱつ salah).",
-      "Benar: 「出発」 dibaca しゅっぱつ (出 = しゅっ, 発 = ぱつ)."
+      "Benar: 「出発[しゅっぱつ]」 dibaca しゅっぱつ (出[で] = しゅっ, 発[はつ] = ぱつ)."
     ]
   },
   {
@@ -3676,7 +3676,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kanji 到着",
+    "badge": "Bab 40 · Kanji 到着[とうちゃく]",
     "prompt": "「到着」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"到着\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan vokal panjang 「とう」 pada kata benda 'kedatangan'.",
@@ -3699,13 +3699,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 1,
-    "explain": "「到着」 dibaca とうちゃく (dengan vokal panjang とう, bukan とちゃく).",
-    "quickAnswer": "「到着」 (kedatangan) dibaca 「とうちゃく」 (vokal panjang とう, 着 tanpa tenten).",
+    "explain": "「到着[とうちゃく]」 dibaca とうちゃく (dengan vokal panjang とう, bukan とちゃく).",
+    "quickAnswer": "「到着[とうちゃく]」 (kedatangan) dibaca 「とうちゃく」 (vokal panjang とう, 着[つ] tanpa tenten).",
     "optionExplains": [
-      "Salah panjang vokal: 到 harus dibaca とう panjang, bukan と pendek (とちゃく salah).",
-      "Benar: 「到着」 dibaca とうちゃく (到 = とう, 着 = ちゃく).",
-      "Salah dakuten: 着 pada 到着 dibaca ちゃく tanpa tenten, bukan じゃく.",
-      "Salah dakuten: 到 dibaca とう tanpa tenten, bukan どう."
+      "Salah panjang vokal: 到[とう] harus dibaca とう panjang, bukan と pendek (とちゃく salah).",
+      "Benar: 「到着[とうちゃく]」 dibaca とうちゃく (到[とう] = とう, 着[つ] = ちゃく).",
+      "Salah dakuten: 着[つ] pada 到着[とうちゃく] dibaca ちゃく tanpa tenten, bukan じゃく.",
+      "Salah dakuten: 到[とう] dibaca とう tanpa tenten, bukan どう."
     ]
   },
   {
@@ -3716,7 +3716,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kanji 危険",
+    "badge": "Bab 40 · Kanji 危険[きけん]",
     "prompt": "「危険」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"危険\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk kata sifat-な 'berbahaya'.",
@@ -3739,13 +3739,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 2,
-    "explain": "「危険」 dibaca きけん (危 = き, 険 = けん, tanpa tenten).",
-    "quickAnswer": "「危険」 (berbahaya) dibaca 「きけん」 (keduanya tanpa tenten).",
+    "explain": "「危険[きけん]」 dibaca きけん (危[あぶ] = き, 険[けん] = けん, tanpa tenten).",
+    "quickAnswer": "「危険[きけん]」 (berbahaya) dibaca 「きけん」 (keduanya tanpa tenten).",
     "optionExplains": [
-      "Salah dakuten: 危 dibaca き tanpa tenten, bukan ぎ.",
-      "Salah dakuten: 険 dalam 危険 dibaca けん tanpa tenten, bukan げん (きげん biasanya 期限/機嫌).",
-      "Benar: 「危険」 dibaca きけん (危 = き, 険 = けん).",
-      "Salah bacaan: Kun'yomi 危 adalah あぶ-ない, tidak digabung menjadi あぶけん."
+      "Salah dakuten: 危[あぶ] dibaca き tanpa tenten, bukan ぎ.",
+      "Salah dakuten: 険[けん] dalam 危険[きけん] dibaca けん tanpa tenten, bukan げん (きげん biasanya 期限[きげん]/機嫌[きげん]).",
+      "Benar: 「危険[きけん]」 dibaca きけん (危[あぶ] = き, 険[けん] = けん).",
+      "Salah bacaan: Kun'yomi 危[あぶ] adalah あぶ-ない, tidak digabung menjadi あぶけん."
     ]
   },
   {
@@ -3756,7 +3756,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Kanji 忘年会",
+    "badge": "Bab 40 · Kanji 忘年会[ぼうねんかい]",
     "prompt": "「忘年会」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"忘年会\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan vokal panjang 「ぼう」 pada kosakata 'pesta tutup tahun'.",
@@ -3779,13 +3779,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 3,
-    "explain": "「忘年会」 dibaca ぼうねんかい (忘 = ぼう, 年 = ねん, 会 = かい).",
-    "quickAnswer": "「忘年会」 (pesta tutup tahun) dibaca 「ぼうねんかい」 (忘 vokal panjang ぼう).",
+    "explain": "「忘年会[ぼうねんかい]」 dibaca ぼうねんかい (忘[わす] = ぼう, 年[ねん] = ねん, 会[かい] = かい).",
+    "quickAnswer": "「忘年会[ぼうねんかい]」 (pesta tutup tahun) dibaca 「ぼうねんかい」 (忘[わす] vokal panjang ぼう).",
     "optionExplains": [
-      "Salah panjang vokal: 忘 dibaca ぼう panjang, bukan ぼ pendek (ぼねんかい salah).",
-      "Salah dakuten: 会 dalam 忘年会 dibaca かい tanpa tenten, bukan がい.",
-      "Salah bacaan: 忘 memakai on'yomi ぼう dalam kata majemuk 忘年会, bukan kun'yomi わす.",
-      "Benar: 「忘年会」 dibaca ぼうねんかい (忘 = ぼう, 年 = ねん, 会 = かい)."
+      "Salah panjang vokal: 忘[わす] dibaca ぼう panjang, bukan ぼ pendek (ぼねんかい salah).",
+      "Salah dakuten: 会[かい] dalam 忘年会[ぼうねんかい] dibaca かい tanpa tenten, bukan がい.",
+      "Salah bacaan: 忘[わす] memakai on'yomi ぼう dalam kata majemuk 忘年会[ぼうねんかい], bukan kun'yomi わす.",
+      "Benar: 「忘年会[ぼうねんかい]」 dibaca ぼうねんかい (忘[わす] = ぼう, 年[ねん] = ねん, 会[かい] = かい)."
     ]
   },
   {
@@ -3795,7 +3795,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kanji 成績 (Ed. 2)",
+    "badge": "Bab 40 · Kanji 成績[せいせき] (Ed. 2)",
     "prompt": "「成績」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"成績\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kosakata Edisi 2 Bab 40 ('nilai/prestasi').",
@@ -3818,13 +3818,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 0,
-    "explain": "「成績」 dibaca せいせき (成 = せい, 績 = せき tanpa tenten).",
-    "quickAnswer": "「成績」 (nilai/prestasi, Ed. 2) dibaca 「せいせき」.",
+    "explain": "「成績[せいせき]」 dibaca せいせき (成[せい] = せい, 績[せき] = せき tanpa tenten).",
+    "quickAnswer": "「成績[せいせき]」 (nilai/prestasi, Ed. 2) dibaca 「せいせき」.",
     "optionExplains": [
-      "Benar: 「成績」 dibaca せいせき (成 = せい, 績 = せき).",
-      "Salah dakuten: 績 dibaca せき tanpa tenten, bukan ぜき.",
-      "Salah panjang vokal: 成 dibaca せい (ei), bukan せ pendek.",
-      "Salah bacaan: 成 pada 成績 dibaca せい, bukan じょう."
+      "Benar: 「成績[せいせき]」 dibaca せいせき (成[せい] = せい, 績[せき] = せき).",
+      "Salah dakuten: 績[せき] dibaca せき tanpa tenten, bukan ぜき.",
+      "Salah panjang vokal: 成[せい] dibaca せい (ei), bukan せ pendek.",
+      "Salah bacaan: 成[せい] pada 成績[せいせき] dibaca せい, bukan じょう."
     ]
   },
   {
@@ -3834,7 +3834,7 @@ window.MNN_N4_BANK[40] = [
     "ed": [
       2
     ],
-    "badge": "Bab 40 · Kanji 様子 (Ed. 2)",
+    "badge": "Bab 40 · Kanji 様子[ようす] (Ed. 2)",
     "prompt": "「様子」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"様子\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan vokal panjang 「よう」 dan bacaan 「す」 pada 'keadaan / suasana'.",
@@ -3857,13 +3857,13 @@ window.MNN_N4_BANK[40] = [
       }
     ],
     "answer": 2,
-    "explain": "「様子」 dibaca ようす (様 = よう, 子 = す).",
-    "quickAnswer": "「様子」 (keadaan/suasana, Ed. 2) dibaca 「ようす」 (様 = よう, 子 = す).",
+    "explain": "「様子[ようす]」 dibaca ようす (様[さま] = よう, 子[こ] = す).",
+    "quickAnswer": "「様子[ようす]」 (keadaan/suasana, Ed. 2) dibaca 「ようす」 (様[さま] = よう, 子[こ] = す).",
     "optionExplains": [
-      "Salah bacaan: 子 dalam kata 様子 dibaca す, bukan し.",
-      "Salah bacaan: 様 dibaca よう dan 子 dibaca す, bukan よこ.",
-      "Benar: 「様子」 dibaca ようす (様 = よう, 子 = す).",
-      "Salah dakuten: 子 pada 様子 dibaca す tanpa tenten, bukan ず."
+      "Salah bacaan: 子[こ] dalam kata 様子[ようす] dibaca す, bukan し.",
+      "Salah bacaan: 様[さま] dibaca よう dan 子[こ] dibaca す, bukan よこ.",
+      "Benar: 「様子[ようす]」 dibaca ようす (様[さま] = よう, 子[こ] = す).",
+      "Salah dakuten: 子[こ] pada 様子[ようす] dibaca す tanpa tenten, bukan ず."
     ]
   },
   {
@@ -3954,7 +3954,7 @@ window.MNN_N4_BANK[40] = [
       1,
       2
     ],
-    "badge": "Bab 40 · Jebakan N4 ～以上・～以下 Inklusif",
+    "badge": "Bab 40 · Jebakan N4 ～以上[いじょう]・～以下[いか] Inklusif",
     "prompt": "Jebakan JLPT N4: Tanda di pintu masuk bertuliskan 「18歳[さい]以上[いじょう]」. Jika umur Anda tepat 18 tahun, apakah Anda boleh masuk?",
     "promptRomaji": "Jebakan JLPT N4: Tanda bertuliskan \"18-sai ijou\". Jika umur tepat 18 tahun, boleh masuk?",
     "sub": "Pahami apakah angka batas termasuk (inklusif) atau tidak pada 「～以上[いじょう]」 dan 「～以下[いか]」.",

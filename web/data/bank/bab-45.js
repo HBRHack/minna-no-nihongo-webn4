@@ -9,7 +9,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 謝ります",
+    "badge": "Bab 45 · Kosakata 謝[あやま]ります",
     "prompt": "間違[まちが]えて 友達[ともだち]の 本[ほん]を 破[やぶ]って しまったので、すぐ ＿＿＿＿。",
     "promptRomaji": "Machigaete tomodachi no hon o yabutte shimatta node, sugu ____.",
     "sub": "Pilih kata kerja Bab 45 yang berarti 'meminta maaf'.",
@@ -33,7 +33,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "謝[あやま]ります (Golongan I) berarti 'meminta maaf' atas kesalahan yang dibuat.",
-    "quickAnswer": "Merobek buku teman tanpa sengaja → segera meminta maaf (謝りました).",
+    "quickAnswer": "Merobek buku teman tanpa sengaja → segera meminta maaf (謝[あやま]りました).",
     "optionExplains": [
       "Benar: 謝[あやま]ります (lampau: 謝[あやま]りました) berarti meminta maaf atas kesalahan yang dibuat.",
       "Salah: 信[しん]じました berarti mempercayai, tidak sesuai konteks merobek buku teman.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 謝ります",
+    "badge": "Bab 45 · Kosakata 謝[あやま]ります",
     "prompt": "約束[やくそく]の 時間[じかん]に 30分[ぷん]も 遅[おく]れた のに、彼[かれ]は 一度[いちど]も ＿＿＿＿ ませんでした。",
     "promptRomaji": "Yakusoku no jikan ni sanjuppun mo okureta noni, kare wa ichido mo ____ masen deshita.",
     "sub": "Lengkapi bentuk -ます negatif untuk kata kerja 'meminta maaf'.",
@@ -72,8 +72,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 2,
-    "explain": "謝[あやま]りませんでした berarti 'tidak meminta maaf'. Karena termasuk Golongan I (謝る), akar bentuk -ます adalah 謝[あやま]り.",
-    "quickAnswer": "Terlambat 30 menit tetapi tidak meminta maaf → 謝りませんでした.",
+    "explain": "謝[あやま]りませんでした berarti 'tidak meminta maaf'. Karena termasuk Golongan I (謝[あやま]る), akar bentuk -ます adalah 謝[あやま]り.",
+    "quickAnswer": "Terlambat 30 menit tetapi tidak meminta maaf → 謝[あやま]りませんでした.",
     "optionExplains": [
       "Salah: 信[しん]じ (percaya) tidak cocok dengan konteks terlambat janji 30 menit.",
       "Salah: 遭[あ]い (mengalami musibah) memerlukan partikel に, bukan bentuk meminta maaf.",
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 事故に遭います",
+    "badge": "Bab 45 · Kosakata 事故[じこ]に遭[あ]います",
     "prompt": "昨日[きのう] 駅[えき]の 前[まえ]で 車[くるま]の ＿＿＿＿ に 遭[あ]いましたが、けがは ありませんでした。",
     "promptRomaji": "Kinou eki no mae de kuruma no ____ ni aimashita ga, kega wa arimasen deshita.",
     "sub": "Pilih kata benda yang berpasangan dengan 「～に 遭[あ]います」.",
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "事故[じこ]に 遭[あ]います berarti 'mengalami kecelakaan'. Kanji 遭[あ]う dipakai khusus untuk musibah atau kejadian buruk.",
-    "quickAnswer": "Mengalami kecelakaan mobil (～に 遭いました) memakai kata benda 事故.",
+    "quickAnswer": "Mengalami kecelakaan mobil (～に 遭[あ]いました) memakai kata benda 事故[じこ].",
     "optionExplains": [
       "Salah: 中止[ちゅうし] berarti pembatalan acara, tidak berpasangan dengan に 遭[あ]います.",
       "Benar: 事故[じこ]に 遭[あ]います adalah kolokasi baku untuk mengalami kecelakaan.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 事故に遭います",
+    "badge": "Bab 45 · Kosakata 事故[じこ]に遭[あ]います",
     "prompt": "ニュースに よると、大雪[おおゆき]の ため 山[やま]で 事故[じこ]に ＿＿＿＿ 人[ひと]が 多[おお]いそうです。",
     "promptRomaji": "Nyuusu ni yoru to, ooyuki no tame yama de jiko ni ____ hito ga ooi sou desu.",
     "sub": "Pilih kata kerja bentuk た yang berarti 'mengalami (kecelakaan/musibah)'.",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "事故[じこ]に 遭[あ]った 人[ひと] berarti 'orang yang mengalami kecelakaan'. Bentuk kamus 遭[あ]う berubah menjadi 遭[あ]った pada bentuk た.",
-    "quickAnswer": "Mengalami kecelakaan di gunung akibat salju lebat → 事故に 遭った 人.",
+    "quickAnswer": "Mengalami kecelakaan di gunung akibat salju lebat → 事故[じこ]に 遭[あ]った 人[ひと].",
     "optionExplains": [
       "Salah: 謝[あやま]った berarti meminta maaf, tidak memakai pola 事故[じこ]に ～.",
       "Salah: 信[しん]じた berarti mempercayai.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 信じます",
+    "badge": "Bab 45 · Kosakata 信[しん]じます",
     "prompt": "どんな ときも 親友[しんゆう]の 言葉[ことば]を ＿＿＿＿ います。",
     "promptRomaji": "Donna toki mo shinyuu no kotoba o ____ imasu.",
     "sub": "Pilih kata kerja Bab 45 yang berarti 'percaya / mempercayai'.",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "信[しん]じます (Golongan II) berarti 'percaya/mempercayai'. Bentuk て-nya adalah 信[しん]じて.",
-    "quickAnswer": "Mempercayai ucapan sahabat di segala situasi memakai 信じて います.",
+    "quickAnswer": "Mempercayai ucapan sahabat di segala situasi memakai 信[しん]じて います.",
     "optionExplains": [
       "Benar: 信[しん]じます (Golongan II, bentuk-て: 信[しん]じて) berarti percaya/mempercayai.",
       "Salah: 謝[あやま]って berarti meminta maaf, tidak cocok dengan kata-kata sahabat di segala waktu.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 信じます",
+    "badge": "Bab 45 · Kosakata 信[しん]じます",
     "prompt": "田中[たなか]さんは うそを つかない 人[ひと]ですから、わたしは 田中[たなか]さんを ＿＿＿＿。",
     "promptRomaji": "Tanaka-san wa uso o tsukanai hito desu kara, watashi wa Tanaka-san o ____.",
     "sub": "Pilih kata kerja yang sesuai dengan konteks 'tidak pernah berbohong'.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "田中[たなか]さんを 信[しん]じます berarti 'mempercayai Pak Tanaka'.",
-    "quickAnswer": "Pak Tanaka tidak pernah berbohong sehingga saya mempercayainya → 信じます.",
+    "quickAnswer": "Pak Tanaka tidak pernah berbohong sehingga saya mempercayainya → 信[しん]じます.",
     "optionExplains": [
       "Salah: 謝[あやま]ります berarti meminta maaf.",
       "Salah: キャンセルします berarti membatalkan.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 用意します",
+    "badge": "Bab 45 · Kosakata 用意[ようい]します",
     "prompt": "お 客[きゃく]さんが 来[く]る 前[まえ]に、お 茶[ちゃ]と お 菓子[かし]を ＿＿＿＿ おきます。",
     "promptRomaji": "Okyakusan ga kuru mae ni, ocha to okashi o ____ okimasu.",
     "sub": "Pilih kata kerja Bab 45 yang berarti 'menyiapkan'.",
@@ -273,7 +273,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "用意[ようい]します (Golongan III) berarti 'menyiapkan' barang atau keperluan sebelum suatu kegiatan.",
-    "quickAnswer": "Menyiapkan teh dan kue sebelum tamu datang memakai 用意して おきます.",
+    "quickAnswer": "Menyiapkan teh dan kue sebelum tamu datang memakai 用意[ようい]して おきます.",
     "optionExplains": [
       "Salah: 中止[ちゅうし]して berarti membatalkan acara, berlawanan dengan menyambut tamu.",
       "Benar: 用意[ようい]します (bentuk-て: 用意[ようい]して) berarti menyiapkan keperluan sebelumnya.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 用意します",
+    "badge": "Bab 45 · Kosakata 用意[ようい]します",
     "prompt": "海外[かいがい]旅行[りょこう]の 前日[ぜんじつ]までに、パスポートや お 金[かね]を しっかり ＿＿＿＿ ください。",
     "promptRomaji": "Kaigai ryokou no zenjitsu made ni, pasupooto ya okane o shikkari ____ kudasai.",
     "sub": "Pilih kata kerja untuk 'mempersiapkan' dokumen dan uang sebelum berangkat.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "用意[ようい]して ください berarti 'tolong siapkan'. Cocok untuk menyiapkan barang bawaan perjalanan.",
-    "quickAnswer": "Menyiapkan paspor dan uang sebelum perjalanan luar negeri → 用意して.",
+    "quickAnswer": "Menyiapkan paspor dan uang sebelum perjalanan luar negeri → 用意[ようい]して.",
     "optionExplains": [
       "Salah: 信[しん]じて berarti mempercayai, tidak cocok untuk paspor dan uang.",
       "Salah: 遭[あ]って berarti mengalami musibah.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "予約[よやく]を キャンセルする 場合[ばあい]は berarti 'apabila membatalkan reservasi'.",
-    "quickAnswer": "Jika ingin membatalkan reservasi restoran → キャンセルする 場合は.",
+    "quickAnswer": "Jika ingin membatalkan reservasi restoran → キャンセルする 場合[ばあい]は.",
     "optionExplains": [
       "Salah: 謝[あやま]る berarti meminta maaf, tidak memakai objek 予約[よやく]を.",
       "Salah: 信[しん]じる berarti mempercayai.",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 保証書",
+    "badge": "Bab 45 · Kosakata 保証書[ほしょうしょ]",
     "prompt": "テレビが 壊[こわ]れた 場合[ばあい]は、＿＿＿＿ を 持[も]って 店[みせ]へ 行[い]けば 無料[むりょう]で 直[なお]して もらえます。",
     "promptRomaji": "Terebi ga kowareta baai wa, ____ o motte mise e ikeba muryou de naoshite moraemasu.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'kartu garansi'.",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "保証書[ほしょうしょ] berarti 'kartu garansi', dokumen untuk klaim perbaikan gratis saat barang rusak.",
-    "quickAnswer": "Dokumen untuk perbaikan gratis saat TV rusak adalah 保証書 (kartu garansi).",
+    "quickAnswer": "Dokumen untuk perbaikan gratis saat TV rusak adalah 保証書[ほしょうしょ] (kartu garansi).",
     "optionExplains": [
       "Benar: 保証書[ほしょうしょ] berarti kartu garansi untuk klaim perbaikan gratis.",
       "Salah: 領収書[りょうしゅうしょ] adalah kuitansi/bukti pembayaran (bukan kartu garansi servis).",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 保証書",
+    "badge": "Bab 45 · Kosakata 保証書[ほしょうしょ]",
     "prompt": "カメラを 買[か]った とき、1年間[ねんかん]の ＿＿＿＿ を いっしょに もらいました。",
     "promptRomaji": "Kamera o katta toki, ichinenkan no ____ o issho ni moraimashita.",
     "sub": "Pilih kata benda yang berlaku selama 1 tahun setelah membeli barang elektronik.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "1年間[ねんかん]の 保証書[ほしょうしょ] berarti 'kartu garansi selama satu tahun'.",
-    "quickAnswer": "Kartu garansi 1 tahun saat membeli kamera disebut 1年間の 保証書.",
+    "quickAnswer": "Kartu garansi 1 tahun saat membeli kamera disebut 1年間[ねんかん]の 保証書[ほしょうしょ].",
     "optionExplains": [
       "Salah: お札[さつ] berarti uang kertas.",
       "Salah: 係[かかり] berarti petugas bagian.",
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 領収書",
+    "badge": "Bab 45 · Kosakata 領収書[りょうしゅうしょ]",
     "prompt": "会社[かいしゃ]で お 金[かね]を 出[だ]して もらうので、レジで ＿＿＿＿ を もらって ください。",
     "promptRomaji": "Kaisha de okane o dashite morau node, reji de ____ o moratte kudasai.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'kuitansi / tanda terima'.",
@@ -593,7 +593,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "領収書[りょうしゅうしょ] berarti 'kuitansi' atau tanda terima pembayaran resmi (biasanya untuk penggantian biaya kantor).",
-    "quickAnswer": "Bukti pembayaran resmi untuk klaim uang kantor adalah 領収書 (kuitansi).",
+    "quickAnswer": "Bukti pembayaran resmi untuk klaim uang kantor adalah 領収書[りょうしゅうしょ] (kuitansi).",
     "optionExplains": [
       "Salah: 保証書[ほしょうしょ] adalah kartu garansi produk, bukan bukti pembayaran di kasir untuk klaim kantor.",
       "Benar: 領収書[りょうしゅうしょ] berarti kuitansi atau tanda terima pembayaran resmi.",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 領収書",
+    "badge": "Bab 45 · Kosakata 領収書[りょうしゅうしょ]",
     "prompt": "タクシーを 降[お]りる とき、運転手[うんてんしゅ]さんに 「＿＿＿＿ を お 願[ねが]いします」と 言[い]いました。",
     "promptRomaji": "Takushii o oriru toki, untenshu-san ni \"____ o onegaishimasu\" to iimashita.",
     "sub": "Pilih dokumen bukti bayar yang diminta saat turun dari taksi.",
@@ -633,7 +633,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "領収書[りょうしゅうしょ]を お 願[ねが]いします adalah ungkapan umum untuk meminta kuitansi di kasir atau taksi.",
-    "quickAnswer": "Meminta bukti bayar saat turun dari taksi memakai 領収書を お願いします.",
+    "quickAnswer": "Meminta bukti bayar saat turun dari taksi memakai 領収書[りょうしゅうしょ]を お願[ねが]いします.",
     "optionExplains": [
       "Salah: 間違[まちが]い電話[でんわ] berarti telepon salah sambung.",
       "Salah: 保証書[ほしょうしょ] adalah kartu garansi barang elektronik, bukan bukti naik taksi.",
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 贈り物",
+    "badge": "Bab 45 · Kosakata 贈[おく]り物[もの]",
     "prompt": "結婚[けっこん]する 妹[いもうと]に、お 祝[いわ]いの ＿＿＿＿ を 買[か]いました。",
     "promptRomaji": "Kekkon suru imouto ni, oiwai no ____ o kaimashita.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'hadiah / pemberian'.",
@@ -673,7 +673,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "贈[おく]り 物[もの] berarti 'hadiah' atau 'pemberian' (berasal dari kata kerja 贈[おく]ります = menghadiahi).",
-    "quickAnswer": "Hadiah pernikahan untuk adik perempuan memakai kata benda 贈り物.",
+    "quickAnswer": "Hadiah pernikahan untuk adik perempuan memakai kata benda 贈[おく]り物[もの].",
     "optionExplains": [
       "Benar: 贈[おく]り物[もの] berarti hadiah atau pemberian (お祝[いわ]いの 贈[おく]り物[もの] = hadiah ucapan selamat).",
       "Salah: 領収書[りょうしゅうしょ] adalah kuitansi pembayaran.",
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 贈り物",
+    "badge": "Bab 45 · Kosakata 贈[おく]り物[もの]",
     "prompt": "母[はは]の日[ひ]の ＿＿＿＿ として、きれい な 花[はな]を 用意[ようい]しました。",
     "promptRomaji": "Haha no hi no ____ to shite, kirei na hana o youishimashita.",
     "sub": "Pilih kata benda yang tepat untuk 'hadiah Hari Ibu'.",
@@ -713,7 +713,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "母[はは]の日[ひ]の 贈[おく]り 物[もの] berarti 'hadiah Hari Ibu'.",
-    "quickAnswer": "Hadiah Hari Ibu (母の日の ～) memakai kata benda 贈り物.",
+    "quickAnswer": "Hadiah Hari Ibu (母[はは]の日[ひ]の ～) memakai kata benda 贈[おく]り物[もの].",
     "optionExplains": [
       "Salah: お札[さつ] berarti uang kertas.",
       "Salah: 点[てん] berarti poin/segi/nilai.",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 間違い電話",
+    "badge": "Bab 45 · Kosakata 間違[まちが]い電話[でんわ]",
     "prompt": "夜中[よなか]に 知[し]らない 人[ひと]から ＿＿＿＿ が かかって きて、起[お]きて しまいました。",
     "promptRomaji": "Yonaka ni shiranai hito kara ____ ga kakatte kite, okite shimaimashita.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'salah sambung telepon'.",
@@ -753,7 +753,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "間違[まちが]い 電話[でんわ] berarti 'telepon salah sambung'.",
-    "quickAnswer": "Telepon tengah malam dari orang asing salah nomor disebut 間違い電話.",
+    "quickAnswer": "Telepon tengah malam dari orang asing salah nomor disebut 間違[まちが]い電話[でんわ].",
     "optionExplains": [
       "Salah: 贈[おく]り物[もの] berarti hadiah (tidak 'berdering/menelepon' dengan かかって きて).",
       "Benar: 間違[まちが]い電話[でんわ] berarti telepon salah sambung.",
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 間違い電話",
+    "badge": "Bab 45 · Kosakata 間違[まちが]い電話[でんわ]",
     "prompt": "番号[ばんごう]を よく 見[み]ないで かけたので、＿＿＿＿ に なって しまいました。",
     "promptRomaji": "Bangou o yoku minaide kaketa node, ____ ni natte shimaimashita.",
     "sub": "Pilih istilah untuk kejadian menelepon ke nomor yang keliru.",
@@ -793,7 +793,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "番号[ばんごう]を 間違[まちが]えて かけると 間違[まちが]い 電話[でんわ] に なります (menjadi salah sambung telepon).",
-    "quickAnswer": "Menelepon tanpa cek nomor hingga tersambung ke orang salah → 間違い電話.",
+    "quickAnswer": "Menelepon tanpa cek nomor hingga tersambung ke orang salah → 間違[まちが]い電話[でんわ].",
     "optionExplains": [
       "Salah: 事故[じこ] berarti kecelakaan fisik/lalu lintas.",
       "Salah: 中止[ちゅうし] berarti pembatalan acara.",
@@ -849,7 +849,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 仕方がありません",
+    "badge": "Bab 45 · Kosakata 仕方[しかた]がありません",
     "prompt": "台風[たいふう]が 来[き]たので、花火[はなび]大会[たいかい]が なくなっても ＿＿＿＿。",
     "promptRomaji": "Taifuu ga kita node, hanabi taikai ga nakunatte mo ____.",
     "sub": "Pilih ungkapan Bab 45 yang berarti 'apa boleh buat / tidak ada jalan lain'.",
@@ -873,7 +873,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "仕方[しかた]が ありません berarti 'apa boleh buat / tidak ada pilihan lain' karena keadaan di luar kendali.",
-    "quickAnswer": "Topan datang sehingga acara batal → pasrah/apa boleh buat = 仕方が ありません.",
+    "quickAnswer": "Topan datang sehingga acara batal → pasrah/apa boleh buat = 仕方[しかた]が ありません.",
     "optionExplains": [
       "Salah: うまく いきます berarti berjalan lancar, bertentangan dengan acara batal akibat topan.",
       "Salah: 楽[たの]しみに しています berarti menantikan dengan gembira.",
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 仕方がありません",
+    "badge": "Bab 45 · Kosakata 仕方[しかた]がありません",
     "prompt": "雨[あめ]が ひどくて 外[そと]へ 出[で]られません。＿＿＿＿ から、家[いえ]で 映画[えいが]を 見[み]ましょう。",
     "promptRomaji": "Ame ga hidokute soto e deraremasen. ____ kara, ie de eiga o mimashou.",
     "sub": "Pilih ungkapan menerima keadaan karena cuaca buruk.",
@@ -913,7 +913,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "仕方[しかた]が ありませんから berarti 'karena apa boleh buat / tidak ada cara lain'.",
-    "quickAnswer": "Hujan deras tak bisa keluar → 'karena apa boleh buat' = 仕方が ありません.",
+    "quickAnswer": "Hujan deras tak bisa keluar → 'karena apa boleh buat' = 仕方[しかた]が ありません.",
     "optionExplains": [
       "Salah: うまく いきません berarti tidak berjalan lancar (tidak sesuai dengan kata sambung pasrah menonton film di rumah).",
       "Benar: 仕方[しかた]が ありませんから berarti 'karena tidak ada pilihan lain, mari menonton di rumah'.",
@@ -929,7 +929,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 係",
+    "badge": "Bab 45 · Kosakata 係[かかり]",
     "prompt": "会場[かいじょう]の 入口[いりぐち]が わからない 場合[ばあい]は、＿＿＿＿ の 人[ひと]に 聞[き]いて ください。",
     "promptRomaji": "Kaijou no iriguchi ga wakaranai baai wa, ____ no hito ni kiite kudasai.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'petugas / bagian yang bertugas'.",
@@ -953,7 +953,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "係[かかり]の 人[ひと] berarti 'petugas yang bertugas' di suatu tempat atau acara.",
-    "quickAnswer": "Petugas yang berjaga di lokasi acara (～の 人) disebut 係.",
+    "quickAnswer": "Petugas yang berjaga di lokasi acara (～の 人[ひと]) disebut 係[かかり].",
     "optionExplains": [
       "Salah: 点[てん] berarti poin/segi/angka nilai.",
       "Salah: お札[さつ] berarti uang kertas.",
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 中止",
+    "badge": "Bab 45 · Kosakata 中止[ちゅうし]",
     "prompt": "大雪[おおゆき]の ため、今日[きょう]の サッカーの 試合[しあい]は ＿＿＿＿ に なりました。",
     "promptRomaji": "Ooyuki no tame, kyou no sakkaa no shiai wa ____ ni narimashita.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'pembatalan acara'.",
@@ -993,7 +993,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "中止[ちゅうし]に なります berarti 'dibatalkan / dihentikan' (dipakai untuk acara, pertandingan, atau kegiatan).",
-    "quickAnswer": "Pertandingan dibatalkan karena salju lebat (～に なりました) → 中止.",
+    "quickAnswer": "Pertandingan dibatalkan karena salju lebat (～に なりました) → 中止[ちゅうし].",
     "optionExplains": [
       "Benar: 中止[ちゅうし]に なります berarti acara/pertandingan dibatalkan atau dihentikan.",
       "Salah: 用意[ようい] berarti persiapan, bertentangan dengan hujan salju lebat.",
@@ -1009,7 +1009,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 点",
+    "badge": "Bab 45 · Kosakata 点[つ]",
     "prompt": "この パソコンは 軽[かる]くて 便利[べんり]ですが、値段[ねだん]が 高[たか]い ＿＿＿＿ が 残念[ざんねん]です。",
     "promptRomaji": "Kono pasokon wa karukute benri desu ga, nedan ga takai ____ ga zannen desu.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'poin / segi / aspek'.",
@@ -1033,7 +1033,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "点[てん] berarti 'poin, nilai, atau aspek/segi'. Di sini 値段[ねだん]が 高[たか]い 点[てん] = segi harganya yang mahal.",
-    "quickAnswer": "Segi/aspek harga yang mahal (値段が 高い ～) memakai kata 点.",
+    "quickAnswer": "Segi/aspek harga yang mahal (値段[ねだん]が 高[たか]い ～) memakai kata 点[つ].",
     "optionExplains": [
       "Salah: 係[かかり] berarti petugas.",
       "Salah: お札[さつ] berarti uang kertas.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata お札",
+    "badge": "Bab 45 · Kosakata お札[さつ]",
     "prompt": "この 自動[じどう]販売機[はんばいき]は 1万円[まんえん]の ＿＿＿＿ が 使[つか]えません。",
     "promptRomaji": "Kono jidou hanbaiki wa ichiman-en no ____ ga tsukaemasen.",
     "sub": "Pilih kata benda Bab 45 yang berarti 'uang kertas'.",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "お 札[さつ] berarti 'uang kertas' (misalnya uang kertas 10.000 yen).",
-    "quickAnswer": "Mesin otomatis tidak menerima uang kertas 10.000 yen → お札.",
+    "quickAnswer": "Mesin otomatis tidak menerima uang kertas 10.000 yen → お札[さつ].",
     "optionExplains": [
       "Salah: 領収書[りょうしゅうしょ] adalah kuitansi (mesin justru mengeluarkan struk, bukan tidak bisa memakai kuitansi 10.000 yen).",
       "Benar: 1万円[まんえん]の お札[さつ] berarti uang kertas pecahan 10.000 yen.",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 急に",
+    "badge": "Bab 45 · Kosakata 急[いそ]に",
     "prompt": "さっきまで 晴[は]れていたのに、＿＿＿＿ 冷[つめ]たい 雨[あめ]が 降[ふ]りだしました。",
     "promptRomaji": "Sakki made harete ita noni, ____ tsumetai ame ga furidashimashita.",
     "sub": "Pilih kata keterangan Bab 45 yang berarti 'tiba-tiba / mendadak'.",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "急[きゅう]に berarti 'tiba-tiba / secara mendadak'.",
-    "quickAnswer": "Tadi cerah lalu mendadak turun hujan dingin → kata keterangan 急に.",
+    "quickAnswer": "Tadi cerah lalu mendadak turun hujan dingin → kata keterangan 急[いそ]に.",
     "optionExplains": [
       "Salah: 以上[いじょう] berarti lebih dari / sekian.",
       "Salah: うまく berarti dengan baik/lancar.",
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 楽しみにしています",
+    "badge": "Bab 45 · Kosakata 楽[たの]しみにしています",
     "prompt": "来月[らいげつ] 友達[ともだち]が 日本[にほん]へ 来[く]るので、今[いま]から ＿＿＿＿。",
     "promptRomaji": "Raigetsu tomodachi ga Nihon e kuru node, ima kara ____.",
     "sub": "Pilih ungkapan Bab 45 yang berarti 'menantikan dengan senang hati'.",
@@ -1153,7 +1153,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "楽[たの]しみに しています berarti 'menantikan dengan penuh harap/gembira'.",
-    "quickAnswer": "Menantikan kedatangan teman bulan depan dengan senang hati → 楽しみに しています.",
+    "quickAnswer": "Menantikan kedatangan teman bulan depan dengan senang hati → 楽[たの]しみに しています.",
     "optionExplains": [
       "Benar: 楽[たの]しみに しています berarti menantikan sesuatu dengan penuh harap dan gembira.",
       "Salah: 仕方[しかた]が ありません berarti apa boleh buat, berlawanan dengan menanti kedatangan teman.",
@@ -1169,7 +1169,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kosakata 以上",
+    "badge": "Bab 45 · Kosakata 以上[いじょう]",
     "prompt": "今日[きょう]の 説明[せつめい]は ＿＿＿＿ です。何[なに]か 質問[しつもん]が ありますか。",
     "promptRomaji": "Kyou no setsumei wa ____ desu. Nanika shitsumon ga arimasu ka.",
     "sub": "Pilih kata Bab 45 untuk menutup penjelasan ('sekian / cukup sampai di sini').",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "以上[いじょう]です dipakai untuk mengakhiri presentasi atau penjelasan, artinya 'sekian / cukup sampai di sini'.",
-    "quickAnswer": "Menutup penjelasan/presentasi ('sekian / cukup sampai di sini') memakai 以上.",
+    "quickAnswer": "Menutup penjelasan/presentasi ('sekian / cukup sampai di sini') memakai 以上[いじょう].",
     "optionExplains": [
       "Salah: 中止[ちゅうし] berarti pembatalan acara.",
       "Salah: 仕方[しかた] berarti cara.",
@@ -1326,7 +1326,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kosakata 優勝します (Ed. 2)",
+    "badge": "Bab 45 · Kosakata 優勝[ゆうしょう]します (Ed. 2)",
     "prompt": "毎日[まいにち] 朝[あさ] 早[はや]く 練習[れんしゅう]した おかげで、テニスの 大会[たいかい]で ＿＿＿＿。",
     "promptRomaji": "Mainichi asa hayaku renshuu shita okage de, tenisu no taikai de ____.",
     "sub": "Pilih kata kerja Edisi 2 Bab 45 yang berarti 'menjadi juara pertama'.",
@@ -1350,7 +1350,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "優勝[ゆうしょう]します (Golongan III) berarti 'memenangkan kejuaraan / menjadi juara pertama'.",
-    "quickAnswer": "Memenangkan kejuaraan/juara 1 turnamen tenis (Edisi 2) memakai 優勝しました.",
+    "quickAnswer": "Memenangkan kejuaraan/juara 1 turnamen tenis (Edisi 2) memakai 優勝[ゆうしょう]しました.",
     "optionExplains": [
       "Salah: 中止[ちゅうし]しました berarti membatalkan, bertentangan dengan hasil latihan pagi setiap hari (おかげで).",
       "Salah: キャンセルしました berarti membatalkan reservasi.",
@@ -1365,7 +1365,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kosakata ～位 (Ed. 2)",
+    "badge": "Bab 45 · Kosakata ～位[い] (Ed. 2)",
     "prompt": "50人[にん]が 参加[さんか]した レースで、わたしは 3＿＿＿＿ に なりました。",
     "promptRomaji": "Gojuunin ga sanka shita reesu de, watashi wa san-____ ni narimashita.",
     "sub": "Pilih akhiran Edisi 2 Bab 45 untuk menyatakan 'peringkat ke-~'.",
@@ -1389,7 +1389,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "～位[い] berarti 'peringkat ke-~' dalam perlombaan (3位[い] = peringkat ke-3).",
-    "quickAnswer": "Menyatakan peringkat ke-3 dalam lomba (Edisi 2) memakai akhiran ～位 → 3位.",
+    "quickAnswer": "Menyatakan peringkat ke-3 dalam lomba (Edisi 2) memakai akhiran ～位[い] → 3位[い].",
     "optionExplains": [
       "Salah: 点[てん] menyatakan poin/skor angka, bukan peringkat lomba dari 50 peserta.",
       "Benar: ～位[い] adalah akhiran peringkat/juara (3位[い] = peringkat ke-3).",
@@ -1405,7 +1405,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-辞書形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-辞書形[じしょけい] + 場合[ばあい]は",
     "prompt": "会議[かいぎ]を ＿＿＿＿ 場合[ばあい]は、部長[ぶちょう]に メールで 連絡[れんらく]して ください。",
     "promptRomaji": "Kaigi o ____ baai wa, buchou ni meeru de renraku shite kudasai.",
     "sub": "Sambungkan kata kerja 'tidak hadir/libur' (休[やす]みます) ke 「場合[ばあい]は」.",
@@ -1429,7 +1429,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Sebelum 「場合[ばあい]は」, kata kerja harus diubah ke Bentuk Biasa (di sini Bentuk Kamus 休[やす]む), bukan bentuk -ます atau -て.",
-    "quickAnswer": "Sebelum 場合は dipakai Bentuk Biasa (kamus 休む), bukan ます/て/akar.",
+    "quickAnswer": "Sebelum 場合[ばあい]は dipakai Bentuk Biasa (kamus 休[やす]む), bukan ます/て/akar.",
     "optionExplains": [
       "Benar: 「休[やす]む 場合[ばあい]は」 memakai kata kerja Bentuk Biasa (kamus 休[やす]む) sebelum 場合[ばあい]は.",
       "Salah: Bentuk-て 休[やす]んで tidak bisa menyambung ke 場合[ばあい]は.",
@@ -1445,7 +1445,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-辞書形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-辞書形[じしょけい] + 場合[ばあい]は",
     "prompt": "新幹線[しんかんせん]の 時間[じかん]を ＿＿＿＿ 場合[ばあい]は、みどりの 窓口[まどぐち]へ 行[い]って ください。",
     "promptRomaji": "Shinkansen no jikan o ____ baai wa, midori no madoguchi e itte kudasai.",
     "sub": "Sambungkan kata kerja 'mengubah' (変[か]えます) sebelum 「場合[ばあい]は」.",
@@ -1469,7 +1469,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "「変[か]える 場合[ばあい]は」 memakai Bentuk Kamus (変[か]える) untuk menyatakan situasi 'jika ingin/akan mengubah'.",
-    "quickAnswer": "Jika ingin mengubah waktu shinkansen → Bentuk Kamus 変える + 場合は.",
+    "quickAnswer": "Jika ingin mengubah waktu shinkansen → Bentuk Kamus 変[か]える + 場合[ばあい]は.",
     "optionExplains": [
       "Salah: Bentuk-て 変[か]えて tidak boleh sebelum 場合[ばあい]は.",
       "Salah: Bentuk sopan 変[か]えます tidak dipakai di depan 場合[ばあい]は.",
@@ -1485,7 +1485,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-辞書形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-辞書形[じしょけい] + 場合[ばあい]は",
     "prompt": "この イベントに ＿＿＿＿ 場合[ばあい]は、金曜日[きんようび]までに 申[もう]し込[こ]んで ください。",
     "promptRomaji": "Kono ibento ni ____ baai wa, kinyoubi made ni moushikonde kudasai.",
     "sub": "Pilih bentuk sambung kata kerja Golongan III 「参加[さんか]します」 untuk 「場合[ばあい]は」.",
@@ -1509,7 +1509,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "Kata kerja Golongan III memakai bentuk kamus 参加[さんか]する di depan 場合[ばあい]は.",
-    "quickAnswer": "Golongan III 参加します sebelum 場合は memakai Bentuk Kamus → 参加する.",
+    "quickAnswer": "Golongan III 参加[さんか]します sebelum 場合[ばあい]は memakai Bentuk Kamus → 参加[さんか]する.",
     "optionExplains": [
       "Salah: Bentuk-て 参加[さんか]して tidak gramatikal sebelum 場合[ばあい]は.",
       "Benar: Golongan III memakai Bentuk Kamus 参加[さんか]する di depan 場合[ばあい]は.",
@@ -1525,7 +1525,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-た形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-た形[けい] + 場合[ばあい]は",
     "prompt": "電車[でんしゃ]が ＿＿＿＿ 場合[ばあい]は、会社[かいしゃ]へ 電話[でんわ]して ください。",
     "promptRomaji": "Densha ga ____ baai wa, kaisha e denwa shite kudasai.",
     "sub": "Sambungkan kata kerja 'terlambat' (遅[おく]れます) dengan bentuk た sebelum 「場合[ばあい]は」.",
@@ -1548,12 +1548,12 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 2,
-    "explain": "Untuk kondisi yang sudah terjadi sebelum tindakan ('jika kereta terlambat'), gunakan V-た形: 遅[おく]れた 場合[ばあい]は.",
-    "quickAnswer": "Kondisi yang terjadi lebih dulu ('jika kereta terlambat') → V-た形 + 場合は = 遅れた.",
+    "explain": "Untuk kondisi yang sudah terjadi sebelum tindakan ('jika kereta terlambat'), gunakan V-た形[けい]: 遅[おく]れた 場合[ばあい]は.",
+    "quickAnswer": "Kondisi yang terjadi lebih dulu ('jika kereta terlambat') → V-た形[けい] + 場合[ばあい]は = 遅[おく]れた.",
     "optionExplains": [
       "Salah: Bentuk-て 遅[おく]れて tidak bisa menyambung ke 場合[ばあい]は.",
       "Salah: Bentuk sopan 遅[おく]れます tidak dipakai sebelum 場合[ばあい]は.",
-      "Benar: Karena keterlambatan terjadi lebih dulu sebelum menelepon, dipakai V-た形 → 遅[おく]れた 場合[ばあい]は.",
+      "Benar: Karena keterlambatan terjadi lebih dulu sebelum menelepon, dipakai V-た形[けい] → 遅[おく]れた 場合[ばあい]は.",
       "Salah: Akar 遅[おく]れ tidak gramatikal di depan 場合[ばあい]は."
     ]
   },
@@ -1565,7 +1565,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-た形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-た形[けい] + 場合[ばあい]は",
     "prompt": "ホテルの 鍵[かぎ]を ＿＿＿＿ 場合[ばあい]は、すぐ フロントに 言[い]って ください。",
     "promptRomaji": "Hoteru no kagi o ____ baai wa, sugu furonto ni itte kudasai.",
     "sub": "Sambungkan kata kerja 'menghilangkan' (なくします) ke 「場合[ばあい]は」.",
@@ -1589,12 +1589,12 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "鍵[かぎ]を なくした 場合[ばあい]は menggunakan bentuk た (なくした) karena kehilangan kunci terjadi lebih dulu.",
-    "quickAnswer": "Jika kunci sudah terlanjur hilang ('jika kehilangan') → V-た形 = なくした 場合は.",
+    "quickAnswer": "Jika kunci sudah terlanjur hilang ('jika kehilangan') → V-た形[けい] = なくした 場合[ばあい]は.",
     "optionExplains": [
       "Salah: Bentuk-て なくして tidak bisa langsung diikuti 場合[ばあい]は.",
       "Salah: Bentuk sopan なくします tidak dipakai di depan 場合[ばあい]は.",
       "Salah: Akar なくし tidak gramatikal sebelum 場合[ばあい]は.",
-      "Benar: Peristiwa kehilangan terjadi sebelum melapor ke resepsionis sehingga memakai V-た形 → なくした 場合[ばあい]は."
+      "Benar: Peristiwa kehilangan terjadi sebelum melapor ke resepsionis sehingga memakai V-た形[けい] → なくした 場合[ばあい]は."
     ]
   },
   {
@@ -1605,7 +1605,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-た形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-た形[けい] + 場合[ばあい]は",
     "prompt": "暗証番号[あんしょうばんごう]を ＿＿＿＿ 場合[ばあい]は、もう 一度[いちど] やり直[なお]して ください。",
     "promptRomaji": "Anshou bangou o ____ baai wa, mou ichido yarinaoshite kudasai.",
     "sub": "Pilih bentuk yang tepat untuk 'jika salah memasukkan' (間違[まちが]えます) + 「場合[ばあい]は」.",
@@ -1628,13 +1628,13 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 3,
-    "explain": "暗証番号[あんしょうばんごう]を 間違[まちが]えた 場合[ばあい]は memakai V-た形 (間違[まちが]えた).",
-    "quickAnswer": "Jika salah memasukkan PIN → V-た形 + 場合は = 間違えた 場合は.",
+    "explain": "暗証番号[あんしょうばんごう]を 間違[まちが]えた 場合[ばあい]は memakai V-た形[けい] (間違[まちが]えた).",
+    "quickAnswer": "Jika salah memasukkan PIN → V-た形[けい] + 場合[ばあい]は = 間違[まちが]えた 場合[ばあい]は.",
     "optionExplains": [
       "Salah: Bentuk-て 間違[まちが]えて tidak dapat menyambung ke 場合[ばあい]は.",
       "Salah: Bentuk sopan 間違[まちが]えます tidak dipakai sebelum 場合[ばあい]は.",
       "Salah: Akar 間違[まちが]え tidak gramatikal di depan 場合[ばあい]は.",
-      "Benar: Kesalahan input terjadi lebih dulu sebelum mengulang, sehingga memakai V-た形 → 間違[まちが]えた 場合[ばあい]は."
+      "Benar: Kesalahan input terjadi lebih dulu sebelum mengulang, sehingga memakai V-た形[けい] → 間違[まちが]えた 場合[ばあい]は."
     ]
   },
   {
@@ -1645,7 +1645,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-た形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-た形[けい] + 場合[ばあい]は",
     "prompt": "パソコンが ＿＿＿＿ 場合[ばあい]は、この 番号[ばんごう]に 電話[でんわ]して ください。",
     "promptRomaji": "Pasokon ga ____ baai wa, kono bangou ni denwa shite kudasai.",
     "sub": "Sambungkan kata kerja 'rusak/mogok' (故障[こしょう]します) sebelum 「場合[ばあい]は」.",
@@ -1668,11 +1668,11 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 1,
-    "explain": "故障[こしょう]した 場合[ばあい]は menggunakan V-た形 untuk menyatakan kasus 'jika komputer mengalami kerusakan'.",
-    "quickAnswer": "Jika komputer rusak (terjadi lebih dulu) → V-た形 = 故障した 場合は.",
+    "explain": "故障[こしょう]した 場合[ばあい]は menggunakan V-た形[けい] untuk menyatakan kasus 'jika komputer mengalami kerusakan'.",
+    "quickAnswer": "Jika komputer rusak (terjadi lebih dulu) → V-た形[けい] = 故障[こしょう]した 場合[ばあい]は.",
     "optionExplains": [
       "Salah: Bentuk-て 故障[こしょう]して tidak bisa diikuti 場合[ばあい]は.",
-      "Benar: Kondisi komputer sudah rusak sebelum menelepon memakai V-た形 → 故障[こしょう]した 場合[ばあい]は.",
+      "Benar: Kondisi komputer sudah rusak sebelum menelepon memakai V-た形[けい] → 故障[こしょう]した 場合[ばあい]は.",
       "Salah: Bentuk sopan 故障[こしょう]します tidak dipakai di depan 場合[ばあい]は.",
       "Salah: Akar 故障[こしょう]し tidak gramatikal sebelum 場合[ばあい]は."
     ]
@@ -1685,7 +1685,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-ない形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-ない形[けい] + 場合[ばあい]は",
     "prompt": "お 金[かね]を 入[い]れても 切符[きっぷ]が ＿＿＿＿ 場合[ばあい]は、係[かかり]の 人[ひと]を 呼[よ]んで ください。",
     "promptRomaji": "Okane o irete mo kippu ga ____ baai wa, kakari no hito o yonde kudasai.",
     "sub": "Sambungkan bentuk negatif kata kerja 「出[で]ます」 sebelum 「場合[ばあい]は」.",
@@ -1708,12 +1708,12 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 2,
-    "explain": "Bentuk negatif sebelum 「場合[ばあい]は」 wajib memakai V-ない形 (出[で]ない 場合[ばあい]は), bukan 出[で]ません.",
-    "quickAnswer": "Negatif sebelum 場合は wajib Bentuk Biasa V-ない形 → 出ない 場合は.",
+    "explain": "Bentuk negatif sebelum 「場合[ばあい]は」 wajib memakai V-ない形[けい] (出[で]ない 場合[ばあい]は), bukan 出[で]ません.",
+    "quickAnswer": "Negatif sebelum 場合[ばあい]は wajib Bentuk Biasa V-ない形[けい] → 出[で]ない 場合[ばあい]は.",
     "optionExplains": [
       "Salah: Bentuk sopan negatif 出[で]ません tidak boleh dipakai sebelum 場合[ばあい]は.",
       "Salah: Bentuk-て negatif 出[で]なくて tidak menyambung ke 場合[ばあい]は.",
-      "Benar: Bentuk Biasa negatif (V-ない形) 出[で]ない langsung diikuti 場合[ばあい]は ('jika tiket tidak keluar').",
+      "Benar: Bentuk Biasa negatif (V-ない形[けい]) 出[で]ない langsung diikuti 場合[ばあい]は ('jika tiket tidak keluar').",
       "Salah: 出[で]ずに berarti 'tanpa keluar', tidak bisa langsung ditempeli 場合[ばあい]は."
     ]
   },
@@ -1725,7 +1725,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-ない形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-ない形[けい] + 場合[ばあい]は",
     "prompt": "レバーを 引[ひ]いても 機械[きかい]が ＿＿＿＿ 場合[ばあい]は、電源[でんげん]を 確認[かくにん]して ください。",
     "promptRomaji": "Rebaa o hiite mo kikai ga ____ baai wa, dengen o kakunin shite kudasai.",
     "sub": "Pilih bentuk negatif yang tepat untuk 「動[うご]きます」 sebelum 「場合[ばあい]は」.",
@@ -1748,10 +1748,10 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 0,
-    "explain": "動[うご]かない 場合[ばあい]は memakai V-ない形 (動[うご]かない) yang langsung diikuti 場合[ばあい]は.",
-    "quickAnswer": "Negatif sebelum 場合は memakai V-ない形 → 動かない 場合は.",
+    "explain": "動[うご]かない 場合[ばあい]は memakai V-ない形[けい] (動[うご]かない) yang langsung diikuti 場合[ばあい]は.",
+    "quickAnswer": "Negatif sebelum 場合[ばあい]は memakai V-ない形[けい] → 動[うご]かない 場合[ばあい]は.",
     "optionExplains": [
-      "Benar: V-ない形 動[うご]かない langsung bertemu 場合[ばあい]は ('apabila mesin tidak bergerak').",
+      "Benar: V-ない形[けい] 動[うご]かない langsung bertemu 場合[ばあい]は ('apabila mesin tidak bergerak').",
       "Salah: Bentuk sopan 動[うご]きません tidak bisa diletakkan di depan 場合[ばあい]は.",
       "Salah: Bentuk-て negatif 動[うご]かなくて tidak gramatikal sebelum 場合[ばあい]は.",
       "Salah: 動[うご]くの berarti 'yang bergerak' (positif) dan salah menyisipkan の."
@@ -1765,7 +1765,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-ない形 + 場合は",
+    "badge": "Bab 45 · Bunpou V-ない形[けい] + 場合[ばあい]は",
     "prompt": "明日[あした]の パーティーに ＿＿＿＿ 場合[ばあい]は、今日中[きょうじゅう]に 教[おし]えて ください。",
     "promptRomaji": "Ashita no paatii ni ____ baai wa, kyoujuu ni oshiete kudasai.",
     "sub": "Sambungkan bentuk potensial negatif dari 「来[き]ます」 ke 「場合[ばあい]は」.",
@@ -1788,8 +1788,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 3,
-    "explain": "「来[こ]られない 場合[ばあい]は」 berarti 'jika tidak bisa datang'. Bentuk biasa negatif (V-ない形) langsung menempel pada 場合[ばあい]は.",
-    "quickAnswer": "Potensial negatif sebelum 場合は memakai Bentuk Biasa → 来られない 場合は.",
+    "explain": "「来[こ]られない 場合[ばあい]は」 berarti 'jika tidak bisa datang'. Bentuk biasa negatif (V-ない形[けい]) langsung menempel pada 場合[ばあい]は.",
+    "quickAnswer": "Potensial negatif sebelum 場合[ばあい]は memakai Bentuk Biasa → 来[こ]られない 場合[ばあい]は.",
     "optionExplains": [
       "Salah: Bentuk sopan 来[こ]られません tidak dipakai sebelum 場合[ばあい]は.",
       "Salah: Bentuk-て 来[こ]られなくて tidak bisa diikuti 場合[ばあい]は.",
@@ -1805,7 +1805,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou KS-い + 場合は",
+    "badge": "Bab 45 · Bunpou KS-い + 場合[ばあい]は",
     "prompt": "体[からだ]の 具合[ぐあい]が ＿＿＿＿ 場合[ばあい]は、無理[むり]を しないで 早[はや]く 帰[かえ]って ください。",
     "promptRomaji": "Karada no guai ga ____ baai wa, muri o shinaide hayaku kaette kudasai.",
     "sub": "Sambungkan kata sifat-い 「悪[わる]い」 ke 「場合[ばあい]は」.",
@@ -1829,7 +1829,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "Kata sifat-い langsung disambungkan dengan 「場合[ばあい]は」 tanpa tambahan の atau な: 悪[わる]い 場合[ばあい]は.",
-    "quickAnswer": "KS-い + 場合は langsung menempel tanpa な/の → 悪い 場合は.",
+    "quickAnswer": "KS-い + 場合[ばあい]は langsung menempel tanpa な/の → 悪[わる]い 場合[ばあい]は.",
     "optionExplains": [
       "Salah: 悪[わる]いな salah menambahkan な (yang hanya untuk KS-な).",
       "Benar: KS-い langsung diikuti 場合[ばあい]は tanpa partikel tambahan → 悪[わる]い 場合[ばあい]は.",
@@ -1845,7 +1845,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou KS-い + 場合は",
+    "badge": "Bab 45 · Bunpou KS-い + 場合[ばあい]は",
     "prompt": "部屋[へや]が ＿＿＿＿ 場合[ばあい]は、エアコンの 温度[おんど]を 上[あ]げて ください。",
     "promptRomaji": "Heya ga ____ baai wa, eakon no ondo o agete kudasai.",
     "sub": "Sambungkan kata sifat-い 「寒[さむ]い」 sebelum 「場合[ばあい]は」.",
@@ -1869,7 +1869,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Kata sifat-い (寒[さむ]い) tetap mempertahankan い dan langsung diikuti 場合[ばあい]は.",
-    "quickAnswer": "KS-い 寒い + 場合は langsung tanpa tambahan → 寒い 場合は.",
+    "quickAnswer": "KS-い 寒[さむ]い + 場合[ばあい]は langsung tanpa tambahan → 寒[さむ]い 場合[ばあい]は.",
     "optionExplains": [
       "Salah: 寒[さむ]いな salah menambahkan な.",
       "Salah: 寒[さむ]いの salah menyisipkan の.",
@@ -1885,7 +1885,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou KS-な + な + 場合は",
+    "badge": "Bab 45 · Bunpou KS-な + な + 場合[ばあい]は",
     "prompt": "領収書[りょうしゅうしょ]が ＿＿＿＿ 場合[ばあい]は、お 名前[なまえ]を こちらに 書[か]いて ください。",
     "promptRomaji": "Ryoushuusho ga ____ baai wa, onamae o kochira ni kaite kudasai.",
     "sub": "Sambungkan kata sifat-な 「必要[ひつよう]」 ke 「場合[ばあい]は」.",
@@ -1909,7 +1909,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Kata sifat-な (必要[ひつよう]) wajib memakai 「な」 di depan 「場合[ばあい]は」 → 必要[ひつよう]な 場合[ばあい]は.",
-    "quickAnswer": "KS-な + 場合は wajib memakai な → 必要な 場合は.",
+    "quickAnswer": "KS-な + 場合[ばあい]は wajib memakai な → 必要[ひつよう]な 場合[ばあい]は.",
     "optionExplains": [
       "Benar: KS-な wajib memakai な sebelum kata benda 場合[ばあい]は → 必要[ひつよう]な 場合[ばあい]は.",
       "Salah: 必要[ひつよう]の salah memakai の (の hanya untuk Kata Benda sebelum 場合[ばあい]は).",
@@ -1925,7 +1925,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou KS-な + な + 場合は",
+    "badge": "Bab 45 · Bunpou KS-な + な + 場合[ばあい]は",
     "prompt": "今度[こんど]の 日曜日[にちようび]が ＿＿＿＿ 場合[ばあい]は、来週[らいしゅう]に しましょう。",
     "promptRomaji": "Kondo no nichiyoubi ga ____ baai wa, raishuu ni shimashou.",
     "sub": "Sambungkan kata sifat-な 「無理[むり]」 sebelum 「場合[ばあい]は」.",
@@ -1949,7 +1949,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "無理[むり] adalah kata sifat-な, sehingga wajib memakai な di depan 場合[ばあい]は (無理[むり]な 場合[ばあい]は).",
-    "quickAnswer": "KS-な 無理 + 場合は wajib memakai な → 無理な 場合は.",
+    "quickAnswer": "KS-な 無理[むり] + 場合[ばあい]は wajib memakai な → 無理[むり]な 場合[ばあい]は.",
     "optionExplains": [
       "Salah: 無理[むり]の salah memakai の milik Kata Benda.",
       "Salah: 無理[むり]だ tidak bisa menyambung ke 場合[ばあい]は.",
@@ -1965,7 +1965,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou N + の + 場合は",
+    "badge": "Bab 45 · Bunpou N + の + 場合[ばあい]は",
     "prompt": "火事[かじ]や 地震[じしん] ＿＿＿＿ 場合[ばあい]は、エレベーターを 使[つか]わないで ください。",
     "promptRomaji": "Kaji ya jishin ____ baai wa, erebeetaa o tsukawanaide kudasai.",
     "sub": "Pilih partikel penyambung Kata Benda (火事[かじ]・地震[じしん]) dengan 「場合[ばあい]は」.",
@@ -1989,7 +1989,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "Kata Benda (火事[かじ]や 地震[じしん]) memakai 「の」 sebelum 「場合[ばあい]は」 (berbeda dengan 「のに」 yang memakai 「な」).",
-    "quickAnswer": "Kata Benda (火事・地震) + 場合は wajib memakai の (bukan な).",
+    "quickAnswer": "Kata Benda (火事[かじ]・地震[じしん]) + 場合[ばあい]は wajib memakai の (bukan な).",
     "optionExplains": [
       "Salah: な hanya dipakai untuk KS-な sebelum 場合[ばあい]は (atau untuk N/KS-な sebelum のに).",
       "Benar: Kata Benda sebelum 場合[ばあい]は wajib memakai partikel の → 火事[かじ]や 地震[じしん]の 場合[ばあい]は.",
@@ -2005,7 +2005,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou N + の + 場合は",
+    "badge": "Bab 45 · Bunpou N + の + 場合[ばあい]は",
     "prompt": "台風[たいふう] ＿＿＿＿ 場合[ばあい]は、キャンプは 中止[ちゅうし]に なります。",
     "promptRomaji": "Taifuu ____ baai wa, kyanpu wa chuushi ni narimasu.",
     "sub": "Sambungkan Kata Benda 「台風[たいふう]」 ke 「場合[ばあい]は」.",
@@ -2029,7 +2029,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Kata Benda + の + 場合[ばあい]は: 台風[たいふう]の 場合[ばあい]は (dalam kasus topan).",
-    "quickAnswer": "Kata Benda 台風 + 場合は memakai の → 台風の 場合は.",
+    "quickAnswer": "Kata Benda 台風[たいふう] + 場合[ばあい]は memakai の → 台風[たいふう]の 場合[ばあい]は.",
     "optionExplains": [
       "Salah: な tidak dipakai untuk Kata Benda di depan 場合[ばあい]は.",
       "Salah: だ tidak bisa menyambung ke 場合[ばあい]は.",
@@ -2045,7 +2045,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-普通形 + のに",
+    "badge": "Bab 45 · Bunpou V-普通形[ふつうけい] + のに",
     "prompt": "薬[くすり]を ＿＿＿＿ のに、まだ 熱[ねつ]が 下[さ]がりません。",
     "promptRomaji": "Kusuri o ____ noni, mada netsu ga sagarimasen.",
     "sub": "Sambungkan kata kerja 'minum (obat)' (飲[の]みます) ke 「のに」.",
@@ -2069,9 +2069,9 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Sebelum 「のに」, kata kerja wajib dalam Bentuk Biasa (飲[の]んだ のに = padahal sudah minum).",
-    "quickAnswer": "Sebelum のに, kata kerja memakai Bentuk Biasa → 飲んだ のに ('padahal sudah minum').",
+    "quickAnswer": "Sebelum のに, kata kerja memakai Bentuk Biasa → 飲[の]んだ のに ('padahal sudah minum').",
     "optionExplains": [
-      "Benar: V-普通形 lampau 飲[の]んだ + のに menyatakan kontradiksi ('padahal sudah minum obat').",
+      "Benar: V-普通形[ふつうけい] lampau 飲[の]んだ + のに menyatakan kontradiksi ('padahal sudah minum obat').",
       "Salah: Bentuk sopan 飲[の]みました tidak boleh dipakai sebelum のに.",
       "Salah: Bentuk-て 飲[の]んで tidak dapat menyambung ke のに.",
       "Salah: 飲[の]むの salah menambahkan partikel の sebelum のに dan waktunya belum diminum."
@@ -2085,7 +2085,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-普通形 + のに",
+    "badge": "Bab 45 · Bunpou V-普通形[ふつうけい] + のに",
     "prompt": "目覚[めざ]まし時計[どけい]を セットして ＿＿＿＿ のに、朝[あさ] 起[お]きられませんでした。",
     "promptRomaji": "Mezamashidokei o setto shite ____ noni, asa okiraremasen deshita.",
     "sub": "Pilih bentuk biasa lampau dari 「おきます」 untuk disambungkan ke 「のに」.",
@@ -2108,13 +2108,13 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 3,
-    "explain": "セットして おいた のに memakai V-た形 (おいた) karena tindakan menyetel alarm sudah dilakukan sebelumnya.",
+    "explain": "セットして おいた のに memakai V-た形[けい] (おいた) karena tindakan menyetel alarm sudah dilakukan sebelumnya.",
     "quickAnswer": "Sudah disetel sebelumnya tetapi tak bisa bangun → bentuk た = おいた のに.",
     "optionExplains": [
       "Salah: Bentuk sopan おきました tidak dipakai sebelum のに.",
       "Salah: Bentuk-て おいて tidak dapat menyambung ke のに.",
       "Salah: おくの salah menambahkan の dan salah kala waktu.",
-      "Benar: V-た形 おいた + のに ('padahal sudah menyetel alarm sebelumnya')."
+      "Benar: V-た形[けい] おいた + のに ('padahal sudah menyetel alarm sebelumnya')."
     ]
   },
   {
@@ -2125,7 +2125,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-普通形 + のに",
+    "badge": "Bab 45 · Bunpou V-普通形[ふつうけい] + のに",
     "prompt": "もう 4月[がつ]に なって ＿＿＿＿ のに、今日[きょう]は とても 寒[さむ]いです。",
     "promptRomaji": "Mou shigatsu ni natte ____ noni, kyou wa totemo samui desu.",
     "sub": "Pilih bentuk biasa 「～ている」 sebelum 「のに」.",
@@ -2165,7 +2165,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-普通形 + のに",
+    "badge": "Bab 45 · Bunpou V-普通形[ふつうけい] + のに",
     "prompt": "あまり 勉強[べんきょう]して ＿＿＿＿ のに、田中[たなか]さんは いつも いい 点[てん]を 取[と]ります。",
     "promptRomaji": "Amari benkyou shite ____ noni, Tanaka-san wa itsumo ii ten o torimasu.",
     "sub": "Pilih bentuk biasa negatif untuk 「～ていません」 sebelum 「のに」.",
@@ -2205,7 +2205,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou V-普通形 + のに",
+    "badge": "Bab 45 · Bunpou V-普通形[ふつうけい] + のに",
     "prompt": "もうすぐ 試験[しけん]が ＿＿＿＿ のに、弟[おとうと]は ずっと ゲームを しています。",
     "promptRomaji": "Mousugu shiken ga ____ noni, otouto wa zutto geemu o shite imasu.",
     "sub": "Pilih bentuk biasa dari 「始[はじ]まります」 sebelum 「のに」.",
@@ -2229,7 +2229,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "試験[しけん]が 始[はじ]まる のに memakai bentuk kamus 始[はじ]まる karena peristiwa ujian akan segera dimulai.",
-    "quickAnswer": "Ujian sebentar lagi mulai (bentuk kamus 始まる) + のに.",
+    "quickAnswer": "Ujian sebentar lagi mulai (bentuk kamus 始[はじ]まる) + のに.",
     "optionExplains": [
       "Benar: Bentuk Biasa kamus 始[はじ]まる + のに ('padahal ujian sebentar lagi mulai').",
       "Salah: Bentuk sopan 始[はじ]まります tidak dipakai sebelum のに.",
@@ -2309,7 +2309,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "近[ちか]い adalah kata sifat-い sehingga langsung bertemu 「のに」 → 近[ちか]い のに.",
-    "quickAnswer": "KS-い 近い + のに langsung tanpa tambahan → 近い のに.",
+    "quickAnswer": "KS-い 近[ちか]い + のに langsung tanpa tambahan → 近[ちか]い のに.",
     "optionExplains": [
       "Salah: 近[ちか]いな salah menambahkan な pada kata sifat-い.",
       "Benar: KS-い 近[ちか]い langsung menyambung ke のに ('padahal sangat dekat dari stasiun').",
@@ -2349,7 +2349,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Untuk kata sifat-い bentuk lampau di depan 「のに」, gunakan bentuk biasa lampau 「～かった」: 暖[あたた]かかった のに.",
-    "quickAnswer": "KS-い lampau sebelum のに memakai ～かった → 暖かかった のに.",
+    "quickAnswer": "KS-い lampau sebelum のに memakai ～かった → 暖[あたた]かかった のに.",
     "optionExplains": [
       "Salah: 暖[あたた]かかったな salah menambahkan な setelah bentuk lampau KS-い.",
       "Salah: 暖[あたた]かいの memakai bentuk kini dan salah menambahkan の (kontras dengan 'kemarin').",
@@ -2389,7 +2389,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Kata sifat-な wajib memakai 「な」 sebelum 「のに」 → 便利[べんり]な のに.",
-    "quickAnswer": "KS-な + のに wajib memakai な → 便利な のに.",
+    "quickAnswer": "KS-な + のに wajib memakai な → 便利[べんり]な のに.",
     "optionExplains": [
       "Benar: KS-な 便利[べんり] wajib memakai な sebelum のに → 便利[べんり]な のに.",
       "Salah: 便利[べんり]の salah memakai の.",
@@ -2429,7 +2429,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "静[しず]か adalah kata sifat-な sehingga di depan 「のに」 wajib berubah menjadi 静[しず]かな のに.",
-    "quickAnswer": "KS-な 静か + のに wajib memakai な → 静かな のに.",
+    "quickAnswer": "KS-な 静[しず]か + のに wajib memakai な → 静[しず]かな のに.",
     "optionExplains": [
       "Salah: 静[しず]かの salah memakai の.",
       "Salah: 静[しず]かだ tidak dipakai langsung di depan のに.",
@@ -2469,7 +2469,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "元気[げんき] adalah kata sifat-な, jadi bentuk sambungnya sebelum 「のに」 adalah 元気[げんき]な のに.",
-    "quickAnswer": "KS-な 元気 + のに wajib memakai な → 元気な のに.",
+    "quickAnswer": "KS-な 元気[げんき] + のに wajib memakai な → 元気[げんき]な のに.",
     "optionExplains": [
       "Salah: 元気[げんき]の salah memakai の.",
       "Benar: KS-な 元気[げんき] memakai な sebelum のに → 元気[げんき]な のに ('padahal biasanya ceria').",
@@ -2509,7 +2509,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Aturan kritis Bab 45: Kata Benda sebelum 「のに」 WAJIB memakai 「な」 (日曜日[にちようび]な のに), sama seperti 「～んです」.",
-    "quickAnswer": "Kata Benda (日曜日) + のに WAJIB memakai な → 日曜日な のに.",
+    "quickAnswer": "Kata Benda (日曜日[にちようび]) + のに WAJIB memakai な → 日曜日[にちようび]な のに.",
     "optionExplains": [
       "Salah: 日曜日[にちようび]の salah memakai の sebelum のに (jebakan paling sering dari 場合[ばあい]は).",
       "Salah: 日曜日[にちようび]だ tidak boleh langsung diikuti のに.",
@@ -2549,7 +2549,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Kata Benda (時間[じかん]) sebelum 「のに」 wajib memakai 「な」 → 時間[じかん]なのに.",
-    "quickAnswer": "Kata Benda 時間 + のに wajib memakai な → 時間なのに.",
+    "quickAnswer": "Kata Benda 時間[じかん] + のに wajib memakai な → 時間[じかん]なのに.",
     "optionExplains": [
       "Benar: Kata Benda 時間[じかん] wajib memakai な sebelum のに ('padahal sudah waktunya janji').",
       "Salah: の hanya dipakai untuk Kata Benda sebelum 場合[ばあい]は, bukan sebelum のに.",
@@ -2589,7 +2589,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "祝日[しゅくじつ] adalah Kata Benda sehingga sebelum 「のに」 wajib memakai 「な」 (祝日[しゅくじつ]なのに).",
-    "quickAnswer": "Kata Benda 祝日 + のに wajib memakai な → 祝日なのに.",
+    "quickAnswer": "Kata Benda 祝日[しゅくじつ] + のに wajib memakai な → 祝日[しゅくじつ]なのに.",
     "optionExplains": [
       "Salah: の salah dipakai setelah Kata Benda di depan のに.",
       "Salah: だ tidak gramatikal sebelum のに.",
@@ -2629,7 +2629,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "8月[がつ] (Kata Benda) + な + のに → 8月[がつ]なのに (padahal bulan Agustus).",
-    "quickAnswer": "Kata Benda 8月 + のに wajib memakai な → 8月なのに.",
+    "quickAnswer": "Kata Benda 8月[つき] + のに wajib memakai な → 8月[つき]なのに.",
     "optionExplains": [
       "Salah: の salah digunakan setelah Kata Benda sebelum のに.",
       "Benar: Kata Benda 8月[がつ] wajib memakai な sebelum のに ('padahal sekarang bulan Agustus').",
@@ -2645,7 +2645,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou Kontras N の 場合は vs N な のに",
+    "badge": "Bab 45 · Bunpou Kontras N の 場合[ばあい]は vs N な のに",
     "prompt": "雨[あめ]（　①　）場合[ばあい]は 中止[ちゅうし]ですが、今日[きょう]は 雨[あめ]（　②　）のに 試合[しあい]を しています。",
     "promptRomaji": "Ame (1) baai wa chuushi desu ga, kyou wa ame (2) noni shiai o shite imasu.",
     "sub": "Bandingkan partikel untuk Kata Benda 「雨[あめ]」 sebelum 「場合[ばあい]は」 (①) dan 「のに」 (②).",
@@ -2669,7 +2669,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Perhatikan pasangan kontras Kata Benda Bab 45: sebelum 「場合[ばあい]は」 memakai 「の」 (雨[あめ]の 場合[ばあい]は), sedangkan sebelum 「のに」 wajib memakai 「な」 (雨[あめ]なのに).",
-    "quickAnswer": "Kontras Kata Benda: 雨の 場合は (pakai の) vs 雨なのに (pakai な).",
+    "quickAnswer": "Kontras Kata Benda: 雨[あめ]の 場合[ばあい]は (pakai の) vs 雨[あめ]なのに (pakai な).",
     "optionExplains": [
       "Salah: Terbalik — sebelum 場合[ばあい]は memakai の (bukan な), dan sebelum のに memakai な (bukan の).",
       "Salah: ② memakai の yang salah untuk Kata Benda + のに.",
@@ -2685,7 +2685,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou Kontras N の 場合は vs N な のに",
+    "badge": "Bab 45 · Bunpou Kontras N の 場合[ばあい]は vs N な のに",
     "prompt": "病気[びょうき]（　①　）場合[ばあい]は 休[やす]んで ください。でも 彼[かれ]は 病気[びょうき]（　②　）のに 出勤[しゅっきん]しました。",
     "promptRomaji": "Byouki (1) baai wa yasunde kudasai. Demo kare wa byouki (2) noni shukkin shimashita.",
     "sub": "Isi sambungan yang tepat untuk Kata Benda 「病気[びょうき]」 pada ① dan ②.",
@@ -2708,8 +2708,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 0,
-    "explain": "「病気[びょうき]の 場合[ばあい]は」 (N + の + 場合は) vs 「病気[びょうき]なのに」 (N + な + のに).",
-    "quickAnswer": "Kontras Kata Benda: 病気の 場合は (①の) vs 病気なのに (②な).",
+    "explain": "「病気[びょうき]の 場合[ばあい]は」 (N + の + 場合[ばあい]は) vs 「病気[びょうき]なのに」 (N + な + のに).",
+    "quickAnswer": "Kontras Kata Benda: 病気[びょうき]の 場合[ばあい]は (①の) vs 病気[びょうき]なのに (②な).",
     "optionExplains": [
       "Benar: Kata Benda 病気[びょうき] memakai の sebelum 場合[ばあい]は dan な sebelum のに.",
       "Salah: Terbalik partikel の dan な antara 場合[ばあい]は dan のに.",
@@ -2725,7 +2725,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou Kontras N の 場合は vs N な のに",
+    "badge": "Bab 45 · Bunpou Kontras N の 場合[ばあい]は vs N な のに",
     "prompt": "祝日[しゅくじつ]（　①　）場合[ばあい]は お 店[みせ]が 閉[し]まりますが、今日[きょう]は 祝日[しゅくじつ]（　②　）のに 開[あ]いて います。",
     "promptRomaji": "Shukujitsu (1) baai wa omise ga shimarimasu ga, kyou wa shukujitsu (2) noni aite imasu.",
     "sub": "Pilih pasangan yang tepat untuk 「祝日[しゅくじつ]」 + 「場合[ばあい]は」 dan 「祝日[しゅくじつ]」 + 「のに」.",
@@ -2749,7 +2749,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "Kata Benda 「祝日[しゅくじつ]」 memakai 「の」 sebelum 場合[ばあい]は dan wajib memakai 「な」 sebelum のに.",
-    "quickAnswer": "Kontras Kata Benda: 祝日の 場合は (①の) vs 祝日なのに (②な).",
+    "quickAnswer": "Kontras Kata Benda: 祝日[しゅくじつ]の 場合[ばあい]は (①の) vs 祝日[しゅくじつ]なのに (②な).",
     "optionExplains": [
       "Salah: Terbalik penggunaan の dan な untuk Kata Benda 祝日[しゅくじつ].",
       "Salah: ② memakai の yang salah untuk Kata Benda sebelum のに.",
@@ -2765,7 +2765,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou Kontras N の 場合は vs N な のに",
+    "badge": "Bab 45 · Bunpou Kontras N の 場合[ばあい]は vs N な のに",
     "prompt": "名詞[めいし]（Kata Benda）の つなぎ方[かた]が 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Meishi no tsunagikata ga tadashii bun wa dore desu ka.",
     "sub": "Pilih kalimat dengan sambungan Kata Benda yang benar untuk 「場合[ばあい]は」 atau 「のに」.",
@@ -2788,8 +2788,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 2,
-    "explain": "「学生[がくせい]なのに」 benar (N + な + のに). Tiga opsi lain salah karena memakai 「の のに」, 「な 場合は」, dan 「だ 場合は」.",
-    "quickAnswer": "Kata Benda 学生 + な + のに (学生なのに) adalah kalimat yang benar.",
+    "explain": "「学生[がくせい]なのに」 benar (N + な + のに). Tiga opsi lain salah karena memakai 「の のに」, 「な 場合[ばあい]は」, dan 「だ 場合[ばあい]は」.",
+    "quickAnswer": "Kata Benda 学生[がくせい] + な + のに (学生[がくせい]なのに) adalah kalimat yang benar.",
     "optionExplains": [
       "Salah: 日曜日[にちようび]の のに salah karena Kata Benda sebelum のに wajib memakai な, bukan の.",
       "Salah: 雨[あめ]な 場合[ばあい]は salah karena Kata Benda sebelum 場合[ばあい]は wajib memakai の.",
@@ -2805,7 +2805,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Bunpou Kontras N の 場合は vs N な のに",
+    "badge": "Bab 45 · Bunpou Kontras N の 場合[ばあい]は vs N な のに",
     "prompt": "名詞[めいし]＋「場合[ばあい]は」の つなぎ方[かた]が 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Meishi + \"baai wa\" no tsunagikata ga tadashii bun wa dore desu ka.",
     "sub": "Pilih kalimat dengan sambungan 「雪[ゆき] + 場合[ばあい]は」 yang benar.",
@@ -2829,7 +2829,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Kata Benda sebelum 「場合[ばあい]は」 harus memakai partikel 「の」: 雪[ゆき]の 場合[ばあい]は.",
-    "quickAnswer": "Kata Benda 雪 + の + 場合は → 雪の 場合は.",
+    "quickAnswer": "Kata Benda 雪[ゆき] + の + 場合[ばあい]は → 雪[ゆき]の 場合[ばあい]は.",
     "optionExplains": [
       "Benar: Kata Benda 雪[ゆき] memakai partikel の sebelum 場合[ばあい]は.",
       "Salah: 雪[ゆき]な 場合[ばあい]は salah karena な hanya untuk KS-な di depan 場合[ばあい]は.",
@@ -2869,7 +2869,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "Belakang 「のに」 wajib berupa fakta yang mengecewakan/tak terduga (だれも 食[た]べて くれませんでした). Ajakan (～ましょう), perintah (～てください), dan tebakan (～でしょう) dilarang setelah 「のに」.",
-    "quickAnswer": "Belakang のに wajib fakta nyata (だれも 食べて くれませんでした), bukan ajakan/perintah/tebakan.",
+    "quickAnswer": "Belakang のに wajib fakta nyata (だれも 食[た]べて くれませんでした), bukan ajakan/perintah/tebakan.",
     "optionExplains": [
       "Salah: 食[た]べましょう adalah ajakan, yang terlarang muncul di belakang のに.",
       "Benar: 「だれも 食[た]べて くれませんでした」 adalah fakta nyata mengecewakan yang cocok setelah のに.",
@@ -2909,7 +2909,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "「のに」 tidak boleh diikuti perintah (来[き]て ください), ajakan (謝[あやま]りましょう), atau dugaan (～でしょう). Hanya fakta nyata 「彼[かれ]は 時間[じかん]どおりに 来[き]ませんでした」 yang benar.",
-    "quickAnswer": "Belakang のに harus fakta nyata (時間どおりに 来ませんでした), dilarang perintah/ajakan/dugaan.",
+    "quickAnswer": "Belakang のに harus fakta nyata (時間[じかん]どおりに 来[き]ませんでした), dilarang perintah/ajakan/dugaan.",
     "optionExplains": [
       "Salah: 来[き]て ください adalah permintaan/perintah yang tidak boleh mengikuti のに.",
       "Salah: 謝[あやま]りましょう adalah ajakan yang dilarang setelah のに.",
@@ -2949,7 +2949,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "Hanya opsi 「よく 勉強[べんきょう]したのに、テストが 難[むずか]しくて できませんでした」 yang berisi fakta kontras yang nyata. Ketiga opsi lain memakai ajakan, permintaan, dan dugaan yang terlarang setelah 「のに」.",
-    "quickAnswer": "Belakang のに wajib fakta kontras nyata (テストが 難しくて できませんでした).",
+    "quickAnswer": "Belakang のに wajib fakta kontras nyata (テストが 難[むずか]しくて できませんでした).",
     "optionExplains": [
       "Salah: 働[はたら]きませんか adalah ajakan, dilarang setelah のに.",
       "Salah: 急[いそ]いで ください adalah perintah/permintaan, dilarang setelah のに.",
@@ -2989,7 +2989,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Karena belakang kalimat berupa perintah/saran (行[い]って ください), 「のに」 tidak boleh digunakan; pakailah 「ので」 (sebab-akibat wajar) → 熱[ねつ]が あるので、病院[びょういん]へ 行[い]って ください。",
-    "quickAnswer": "Belakang berupa perintah (行って ください) → ganti のに menjadi sebab-akibat ので.",
+    "quickAnswer": "Belakang berupa perintah (行[い]って ください) → ganti のに menjadi sebab-akibat ので.",
     "optionExplains": [
       "Benar: Mengganti のに dengan ので ('karena demam, pergilah ke RS') membuat kalimat sebab-akibat dengan perintah menjadi sah.",
       "Salah: 行[い]きましょう adalah ajakan, tetap terlarang di belakang のに.",
@@ -3109,7 +3109,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "Kalimat di belakang berupa permintaan (来[き]て ください) dan kondisinya bersifat pengandaian masa depan (明日[あした]), sehingga wajib memakai 「～ても」 (降[ふ]っても = meskipun turun hujan).",
-    "quickAnswer": "Kondisi masa depan + permintaan (来て ください) wajib memakai ～ても → 降っても.",
+    "quickAnswer": "Kondisi masa depan + permintaan (来[き]て ください) wajib memakai ～ても → 降[ふ]っても.",
     "optionExplains": [
       "Salah: 降[ふ]るのに salah karena のに dipakai untuk fakta nyata dan tidak boleh diikuti perintah 来[き]て ください.",
       "Salah: 降[ふ]ったのに juga memakai のに yang terlarang bersama permintaan masa depan.",
@@ -3149,7 +3149,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "「どんなに ～ても」 (meskipun betapapun ~) dipakai untuk kondisi hipotetis dan diikuti kemauan (買[か]おうと 思[おも]います), bukan 「のに」.",
-    "quickAnswer": "どんなに ～ても ('seberapa pun mahalnya') diikuti kemauan 買おうと思います.",
+    "quickAnswer": "どんなに ～ても ('seberapa pun mahalnya') diikuti kemauan 買[か]おうと思[おも]います.",
     "optionExplains": [
       "Benar: 「どんなに 高[たか]くても」 tepat untuk syarat hipotetis konsesif yang diikuti kalimat kemauan.",
       "Salah: 高[たか]いのに hanya untuk fakta nyata dan tidak boleh diikuti ungkapan kemauan 買[か]おうと 思[おも]います.",
@@ -3204,7 +3204,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "ミラー：「鈴木[すずき]さん、いよいよ スタートですね。もし 途中[とちゅう]で コースを ＿＿＿＿ 場合[ばあい]は、どう したら いいですか。」",
     "promptRomaji": "Miraa: \"Suzuki-san, iyoiyo sutaato desu ne. Moshi tochuu de koosu o ____ baai wa, dou shitara ii desu ka.\"",
     "sub": "Lengkapi pertanyaan pembuka Pak Miller kepada Pak Suzuki di Kaiwa Bab 45.",
@@ -3243,7 +3243,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "ミラー：「もし 途中[とちゅう]で コースを まちがえた 場合[ばあい]は、＿＿＿＿。」",
     "promptRomaji": "Miraa: \"Moshi tochuu de koosu o machigaeta baai wa, ____.\"",
     "sub": "Lengkapi pertanyaan Pak Miller untuk meminta saran prosedur jika salah rute.",
@@ -3266,10 +3266,10 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 0,
-    "explain": "「～場合は、どう したら いいですか」 adalah pola tanya prosedur yang diucapkan Pak Miller di Kaiwa Bab 45.",
+    "explain": "「～場合[ばあい]は、どう したら いいですか」 adalah pola tanya prosedur yang diucapkan Pak Miller di Kaiwa Bab 45.",
     "quickAnswer": "Menanyakan prosedur jika salah rute di Kaiwa Bab 45: 「どう したら いいですか」.",
     "optionExplains": [
-      "Benar: 「～場合は、どう したら いいですか」 adalah ungkapan meminta saran tindakan jika terjadi masalah.",
+      "Benar: 「～場合[ばあい]は、どう したら いいですか」 adalah ungkapan meminta saran tindakan jika terjadi masalah.",
       "Salah: どう して ですか berarti 'mengapa?', bukan menanyakan tindakan yang harus dilakukan.",
       "Salah: 仕方[しかた]が ありませんか berarti 'apakah tidak ada jalan lain?', tidak wajar sebagai pertanyaan prosedur.",
       "Salah: うまく いきますか berarti 'apakah akan lancar?'."
@@ -3282,7 +3282,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "鈴木[すずき]：「そういう 場合[ばあい]は、すぐ 近[ちか]くの ＿＿＿＿ に 聞[き]いて ください。」",
     "promptRomaji": "Suzuki: \"Sou iu baai wa, sugu chikaku no ____ ni kiite kudasai.\"",
     "sub": "Ingat kepada siapa Pak Suzuki menyarankan untuk bertanya jika salah rute.",
@@ -3306,7 +3306,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 3,
     "explain": "Pak Suzuki menjawab: 「すぐ 近[ちか]くの 係[かかり]の 人[ひと]に 聞[き]いて ください」 (langsung tanyakan kepada petugas terdekat).",
-    "quickAnswer": "Saran Pak Suzuki jika salah rute di Kaiwa Bab 45: tanya kepada 係の人 (petugas).",
+    "quickAnswer": "Saran Pak Suzuki jika salah rute di Kaiwa Bab 45: tanya kepada 係[かかり]の人[ひと] (petugas).",
     "optionExplains": [
       "Salah: Pak Suzuki tidak menyuruh bertanya kepada pelari peringkat 1.",
       "Salah: Tidak ada 'pelanggan' (お客[きゃく]さん) dalam lomba lari maraton ini.",
@@ -3321,7 +3321,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "鈴木[すずき]：「すぐ 近[ちか]くの 係[かかり]の 人[ひと]に 聞[き]いて ください。＿＿＿＿ よ。」",
     "promptRomaji": "Suzuki: \"Sugu chikaku no kakari no hito ni kiite kudasai. ____ yo.\"",
     "sub": "Lengkapi apa yang akan dilakukan petugas bagi pelari menurut Pak Suzuki.",
@@ -3345,7 +3345,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "Dalam dialog, Pak Suzuki mengatakan petugas akan memandu rute: 「案内[あんない]して くれますよ。」",
-    "quickAnswer": "Petugas akan memandu pelari kembali ke rute → 案内して くれますよ.",
+    "quickAnswer": "Petugas akan memandu pelari kembali ke rute → 案内[あんない]して くれますよ.",
     "optionExplains": [
       "Salah: 謝[あやま]って くれます berarti 'meminta maaf untuk kita', tidak sesuai konteks menanyakan arah rute.",
       "Benar: Pak Suzuki berkata petugas akan memandu arahnya: 「案内[あんない]して くれますよ」.",
@@ -3360,7 +3360,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "ミラー：「わかりました。あと、＿＿＿＿ が 悪[わる]く なった 場合[ばあい]は どうですか。」",
     "promptRomaji": "Miraa: \"Wakarimashita. Ato, ____ ga waruku natta baai wa dou desu ka.\"",
     "sub": "Lengkapi pertanyaan kedua Pak Miller tentang kondisi darurat saat berlari.",
@@ -3384,7 +3384,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Pak Miller menanyakan bagaimana kalau kondisi fisiknya memburuk: 「体調[たいちょう]が 悪[わる]く なった 場合[ばあい]は どうですか。」",
-    "quickAnswer": "Pertanyaan kedua Pak Miller di Kaiwa Bab 45: bagaimana kalau kondisi fisik (体調) memburuk.",
+    "quickAnswer": "Pertanyaan kedua Pak Miller di Kaiwa Bab 45: bagaimana kalau kondisi fisik (体調[たいちょう]) memburuk.",
     "optionExplains": [
       "Salah: 保証書[ほしょうしょ] adalah kartu garansi, bukan kondisi pelari.",
       "Salah: 領収書[りょうしゅうしょ] adalah kuitansi.",
@@ -3399,7 +3399,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "鈴木[すずき]：「無理[むり]を しないで、すぐ ＿＿＿＿ して ください。」",
     "promptRomaji": "Suzuki: \"Muri o shinaide, sugu ____ shite kudasai.\"",
     "sub": "Lengkapi saran Pak Suzuki jika kondisi fisik pelari memburuk.",
@@ -3423,7 +3423,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Pak Suzuki berpesan agar tidak memaksakan diri dan segera berhenti/menghentikan lomba: 「無理[むり]を しないで、すぐ 中止[ちゅうし]して ください。」",
-    "quickAnswer": "Jika kondisi fisik memburuk, Pak Suzuki berpesan segera berhenti → 中止して ください.",
+    "quickAnswer": "Jika kondisi fisik memburuk, Pak Suzuki berpesan segera berhenti → 中止[ちゅうし]して ください.",
     "optionExplains": [
       "Benar: Pak Suzuki berpesan jangan memaksakan diri dan segera berhenti: 「すぐ 中止[ちゅうし]して ください」.",
       "Salah: スタート berarti mulai berlari, bertentangan dengan berhenti saat sakit.",
@@ -3438,7 +3438,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "鈴木[すずき]：「応援[おうえん]して いますから、＿＿＿＿ ね。」",
     "promptRomaji": "Suzuki: \"Ouenshite imasu kara, ____ ne.\"",
     "sub": "Lengkapi kalimat penyemangat Pak Suzuki sebelum lomba dimulai.",
@@ -3477,7 +3477,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "鈴木[すずき]：「ミラーさん、お 疲[つか]れ 様[さま]でした！ えっ、＿＿＿＿ だったんですか。すごいですね。」",
     "promptRomaji": "Suzuki: \"Miraa-san, otsukaresama deshita! E', ____ datta n desu ka. Sugoi desu ne.\"",
     "sub": "Ingat peringkat yang diraih Pak Miller dalam lomba maraton di Kaiwa Bab 45.",
@@ -3501,7 +3501,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 1,
     "explain": "Setelah lomba selesai, Pak Suzuki terkejut dan kagum mengetahui Pak Miller meraih peringkat ke-2: 「えっ、2位[い] だったんですか。」",
-    "quickAnswer": "Peringkat yang diraih Pak Miller dalam lomba maraton Kaiwa Bab 45 adalah 2位.",
+    "quickAnswer": "Peringkat yang diraih Pak Miller dalam lomba maraton Kaiwa Bab 45 adalah 2位[い].",
     "optionExplains": [
       "Salah: Pak Miller tidak berhenti/batal di tengah lomba.",
       "Benar: Pak Suzuki kagum mendengar Pak Miller meraih peringkat ke-2: 「えっ、2位[い] だったんですか」.",
@@ -3516,7 +3516,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "ミラー：「ええ。一生懸命[いっしょうけんめい] ＿＿＿＿ のに、1位[い]の 人[ひと]に 負[ま]けて しまいました。残念[ざんねん]です。」",
     "promptRomaji": "Miraa: \"Ee. Isshoukenmei ____ noni, ichii no hito ni makete shimaimashita. Zannen desu.\"",
     "sub": "Lengkapi ungkapan kecewa Pak Miller setelah finis di posisi ke-2.",
@@ -3540,7 +3540,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 2,
     "explain": "Pak Miller berkata: 「一生懸命[いっしょうけんめい] 走[はし]ったのに、1位[い]の 人[ひと]に 負[ま]けて しまいました。」 (Padahal sudah berlari sekuat tenaga, kalah dari juara 1).",
-    "quickAnswer": "「一生懸命 走ったのに、1位の 人に 負けて しまいました」 (sudah berlari keras).",
+    "quickAnswer": "「一生懸命[いっしょうけんめい] 走[はし]ったのに、1位[い]の 人[ひと]に 負[ま]けて しまいました」 (sudah berlari keras).",
     "optionExplains": [
       "Salah: 休[やす]んだ berarti beristirahat, bertentangan dengan ikut lomba lari.",
       "Salah: 歩[ある]いた berarti berjalan kaki.",
@@ -3555,7 +3555,7 @@ window.MNN_N4_BANK[45] = [
     "ed": [
       2
     ],
-    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合は",
+    "badge": "Bab 45 · Kaiwa コースを まちがえた 場合[ばあい]は",
     "prompt": "鈴木[すずき]：「初[はじ]めて ＿＿＿＿ のに、2位[い]なんて 立派[りっぱ]ですよ！ 今度[こんど] みんなで お 祝[いわ]いしましょう。」",
     "promptRomaji": "Suzuki: \"Hajimete ____ noni, nii nante rippa desu yo! Kondo minna de oiwai shimashou.\"",
     "sub": "Lengkapi pujian penutup Pak Suzuki di akhir Kaiwa Bab 45.",
@@ -3579,7 +3579,7 @@ window.MNN_N4_BANK[45] = [
     ],
     "answer": 0,
     "explain": "Di akhir dialog, Pak Suzuki memuji: 「初[はじ]めて 参加[さんか]したのに、2位[い]なんて 立派[りっぱ]ですよ！」 (Padahal baru pertama kali ikut, juara 2 itu luar biasa!).",
-    "quickAnswer": "Pujian penutup Pak Suzuki: 「初めて 参加したのに、2位なんて 立派ですよ！」.",
+    "quickAnswer": "Pujian penutup Pak Suzuki: 「初[はじ]めて 参加[さんか]したのに、2位[い]なんて 立派[りっぱ]ですよ！」.",
     "optionExplains": [
       "Benar: 「初[はじ]めて 参加[さんか]したのに」 ('padahal baru pertama kali ikut, juara 2 itu hebat sekali!').",
       "Salah: 中止[ちゅうし]した berarti berhenti/membatalkan lomba.",
@@ -3595,10 +3595,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 謝ります",
+    "badge": "Bab 45 · Kanji 謝[あやま]ります",
     "prompt": "「謝ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Ayamarimasu\" no kanji \"謝ります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「謝」 (minta maaf).",
+    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「謝[あやま]」 (minta maaf).",
     "options": [
       {
         "jp": "あつまります",
@@ -3618,8 +3618,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 1,
-    "explain": "「謝ります」 dibaca あやまります (謝 = あやま, meminta maaf). Hati-hati tertukar dengan 集[あつ]まります (berkumpul).",
-    "quickAnswer": "「謝ります」 dibaca あやまります (kun'yomi dari 謝 = あやま).",
+    "explain": "「謝[あやま]ります」 dibaca あやまります (謝[あやま] = あやま, meminta maaf). Hati-hati tertukar dengan 集[あつ]まります (berkumpul).",
+    "quickAnswer": "「謝[あやま]ります」 dibaca あやまります (kun'yomi dari 謝[あやま] = あやま).",
     "optionExplains": [
       "Salah: あつまります adalah bacaan untuk 集[あつ]まります (berkumpul).",
       "Benar: 「謝[あやま]ります」 dibaca あやまります ('meminta maaf').",
@@ -3635,10 +3635,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji & Jebakan 遭います",
+    "badge": "Bab 45 · Kanji & Jebakan 遭[あ]います",
     "prompt": "「事故に遭います」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"事故に遭います\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk 「事故」 dan 「遭います」 (mengalami musibah).",
+    "sub": "Pilih bacaan hiragana yang tepat untuk 「事故[じこ]」 dan 「遭[あ]います」 (mengalami musibah).",
     "options": [
       {
         "jp": "じこに そうます",
@@ -3658,11 +3658,11 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 2,
-    "explain": "「事故に遭います」 dibaca じこに あいます. Jebakan N4: 遭[あ]う dipakai untuk musibah/kecelakaan, beda dengan 会[あ]う (bertemu) dan 合[あ]う (cocok).",
-    "quickAnswer": "「事故に 遭います」 dibaca じこに あいます (遭 = あ).",
+    "explain": "「事故[じこ]に遭[あ]います」 dibaca じこに あいます. Jebakan N4: 遭[あ]う dipakai untuk musibah/kecelakaan, beda dengan 会[あ]う (bertemu) dan 合[あ]う (cocok).",
+    "quickAnswer": "「事故[じこ]に 遭[あ]います」 dibaca じこに あいます (遭[あ] = あ).",
     "optionExplains": [
-      "Salah: そうます keliru memakai on'yomi ソウ untuk kanji 遭.",
-      "Salah: こじ salah membalik urutan kanji 事故 (じこ).",
+      "Salah: そうます keliru memakai on'yomi ソウ untuk kanji 遭[あ].",
+      "Salah: こじ salah membalik urutan kanji 事故[じこ] (じこ).",
       "Benar: 「事故[じこ]に 遭[あ]います」 dibaca じこに あいます ('mengalami kecelakaan').",
       "Salah: みます adalah bacaan untuk 見[み]ます (melihat)."
     ]
@@ -3675,10 +3675,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 信じます",
+    "badge": "Bab 45 · Kanji 信[しん]じます",
     "prompt": "「信じます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"信じます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「信」 (percaya).",
+    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「信[しん]」 (percaya).",
     "options": [
       {
         "jp": "かんじます",
@@ -3698,8 +3698,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 3,
-    "explain": "「信じます」 dibaca しんじます (信 = しん, percaya/mempercayai).",
-    "quickAnswer": "「信じます」 dibaca しんじます (on'yomi dari 信 = しん).",
+    "explain": "「信[しん]じます」 dibaca しんじます (信[しん] = しん, percaya/mempercayai).",
+    "quickAnswer": "「信[しん]じます」 dibaca しんじます (on'yomi dari 信[しん] = しん).",
     "optionExplains": [
       "Salah: かんじます adalah bacaan untuk 感[かん]じます (merasa).",
       "Salah: あんじます adalah bacaan untuk 案[あん]じます (mencemaskan).",
@@ -3715,10 +3715,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 保証書",
+    "badge": "Bab 45 · Kanji 保証書[ほしょうしょ]",
     "prompt": "「保証書」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"保証書\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Perhatikan vokal panjang 「しょう」 dan tanpa tenten pada kanji 「保」.",
+    "sub": "Perhatikan vokal panjang 「しょう」 dan tanpa tenten pada kanji 「保[ほ]」.",
     "options": [
       {
         "jp": "ほしょうしょ",
@@ -3738,10 +3738,10 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 0,
-    "explain": "「保証書」 dibaca ほしょうしょ (保 = ほ, 証 = しょう, 書 = しょ).",
-    "quickAnswer": "「保証書」 dibaca ほしょうしょ (保=ほ, 証=しょう, 書=しょ).",
+    "explain": "「保証書[ほしょうしょ]」 dibaca ほしょうしょ (保[ほ] = ほ, 証[しょう] = しょう, 書[か] = しょ).",
+    "quickAnswer": "「保証書[ほしょうしょ]」 dibaca ほしょうしょ (保[ほ]=ほ, 証[しょう]=しょう, 書[か]=しょ).",
     "optionExplains": [
-      "Benar: 「保証書[ほしょうしょ]」 dibaca ほしょうしょ (証 bervokal panjang しょう).",
+      "Benar: 「保証書[ほしょうしょ]」 dibaca ほしょうしょ (証[しょう] bervokal panjang しょう).",
       "Salah: ほしょしょ menghilangkan vokal panjang う pada しょう.",
       "Salah: ぼしょうしょ salah memberi tenten pada ほ menjadi ぼ.",
       "Salah: ほうしょうしょ salah memanjangkan ほ menjadi ほう."
@@ -3755,10 +3755,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 領収書",
+    "badge": "Bab 45 · Kanji 領収書[りょうしゅうしょ]",
     "prompt": "「領収書」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"領収書\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Perhatikan dua vokal panjang berturut-turut pada 「領収」.",
+    "sub": "Perhatikan dua vokal panjang berturut-turut pada 「領収[りょうしゅう]」.",
     "options": [
       {
         "jp": "りょしゅうしょ",
@@ -3778,13 +3778,13 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 1,
-    "explain": "「領収書」 dibaca りょうしゅうしょ (領 = りょう, 収 = しゅう, 書 = しょ; kedua suku kata awal bervokal panjang).",
-    "quickAnswer": "「領収書」 dibaca りょうしゅうしょ (領=りょう, 収=しゅう, 書=しょ).",
+    "explain": "「領収書[りょうしゅうしょ]」 dibaca りょうしゅうしょ (領[りょう] = りょう, 収[おさ] = しゅう, 書[か] = しょ; kedua suku kata awal bervokal panjang).",
+    "quickAnswer": "「領収書[りょうしゅうしょ]」 dibaca りょうしゅうしょ (領[りょう]=りょう, 収[おさ]=しゅう, 書[か]=しょ).",
     "optionExplains": [
       "Salah: りょしゅうしょ menghilangkan vokal panjang う pada りょう.",
       "Benar: 「領収書[りょうしゅうしょ]」 dibaca りょうしゅうしょ (kedua suku kata awal bervokal panjang).",
       "Salah: りょうしゅしょ menghilangkan vokal panjang う pada しゅう.",
-      "Salah: れいしゅうしょ salah membaca kanji 領 sebagai れい."
+      "Salah: れいしゅうしょ salah membaca kanji 領[りょう] sebagai れい."
     ]
   },
   {
@@ -3795,10 +3795,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 贈り物",
+    "badge": "Bab 45 · Kanji 贈[おく]り物[もの]",
     "prompt": "「贈り物」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"贈り物\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「贈」 (hadiah/pemberian).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「贈[おく]」 (hadiah/pemberian).",
     "options": [
       {
         "jp": "ぞうりもの",
@@ -3818,8 +3818,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 2,
-    "explain": "「贈り物」 dibaca おくりもの (贈 = おく, 物 = もの). Jangan tertukar dengan 送[おく]る (mengirim surat/mengantar).",
-    "quickAnswer": "「贈り物」 dibaca おくりもの (贈 = おく, 物 = もの).",
+    "explain": "「贈[おく]り物[もの]」 dibaca おくりもの (贈[おく] = おく, 物[もの] = もの). Jangan tertukar dengan 送[おく]る (mengirim surat/mengantar).",
+    "quickAnswer": "「贈[おく]り物[もの]」 dibaca おくりもの (贈[おく] = おく, 物[もの] = もの).",
     "optionExplains": [
       "Salah: ぞうりもの salah mencampur on'yomi ぞう dengan okurigana り.",
       "Salah: とどけもの adalah bacaan untuk 届[とど]け物[もの] (kiriman/barang antar).",
@@ -3835,10 +3835,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 係の人",
+    "badge": "Bab 45 · Kanji 係[かかり]の人[ひと]",
     "prompt": "「係の人」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"係の人\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「係」 (petugas bagian).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「係[かかり]」 (petugas bagian).",
     "options": [
       {
         "jp": "けいのひと",
@@ -3858,12 +3858,12 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 3,
-    "explain": "「係の人」 dibaca かかりのひと (kun'yomi 「係」 = かかり, petugas yang bertanggung jawab).",
-    "quickAnswer": "「係の人」 dibaca かかりのひと (kun'yomi dari 係 = かかり).",
+    "explain": "「係[かかり]の人[ひと]」 dibaca かかりのひと (kun'yomi 「係[かかり]」 = かかり, petugas yang bertanggung jawab).",
+    "quickAnswer": "「係[かかり]の人[ひと]」 dibaca かかりのひと (kun'yomi dari 係[かかり] = かかり).",
     "optionExplains": [
       "Salah: けいのひと salah memakai on'yomi ケイ saat kanji berdiri sendiri sebagai jabatan petugas.",
       "Salah: まもりのひと adalah bacaan dari 守[まも]り.",
-      "Salah: つなりのひと bukan bacaan kanji 係.",
+      "Salah: つなりのひと bukan bacaan kanji 係[かかり].",
       "Benar: 「係[かかり]の人[ひと]」 dibaca かかりのひと ('petugas bagian')."
     ]
   },
@@ -3875,10 +3875,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 中止",
+    "badge": "Bab 45 · Kanji 中止[ちゅうし]",
     "prompt": "「中止」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"中止\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan on'yomi untuk 「中止」 (pembatalan acara).",
+    "sub": "Pilih bacaan on'yomi untuk 「中止[ちゅうし]」 (pembatalan acara).",
     "options": [
       {
         "jp": "ちゅうし",
@@ -3898,8 +3898,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 0,
-    "explain": "「中止」 dibaca ちゅうし (中 = ちゅう, 止 = し; perhatikan vokal panjang ちゅう).",
-    "quickAnswer": "「中止」 dibaca ちゅうし (中=ちゅう panjang, 止=し).",
+    "explain": "「中止[ちゅうし]」 dibaca ちゅうし (中[なか] = ちゅう, 止[と] = し; perhatikan vokal panjang ちゅう).",
+    "quickAnswer": "「中止[ちゅうし]」 dibaca ちゅうし (中[なか]=ちゅう panjang, 止[と]=し).",
     "optionExplains": [
       "Benar: 「中止[ちゅうし]」 dibaca ちゅうし (pembatalan/penghentian acara).",
       "Salah: なかとめ salah menggabungkan kun'yomi なか dan とめ.",
@@ -3915,7 +3915,7 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji & Jebakan お札",
+    "badge": "Bab 45 · Kanji & Jebakan お札[さつ]",
     "prompt": "「お札」を 使[つか]って 買[か]い 物[もの]を します。「お札」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"お札\" o tsukatte kaimono o shimasu. \"お札\" no tadashii yomikata wa dore desu ka.",
     "sub": "Waspadai jebakan kun'yomi 「ふだ」 vs on'yomi 「さつ」 pada arti 'uang kertas'.",
@@ -3938,8 +3938,8 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 1,
-    "explain": "Untuk arti 'uang kertas', 「お札」 dibaca おさつ (on'yomi 札 = さつ). Jebakan N4: おふだ berarti jimat kertas di kuil.",
-    "quickAnswer": "Arti 'uang kertas' pada 「お札」 dibaca おさつ (bukan おふだ = jimat).",
+    "explain": "Untuk arti 'uang kertas', 「お札[さつ]」 dibaca おさつ (on'yomi 札[さつ] = さつ). Jebakan N4: おふだ berarti jimat kertas di kuil.",
+    "quickAnswer": "Arti 'uang kertas' pada 「お札[さつ]」 dibaca おさつ (bukan おふだ = jimat).",
     "optionExplains": [
       "Salah: おふだ (kun'yomi ふだ) berarti jimat kertas dari kuil, bukan uang kertas.",
       "Benar: Untuk arti uang kertas, 「お札[さつ]」 dibaca おさつ (on'yomi さつ).",
@@ -3955,10 +3955,10 @@ window.MNN_N4_BANK[45] = [
       1,
       2
     ],
-    "badge": "Bab 45 · Kanji 場合 & Jebakan N4",
+    "badge": "Bab 45 · Kanji 場合[ばあい] & Jebakan N4",
     "prompt": "Jebakan JLPT N4: 「場合」を 「ばあい」と 読[よ]み、文法[ぶんぽう]も 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Jebakan JLPT N4: \"場合\" o \"baai\" to yomi, bunpou mo tadashii bun wa dore desu ka.",
-    "sub": "Gabungan ujian kanji 「場」 dan aturan emas 「N の 場合は」 vs 「N な のに」.",
+    "sub": "Gabungan ujian kanji 「場[ば]」 dan aturan emas 「N の 場合[ばあい]は」 vs 「N な のに」.",
     "options": [
       {
         "jp": "日曜日[にちようび]の のに、仕事[しごと]を しなければ なりません。",
@@ -3978,13 +3978,13 @@ window.MNN_N4_BANK[45] = [
       }
     ],
     "answer": 3,
-    "explain": "「場合」 dibaca ばあい (場 = ば, 合 = あい). Kalimat ke-4 benar karena memakai 「火事[かじ]の 場合[ばあい]は」 (N+の+場合は) dan 「日曜日[にちようび]なのに」 (N+な+のに) tanpa kalimat perintah setelah 「のに」.",
-    "quickAnswer": "「火事の 場合は」 (N+の+場合は) dan 「日曜日なのに」 (N+な+のに) tanpa perintah belakang のに.",
+    "explain": "「場合[ばあい]」 dibaca ばあい (場[ば] = ば, 合[あ] = あい). Kalimat ke-4 benar karena memakai 「火事[かじ]の 場合[ばあい]は」 (N+の+場合[ばあい]は) dan 「日曜日[にちようび]なのに」 (N+な+のに) tanpa kalimat perintah setelah 「のに」.",
+    "quickAnswer": "「火事[かじ]の 場合[ばあい]は」 (N+の+場合[ばあい]は) dan 「日曜日[にちようび]なのに」 (N+な+のに) tanpa perintah belakang のに.",
     "optionExplains": [
       "Salah: 日曜日[にちようび]の のに salah karena Kata Benda sebelum のに wajib memakai な (日曜日[にちようび]なのに).",
       "Salah: 病気[びょうき]な 場合[ばあい]は salah karena Kata Benda sebelum 場合[ばあい]は wajib memakai の (病気[びょうき]の 場合[ばあい]は).",
       "Salah: 薬[くすり]を 飲[の]んだのに、早[はや]く 寝[ね]て ください melanggar pantangan kalimat perintah di belakang のに.",
-      "Benar: 「火事[かじ]の 場合[ばあい]は」 (N+の+場合は) dan 「日曜日[にちようび]なのに」 (N+な+のに dengan fakta nyata) keduanya benar sempurna."
+      "Benar: 「火事[かじ]の 場合[ばあい]は」 (N+の+場合[ばあい]は) dan 「日曜日[にちようび]なのに」 (N+な+のに dengan fakta nyata) keduanya benar sempurna."
     ]
   }
 ];

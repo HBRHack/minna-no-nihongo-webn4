@@ -381,6 +381,7 @@ const state = {
   speakingId: null,
   kaiwaStyle: "formal", // "formal" | "casual" | "situasi"
   kaiwaSituasiIdx: 0,
+  kaiwaSituasiFilter: "all", // "all" | "formal" | "casual"
   kaiwaCasualExtraIdx: null,
   choukaiSession: null,
   choukaiSessionNo: 1,
@@ -3245,7 +3246,7 @@ function renderChoukaiTab(bab) {
         <div class="dokkai-opt-wrap">
           <div style="font-family:var(--font-jp);font-size:15.5px;font-weight:600;">${letters[idx] || idx + 1}. ${optTextHtml}</div>
           ${optRomaji ? `<div class="romaji">${escapeHtml(optRomaji)}</div>` : ""}
-          ${optId ? `<div class="dokkai-opt-id">🇮🇩 ${escapeHtml(optId)}</div>` : ""}
+          ${optId ? `<div class="dokkai-opt-id">🇮🇩 ${renderFuriganaHtml(optId)}</div>` : ""}
         </div>
         ${answered && idx === q.answer ? "<span>✅</span>" : answered && idx === picked ? "<span>❌</span>" : ""}
       </button>
@@ -3259,7 +3260,7 @@ function renderChoukaiTab(bab) {
         <div>
           <div class="pill-row">
             <span class="edition-pill">🎧 Choukai (聴解) Bab ${bab} · Sesi ${activeSes.session}</span>
-            <span class="edition-pill">${escapeHtml(q.mondaiLabel || q.mondaiType)}</span>
+            <span class="edition-pill">${renderFuriganaHtml(q.mondaiLabel || q.mondaiType)}</span>
             <span class="edition-pill ${sum.isTuntas ? "mastery-pill" : ""}">${sum.doneSessions}/${sum.sessionCount} sesi (${sum.totalPct}%)</span>
             ${sesProg && sesProg.done ? `<span class="edition-pill mastery-pill">Sesi ${activeSes.session}: ${sesProg.bestPct}%</span>` : ""}
             ${state.choukaiForceTranscript ? `<span class="edition-pill is-ed1">📜 Mode Transkrip</span>` : ""}
@@ -3300,7 +3301,7 @@ function renderChoukaiTab(bab) {
         ${
           revealQuestion
             ? `
-              ${q.situation ? `<div class="choukai-situation-box"><strong>Situasi:</strong> ${escapeHtml(q.situation)}</div>` : ""}
+              ${q.situation ? `<div class="choukai-situation-box"><strong>Situasi:</strong> ${renderFuriganaHtml(q.situation)}</div>` : ""}
               <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-top:8px;">
                 <div style="flex:1;min-width:0;">
                   <div class="jp-main" style="font-size:18px;">${renderFuriganaHtml(q.prompt || "")}</div>
@@ -3308,7 +3309,7 @@ function renderChoukaiTab(bab) {
                 </div>
                 <button type="button" class="pill-btn" id="btnPlayChoukaiPrompt" ${!support.canPlay ? "disabled title='Audio TTS tidak tersedia di browser ini'" : ""} title="Putar ulang pertanyaan">🔊</button>
               </div>
-              ${answered && q.promptId ? `<div class="dokkai-q-id">🇮🇩 ${escapeHtml(q.promptId)}</div>` : ""}
+              ${answered && q.promptId ? `<div class="dokkai-q-id">🇮🇩 ${renderFuriganaHtml(q.promptId)}</div>` : ""}
             `
             : `
               <div class="choukai-listen-card">
@@ -3369,7 +3370,7 @@ function renderKaiwaTab(bab) {
           <div class="jp-main">${renderFuriganaHtml(line.jp)}</div>
           <div class="romaji">${escapeHtml(line.romaji || "")}</div>
           ${!state.kaiwaHideId ? `<div style="font-size:13.5px;color:var(--color-ink-muted);margin-top:4px;">${escapeHtml(line.id || "")}</div>` : ""}
-          ${line.note ? `<div style="font-size:12px;color:var(--color-ink-subtle);margin-top:4px;">💡 ${escapeHtml(line.note)}</div>` : ""}
+          ${line.note ? `<div style="font-size:12px;color:var(--color-ink-subtle);margin-top:4px;">💡 ${renderFuriganaHtml(line.note)}</div>` : ""}
         </div>
         <button type="button" class="pill-btn" data-kspeak-idx="${i}">🔊</button>
       </article>
@@ -3514,7 +3515,7 @@ function renderKaiwaTab(bab) {
               : "👔 Mode Sopan (Buku Minna no Nihongo II Ed. 2)"
           }</span>
           <h2 style="margin-top:6px;">${renderFuriganaHtml(kaiwa.title || "")}</h2>
-          <p class="page-lead">${escapeHtml(kaiwa.scene || "")}</p>
+          <p class="page-lead">${renderFuriganaHtml(kaiwa.scene || "")}</p>
           ${isSituasi && kaiwa.grammarFocus ? `<div class="stat-lbl">Pola kunci: ${renderFuriganaHtml(kaiwa.grammarFocus)}</div>` : ""}
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -3530,13 +3531,28 @@ function renderKaiwaTab(bab) {
       ${renderAudioSupportBannerHtml(audioSupport)}
 
       <div class="filter-chips">
-        <button type="button" class="filter-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-kstyle="formal">👔 Sopan (Buku)</button>
-        <button type="button" class="filter-chip ${isCasual ? "is-active" : ""}" data-kstyle="casual">😎 Kasual (Ngobrol Santai)</button>
+        <button type="button" class="filter-chip ${!isCasual && !isSituasi ? "is-active" : ""}" data-kstyle="formal">👔 Formal / Sopan (25 Bab)</button>
+        <button type="button" class="filter-chip ${isCasual ? "is-active" : ""}" data-kstyle="casual">😎 Kasual (${25 + casualExtraList.length} Dialog)</button>
         <button type="button" class="filter-chip ${isSituasi ? "is-active" : ""}" data-kstyle="situasi">🌍 ${situasiList.length || 30} Situasi Nyata (Luar Buku)</button>
       </div>
       ${
         isSituasi
-          ? `<div class="filter-chips">${situasiList.map((s, si) => `<button type="button" class="filter-chip ${state.kaiwaSituasiIdx === si ? "is-active" : ""}" data-ksituasi="${si}">#${s.no} ${escapeHtml(s.category)}</button>`).join("")}</div>`
+          ? (() => {
+              const sitFormalCnt = situasiList.filter((s) => (s.register || "formal") === "formal").length;
+              const sitCasualCnt = situasiList.filter((s) => s.register === "casual").length;
+              const curFilter = state.kaiwaSituasiFilter || "all";
+              const filteredSit = situasiList
+                .map((s, si) => ({ s, si }))
+                .filter(({ s }) => curFilter === "all" || (s.register || "formal") === curFilter);
+              return `<div style="display:flex;flex-direction:column;gap:6px;">
+                <div class="filter-chips">
+                  <button type="button" class="filter-chip ${curFilter === "all" ? "is-active" : ""}" data-ksit-filter="all">Semua (${situasiList.length})</button>
+                  <button type="button" class="filter-chip ${curFilter === "formal" ? "is-active" : ""}" data-ksit-filter="formal">👔 Formal (${sitFormalCnt})</button>
+                  <button type="button" class="filter-chip ${curFilter === "casual" ? "is-active" : ""}" data-ksit-filter="casual">😎 Kasual (${sitCasualCnt})</button>
+                </div>
+                <div class="filter-chips">${filteredSit.map(({ s, si }) => `<button type="button" class="filter-chip ${state.kaiwaSituasiIdx === si ? "is-active" : ""}" data-ksituasi="${si}">#${s.no} ${escapeHtml(s.category)}</button>`).join("")}</div>
+              </div>`;
+            })()
           : isCasual
           ? `<div style="display:flex;flex-direction:column;gap:6px;">
               <div class="filter-chips">
@@ -3596,7 +3612,7 @@ function renderKaiwaTab(bab) {
 
       ${
         (kaiwa.tips || []).length
-          ? `<div class="trap-box"><strong>Tips Percakapan:</strong><ul style="margin:6px 0 0 18px;">${kaiwa.tips.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul></div>`
+          ? `<div class="trap-box"><strong>Tips Percakapan:</strong><ul style="margin:6px 0 0 18px;">${kaiwa.tips.map((t) => `<li>${renderFuriganaHtml(t)}</li>`).join("")}</ul></div>`
           : ""
       }
       ${kaiwaQuizHtml}
@@ -3767,7 +3783,7 @@ function renderQuizTab(bab) {
       <div class="toolbar-row" style="margin-bottom:10px;">
         <div class="pill-row" style="margin:0;">
           <span class="edition-pill">Soal ${quiz.idx + 1} / ${quiz.questions.length}</span>
-          <span class="edition-pill">${escapeHtml(q.badge || `Bab ${bab}`)}</span>
+          <span class="edition-pill">${renderFuriganaHtml(q.badge || `Bab ${bab}`)}</span>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="pill-btn" data-open-cheat="${bab}">⚡ Intip Rumus Bab ${bab}</button>
@@ -3880,7 +3896,7 @@ function renderDokkaiTab(bab) {
         <button type="button" class="${cls}" style="${style}" data-dk-q="${qi}" data-dk-opt="${oi}" ${ses.checked ? "disabled" : ""}>
           <div class="dokkai-opt-wrap">
             <div><strong>${letters[oi] || oi + 1}.</strong> ${renderFuriganaHtml(o)}</div>
-            ${optIdText ? `<div class="dokkai-opt-id">🇮🇩 ${escapeHtml(optIdText)}</div>` : ""}
+            ${optIdText ? `<div class="dokkai-opt-id">🇮🇩 ${renderFuriganaHtml(optIdText)}</div>` : ""}
           </div>
           ${ses.checked && oi === q.answer ? "<span>✅</span>" : ses.checked && oi === picked ? "<span>❌</span>" : ""}
         </button>
@@ -3897,7 +3913,7 @@ function renderDokkaiTab(bab) {
           }
         </div>
         <div class="jp-main" style="font-size:17px;">${renderFuriganaHtml(q.prompt || "")}</div>
-        ${promptRevealed && q.promptId ? `<div class="dokkai-q-id">🇮🇩 ${escapeHtml(q.promptId)}</div>` : ""}
+        ${promptRevealed && q.promptId ? `<div class="dokkai-q-id">🇮🇩 ${renderFuriganaHtml(q.promptId)}</div>` : ""}
         <div class="quiz-opt-list">${optsHtml}</div>
         ${ses.checked ? renderQuestionExplainBox(q, picked, { showRomaji: false, showOptionId: false }) : ""}
       </div>
@@ -4522,7 +4538,7 @@ function renderRefsView() {
             <div style="flex:1;">
               <div class="jp-main" style="font-size:17.5px;">${renderFuriganaHtml(it.jp || "")}</div>
               <div class="romaji">${escapeHtml(it.romaji || "")}</div>
-              <div style="font-size:13.5px;color:var(--color-ink-muted);margin-top:2px;">${escapeHtml(it.idText || "")}</div>
+              <div style="font-size:13.5px;color:var(--color-ink-muted);margin-top:2px;">${renderFuriganaHtml(it.idText || "")}</div>
             </div>
             <button type="button" class="pill-btn" data-speak="${escapeHtml(stripFuriganaForTts(it.jp || ""))}">🔊 Soal</button>
           </div>
@@ -4533,7 +4549,7 @@ function renderRefsView() {
             </div>
             <div class="jp-main" style="font-size:16px;margin-top:4px;">${renderFuriganaHtml(it.templateJp || "")}</div>
             <div class="romaji">${escapeHtml(it.templateRomaji || "")}</div>
-            <div class="stat-lbl" style="margin-top:4px;">${escapeHtml(it.templateId || "")}</div>
+            <div class="stat-lbl" style="margin-top:4px;">${renderFuriganaHtml(it.templateId || "")}</div>
           </div>
           ${it.tips ? `<div class="stat-lbl">💡 ${renderFuriganaHtml(it.tips)}</div>` : ""}
           ${it.redFlagWarning ? `<div class="trap-box" style="border-color:var(--zone-red-border);">${renderFuriganaHtml(it.redFlagWarning)}</div>` : ""}
@@ -4545,13 +4561,13 @@ function renderRefsView() {
       <section class="block-card" style="display:flex;flex-direction:column;gap:10px;">
         <div class="toolbar-row">
           <div>
-            <h2>${escapeHtml(mensetsu.meta?.title || "Simulasi Mensetsu Lanjutan N4")}</h2>
-            <p class="stat-lbl">${escapeHtml(mensetsu.meta?.subtitle || "")}</p>
+            <h2>${renderFuriganaHtml(mensetsu.meta?.title || "Simulasi Mensetsu Lanjutan N4")}</h2>
+            <p class="stat-lbl">${renderFuriganaHtml(mensetsu.meta?.subtitle || "")}</p>
           </div>
           <span class="edition-pill mastery-pill">${practicedSet.size} / ${(mensetsu.questions || []).length} Terlatih</span>
         </div>
         <div class="filter-chips">
-          ${mCats.map((c) => `<button type="button" class="filter-chip ${state.mensetsuCategory === c.id ? "is-active" : ""}" data-mensetsu-cat="${escapeHtml(c.id)}">${escapeHtml(c.label)}</button>`).join("")}
+          ${mCats.map((c) => `<button type="button" class="filter-chip ${state.mensetsuCategory === c.id ? "is-active" : ""}" data-mensetsu-cat="${escapeHtml(c.id)}">${renderFuriganaHtml(c.label)}</button>`).join("")}
         </div>
         ${warnHtml}
       </section>
@@ -4584,7 +4600,7 @@ function renderRefsView() {
             <div class="jp-main">${renderFuriganaHtml(it.jp || "")}</div>
             ${it.read ? `<div class="romaji" style="display:block;margin-top:2px;">${escapeHtml(it.read)}</div>` : ""}
             <div style="font-size:14px;font-weight:700;margin-top:4px;color:var(--color-ink);">${escapeHtml(it.id || "")}</div>
-            ${it.note ? `<div style="font-size:12.5px;color:var(--color-ink-muted);margin-top:4px;">💡 ${escapeHtml(it.note)}</div>` : ""}
+            ${it.note ? `<div style="font-size:12.5px;color:var(--color-ink-muted);margin-top:4px;">💡 ${renderFuriganaHtml(it.note)}</div>` : ""}
           </div>
           <button type="button" class="pill-btn" style="flex-shrink:0;" data-speak="${escapeHtml(it.audio || it.jp || "")}" title="Putar pelafalan">🔊</button>
         </div>
@@ -4596,9 +4612,9 @@ function renderRefsView() {
             <span class="edition-pill">${escapeHtml(catBadgeMap[ref.category] || "🇯🇵 Panduan Jepang")}</span>
             <span class="edition-pill">${(ref.items || []).length} poin praktis</span>
           </div>
-          <h2>${escapeHtml(ref.icon || "🇯🇵")} ${escapeHtml(ref.title || "")}</h2>
-          ${ref.subtitle ? `<p style="font-size:13.5px;color:var(--color-ink-muted);margin:0;">${escapeHtml(ref.subtitle)}</p>` : ""}
-          <div class="trap-box">${escapeHtml(ref.summary || "")}</div>
+          <h2>${escapeHtml(ref.icon || "🇯🇵")} ${renderFuriganaHtml(ref.title || "")}</h2>
+          ${ref.subtitle ? `<p style="font-size:13.5px;color:var(--color-ink-muted);margin:0;">${renderFuriganaHtml(ref.subtitle)}</p>` : ""}
+          <div class="trap-box">${renderFuriganaHtml(ref.summary || "")}</div>
           <div style="display:flex;flex-direction:column;gap:8px;">${rowsHtml}</div>
         </article>
       `;
@@ -4612,7 +4628,7 @@ function renderRefsView() {
         <span class="edition-pill">${allRefs.length} Panduan Survive + Simulasi Mensetsu N4 · Murni Referensi (Tanpa Kuis)</span>
       </div>
       <h1 class="page-title">Panduan Survive &amp; Mensetsu Lanjutan N4 (Tanpa Kuis Umum)</h1>
-      <p class="page-lead">Tips &amp; trik nyata tinggal di Jepang (rambu, alamat, gaji, aisatsu, 報連相, NHK) ditambah Simulasi Wawancara Kerja (Mensetsu) Keigo Bab 49–50.</p>
+      <p class="page-lead">Tips &amp; trik nyata tinggal di Jepang (rambu, alamat, gaji, aisatsu, <ruby>報連相<rt>ほうれんそう</rt></ruby>, NHK) ditambah Simulasi Wawancara Kerja (Mensetsu) Keigo Bab 49–50.</p>
       <div class="toolbar-row" style="margin-top:10px;">
         <div class="filter-chips">
           ${cats.map((c) => `<button type="button" class="filter-chip ${state.refCategory === c.id ? "is-active" : ""}" data-ref-cat="${c.id}">${escapeHtml(c.label)} (${counts[c.id]})</button>`).join("")}
@@ -5717,6 +5733,21 @@ function bindEvents() {
         stopSpeech();
         renderWorkspace();
       }
+      return;
+    }
+    const ksitFilterBtn = e.target.closest("[data-ksit-filter]");
+    if (ksitFilterBtn) {
+      stopSpeech();
+      const flt = ksitFilterBtn.getAttribute("data-ksit-filter");
+      state.kaiwaSituasiFilter = flt === "formal" || flt === "casual" ? flt : "all";
+      const list = Array.isArray(window.MNN_N4_KAIWA_SITUASI) ? window.MNN_N4_KAIWA_SITUASI : [];
+      const curItem = list[state.kaiwaSituasiIdx || 0];
+      if (state.kaiwaSituasiFilter !== "all" && curItem && (curItem.register || "formal") !== state.kaiwaSituasiFilter) {
+        const firstIdx = list.findIndex((s) => (s.register || "formal") === state.kaiwaSituasiFilter);
+        if (firstIdx >= 0) state.kaiwaSituasiIdx = firstIdx;
+      }
+      state.kaiwaQuizSession = null;
+      renderWorkspace();
       return;
     }
     const ksitBtn = e.target.closest("[data-ksituasi]");

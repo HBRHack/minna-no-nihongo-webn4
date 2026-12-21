@@ -9,7 +9,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 咲きます",
+    "badge": "Bab 35 · Kosakata 咲[さ]きます",
     "prompt": "春[はる]に なると、公園[こうえん]の 桜[さくら]の 花[はな]が きれいに ＿＿＿＿。",
     "promptRomaji": "Haru ni naru to, kouen no sakura no hana ga kirei ni ____.",
     "sub": "Pilih kata kerja Bab 35 yang tepat untuk 'bunga mekar'.",
@@ -33,7 +33,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "咲[さ]きます (Golongan I) berarti 'mekar' dan berpasangan dengan partikel が pada 「花[はな]が 咲[さ]きます」.",
-    "quickAnswer": "「花が咲きます」: 咲きます (さきます, Gol. I) = bunga mekar.",
+    "quickAnswer": "「花[はな]が咲[さ]きます」: 咲[さ]きます (さきます, Gol. I) = bunga mekar.",
     "optionExplains": [
       "Benar! 咲[さ]きます (Golongan I) berarti mekar dan berpasangan dengan subjek 花[はな]が.",
       "拾[ひろ]います berarti 'memungut/mengambil barang jatuh' (transitif dengan を), bukan untuk bunga mekar.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 変わります",
+    "badge": "Bab 35 · Kosakata 変[か]わります",
     "prompt": "秋[あき]に なると、山[やま]の 葉[は]の 色[いろ]が 赤[あか]く ＿＿＿＿。",
     "promptRomaji": "Aki ni naru to, yama no ha no iro ga akaku ____.",
     "sub": "Pilih kata kerja intransitif yang berarti 'berubah [warna]'.",
@@ -73,7 +73,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "変[か]わります (Golongan I, intransitif) berarti 'berubah' secara alami, misalnya 「色[いろ]が 変[か]わります」 (warnanya berubah).",
-    "quickAnswer": "「色が変わります」: 変わります (intransitif, Gol. I) = berubah warna.",
+    "quickAnswer": "「色[いろ]が変[か]わります」: 変[か]わります (intransitif, Gol. I) = berubah warna.",
     "optionExplains": [
       "付[つ]けます berarti 'memasang/menempelkan/memberi tanda' (transitif dengan を), bukan perubahan warna alami daun.",
       "Benar! 変[か]わります (Golongan I, intransitif) berarti berubah secara alami (warna daun menjadi merah di musim gugur).",
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 困ります",
+    "badge": "Bab 35 · Kosakata 困[こま]ります",
     "prompt": "パスポートを なくして しまって、とても ＿＿＿＿。",
     "promptRomaji": "Pasupooto o nakushite shimatte, totemo ____.",
     "sub": "Pilih kata kerja Bab 35 yang berarti 'kesulitan / kerepotan / bingung'.",
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "困[こま]ります (Golongan I) berarti kesulitan, kerepotan, atau bingung menghadapi masalah.",
-    "quickAnswer": "困ります (こまります, Gol. I) = kesulitan / kerepotan / bingung.",
+    "quickAnswer": "困[こま]ります (こまります, Gol. I) = kesulitan / kerepotan / bingung.",
     "optionExplains": [
       "変[か]わりました berarti 'telah berubah', tidak sesuai dengan perasaan saat kehilangan paspor.",
       "拾[ひろ]いました berarti 'memungut', berlawanan dengan kehilangan paspor.",
@@ -129,10 +129,10 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 丸を付けます",
+    "badge": "Bab 35 · Kosakata 丸[まる]を付[つ]けます",
     "prompt": "正[ただ]しい 答[こた]えの 番号[ばんごう]に 丸[まる]を ＿＿＿＿。",
     "promptRomaji": "Tadashii kotae no bangou ni maru o ____.",
-    "sub": "Pilih kata kerja kolokasi yang tepat bersama 「丸を」 ('memberi tanda lingkaran').",
+    "sub": "Pilih kata kerja kolokasi yang tepat bersama 「丸[まる]を」 ('memberi tanda lingkaran').",
     "options": [
       {
         "jp": "拾[ひろ]って ください",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Kolokasi baku Bab 35 adalah 「丸[まる]を 付[つ]けます」 yang berarti memberi tanda lingkaran (〇) pada jawaban atau pilihan yang benar.",
-    "quickAnswer": "Kolokasi Bab 35: 「丸を付けます」 = memberi tanda lingkaran (〇).",
+    "quickAnswer": "Kolokasi Bab 35: 「丸[まる]を付[つ]けます」 = memberi tanda lingkaran (〇).",
     "optionExplains": [
       "拾[ひろ]って ください berarti 'tolong pungut', bukan memberi tanda lingkaran pada nomor jawaban.",
       "かかって ください tidak gramatikal untuk verba intransitif かかります dan bukan kolokasi tanda lingkaran.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 拾います",
+    "badge": "Bab 35 · Kosakata 拾[ひろ]います",
     "prompt": "駅[えき]の 前[まえ]で だれかの 財布[さいふ]を ＿＿＿＿ので、交番[こうばん]へ 届[とど]けました。",
     "promptRomaji": "Eki no mae de dareka no saifu o ____ node, kouban e todokemashita.",
     "sub": "Pilih kata kerja Bab 35 yang berarti 'memungut / menemukan barang jatuh'.",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "拾[ひろ]います (Golongan I) berarti memungut atau mengambil benda yang terjatuh di jalan atau lantai.",
-    "quickAnswer": "拾います (ひろいます, Gol. I) = memungut/menemukan barang jatuh di jalan.",
+    "quickAnswer": "拾[ひろ]います (ひろいます, Gol. I) = memungut/menemukan barang jatuh di jalan.",
     "optionExplains": [
       "Benar! 拾[ひろ]った (bentuk lampau dari 拾[ひろ]います) berarti memungut dompet yang jatuh lalu mengantarkannya ke pos polisi.",
       "付[つ]けた berarti 'memasang/memberi tanda', bukan memungut dompet jatuh.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 電話がかかります",
+    "badge": "Bab 35 · Kosakata 電話[でんわ]がかかります",
     "prompt": "地下[ちか]は 電波[でんぱ]が 悪[わる]くて、なかなか 電話[でんわ]が ＿＿＿＿。",
     "promptRomaji": "Chika wa denpa ga warukute, nakanaka denwa ga ____.",
     "sub": "Pilih kata kerja Bab 35 yang menyatakan telepon tidak bisa tersambung.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "「電話[でんわ]が かかります」 adalah kata kerja intransitif yang berarti 'telepon tersambung / ada telepon masuk'. Bentuk negatifnya 「かかりません」.",
-    "quickAnswer": "「電話がかかります」 = telepon tersambung (negatif: かかりません).",
+    "quickAnswer": "「電話[でんわ]がかかります」 = telepon tersambung (negatif: かかりません).",
     "optionExplains": [
       "付[つ]きません berasal dari 付[つ]きます ('menempel/menyala'), bukan kolokasi untuk telepon tersambung.",
       "Benar! 「電話[でんわ]が かかります」 berarti telepon tersambung; di ruang bawah tanah sinyalnya buruk sehingga かかりません.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 楽な",
+    "badge": "Bab 35 · Kosakata 楽[らく]な",
     "prompt": "この 靴[くつ]は 軽[かる]くて、長[なが]い 時間[じかん] 歩[ある]いても とても ＿＿＿＿です。",
     "promptRomaji": "Kono kutsu wa karukute, nagai jikan aruitemo totemo ____ desu.",
     "sub": "Pilih kata sifat-な Bab 35 yang berarti 'nyaman / santai / tidak melelahkan'.",
@@ -273,7 +273,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "楽[らく]［な］ adalah kata sifat-な yang berarti nyaman, santai, atau mudah dikerjakan.",
-    "quickAnswer": "楽 (らく, KS-な) = nyaman / santai / tidak melelahkan.",
+    "quickAnswer": "楽[らく] (らく, KS-な) = nyaman / santai / tidak melelahkan.",
     "optionExplains": [
       "正[ただ]しい berarti 'benar/tepat', tidak menggambarkan kenyamanan sepatu ringan saat berjalan lama.",
       "詳[くわ]しい berarti 'detail/terperinci', bukan rasa nyaman di kaki.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 正しい",
+    "badge": "Bab 35 · Kosakata 正[ただ]しい",
     "prompt": "この 漢字[かんじ]の 読[よ]み 方[かた]は ＿＿＿＿ですか、間違[まちが]って いますか。",
     "promptRomaji": "Kono kanji no yomikata wa ____ desu ka, machigatte imasu ka.",
     "sub": "Pilih kata sifat-い Bab 35 sebagai lawan kata dari 'salah'.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "正[ただ]しい (KS-い) berarti 'benar' atau 'tepat', berlawanan dengan 間違[まちが]っています (salah).",
-    "quickAnswer": "正しい (ただしい, KS-い) = benar/tepat (lawan kata 間違っています).",
+    "quickAnswer": "正[ただ]しい (ただしい, KS-い) = benar/tepat (lawan kata 間違[まちが]っています).",
     "optionExplains": [
       "珍[めずら]しい berarti 'langka/unik', bukan lawan kata dari 'salah'.",
       "楽[らく]な adalah KS-な ('nyaman'), dan bentuk な tidak bisa langsung di depan ですか.",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 珍しい",
+    "badge": "Bab 35 · Kosakata 珍[めずら]しい",
     "prompt": "その 島[しま]には、他[ほか]の 国[くに]では 見[み]られない ＿＿＿＿ 鳥[とり]が 住[す]んで います。",
     "promptRomaji": "Sono shima ni wa, hoka no kuni de wa mirarenai ____ tori ga sunde imasu.",
     "sub": "Pilih kata sifat-い Bab 35 yang berarti 'langka / jarang ditemui'.",
@@ -353,7 +353,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "珍[めずら]しい (KS-い) berarti langka, jarang ada, atau unik karena tidak mudah ditemukan di tempat lain.",
-    "quickAnswer": "珍しい (めずらしい, KS-い) = langka/jarang ditemui (tidak ada di negara lain).",
+    "quickAnswer": "珍[めずら]しい (めずらしい, KS-い) = langka/jarang ditemui (tidak ada di negara lain).",
     "optionExplains": [
       "Benar! 珍[めずら]しい berarti langka/unik karena burung tersebut tidak bisa dilihat di negara lain.",
       "正[ただ]しい berarti 'benar', tidak cocok menerangkan spesies burung di pulau.",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 詳しい",
+    "badge": "Bab 35 · Kosakata 詳[くわ]しい",
     "prompt": "林[はやし]さんは 日本[にほん]の 歴史[れきし]に とても ＿＿＿＿です。",
     "promptRomaji": "Hayashi-san wa Nihon no rekishi ni totemo ____ desu.",
     "sub": "Pilih kata sifat-い Bab 35 yang berarti 'paham mendalam / terperinci'.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "詳[くわ]しい (KS-い) berarti detail/terperinci (mis. 詳[くわ]しい 地図[ちず]) dan saat memakai pola 「～に 詳[くわ]しい」 berarti 'sangat paham tentang ～'.",
-    "quickAnswer": "「～に詳しい」 (くわしい, KS-い) = paham mendalam / tahu banyak tentang ~.",
+    "quickAnswer": "「～に詳[くわ]しい」 (くわしい, KS-い) = paham mendalam / tahu banyak tentang ~.",
     "optionExplains": [
       "珍[めずら]しい berarti 'langka', tidak berpasangan dengan 歴史[れきし]に untuk menyebut keahlian seseorang.",
       "Benar! 「N に 詳[くわ]しい」 berarti sangat paham atau berpengetahuan luas tentang sejarah Jepang.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 向こう",
+    "badge": "Bab 35 · Kosakata 向[む]こう",
     "prompt": "川[かわ]の ＿＿＿＿に 小[ちい]さな 村[むら]が 見[み]えます。",
     "promptRomaji": "Kawa no ____ ni chiisana mura ga miemasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'seberang / sebelah sana'.",
@@ -433,7 +433,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "向[む]こう berarti seberang atau sisi sana (misalnya 「川[かわ]の 向[む]こう」 = di seberang sungai).",
-    "quickAnswer": "向こう (むこう) = seberang / sebelah sana (川の向こう = seberang sungai).",
+    "quickAnswer": "向[む]こう (むこう) = seberang / sebelah sana (川[かわ]の向[む]こう = seberang sungai).",
     "optionExplains": [
       "屋上[おくじょう] berarti 'atap gedung', tidak berada di seberang sungai.",
       "近所[きんじょ] berarti 'lingkungan sekitar rumah/tetangga', tidak spesifik menyebut seberang sungai.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 島",
+    "badge": "Bab 35 · Kosakata 島[しま]",
     "prompt": "インドネシアには 1万[まん]以上[いじょう]の ＿＿＿＿が あります。",
     "promptRomaji": "Indoneshia ni wa ichiman ijou no ____ ga arimasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'pulau'.",
@@ -473,7 +473,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "島[しま] berarti pulau. Indonesia memiliki lebih dari sepuluh ribu pulau.",
-    "quickAnswer": "島 (しま) = pulau (Indonesia memiliki lebih dari 10.000 pulau).",
+    "quickAnswer": "島[しま] (しま) = pulau (Indonesia memiliki lebih dari 10.000 pulau).",
     "optionExplains": [
       "港[みなと] berarti 'pelabuhan', bukan jumlah pulau di Indonesia.",
       "村[むら] berarti 'desa', tidak merujuk pada 10.000+ pulau Indonesia.",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 村",
+    "badge": "Bab 35 · Kosakata 村[むら]",
     "prompt": "祖母[そぼ]は 空気[くうき]が きれいで 静[しず]かな 山[やま]の ＿＿＿＿に 住[す]んで います。",
     "promptRomaji": "Sobo wa kuuki ga kirei de shizuka na yama no ____ ni sunde imasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'desa'.",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "村[むら] berarti desa atau perkampungan yang biasanya berada di daerah pegunungan atau pedalaman.",
-    "quickAnswer": "村 (むら) = desa (di pegunungan dengan udara bersih dan tenang).",
+    "quickAnswer": "村[むら] (むら) = desa (di pegunungan dengan udara bersih dan tenang).",
     "optionExplains": [
       "Benar! 村[むら] berarti desa di daerah pegunungan yang berudara bersih dan tenang.",
       "港[みなと] berarti 'pelabuhan', berada di pesisir laut bukan di gunung (山[やま]の).",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 港",
+    "badge": "Bab 35 · Kosakata 港[みなと]",
     "prompt": "その 町[まち]には 大[おお]きな ＿＿＿＿が あって、毎日[まいにち] たくさんの 船[ふね]が 来[き]ます。",
     "promptRomaji": "Sono machi ni wa ookina ____ ga atte, mainichi takusan no fune ga kimasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'pelabuhan'.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "港[みなと] berarti pelabuhan tempat kapal berlabuh.",
-    "quickAnswer": "港 (みなと) = pelabuhan (tempat banyak kapal datang tiap hari).",
+    "quickAnswer": "港[みなと] (みなと) = pelabuhan (tempat banyak kapal datang tiap hari).",
     "optionExplains": [
       "村[むら] berarti 'desa', bukan tempat bersandarnya banyak kapal.",
       "Benar! 港[みなと] berarti pelabuhan besar tempat banyak kapal datang setiap hari.",
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 近所",
+    "badge": "Bab 35 · Kosakata 近所[きんじょ]",
     "prompt": "うちへ 帰[かえ]る 途中[とちゅう]で、＿＿＿＿の スーパーで 牛乳[ぎゅうにゅう]を 買[か]いました。",
     "promptRomaji": "Uchi e kaeru tochuu de, ____ no suupaa de gyuunyuu o kaimashita.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'lingkungan sekitar rumah / tetangga'.",
@@ -593,7 +593,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "近所[きんじょ] berarti lingkungan sekitar rumah atau daerah bertetangga.",
-    "quickAnswer": "近所 (きんじょ) = lingkungan sekitar rumah / tetangga (近所のスーパー).",
+    "quickAnswer": "近所[きんじょ] (きんじょ) = lingkungan sekitar rumah / tetangga (近所[きんじょ]のスーパー).",
     "optionExplains": [
       "海外[かいがい] berarti 'luar negeri', tidak logis mampir ke supermarket luar negeri dalam perjalanan pulang ke rumah.",
       "向[む]こう berarti 'seberang', kurang spesifik dibanding lingkungan sekitar rumah.",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 屋上",
+    "badge": "Bab 35 · Kosakata 屋上[おくじょう]",
     "prompt": "デパートの ＿＿＿＿から 町[まち] 全体[ぜんたい]が よく 見[み]えます。",
     "promptRomaji": "Depaato no ____ kara machi zentai ga yoku miemasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'atap gedung (rooftop)'.",
@@ -633,7 +633,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "屋上[おくじょう] berarti atap gedung terbuka (rooftop) yang sering digunakan sebagai taman atau dek pandang di toserba/gedung.",
-    "quickAnswer": "屋上 (おくじょう) = atap gedung terbuka (rooftop) toserba.",
+    "quickAnswer": "屋上[おくじょう] (おくじょう) = atap gedung terbuka (rooftop) toserba.",
     "optionExplains": [
       "港[みなと] berarti 'pelabuhan', tidak berada di atas toserba (デパート).",
       "近所[きんじょ] berarti 'lingkungan sekitar', bukan bagian atas gedung toserba.",
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 海外",
+    "badge": "Bab 35 · Kosakata 海外[かいがい]",
     "prompt": "将来[しょうらい]、＿＿＿＿で 働[はたら]く 仕事[しごと]を して みたいです。",
     "promptRomaji": "Shourai, ____ de hataraku shigoto o shite mitai desu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'luar negeri'.",
@@ -673,7 +673,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "海外[かいがい] berarti luar negeri atau seberang lautan (「海外[かいがい]で 働[はたら]く」 = bekerja di luar negeri).",
-    "quickAnswer": "海外 (かいがい) = luar negeri (海外で働く = bekerja di luar negeri).",
+    "quickAnswer": "海外[かいがい] (かいがい) = luar negeri (海外[かいがい]で働[はたら]く = bekerja di luar negeri).",
     "optionExplains": [
       "Benar! 海外[かいがい] berarti luar negeri (seberang lautan); 「海外[かいがい]で 働[はたら]く」 = bekerja di luar negeri.",
       "近所[きんじょ] berarti 'lingkungan sekitar rumah', bukan impian bekerja di luar negeri.",
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 山登り",
+    "badge": "Bab 35 · Kosakata 山登[やまのぼ]り",
     "prompt": "週末[しゅうまつ]は 友[とも]だちと 富士[ふじ]山[さん]へ ＿＿＿＿に 行[い]く 予定[よてい]です。",
     "promptRomaji": "Shuumatsu wa tomodachi to Fujisan e ____ ni iku yotei desu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'mendaki gunung'.",
@@ -713,7 +713,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "山登[やまのぼ]り berarti kegiatan mendaki gunung, berbeda dari ハイキング (lintas alam santai/hiking).",
-    "quickAnswer": "山登り (やまのぼり) = mendaki gunung (Gunung Fuji).",
+    "quickAnswer": "山登[やまのぼ]り (やまのぼり) = mendaki gunung (Gunung Fuji).",
     "optionExplains": [
       "ハイキング ('hiking/lintas alam santai') kurang tepat untuk pendakian Gunung Fuji dibanding 山登[やまのぼ]り.",
       "Benar! 山登[やまのぼ]り berarti mendaki gunung, sangat tepat untuk Gunung Fuji (富士[ふじ]山[さん]).",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 機会",
+    "badge": "Bab 35 · Kosakata 機会[きかい]",
     "prompt": "ぜひ もう 一度[いちど] 京都[きょうと]へ 行[い]く ＿＿＿＿が あったら いいと 思[おも]います。",
     "promptRomaji": "Zehi mou ichido Kyouto e iku ____ ga attara ii to omoimasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'kesempatan / peluang'.",
@@ -753,7 +753,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "機会[きかい] berarti kesempatan atau peluang (jangan tertukar dengan 機械[きかい] yang berarti mesin).",
-    "quickAnswer": "機会 (きかい) = kesempatan / peluang (行く機会 = kesempatan pergi).",
+    "quickAnswer": "機会[きかい] (きかい) = kesempatan / peluang (行[い]く機会[きかい] = kesempatan pergi).",
     "optionExplains": [
       "許可[きょか] berarti 'izin resmi', tidak cocok dengan harapan pergi ke Kyoto sekali lagi.",
       "方法[ほうほう] berarti 'metode/cara', bukan peluang untuk pergi lagi.",
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 許可",
+    "badge": "Bab 35 · Kosakata 許可[きょか]",
     "prompt": "この 部屋[へや]に 入[はい]るときは、部長[ぶちょう]の ＿＿＿＿が 必要[ひつよう]です。",
     "promptRomaji": "Kono heya ni hairu toki wa, buchou no ____ ga hitsuyou desu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'izin resmi'.",
@@ -793,7 +793,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "許可[きょか] berarti izin resmi dari pihak berwenang atau atasan (「許可[きょか]を もらいます」 = mendapat izin).",
-    "quickAnswer": "許可 (きょか) = izin resmi dari atasan (部長の許可).",
+    "quickAnswer": "許可[きょか] (きょか) = izin resmi dari atasan (部長[ぶちょう]の許可[きょか]).",
     "optionExplains": [
       "機会[きかい] berarti 'kesempatan', bukan izin wajib dari kepala bagian untuk masuk ruangan.",
       "操作[そうさ] berarti 'pengoperasian mesin', tidak diperlukan dari atasan hanya untuk masuk ruangan.",
@@ -809,7 +809,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 操作",
+    "badge": "Bab 35 · Kosakata 操作[そうさ]",
     "prompt": "この 新[あたら]しい コピー機[き]は ＿＿＿＿が とても 簡単[かんたん]です。",
     "promptRomaji": "Kono atarashii kopiiki wa ____ ga totemo kantan desu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'pengoperasian (mesin/alat)'.",
@@ -833,7 +833,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "操作[そうさ] berarti cara mengoperasikan mesin, komputer, atau peralatan elektronik.",
-    "quickAnswer": "操作 (そうさ) = cara mengoperasikan mesin (fotokopi/komputer).",
+    "quickAnswer": "操作[そうさ] (そうさ) = cara mengoperasikan mesin (fotokopi/komputer).",
     "optionExplains": [
       "Benar! 操作[そうさ] berarti pengoperasian alat; 「操作[そうさ]が とても 簡単[かんたん]です」 = sangat mudah dioperasikan.",
       "許可[きょか] berarti 'izin resmi', bukan cara memakai mesin fotokopi.",
@@ -849,7 +849,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 方法",
+    "badge": "Bab 35 · Kosakata 方法[ほうほう]",
     "prompt": "日本語[にほんご]の 漢字[かんじ]を 早[はや]く 覚[おぼ]える いい ＿＿＿＿は ありませんか。",
     "promptRomaji": "Nihongo no kanji o hayaku oboeru ii ____ wa arimasen ka.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'metode / cara'.",
@@ -873,7 +873,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "方法[ほうほう] berarti metode atau cara melakukan sesuatu.",
-    "quickAnswer": "方法 (ほうほう) = metode / cara (mengingat kanji dengan cepat).",
+    "quickAnswer": "方法[ほうほう] (ほうほう) = metode / cara (mengingat kanji dengan cepat).",
     "optionExplains": [
       "操作[そうさ] berarti 'pengoperasian mesin/perangkat', bukan cara menghafal kanji.",
       "Benar! 方法[ほうほう] berarti metode/cara efektif untuk cepat menghafal kanji bahasa Jepang.",
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 設備",
+    "badge": "Bab 35 · Kosakata 設備[せつび]",
     "prompt": "あの ホテルは プールも ジムも あって、＿＿＿＿が とても いいです。",
     "promptRomaji": "Ano hoteru wa puuru mo jimu mo atte, ____ ga totemo ii desu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'fasilitas / perlengkapan'.",
@@ -913,7 +913,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "設備[せつび] berarti fasilitas atau perlengkapan yang tersedia di gedung, sekolah, atau penginapan.",
-    "quickAnswer": "設備 (せつび) = fasilitas/perlengkapan (seperti kolam renang dan gym di hotel).",
+    "quickAnswer": "設備[せつび] (せつび) = fasilitas/perlengkapan (seperti kolam renang dan gym di hotel).",
     "optionExplains": [
       "方法[ほうほう] berarti 'cara/metode', bukan fasilitas hotel.",
       "操作[そうさ] berarti 'pengoperasian mesin', bukan fasilitas kolam dan gym.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 葉",
+    "badge": "Bab 35 · Kosakata 葉[は]",
     "prompt": "風[かぜ]が 強[つよ]くて、木[き]の ＿＿＿＿が たくさん 落[お]ちました。",
     "promptRomaji": "Kaze ga tsuyokute, ki no ____ ga takusan ochimashita.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'daun'.",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "葉[は] berarti daun (「木[き]の 葉[は]」 = daun pohon).",
-    "quickAnswer": "葉 (は) = daun (木の葉 = daun pohon yang berguguran saat angin kencang).",
+    "quickAnswer": "葉[は] (は) = daun (木[き]の葉[は] = daun pohon yang berguguran saat angin kencang).",
     "optionExplains": [
       "曲[きょく] berarti 'lagu/melodi', tidak jatuh dari pohon saat angin kencang.",
       "島[しま] berarti 'pulau', tidak tumbuh di pohon (木[き]の).",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 曲",
+    "badge": "Bab 35 · Kosakata 曲[ま]",
     "prompt": "この ピアノの ＿＿＿＿を 聞[き]くと、いつも 家族[かぞく]の ことを 思[おも]い出[だ]します。",
     "promptRomaji": "Kono piano no ____ o kiku to, itsumo kazoku no koto o omoidashimasu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'lagu / melodi'.",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "曲[きょく] berarti lagu atau karya musik/melodi (misalnya 「ピアノの 曲[きょく]」).",
-    "quickAnswer": "曲 (きょく) = lagu/melodi (ピアノの曲 = lagu/karya musik piano).",
+    "quickAnswer": "曲[ま] (きょく) = lagu/melodi (ピアノの曲[ま] = lagu/karya musik piano).",
     "optionExplains": [
       "丸[まる] berarti 'lingkaran', tidak didengarkan dan tidak berkaitan dengan piano.",
       "葉[は] berarti 'daun', bukan karya musik piano.",
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 楽しみ",
+    "badge": "Bab 35 · Kosakata 楽[たの]しみ",
     "prompt": "仕事[しごと]の あとで 温泉[おんせん]に 入[はい]るのが 毎日[まいにち]の ＿＿＿＿です。",
     "promptRomaji": "Shigoto no ato de onsen ni hairu no ga mainichi no ____ desu.",
     "sub": "Pilih kata benda Bab 35 yang berarti 'kesenangan / hal yang dinanti-nanti'.",
@@ -1153,7 +1153,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "楽[たの]しみ (kata benda dari 楽[たの]しい) berarti kesenangan, hiburan, atau sesuatu yang dinanti-nanti.",
-    "quickAnswer": "楽しみ (たのしみ) = kesenangan / hal yang dinanti-nanti setiap hari.",
+    "quickAnswer": "楽[たの]しみ (たのしみ) = kesenangan / hal yang dinanti-nanti setiap hari.",
     "optionExplains": [
       "Benar! 楽[たの]しみ berarti kesenangan/hiburan harian yang dinanti setelah bekerja.",
       "許可[きょか] berarti 'izin resmi', tidak cocok dengan berendam onsen sepulang kerja.",
@@ -1168,7 +1168,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kosakata 夜行バス (Ed. 2)",
+    "badge": "Bab 35 · Kosakata 夜行[やこう]バス (Ed. 2)",
     "prompt": "新幹線[しんかんせん]は 高[たか]いので、今夜[こんや]の ＿＿＿＿で 大阪[おおさか]へ 行[い]きます。",
     "promptRomaji": "Shinkansen wa takai node, kon'ya no ____ de Oosaka e ikimasu.",
     "sub": "Pilih kata benda Edisi 2 Bab 35 yang berarti 'bus malam'.",
@@ -1192,7 +1192,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "夜行[やこう]バス adalah kosakata baru Edisi 2 Bab 35 yang berarti 'bus malam' (berjalan semalaman antarkota).",
-    "quickAnswer": "夜行バス (やこうバス, Ed. 2) = bus malam antarkota yang lebih murah dari shinkansen.",
+    "quickAnswer": "夜行[やこう]バス (やこうバス, Ed. 2) = bus malam antarkota yang lebih murah dari shinkansen.",
     "optionExplains": [
       "旅行社[りょこうしゃ] berarti 'agen perjalanan' (toko/kantor), bukan kendaraan menuju Osaka.",
       "Benar! 夜行[やこう]バス adalah bus malam antarkota, pilihan hemat pengganti shinkansen yang mahal.",
@@ -1207,7 +1207,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kosakata 旅行社 (Ed. 2)",
+    "badge": "Bab 35 · Kosakata 旅行社[りょこうしゃ] (Ed. 2)",
     "prompt": "ホッカイドウの ツアーを 申[もう]し込[こ]むために、駅前[えきまえ]の ＿＿＿＿へ 行[い]きました。",
     "promptRomaji": "Hokkaidou no tsuaa o moushikomu tame ni, ekimae no ____ e ikimashita.",
     "sub": "Pilih kata benda Edisi 2 Bab 35 yang berarti 'agen perjalanan / travel agent'.",
@@ -1231,7 +1231,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "旅行社[りょこうしゃ] (Edisi 2 Bab 35) berarti agen perjalanan atau biro wisata.",
-    "quickAnswer": "旅行社 (りょこうしゃ, Ed. 2) = agen perjalanan/biro wisata (mendaftar tur).",
+    "quickAnswer": "旅行社[りょこうしゃ] (りょこうしゃ, Ed. 2) = agen perjalanan/biro wisata (mendaftar tur).",
     "optionExplains": [
       "スキー場[じょう] berarti 'area ski', bukan tempat mendaftar paket tur Hokkaido di depan stasiun.",
       "夜行[やこう]バス berarti 'bus malam', bukan tempat pendaftaran paket wisata.",
@@ -1246,7 +1246,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kosakata スキー場 (Ed. 2)",
+    "badge": "Bab 35 · Kosakata スキー場[ば] (Ed. 2)",
     "prompt": "冬[ふゆ]休[やす]みに 長野[ながの]の ＿＿＿＿へ 行[い]って、友[とも]だちと スキーを します。",
     "promptRomaji": "Fuyuyasumi ni Nagano no ____ e itte, tomodachi to sukii o shimasu.",
     "sub": "Pilih kata benda Edisi 2 Bab 35 yang berarti 'area / resor ski'.",
@@ -1270,7 +1270,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "スキー場[じょう] (Edisi 2 Bab 35) berarti area atau resor ski. Sufiks 場[じょう] menunjukkan tempat berlangsungnya aktivitas.",
-    "quickAnswer": "スキー場 (スキーじょう, Ed. 2) = area/resor ski (di Nagano).",
+    "quickAnswer": "スキー場[ば] (スキーじょう, Ed. 2) = area/resor ski (di Nagano).",
     "optionExplains": [
       "旅行社[りょこうしゃ] adalah 'agen perjalanan', bukan tempat bermain ski di Nagano.",
       "港[みなと] adalah 'pelabuhan', bukan tempat bermain ski.",
@@ -1310,7 +1310,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "もっと berarti 'lebih ～ lagi' untuk meningkatkan derajat kata sifat atau aksi (「もっと 大[おお]きい 声[こえ]で」 = dengan suara yang lebih keras lagi).",
-    "quickAnswer": "もっと = lebih ~ lagi (もっと大きい声で = dengan suara lebih keras lagi).",
+    "quickAnswer": "もっと = lebih ~ lagi (もっと大[おお]きい声[こえ]で = dengan suara lebih keras lagi).",
     "optionExplains": [
       "Benar! もっと berarti 'lebih ～ lagi' untuk meminta berbicara dengan suara lebih besar karena kurang terdengar.",
       "初[はじ]めに berarti 'pertama-tama', bukan penguat tingkat volume suara.",
@@ -1326,7 +1326,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kosakata 初めに",
+    "badge": "Bab 35 · Kosakata 初[はじ]めに",
     "prompt": "料理[りょうり]を 作[つく]るとき、＿＿＿＿ 材料[ざいりょう]を 全部[ぜんぶ] 洗[あら]います。",
     "promptRomaji": "Ryouri o tsukuru toki, ____ zairyou o zenbu araimasu.",
     "sub": "Pilih ungkapan Bab 35 yang berarti 'pertama-tama / mula-mula'.",
@@ -1350,7 +1350,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "初[はじ]めに berarti 'pertama-tama' saat menjelaskan urutan langkah dari awal.",
-    "quickAnswer": "初めに (はじめに) = pertama-tama / mula-mula (langkah awal memasak).",
+    "quickAnswer": "初[はじ]めに (はじめに) = pertama-tama / mula-mula (langkah awal memasak).",
     "optionExplains": [
       "もっと berarti 'lebih ～ lagi', bukan penanda urutan langkah pertama.",
       "Benar! 初[はじ]めに berarti 'pertama-tama/mula-mula' untuk langkah awal mencuci semua bahan.",
@@ -1430,7 +1430,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "Untuk kata kerja Golongan I 「飲[の]みます」, suku kata み diubah menjadi め lalu ditambah ば → 飲[の]めば.",
-    "quickAnswer": "飲みます (Gol. I, み) → 飲めば (み → め + ば).",
+    "quickAnswer": "飲[の]みます (Gol. I, み) → 飲[の]めば (み → め + ば).",
     "optionExplains": [
       "飲[の]みれば salah menerapkan aturan Golongan II (+ れば) pada 飲[の]みます.",
       "飲[の]まば salah memakai vokal -a (ま) sebelum ば.",
@@ -1470,7 +1470,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "急[いそ]ぎます adalah Golongan I berakhiran ぎ, sehingga berubah menjadi げ + ば → 急[いそ]げば.",
-    "quickAnswer": "急ぎます (Gol. I, ぎ) → 急げば (ぎ → げ + ば).",
+    "quickAnswer": "急[いそ]ぎます (Gol. I, ぎ) → 急[いそ]げば (ぎ → げ + ば).",
     "optionExplains": [
       "急[いそ]ぎれば salah menerapkan aturan Golongan II (+ れば) pada Golongan I.",
       "急[いそ]がば salah memakai vokal -a (が) sebelum ば.",
@@ -1510,7 +1510,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "押[お]します (Golongan I) mengubah し menjadi せ + ば → 押[お]せば ('jika menekan').",
-    "quickAnswer": "押します (Gol. I, し) → 押せば (し → せ + ば).",
+    "quickAnswer": "押[お]します (Gol. I, し) → 押[お]せば (し → せ + ば).",
     "optionExplains": [
       "Benar! 押[お]します (Golongan I, し) mengubah し menjadi せ + ば → 押[お]せば ('jika menekan').",
       "押[お]さば salah memakai vokal -a (さ) alih-alih -e (せ).",
@@ -1550,7 +1550,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Kata kerja Golongan I berakhiran い seperti 使[つか]います berubah dari い → え + ば (bukan わ/わば): 使[つか]えば.",
-    "quickAnswer": "使います (Gol. I, い) → 使えば (い → え + ば, bukan わ).",
+    "quickAnswer": "使[つか]います (Gol. I, い) → 使[つか]えば (い → え + ば, bukan わ).",
     "optionExplains": [
       "使[つか]いば salah karena tidak mengubah bunyi い ke deret -e (え).",
       "Benar! 使[つか]います (Golongan I, い) mengubah い menjadi え + ば → 使[つか]えば ('jika memakai').",
@@ -1590,7 +1590,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "Golongan II langsung mengganti ます menjadi れば: 見[み]ます → 見[み]れば.",
-    "quickAnswer": "～ば Gol. II: buang ます + れば (見ます → 見れば).",
+    "quickAnswer": "～ば Gol. II: buang ます + れば (見[み]ます → 見[み]れば).",
     "optionExplains": [
       "見[み]ば salah karena menghilangkan れ sebelum ば pada kata kerja Golongan II.",
       "見[み]えば adalah bentuk syarat dari 見[み]えます ('terlihat'), bukan 見[み]ます ('melihat/menonton').",
@@ -1630,7 +1630,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "開[あ]けます adalah Golongan II, sehingga ます diganti menjadi れば → 開[あ]ければ (jangan terbalik dengan Golongan I).",
-    "quickAnswer": "開けます (Gol. II) → 開ければ (buang ます + れば).",
+    "quickAnswer": "開[ひら]けます (Gol. II) → 開[ひら]ければ (buang ます + れば).",
     "optionExplains": [
       "開[あ]けえば salah menggandakan vokal え pada kata kerja Golongan II.",
       "開[あ]けば salah menghilangkan れ sebelum ば (mengira aturan Golongan I).",
@@ -1670,7 +1670,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "調[しら]べます (Golongan II) diubah dengan mengganti ます menjadi れば → 調[しら]べれば.",
-    "quickAnswer": "調べます (Gol. II) → 調べれば (buang ます + れば).",
+    "quickAnswer": "調[しら]べます (Gol. II) → 調[しら]べれば (buang ます + れば).",
     "optionExplains": [
       "Benar! 調[しら]べます (Golongan II) mengganti ます dengan れば menjadi 調[しら]べれば.",
       "調[しら]べば salah karena menghilangkan れ pada kata kerja Golongan II.",
@@ -1686,7 +1686,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Bentuk Bersyarat ～ば (Grp III 来る)",
+    "badge": "Bab 35 · Bentuk Bersyarat ～ば (Grp III 来[く]る)",
     "prompt": "5月[がつ]に 日本[にほん]へ ＿＿＿＿、きれいな さつきの 花[はな]が 見[み]られます。",
     "promptRomaji": "Gogatsu ni Nihon e ____, kirei na satsuki no hana ga miraremasu.",
     "sub": "Pilih Bentuk Bersyarat yang benar untuk kata kerja tak beraturan 「来[き]ます」.",
@@ -1710,11 +1710,11 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Kata kerja Golongan III 「来[き]ます」 memiliki perubahan khusus pada bentuk bersyarat menjadi 来[く]れば (kureba), BUKAN kireba atau koreba.",
-    "quickAnswer": "来ます (Gol. III tak beraturan) → 来れば (くれば, bukan きれば/これば).",
+    "quickAnswer": "来[き]ます (Gol. III tak beraturan) → 来[く]れば (くれば, bukan きれば/これば).",
     "optionExplains": [
       "来[き]れば salah baca (き dipakai pada ます/た; bentuk ～ば memakai く).",
       "Benar! Bentuk bersyarat tak beraturan dari 来[き]ます (Golongan III) adalah 来[く]れば (kureba).",
-      "来[こ]れば salah baca (こ dipakai pada ない/意向形/命令形, bukan ～ば).",
+      "来[こ]れば salah baca (こ dipakai pada ない/意向形[いこうけい]/命令形[めいれいけい], bukan ～ば).",
       "来[き]ば salah menghilangkan れ dan salah vokal awal."
     ]
   },
@@ -1750,7 +1750,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "Kata kerja Golongan III 「します」 dan kata benda + します berubah menjadi すれば (運動[うんどう]すれば).",
-    "quickAnswer": "します (Gol. III tak beraturan) → すれば (運動すれば).",
+    "quickAnswer": "します (Gol. III tak beraturan) → すれば (運動[うんどう]すれば).",
     "optionExplains": [
       "しれば salah menempelkan れば pada stem し.",
       "せば adalah bentuk sastra kaku/usang, bukan bentuk ～ば standar N4.",
@@ -1790,7 +1790,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Bentuk bersyarat negatif dibentuk dari Bentuk ない dengan mengganti い menjadi ければ: 出[だ]さない → 出[だ]さなければ.",
-    "quickAnswer": "Syarat negatif: V-ない → ganti い jadi ければ (出さない → 出さなければ).",
+    "quickAnswer": "Syarat negatif: V-ない → ganti い jadi ければ (出[だ]さない → 出[だ]さなければ).",
     "optionExplains": [
       "出[だ]さなくば terlalu kaku/sastra dan bukan konjugasi standar ～なければ di N4.",
       "出[だ]さないば salah menempelkan ば langsung setelah ない.",
@@ -1870,7 +1870,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Kata sifat-い membentuk syarat dengan mengganti い menjadi ければ: 安[やす]い → 安[やす]ければ ('jika murah').",
-    "quickAnswer": "Syarat KS-い: buang い + ければ (安い → 安ければ = jika murah).",
+    "quickAnswer": "Syarat KS-い: buang い + ければ (安[やす]い → 安[やす]ければ = jika murah).",
     "optionExplains": [
       "安[やす]いば salah karena tidak membuang い dan tidak menyisipkan けれ.",
       "Benar! Kata sifat-い 安[やす]い membuang い lalu ditambah ければ → 安[やす]ければ.",
@@ -1910,7 +1910,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "KS-い 「多[おお]い」 diubah menjadi 多[おお]ければ ('jika banyak').",
-    "quickAnswer": "多い (KS-い) → 多ければ (い → ければ = jika banyak).",
+    "quickAnswer": "多[おお]い (KS-い) → 多[おお]ければ (い → ければ = jika banyak).",
     "optionExplains": [
       "多[おお]いば salah menempelkan ば langsung pada akhiran い.",
       "多[おお]くれば salah mengganti い menjadi くれば.",
@@ -1950,7 +1950,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Bentuk negatif KS-い 「寒[さむ]くない」 mengganti い dengan ければ → 寒[さむ]くなければ.",
-    "quickAnswer": "Negatif KS-い: 寒くない → 寒くなければ (い → ければ).",
+    "quickAnswer": "Negatif KS-い: 寒[さむ]くない → 寒[さむ]くなければ (い → ければ).",
     "optionExplains": [
       "ないば salah menempelkan ば langsung setelah ない.",
       "なくば terlalu sastra/arsais, bukan bentuk standar ～なければ.",
@@ -2030,7 +2030,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "「都合[つごう]が よければ」 ('jika berkenan / waktunya cocok') memakai bentuk syarat pengecualian 「よければ」 dari 「いい」.",
-    "quickAnswer": "「ご都合がよければ」 = jika waktunya berkenan/cocok (いい → よければ).",
+    "quickAnswer": "「ご都合[つごう]がよければ」 = jika waktunya berkenan/cocok (いい → よければ).",
     "optionExplains": [
       "いいば salah karena いい harus berubah ke よければ, bukan ditempeli ば.",
       "Benar! 「ご 都合[つごう]が よければ」 memakai bentuk syarat pengecualian よければ dari いい.",
@@ -2070,7 +2070,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "KS-な tidak memakai ～ければ atau ～ば, melainkan langsung ditambah 「なら」 tanpa 「だ」: 「暇[ひま]なら」.",
-    "quickAnswer": "Syarat KS-な: buang だ/な + なら → 暇なら (kalau senggang).",
+    "quickAnswer": "Syarat KS-な: buang だ/な + なら → 暇[ひま]なら (kalau senggang).",
     "optionExplains": [
       "暇[ひま]ければ salah menerapkan aturan KS-い pada KS-な 暇[ひま].",
       "暇[ひま]れば salah menerapkan aturan kata kerja Golongan II pada KS-な.",
@@ -2110,7 +2110,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "楽[らく]［な］ adalah KS-な sehingga bentuk syaratnya adalah 「楽[らく]なら」 ('kalau lebih nyaman').",
-    "quickAnswer": "楽 (らく, KS-な) → 楽なら (kalau lebih nyaman/mudah).",
+    "quickAnswer": "楽[らく] (らく, KS-な) → 楽[らく]なら (kalau lebih nyaman/mudah).",
     "optionExplains": [
       "楽[らく]ければ salah karena 楽[らく] adalah KS-な, bukan KS-い.",
       "楽[らく]なれば bukan bentuk syarat standar dari KS-な (seharusnya 楽[らく]なら).",
@@ -2150,7 +2150,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Kata Benda langsung disambung dengan 「なら」 tanpa 「だ」: 「雨[あめ]なら」 ('jika hujan').",
-    "quickAnswer": "Syarat Kata Benda: KB + なら (tanpa だ) → 雨なら (jika hujan).",
+    "quickAnswer": "Syarat Kata Benda: KB + なら (tanpa だ) → 雨[あめ]なら (jika hujan).",
     "optionExplains": [
       "Benar! Kata Benda 雨[あめ] langsung disambung dengan なら tanpa だ: 「もし 雨[あめ]なら」.",
       "雨[あめ]ければ salah menerapkan konjugasi KS-い pada Kata Benda.",
@@ -2190,7 +2190,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Kata Benda selalu diikuti 「なら」 secara langsung: 「休日[きゅうじつ]なら」.",
-    "quickAnswer": "Kata Benda + なら (tanpa だ/な) → 休日なら (kalau hari libur).",
+    "quickAnswer": "Kata Benda + なら (tanpa だ/な) → 休日[きゅうじつ]なら (kalau hari libur).",
     "optionExplains": [
       "休日[きゅうじつ]ば salah; Kata Benda tidak memakai akhiran ば.",
       "Benar! Kata Benda 休日[きゅうじつ] langsung diikuti なら → 「休日[きゅうじつ]なら」.",
@@ -2230,7 +2230,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "Pola 「Kata Tanya + V-ば いいですか」 meminta petunjuk langkah. 「買[か]います」 (Grp I) menjadi 「買[か]えば」 → 「どこで 買[か]えば いいですか」.",
-    "quickAnswer": "「どこで 買えば いいですか」 = Sebaiknya beli di mana? (買います → 買えば).",
+    "quickAnswer": "「どこで 買[か]えば いいですか」 = Sebaiknya beli di mana? (買[か]います → 買[か]えば).",
     "optionExplains": [
       "買[か]いば salah karena Golongan I berakhiran い harus diubah ke え (買[か]えば).",
       "買[か]わば salah memakai vokal わ alih-alih え.",
@@ -2310,7 +2310,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "「来[き]ます」 (Grp III) berubah menjadi 「来[く]れば」 dalam pola 「何時[なんじ]ごろ 来[く]れば いいですか」.",
-    "quickAnswer": "「何時ごろ 来れば いいですか」 = Sebaiknya datang jam berapa? (来ます → 来れば).",
+    "quickAnswer": "「何時[なんじ]ごろ 来[く]れば いいですか」 = Sebaiknya datang jam berapa? (来[き]ます → 来[く]れば).",
     "optionExplains": [
       "Benar! Bentuk syarat dari 来[き]ます adalah 来[く]れば → 「何時[なんじ]ごろ 来[く]れば いいですか」.",
       "来[き]れば salah baca (き seharusnya く pada bentuk ～ば).",
@@ -2350,7 +2350,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "「聞[き]きます」 (Grp I) berubah dari き → け + ば → 「聞[き]けば」.",
-    "quickAnswer": "「だれに 聞けば いいですか」 = Sebaiknya bertanya ke siapa? (聞きます → 聞けば).",
+    "quickAnswer": "「だれに 聞[き]けば いいですか」 = Sebaiknya bertanya ke siapa? (聞[き]きます → 聞[き]けば).",
     "optionExplains": [
       "聞[き]きれば salah menerapkan aturan Golongan II pada 聞[き]きます (Golongan I).",
       "Benar! 聞[き]きます (Golongan I, き) menjadi 聞[き]けば ('sebaiknya bertanya kepada siapa?').",
@@ -2390,7 +2390,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "「どの ボタンを 押[お]せば いいですか」 = 'Sebaiknya menekan tombol yang mana?'.",
-    "quickAnswer": "「どのボタンを 押せば いいですか」 = Sebaiknya menekan tombol mana?",
+    "quickAnswer": "「どのボタンを 押[お]せば いいですか」 = Sebaiknya menekan tombol mana?",
     "optionExplains": [
       "押[お]しれば salah menerapkan aturan Golongan II pada kata kerja Golongan I 押[お]します.",
       "押[お]さば salah memakai vokal -a (さ) alih-alih -e (せ).",
@@ -2430,7 +2430,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "「いつまでに 出[だ]せば いいですか」 berarti 'paling lambat kapan sebaiknya mengumpulkan dokumen?'.",
-    "quickAnswer": "「いつまでに 出せば いいですか」 = Kapan paling lambat sebaiknya mengumpulkan?",
+    "quickAnswer": "「いつまでに 出[だ]せば いいですか」 = Kapan paling lambat sebaiknya mengumpulkan?",
     "optionExplains": [
       "出[だ]しれば salah menerapkan aturan Golongan II pada 出[だ]します (Golongan I).",
       "出[だ]さば salah memakai vokal -a (さ) sebelum ば.",
@@ -2550,7 +2550,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "「スキーなら」 menyambut topik pembicara A ('Kalau soal main ski...') lalu menyarankan tujuan ke resor ski Hokkaido.",
-    "quickAnswer": "「スキーなら、北海道のスキー場へ…」 (Kata Benda + なら).",
+    "quickAnswer": "「スキーなら、北海道[ほっかいどう]のスキー場[ば]へ…」 (Kata Benda + なら).",
     "optionExplains": [
       "スキーければ salah menerapkan akhiran KS-い pada Kata Benda スキー.",
       "スキーだなら salah menyisipkan kopula だ sebelum なら.",
@@ -2589,7 +2589,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Kata benda 安[やす]さ (kemurahan) diikuti 「なら」 menjadi 「安[やす]さなら」 ('Kalau soal murahnya, bus malam paling bagus').",
-    "quickAnswer": "「安さなら、夜行バスが 一番ですよ」 (Kata Benda 安さ + なら).",
+    "quickAnswer": "「安[やす]さなら、夜行[やこう]バスが 一番[いちばん]ですよ」 (Kata Benda 安[やす]さ + なら).",
     "optionExplains": [
       "ば tidak bisa menempel pada Kata Benda 安[やす]さ (keadaan murah).",
       "れば hanya untuk kata kerja Golongan II, bukan Kata Benda.",
@@ -2629,7 +2629,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Untuk menyambut topik kata benda 「修理[しゅうり]」 sebelum memberi saran orang yang paham, digunakan 「修理[しゅうり]なら」.",
-    "quickAnswer": "「修理なら、田中さんが 詳しいですよ」 (Kata Benda 修理 + なら).",
+    "quickAnswer": "「修理[しゅうり]なら、田中[たなか]さんが 詳[くわ]しいですよ」 (Kata Benda 修理[しゅうり] + なら).",
     "optionExplains": [
       "Benar! 「修理[しゅうり]なら」 menyambut topik perbaikan laptop lalu merekomendasikan Tanaka.",
       "すれば berarti 'kalau memperbaiki', tidak berpartikel langsung dengan 修理[しゅうり] tanpa を.",
@@ -2669,12 +2669,12 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Pola Bab 35 memakai kata yang sama: 「(Bentuk ～ば) + (Bentuk Kamus) + ほど」 → 「勉強[べんきょう]すれば するほど」.",
-    "quickAnswer": "Pola 'semakin ~ semakin ~' kata kerja: V-ば V-辞書形 + ほど → すれば するほど.",
+    "quickAnswer": "Pola 'semakin ~ semakin ~' kata kerja: V-ば V-辞書形[じしょけい] + ほど → すれば するほど.",
     "optionExplains": [
       "すれば / してほど salah karena bagian kedua sebelum ほど wajib Bentuk Kamus (する), bukan bentuk て.",
       "するば / するほど salah karena bentuk syarat します adalah すれば, bukan するば.",
       "したら / するほど salah karena pola baku Bab 35 mengulang bentuk syarat ～ば di bagian depan, bukan ～たら.",
-      "Benar! Rumus baku: 「V-ば + V-辞書形 + ほど」 → 「勉強[べんきょう]すれば するほど」."
+      "Benar! Rumus baku: 「V-ば + V-辞書形[じしょけい] + ほど」 → 「勉強[べんきょう]すれば するほど」."
     ]
   },
   {
@@ -2709,7 +2709,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "「聞[き]きます」 (Grp I) diulang sebagai 「聞[き]けば 聞[き]くほど」 ('semakin sering didengar semakin ...').",
-    "quickAnswer": "聞きます → 聞けば 聞くほど (semakin sering didengar semakin suka).",
+    "quickAnswer": "聞[き]きます → 聞[き]けば 聞[き]くほど (semakin sering didengar semakin suka).",
     "optionExplains": [
       "聞[き]けば / 聞[き]いたほど salah karena bagian kedua sebelum ほど wajib Bentuk Kamus 聞[き]く, bukan bentuk lampau 聞[き]いた.",
       "聞[き]くば / 聞[き]くほど salah konjugasi ～ば (seharusnya 聞[き]けば).",
@@ -2749,7 +2749,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Untuk pola 「～ば ～ほど」, bagian kedua memakai bentuk kamus/biasa 「使[つか]うほど」, bukan bentuk ます atau た: 「使[つか]えば 使[つか]うほど」.",
-    "quickAnswer": "使います → 使えば 使うほど (semakin sering dipakai semakin terbiasa).",
+    "quickAnswer": "使[つか]います → 使[つか]えば 使[つか]うほど (semakin sering dipakai semakin terbiasa).",
     "optionExplains": [
       "使[つか]いば / 使[つか]うほど salah konjugasi ～ば dari 使[つか]います (seharusnya 使[つか]えば).",
       "使[つか]えば / 使[つか]ったほど salah karena sebelum ほど wajib Bentuk Kamus 使[つか]う, bukan bentuk た.",
@@ -2789,7 +2789,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Untuk KS-い, bentuk ulangan setelah 「～ければ」 adalah bentuk kamus KS-い + 「ほど」: 「高[たか]ければ 高[たか]いほど」.",
-    "quickAnswer": "KS-い dalam ～ば ～ほど: 「高ければ 高いほど」 (bentuk kamus KS-い + ほど).",
+    "quickAnswer": "KS-い dalam ～ば ～ほど: 「高[たか]ければ 高[たか]いほど」 (bentuk kamus KS-い + ほど).",
     "optionExplains": [
       "Benar! Setelah 「高[たか]ければ」, kata sifat-い diulang dalam bentuk dasarnya sebelum ほど: 「高[たか]いほど」.",
       "高[たか]くほど salah memakai bentuk keterangan く sebelum ほど.",
@@ -2829,7 +2829,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "KS-い 「安[やす]い」 menjadi 「安[やす]ければ 安[やす]いほど」 ('semakin murah semakin baik/senang').",
-    "quickAnswer": "安い (KS-い) → 安ければ 安いほど (semakin murah semakin senang).",
+    "quickAnswer": "安[やす]い (KS-い) → 安[やす]ければ 安[やす]いほど (semakin murah semakin senang).",
     "optionExplains": [
       "安[やす]いば salah konjugasi ～ば dari KS-い 安[やす]い (seharusnya 安[やす]ければ).",
       "Benar! Pola KS-い adalah 「安[やす]ければ 安[やす]いほど」 ('semakin murah semakin senang').",
@@ -2869,7 +2869,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "「詳[くわ]しい」 (KS-い) berubah menjadi 「詳[くわ]しければ 詳[くわ]しいほど」 ('semakin terperinci semakin membantu').",
-    "quickAnswer": "詳しい (KS-い) → 詳しければ 詳しいほど (semakin detail semakin mudah paham).",
+    "quickAnswer": "詳[くわ]しい (KS-い) → 詳[くわ]しければ 詳[くわ]しいほど (semakin detail semakin mudah paham).",
     "optionExplains": [
       "詳[くわ]しくほど salah memakai bentuk keterangan く sebelum ほど.",
       "詳[くわ]しいなら bukan bentuk standar pola 'semakin ~ semakin ~' untuk KS-い (pakai ～ければ).",
@@ -2909,7 +2909,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Untuk KS-な, sebelum 「ほど」 wajib memakai partikel 「な」: 「静[しず]かなら 静[しず]かなほど」.",
-    "quickAnswer": "KS-な dalam ～ば ～ほど: 「静かなら 静かなほど」 (pakai な sebelum ほど).",
+    "quickAnswer": "KS-な dalam ～ば ～ほど: 「静[しず]かなら 静[しず]かなほど」 (pakai な sebelum ほど).",
     "optionExplains": [
       "静[しず]かほど salah karena KS-な wajib memakai partikel な sebelum ほど.",
       "静[しず]かだほど salah memakai kopula だ alih-alih な sebelum ほど.",
@@ -2949,7 +2949,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Pola baku KS-な: 「KS-な + なら + KS-な + なほど」 → 「簡単[かんたん]なら 簡単[かんたん]なほど」.",
-    "quickAnswer": "簡単 (KS-な) → 簡単なら 簡単なほど (semakin mudah semakin bisa dipakai siapa saja).",
+    "quickAnswer": "簡単[かんたん] (KS-な) → 簡単[かんたん]なら 簡単[かんたん]なほど (semakin mudah semakin bisa dipakai siapa saja).",
     "optionExplains": [
       "Benar! Rumus KS-な: 「簡単[かんたん]なら 簡単[かんたん]なほど」 (pakai なら di depan dan な sebelum ほど).",
       "簡単[かんたん]ければ salah menerapkan konjugasi KS-い pada KS-な 簡単[かんたん].",
@@ -2989,7 +2989,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Karena 「楽[らく]」 adalah KS-な (bukan KS-い!), maka polanya menjadi 「楽[らく]なら 楽[らく]なほど」.",
-    "quickAnswer": "楽 (KS-な) → 楽なら 楽なほど (semakin nyaman semakin tidak lelah).",
+    "quickAnswer": "楽[らく] (KS-な) → 楽[らく]なら 楽[らく]なほど (semakin nyaman semakin tidak lelah).",
     "optionExplains": [
       "楽[らく]ければ / 楽[らく]いほど salah mengira 楽[らく] sebagai KS-い; padahal 楽[らく] adalah KS-な.",
       "Benar! Karena 楽[らく]［な］ adalah KS-な, polanya wajib 「楽[らく]なら 楽[らく]なほど」.",
@@ -3004,7 +3004,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "ミラーさん：「今度[こんど]の 連休[れんきゅう]に 友[とも]だちと 旅行[りょこう]に 行[い]きたいんですが、＿＿＿＿。」",
     "promptRomaji": "Miraa-san: \"Kondo no renkyuu ni tomodachi to ryokou ni ikitai n desu ga, ____.\"",
     "sub": "Lengkapi kalimat pembuka Mike Miller di Kaiwa Bab 35 ('ada tempat bagus tidak?').",
@@ -3028,7 +3028,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Judul sekaligus kalimat pembuka Miller dalam Kaiwa Bab 35 adalah 「どこか いい 所[ところ]、ありませんか」.",
-    "quickAnswer": "Pembuka Kaiwa Bab 35: 「どこか いい 所、ありませんか。」",
+    "quickAnswer": "Pembuka Kaiwa Bab 35: 「どこか いい 所[ところ]、ありませんか。」",
     "optionExplains": [
       "Benar! Miller membuka Kaiwa Bab 35 dengan bertanya: 「どこか いい 所[ところ]、ありませんか」.",
       "「だれか いい 方[かた]」 menanyakan orang, bukan tempat liburan bersama teman.",
@@ -3043,7 +3043,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さんの 「どんな 所[ところ]が いいですか」に 対[たい]して、ミラーさんは どんな 所[ところ]を 希望[きぼう]しましたか。",
     "promptRomaji": "Satou-san no \"Donna tokoro ga ii desu ka\" ni taishite, Miraa-san wa donna tokoro o kibou shimashita ka.",
     "sub": "Ingat keinginan liburan Mike Miller dalam Kaiwa Bab 35.",
@@ -3082,7 +3082,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さん：「＿＿＿＿、草津[くさつ]が いいですよ。」",
     "promptRomaji": "Satou-san: \"____, Kusatsu ga ii desu yo.\"",
     "sub": "Lengkapi rekomendasi Ibu Sato menggunakan pola topik Bab 35.",
@@ -3106,7 +3106,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "Sato menyambut kata 「温泉[おんせん]」 dari Miller dengan pola rekomendasi: 「温泉[おんせん]なら、草津[くさつ]が いいですよ」.",
-    "quickAnswer": "Rekomendasi Sato: 「温泉なら、草津が いいですよ。」 (Kata Benda + なら).",
+    "quickAnswer": "Rekomendasi Sato: 「温泉[おんせん]なら、草津[くさつ]が いいですよ。」 (Kata Benda + なら).",
     "optionExplains": [
       "温泉[おんせん]ければ salah menempelkan akhiran KS-い pada Kata Benda 温泉[おんせん].",
       "温泉[おんせん]だなら salah menyisipkan kopula だ sebelum なら.",
@@ -3121,7 +3121,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さんは どうして 草津[くさつ]を 勧[すす]めましたか。",
     "promptRomaji": "Satou-san wa doushite Kusatsu o susumemashita ka.",
     "sub": "Pilih dua alasan utama yang disebut Sato tentang Kusatsu di Kaiwa Bab 35.",
@@ -3160,7 +3160,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "ミラーさん：「そうですか。バスは ＿＿＿＿ 予約[よやく]すれば いいですか。」",
     "promptRomaji": "Miraa-san: \"Sou desu ka. Basu wa ____ yoyaku sureba ii desu ka.\"",
     "sub": "Lengkapi pertanyaan Miller mengenai tempat memesan tiket bus.",
@@ -3184,7 +3184,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Miller bertanya: 「バスは どこで 予約[よやく]すれば いいですか。」 ('Busnya sebaiknya dipesan di mana?').",
-    "quickAnswer": "Pertanyaan Miller: 「バスは どこで 予約すれば いいですか。」 (pesan di mana?).",
+    "quickAnswer": "Pertanyaan Miller: 「バスは どこで 予約[よやく]すれば いいですか。」 (pesan di mana?).",
     "optionExplains": [
       "Benar! Miller menanyakan tempat pemesanan tiket bus: 「バスは どこで 予約[よやく]すれば いいですか」.",
       "だれに ('kepada siapa') tidak sesuai dengan jawaban Ibu Sato yang merujuk tempat (agen perjalanan di depan stasiun).",
@@ -3199,7 +3199,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さん：「駅前[えきまえ]の 旅行社[りょこうしゃ]へ ＿＿＿＿ わかりますよ。」",
     "promptRomaji": "Satou-san: \"Ekimae no ryokousha e ____ wakarimasu yo.\"",
     "sub": "Lengkapi saran Sato dengan bentuk bersyarat dari 「行[い]きます」.",
@@ -3223,7 +3223,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Sato menjawab: 「駅前[えきまえ]の 旅行社[りょこうしゃ]へ 行[い]けば わかりますよ。」 ('Kalau pergi ke agen perjalanan di depan stasiun, nanti langsung jelas kok').",
-    "quickAnswer": "Saran Sato: 「駅前の 旅行社へ 行けば わかりますよ。」 (行きます → 行けば).",
+    "quickAnswer": "Saran Sato: 「駅前[えきまえ]の 旅行社[りょこうしゃ]へ 行[い]けば わかりますよ。」 (行[い]きます → 行[い]けば).",
     "optionExplains": [
       "行[い]きれば salah menerapkan aturan Golongan II (+ れば) pada 行[い]きます (Golongan I).",
       "Benar! 行[い]きます (Golongan I, き) berubah menjadi 行[い]けば → 「旅行社[りょこうしゃ]へ 行[い]けば わかりますよ」.",
@@ -3238,7 +3238,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さんに よると、駅前[えきまえ]の 旅行社[りょこうしゃ]へ 行[い]くと 何[なに]が もらえますか。",
     "promptRomaji": "Satou-san ni yoru to, ekimae no ryokousha e iku to nani ga moraemasu ka.",
     "sub": "Ingat keuntungan pergi ke agen perjalanan menurut dialog Bab 35.",
@@ -3262,7 +3262,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 2,
     "explain": "Sato menambahkan: 「詳[くわ]しい パンフレットも もらえますから。」 ('Soalnya Anda juga bisa mendapatkan brosur yang detail').",
-    "quickAnswer": "Di agen perjalanan depan stasiun bisa mendapat brosur detail (詳しいパンフレット).",
+    "quickAnswer": "Di agen perjalanan depan stasiun bisa mendapat brosur detail (詳[くわ]しいパンフレット).",
     "optionExplains": [
       "Sato tidak menjanjikan tiket onsen gratis di agen perjalanan.",
       "Yang disebut Sato bukan sekadar jadwal halte bus baru.",
@@ -3277,7 +3277,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さんの アドバイスを 聞[き]いた あと、ミラーさんは いつ 旅行社[りょこうしゃ]へ 行[い]くと 言[い]いましたか。",
     "promptRomaji": "Satou-san no adobaisu o kiita ato, Miraa-san wa itsu ryokousha e iku to iimashita ka.",
     "sub": "Pilih waktu yang disebut Miller di Kaiwa Bab 35.",
@@ -3301,7 +3301,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "Miller merespons: 「わかりました。あした すぐ 行[い]って みます。」 ('Mengerti. Besok saya coba langsung ke sana').",
-    "quickAnswer": "Respons Miller: 「わかりました。あした すぐ 行ってみます。」 (besok langsung ke sana).",
+    "quickAnswer": "Respons Miller: 「わかりました。あした すぐ 行[い]ってみます。」 (besok langsung ke sana).",
     "optionExplains": [
       "Bukan menunggu hari Minggu minggu depan (来週[らいしゅう]の 日曜日[にちようび]).",
       "Bukan malam ini sepulang kerja.",
@@ -3316,7 +3316,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "佐藤[さとう]さん：「連休[れんきゅう]は 込[こ]みますから、予約[よやく]は ＿＿＿＿ いいですよ。」",
     "promptRomaji": "Satou-san: \"Renkyuu wa komimasu kara, yoyaku wa ____ ii desu yo.\"",
     "sub": "Lengkapi pesan penutup Sato ('semakin cepat semakin baik').",
@@ -3340,9 +3340,9 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "Pesan penutup Sato menggunakan pola inti Bab 35: 「早[はや]ければ 早[はや]いほど いいですよ」.",
-    "quickAnswer": "Pesan penutup Sato: 「予約は 早ければ 早いほど いいですよ。」",
+    "quickAnswer": "Pesan penutup Sato: 「予約[よやく]は 早[はや]ければ 早[はや]いほど いいですよ。」",
     "optionExplains": [
-      "Benar! Pola KS-い 早い dalam Kaiwa Bab 35: 「早[はや]ければ 早[はや]いほど いいですよ」 (semakin cepat semakin baik).",
+      "Benar! Pola KS-い 早[はや]い dalam Kaiwa Bab 35: 「早[はや]ければ 早[はや]いほど いいですよ」 (semakin cepat semakin baik).",
       "早[はや]いなら 早[はや]いなほど salah karena 早[はや]い adalah KS-い, bukan KS-な.",
       "早[はや]くれば salah konjugasi ～ければ dari KS-い 早[はや]い.",
       "早[はや]くほど salah memakai bentuk く sebelum ほど (wajib 早[はや]いほど)."
@@ -3355,7 +3355,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kaiwa どこか いい 所",
+    "badge": "Bab 35 · Kaiwa どこか いい 所[ところ]",
     "prompt": "会話[かいわ]の 中[なか]で、佐藤[さとう]さんが 「早[はや]ければ 早[はや]いほど いい」と 言[い]った 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Kaiwa no naka de, Satou-san ga \"hayakereba hayai hodo ii\" to itta riyuu wa nan desu ka.",
     "sub": "Pahami alasan peringatan Sato di akhir dialog Bab 35.",
@@ -3379,7 +3379,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Sato menjelaskan alasannya dengan 「連休[れんきゅう]は 込[こ]みますから」 ('Karena saat libur panjang pasti ramai/penuh').",
-    "quickAnswer": "Alasan reservasi harus secepat mungkin: 「連休は 込むから」 (libur panjang ramai).",
+    "quickAnswer": "Alasan reservasi harus secepat mungkin: 「連休[れんきゅう]は 込[こ]むから」 (libur panjang ramai).",
     "optionExplains": [
       "Onsen Kusatsu tidak langsung tutup/selesai seperti acara sementara.",
       "Benar! Sato mengingatkan: 「連休[れんきゅう]は 込[こ]みますから」 (karena libur beruntun pasti penuh/ramai).",
@@ -3395,7 +3395,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 咲きます",
+    "badge": "Bab 35 · Kanji 咲[さ]きます",
     "prompt": "「咲きます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"咲きます\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 35 ini ('mekar').",
@@ -3418,13 +3418,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 2,
-    "explain": "Kanji 「咲きます」 dibaca さきます (mekar, seperti 「花[はな]が 咲[さ]きます」).",
-    "quickAnswer": "咲きます dibaca さきます (sakimasu = mekar).",
+    "explain": "Kanji 「咲[さ]きます」 dibaca さきます (mekar, seperti 「花[はな]が 咲[さ]きます」).",
+    "quickAnswer": "咲[さ]きます dibaca さきます (sakimasu = mekar).",
     "optionExplains": [
-      "おきます adalah bacaan untuk 起[お]きます ('bangun') atau 置[お]きます ('meletakkan'), bukan 咲きます.",
-      "かわきます adalah bacaan untuk 乾[かわ]きます ('mengering') atau 渇[かわ]きます ('haus'), bukan 咲きます.",
-      "Benar! 咲きます dibaca さきます (mekar untuk bunga).",
-      "つきます adalah bacaan untuk 着[つ]きます ('tiba') atau 付[つ]きます ('menempel/menyala'), bukan 咲きます."
+      "おきます adalah bacaan untuk 起[お]きます ('bangun') atau 置[お]きます ('meletakkan'), bukan 咲[さ]きます.",
+      "かわきます adalah bacaan untuk 乾[かわ]きます ('mengering') atau 渇[かわ]きます ('haus'), bukan 咲[さ]きます.",
+      "Benar! 咲[さ]きます dibaca さきます (mekar untuk bunga).",
+      "つきます adalah bacaan untuk 着[つ]きます ('tiba') atau 付[つ]きます ('menempel/menyala'), bukan 咲[さ]きます."
     ]
   },
   {
@@ -3435,7 +3435,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 困ります",
+    "badge": "Bab 35 · Kanji 困[こま]ります",
     "prompt": "「困ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"困ります\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 35 ini ('kesulitan').",
@@ -3458,13 +3458,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 3,
-    "explain": "「困ります」 dibaca こまります (berarti kesulitan/kerepotan). Bentuk kanjinya berupa 木 (pohon) terkurung di dalam kotak 囗.",
-    "quickAnswer": "困ります dibaca こまります (komarimasu = kesulitan/kerepotan).",
+    "explain": "「困[こま]ります」 dibaca こまります (berarti kesulitan/kerepotan). Bentuk kanjinya berupa 木[き] (pohon) terkurung di dalam kotak 囗[くにがまえ].",
+    "quickAnswer": "困[こま]ります dibaca こまります (komarimasu = kesulitan/kerepotan).",
     "optionExplains": [
-      "とまります adalah bacaan untuk 止[と]まります ('berhenti') atau 泊[と]まります ('menginap'), bukan 困ります.",
-      "しまります adalah bacaan untuk 閉[し]まります ('tertutup'), bukan 困ります.",
-      "かわります adalah bacaan untuk 変[か]わります ('berubah'), bukan 困ります.",
-      "Benar! 困ります dibaca こまります (kesulitan/bingung menghadapi masalah)."
+      "とまります adalah bacaan untuk 止[と]まります ('berhenti') atau 泊[と]まります ('menginap'), bukan 困[こま]ります.",
+      "しまります adalah bacaan untuk 閉[し]まります ('tertutup'), bukan 困[こま]ります.",
+      "かわります adalah bacaan untuk 変[か]わります ('berubah'), bukan 困[こま]ります.",
+      "Benar! 困[こま]ります dibaca こまります (kesulitan/bingung menghadapi masalah)."
     ]
   },
   {
@@ -3475,7 +3475,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 珍しい",
+    "badge": "Bab 35 · Kanji 珍[めずら]しい",
     "prompt": "「珍しい」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"珍しい\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata sifat-い Bab 35 ini ('langka').",
@@ -3498,13 +3498,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 0,
-    "explain": "「珍しい」 dibaca めずらしい ('langka, jarang ditemui'). Jangan tertukar dengan 難[むずか]しい (sulit).",
-    "quickAnswer": "珍しい dibaca めずらしい (mezurashii = langka/jarang ditemui).",
+    "explain": "「珍[めずら]しい」 dibaca めずらしい ('langka, jarang ditemui'). Jangan tertukar dengan 難[むずか]しい (sulit).",
+    "quickAnswer": "珍[めずら]しい dibaca めずらしい (mezurashii = langka/jarang ditemui).",
     "optionExplains": [
-      "Benar! 珍しい dibaca めずらしい (langka/unik).",
-      "むずかしい adalah bacaan untuk 難[むずか]しい ('sulit'), bukan 珍しい.",
-      "さびしい adalah bacaan untuk 寂[さび]しい ('sepi/kesepian'), bukan 珍しい.",
-      "すずしい adalah bacaan untuk 涼[すず]しい ('sejuk'), bukan 珍しい."
+      "Benar! 珍[めずら]しい dibaca めずらしい (langka/unik).",
+      "むずかしい adalah bacaan untuk 難[むずか]しい ('sulit'), bukan 珍[めずら]しい.",
+      "さびしい adalah bacaan untuk 寂[さび]しい ('sepi/kesepian'), bukan 珍[めずら]しい.",
+      "すずしい adalah bacaan untuk 涼[すず]しい ('sejuk'), bukan 珍[めずら]しい."
     ]
   },
   {
@@ -3515,7 +3515,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 詳しい",
+    "badge": "Bab 35 · Kanji 詳[くわ]しい",
     "prompt": "「詳しい」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"詳しい\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata sifat-い Bab 35 ini ('detail').",
@@ -3538,13 +3538,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 1,
-    "explain": "「詳しい」 dibaca くわしい (detail, terperinci, atau paham mendalam tentang sesuatu).",
-    "quickAnswer": "詳しい dibaca くわしい (kuwashii = detail/paham mendalam).",
+    "explain": "「詳[くわ]しい」 dibaca くわしい (detail, terperinci, atau paham mendalam tentang sesuatu).",
+    "quickAnswer": "詳[くわ]しい dibaca くわしい (kuwashii = detail/paham mendalam).",
     "optionExplains": [
-      "ただしい adalah bacaan untuk 正[ただ]しい ('benar'), bukan 詳しい.",
-      "Benar! 詳しい dibaca くわしい (terperinci/paham betul).",
-      "たのしい adalah bacaan untuk 楽[たの]しい ('menyenangkan'), bukan 詳しい.",
-      "おとなしい adalah bacaan untuk 大人[おとな]しい ('pendiam/tenang'), bukan 詳しい."
+      "ただしい adalah bacaan untuk 正[ただ]しい ('benar'), bukan 詳[くわ]しい.",
+      "Benar! 詳[くわ]しい dibaca くわしい (terperinci/paham betul).",
+      "たのしい adalah bacaan untuk 楽[たの]しい ('menyenangkan'), bukan 詳[くわ]しい.",
+      "おとなしい adalah bacaan untuk 大人[おとな]しい ('pendiam/tenang'), bukan 詳[くわ]しい."
     ]
   },
   {
@@ -3555,7 +3555,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 屋上",
+    "badge": "Bab 35 · Kanji 屋上[おくじょう]",
     "prompt": "「屋上」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"屋上\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk 'atap gedung'.",
@@ -3578,13 +3578,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 2,
-    "explain": "「屋上」 dibaca おくじょう (gabungan on'yomi 屋 = おく dan 上 = じょう, bukan おくしょう).",
-    "quickAnswer": "屋上 dibaca おくじょう (okujou = atap gedung/rooftop).",
+    "explain": "「屋上[おくじょう]」 dibaca おくじょう (gabungan on'yomi 屋[や] = おく dan 上[うえ] = じょう, bukan おくしょう).",
+    "quickAnswer": "屋上[おくじょう] dibaca おくじょう (okujou = atap gedung/rooftop).",
     "optionExplains": [
       "やうえ salah mencampur kun-yomi や (dari 屋[や]根[ね]) dan うえ.",
       "おくうえ salah mencampur on-yomi おく dengan kun-yomi うえ.",
-      "Benar! 屋上 dibaca おくじょう (屋 = おく, 上 = じょう).",
-      "おくしょう salah bacaan 上 (dalam 屋上 memakai じょう dengan tenten, bukan しょう)."
+      "Benar! 屋上[おくじょう] dibaca おくじょう (屋[や] = おく, 上[うえ] = じょう).",
+      "おくしょう salah bacaan 上[うえ] (dalam 屋上[おくじょう] memakai じょう dengan tenten, bukan しょう)."
     ]
   },
   {
@@ -3595,7 +3595,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 機会",
+    "badge": "Bab 35 · Kanji 機会[きかい]",
     "prompt": "「機会」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"機会\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan yang tepat untuk kosakata Bab 35 'kesempatan'.",
@@ -3618,13 +3618,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 2,
-    "explain": "「機会」 dibaca きかい (tanpa tenten pada き maupun か). Artinya kesempatan atau peluang.",
-    "quickAnswer": "機会 dibaca きかい (kikai = kesempatan/peluang, tanpa tenten).",
+    "explain": "「機会[きかい]」 dibaca きかい (tanpa tenten pada き maupun か). Artinya kesempatan atau peluang.",
+    "quickAnswer": "機会[きかい] dibaca きかい (kikai = kesempatan/peluang, tanpa tenten).",
     "optionExplains": [
-      "ぎかい adalah bacaan untuk 議会[ぎかい] ('parlemen/dewan'), bukan 機会.",
-      "きあい adalah bacaan untuk 気合[きあ]い ('semangat juang'), bukan 機会.",
-      "Benar! 機会 dibaca きかい (機 = き, 会 = かい).",
-      "きがい adalah bacaan untuk 危害[きがい] ('bahaya/celaka'), bukan 機会."
+      "ぎかい adalah bacaan untuk 議会[ぎかい] ('parlemen/dewan'), bukan 機会[きかい].",
+      "きあい adalah bacaan untuk 気合[きあ]い ('semangat juang'), bukan 機会[きかい].",
+      "Benar! 機会[きかい] dibaca きかい (機[き] = き, 会[かい] = かい).",
+      "きがい adalah bacaan untuk 危害[きがい] ('bahaya/celaka'), bukan 機会[きかい]."
     ]
   },
   {
@@ -3635,7 +3635,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 操作",
+    "badge": "Bab 35 · Kanji 操作[そうさ]",
     "prompt": "「操作」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"操作\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan panjang-pendek vokal pada bacaan 'pengoperasian'.",
@@ -3658,13 +3658,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 3,
-    "explain": "「操作」 dibaca そうさ (memakai vokal panjang そう dan diakhiri さ, bukan そうさく).",
-    "quickAnswer": "操作 dibaca そうさ (sousa = pengoperasian, そう panjang + さ).",
+    "explain": "「操作[そうさ]」 dibaca そうさ (memakai vokal panjang そう dan diakhiri さ, bukan そうさく).",
+    "quickAnswer": "操作[そうさ] dibaca そうさ (sousa = pengoperasian, そう panjang + さ).",
     "optionExplains": [
-      "そうさく adalah bacaan untuk 創作[そうさく] ('karya cipta') atau 捜索[そうさく] ('pencarian'), bukan 操作.",
-      "そさ salah karena menghilangkan vokal panjang う pada 操 (そう).",
-      "ぞうさ salah memberi tenten pada 操 (tetap そう, bukan ぞう).",
-      "Benar! 操作 dibaca そうさ (操 = そう, 作 = さ)."
+      "そうさく adalah bacaan untuk 創作[そうさく] ('karya cipta') atau 捜索[そうさく] ('pencarian'), bukan 操作[そうさ].",
+      "そさ salah karena menghilangkan vokal panjang う pada 操[そう] (そう).",
+      "ぞうさ salah memberi tenten pada 操[そう] (tetap そう, bukan ぞう).",
+      "Benar! 操作[そうさ] dibaca そうさ (操[そう] = そう, 作[つく] = さ)."
     ]
   },
   {
@@ -3675,7 +3675,7 @@ window.MNN_N4_BANK[35] = [
       1,
       2
     ],
-    "badge": "Bab 35 · Kanji 設備",
+    "badge": "Bab 35 · Kanji 設備[せつび]",
     "prompt": "「設備」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"設備\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk 'fasilitas / perlengkapan'.",
@@ -3698,13 +3698,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 0,
-    "explain": "「設備」 dibaca せつび (設 = せつ, 備 = び dengan tenten).",
-    "quickAnswer": "設備 dibaca せつび (setsubi = fasilitas/perlengkapan).",
+    "explain": "「設備[せつび]」 dibaca せつび (設[せつ] = せつ, 備[び] = び dengan tenten).",
+    "quickAnswer": "設備[せつび] dibaca せつび (setsubi = fasilitas/perlengkapan).",
     "optionExplains": [
-      "Benar! 設備 dibaca せつび (設 = せつ, 備 = び).",
-      "せつぴ salah memakai han-dakuten ぴ pada 備 (seharusnya び).",
-      "せび salah karena menghilangkan bunyi つ pada 設 (せつ).",
-      "ぜつび salah memberi tenten pada 設 (tetap せつ, bukan ぜつ)."
+      "Benar! 設備[せつび] dibaca せつび (設[せつ] = せつ, 備[び] = び).",
+      "せつぴ salah memakai han-dakuten ぴ pada 備[び] (seharusnya び).",
+      "せび salah karena menghilangkan bunyi つ pada 設[せつ] (せつ).",
+      "ぜつび salah memberi tenten pada 設[せつ] (tetap せつ, bukan ぜつ)."
     ]
   },
   {
@@ -3714,7 +3714,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kanji 夜行バス (Ed. 2)",
+    "badge": "Bab 35 · Kanji 夜行[やこう]バス (Ed. 2)",
     "prompt": "「夜行バス」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"夜行バス\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana untuk kata majemuk Edisi 2 Bab 35 ('bus malam').",
@@ -3737,13 +3737,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 1,
-    "explain": "「夜行バス」 dibaca やこうバス (夜 = や, 行 = こう). Jangan tertukar dengan 行[ぎょう].",
-    "quickAnswer": "夜行バス dibaca やこうバス (yakou basu = bus malam).",
+    "explain": "「夜行[やこう]バス」 dibaca やこうバス (夜[よる] = や, 行[い] = こう). Jangan tertukar dengan 行[ぎょう].",
+    "quickAnswer": "夜行[やこう]バス dibaca やこうバス (yakou basu = bus malam).",
     "optionExplains": [
-      "よるいくバス salah menggunakan kun-yomi terpisah pada kata majemuk 夜行.",
-      "Benar! 夜行バス dibaca やこうバス (夜 = や, 行 = こう).",
-      "やぎょうバス salah memakai bacaan ぎょう untuk 行 (yang tepat こう pada 夜行).",
-      "よこうバス salah membaca 夜 sebagai よ dalam 夜行 (seharusnya や)."
+      "よるいくバス salah menggunakan kun-yomi terpisah pada kata majemuk 夜行[やこう].",
+      "Benar! 夜行[やこう]バス dibaca やこうバス (夜[よる] = や, 行[い] = こう).",
+      "やぎょうバス salah memakai bacaan ぎょう untuk 行[い] (yang tepat こう pada 夜行[やこう]).",
+      "よこうバス salah membaca 夜[よる] sebagai よ dalam 夜行[やこう] (seharusnya や)."
     ]
   },
   {
@@ -3753,7 +3753,7 @@ window.MNN_N4_BANK[35] = [
     "ed": [
       2
     ],
-    "badge": "Bab 35 · Kanji 旅行社 (Ed. 2)",
+    "badge": "Bab 35 · Kanji 旅行社[りょこうしゃ] (Ed. 2)",
     "prompt": "「旅行社」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"旅行社\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kosakata Edisi 2 Bab 35 ('agen perjalanan').",
@@ -3776,13 +3776,13 @@ window.MNN_N4_BANK[35] = [
       }
     ],
     "answer": 2,
-    "explain": "「旅行社」 dibaca りょこうしゃ (りょ pendek, こう panjang, しゃ tanpa tenten).",
-    "quickAnswer": "旅行社 dibaca りょこうしゃ (ryokousha, りょ pendek + こう panjang).",
+    "explain": "「旅行社[りょこうしゃ]」 dibaca りょこうしゃ (りょ pendek, こう panjang, しゃ tanpa tenten).",
+    "quickAnswer": "旅行社[りょこうしゃ] dibaca りょこうしゃ (ryokousha, りょ pendek + こう panjang).",
     "optionExplains": [
-      "りょこしゃ salah karena menghilangkan vokal panjang う pada 行 (こう).",
-      "りょうこうしゃ salah memanjangkan 旅 (りょ, bukan りょう) dan memendekkan こう.",
-      "Benar! 旅行社 dibaca りょこうしゃ (旅 = りょ, 行 = こう, 社 = しゃ).",
-      "りょこうじゃ salah memberi tenten pada 社 (tetap しゃ, bukan じゃ)."
+      "りょこしゃ salah karena menghilangkan vokal panjang う pada 行[い] (こう).",
+      "りょうこうしゃ salah memanjangkan 旅[たび] (りょ, bukan りょう) dan memendekkan こう.",
+      "Benar! 旅行社[りょこうしゃ] dibaca りょこうしゃ (旅[たび] = りょ, 行[い] = こう, 社[しゃ] = しゃ).",
+      "りょこうじゃ salah memberi tenten pada 社[しゃ] (tetap しゃ, bukan じゃ)."
     ]
   },
   {
@@ -3836,7 +3836,7 @@ window.MNN_N4_BANK[35] = [
     "badge": "Bab 35 · Jebakan N4 いい → よければ",
     "prompt": "Jebakan JLPT N4: Manakah konjugasi bentuk bersyarat (～ば) yang BENAR untuk semua kata berikut?",
     "promptRomaji": "Jebakan JLPT N4: Konjugasi ~ba yang benar untuk seluruh kata.",
-    "sub": "Periksa pengecualian Golongan III 「来ます」 dan kata sifat 「いい」.",
+    "sub": "Periksa pengecualian Golongan III 「来[き]ます」 dan kata sifat 「いい」.",
     "options": [
       {
         "jp": "来[き]ます → 来[き]れば ／ いい → いければ",
@@ -3857,7 +3857,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Dua pengecualian paling sering diuji di N4 Bab 35 adalah 「来[き]ます → 来[く]れば」 (bukan kireba/koreba) dan 「いい → よければ」 (bukan ikereba/iikereba).",
-    "quickAnswer": "Pengecualian Bab 35: 来ます → 来れば (くれば) & いい → よければ.",
+    "quickAnswer": "Pengecualian Bab 35: 来[き]ます → 来[く]れば (くれば) & いい → よければ.",
     "optionExplains": [
       "Salah keduanya: 来[き]れば dan いければ adalah kesalahan baca/akar yang sering muncul di N4.",
       "Benar! Bentuk syarat baku yang tepat adalah 来[き]ます → 来[く]れば (kureba) dan いい → よければ.",
@@ -3897,7 +3897,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 3,
     "explain": "楽[らく]［な］ adalah KS-な, bukan KS-い. Maka pola 「～ば ～ほど」 wajib berbentuk 「楽[らく]なら 楽[らく]なほど」 (memakai なら di depan dan な sebelum ほど).",
-    "quickAnswer": "楽 (KS-な) dalam ～ば ～ほど wajib 「楽なら 楽なほど」.",
+    "quickAnswer": "楽[らく] (KS-な) dalam ～ば ～ほど wajib 「楽[らく]なら 楽[らく]なほど」.",
     "optionExplains": [
       "楽[らく]ければ 楽[らく]いほど salah mengira 楽[らく] sebagai kata sifat-い.",
       "楽[らく]なら 楽[らく]ほど salah karena menghilangkan partikel な wajib di depan ほど.",
@@ -3937,7 +3937,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 0,
     "explain": "「あした 大阪[おおさか]へ 行[い]くなら」 berarti 'kalau memang rencananya pergi ke Osaka besok... (saran saya naik bus malam)'. Berbeda dengan 「行[い]けば」 yang bermakna 'kalau pergi, akibatnya terjadi...'.",
-    "quickAnswer": "「行くなら」 menerima rencana/topik lawan bicara ('kalau memang mau pergi') lalu beri saran.",
+    "quickAnswer": "「行[い]くなら」 menerima rencana/topik lawan bicara ('kalau memang mau pergi') lalu beri saran.",
     "optionExplains": [
       "Benar! 「～なら」 dipakai untuk merespons rencana/niat lawan bicara ('jika memang rencananya pergi ke Osaka') lalu memberi saran bus malam.",
       "Salah: 行[い]きます tetap punya bentuk bersyarat 行[い]けば, hanya saja nuansa syaratnya berbeda.",
@@ -3977,7 +3977,7 @@ window.MNN_N4_BANK[35] = [
     ],
     "answer": 1,
     "explain": "Untuk bertanya 'melakukan apa' memakai 「何[なに]を すれば いいですか」 (memakai を), sedangkan 'bagaimana cara melakukannya' memakai 「どう すれば いいですか」 (tanpa を).",
-    "quickAnswer": "「何を すれば いいですか」 ('melakukan apa?') vs 「どう すれば いいですか」 ('bagaimana?').",
+    "quickAnswer": "「何[なに]を すれば いいですか」 ('melakukan apa?') vs 「どう すれば いいですか」 ('bagaimana?').",
     "optionExplains": [
       "どうを すれば salah karena どう ('bagaimana') adalah kata keterangan yang tidak pernah memakai partikel を.",
       "Benar! 「何[なに]を すれば いいですか」 memakai を dengan tepat untuk menanyakan tindakan apa yang harus dilakukan.",

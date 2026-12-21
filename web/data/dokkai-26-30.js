@@ -34,9 +34,9 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 0,
         quickAnswer: "Jawabannya A karena penulis mengirim email untuk meminta Guru Yamada mengajarinya bagian yang belum dipahami sebelum ujian besok.",
-        explain: "Penulis meminta guru mengajari bagian yang tidak dimengerti (「教えて いただけませんか」).",
+        explain: "Penulis meminta guru mengajari bagian yang tidak dimengerti (「教[おし]えて いただけませんか」).",
         optionExplains: [
-          "Benar (A): Di kalimat ke-5 penulis meminta dengan 「わからない ところを 教えて いただけませんか」 (bolehkah Anda mengajari bagian yang tidak saya mengerti).",
+          "Benar (A): Di kalimat ke-5 penulis meminta dengan 「わからない ところを 教[おし]えて いただけませんか」 (bolehkah Anda mengajari bagian yang tidak saya mengerti).",
           "Salah (B): Tidak ada undangan atau pembicaraan tentang pesta di dalam email.",
           "Salah (C): Penulis tidak meminta izin tidak ikut ujian, melainkan ingin mempersiapkan diri menghadapi ujian besok.",
           "Salah (D): Demam terjadi kemarin sehingga penulis tidak bisa belajar, bukan untuk menanyakan obat demam kepada guru."
@@ -50,10 +50,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
         optionsId: ["Kemarin", "Besok", "Hari ini pukul 3", "Minggu depan"],
         answer: 1,
         quickAnswer: "Jawabannya B karena di kalimat ke-3 penulis menyebutkan bahwa ujian bahasa Jepang akan diadakan besok (あした).",
-        explain: "Kalimat 3: 「あした 日本語の テストが あるんです」.",
+        explain: "Kalimat 3: 「あした 日本語[にほんご]の テストが あるんです」.",
         optionExplains: [
           "Salah (A): Kemarin adalah waktu ketika penulis mengalami demam sehingga tidak bisa belajar, bukan waktu ujian.",
-          "Benar (B): Kalimat ke-3 secara jelas menyatakan 「あした 日本語の テストが あるんです」 (besok ada ujian bahasa Jepang).",
+          "Benar (B): Kalimat ke-3 secara jelas menyatakan 「あした 日本語[にほんご]の テストが あるんです」 (besok ada ujian bahasa Jepang).",
           "Salah (C): Pukul 3 hari ini adalah batas waktu penulis berada di sekolah, bukan jadwal ujian.",
           "Salah (D): Teks tidak menyebut minggu depan; ujian berlangsung besok."
         ]
@@ -61,7 +61,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d26_3",
         prompt: "「どこから 勉強[べんきょう]したら いいですか」は どんな 意味[いみ]ですか。",
-        promptId: "Apa arti 「どこから 勉強したら いいですか」?",
+        promptId: "Apa arti 「どこから 勉強[べんきょう]したら いいですか」?",
         options: [
           "どこで 勉強[べんきょう]しても いいです",
           "どこから 勉強[べんきょう]しては いけません",
@@ -102,12 +102,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 3,
         quickAnswer: "Jawabannya D karena kalimat ke-4 menjelaskan bahwa kemarin penulis mengalami demam sehingga tidak bisa belajar.",
-        explain: "Kalimat 4: 「きのう 熱が あって、勉強できなかったんです」.",
+        explain: "Kalimat 4: 「きのう 熱[あつ]が あって、勉強[べんきょう]できなかったんです」.",
         optionExplains: [
           "Salah (A): Sebaliknya, penulis justru menyatakan bahwa besok ada ujian bahasa Jepang.",
           "Salah (B): Teks tidak menyebutkan sekolah libur, dan hari ini pun penulis ada di sekolah sampai pukul 3.",
           "Salah (C): Tidak ada keterangan bahwa guru tidak ada; penulis justru menghubungi guru untuk meminta bantuan.",
-          "Benar (D): Kalimat ke-4 menyatakan 「きのう 熱が あって、勉強できなかったんです」 (kemarin saya demam, jadi tidak bisa belajar)."
+          "Benar (D): Kalimat ke-4 menyatakan 「きのう 熱[あつ]が あって、勉強[べんきょう]できなかったんです」 (kemarin saya demam, jadi tidak bisa belajar)."
         ]
       }
     ],
@@ -145,7 +145,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 1,
             quickAnswer: "Jawabannya B karena pembicara sedang membuat materi rapat minggu depan tetapi komputernya tiba-tiba tidak berfungsi sejak kemarin.",
-            explain: "Kalimat 2–3 menjelaskan masalahnya: 「資料を 作って いるんです。でも、パソコンが 急に 動かなく なったんです。」",
+            explain: "Kalimat 2–3 menjelaskan masalahnya: 「資料[しりょう]を 作[つく]って いるんです。でも、パソコンが 急[いそ]に 動[うご]かなく なったんです。」",
             optionExplains: [
               "Salah (A): Pembicara tidak ingin absen rapat, melainkan menyiapkan materi untuk rapat minggu depan.",
               "Benar (B): Di kalimat 2 dan 3 disebutkan ia sedang membuat materi rapat, lalu komputernya mendadak mati/tidak berfungsi.",
@@ -170,19 +170,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Memperkenalkan orang yang paham tentang komputer"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena pada kalimat ke-5 ia memohon 「詳しい 人を 紹介して いただけませんか」 (bolehkah memperkenalkan orang yang paham).",
+            quickAnswer: "Jawabannya D karena pada kalimat ke-5 ia memohon 「詳[くわ]しい 人[ひと]を 紹介[しょうかい]して いただけませんか」 (bolehkah memperkenalkan orang yang paham).",
             explain: "Kalimat 5 menggunakan pola sopan 「～て いただけませんか」 untuk meminta diperkenalkan kepada orang yang mengerti masalahnya.",
             optionExplains: [
               "Salah (A): Pembicara tidak meminta Sato membuatkan materinya.",
               "Salah (B): Pukul 2 siang adalah batas waktu mencetak materi, bukan jadwal rapatnya.",
               "Salah (C): Tidak ada permintaan membelikan komputer.",
-              "Benar (D): Kalimat 5 berbunyi 「詳しい 人を 紹介して いただけませんか」."
+              "Benar (D): Kalimat 5 berbunyi 「詳[くわ]しい 人[ひと]を 紹介[しょうかい]して いただけませんか」."
             ]
           },
           {
             id: "d26_s2_3",
             prompt: "「どうやって 直[なお]したら いいですか」は どんな 意味[いみ]ですか。",
-            promptId: "Apa arti 「どうやって 直したら いいですか」?",
+            promptId: "Apa arti 「どうやって 直[なお]したら いいですか」?",
             options: [
               "どんな 方法[ほうほう]で 直[なお]すのが いいか、アドバイスを 聞[き]いて います",
               "自分[じぶん]で 直[なお]しては いけないと 言[い]って います",
@@ -222,7 +222,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Sampai besok pagi"
             ],
             answer: 2,
-            quickAnswer: "Jawabannya C karena di kalimat terakhir disebutkan 「午後 2時までに 印刷しなければ ならないんです」.",
+            quickAnswer: "Jawabannya C karena di kalimat terakhir disebutkan 「午後[ごご] 2時[じ]までに 印刷[いんさつ]しなければ ならないんです」.",
             explain: "Kalimat 7 menyatakan tenggat mencetak adalah pukul 2 siang hari ini.",
             optionExplains: [
               "Salah (A): Minggu depan adalah jadwal rapatnya, bukan batas waktu mencetak.",
@@ -266,11 +266,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 2,
             quickAnswer: "Jawabannya C karena kalimat ke-2 menjelaskan alasan dengan 「～んです」: sejak pagi giginya sangat sakit.",
-            explain: "Kalimat 2: 「じつは、朝から 歯が とても 痛いんです。」",
+            explain: "Kalimat 2: 「じつは、朝[あさ]から 歯[は]が とても 痛[いた]いんです。」",
             optionExplains: [
               "Salah (A): Datang ke kota ini bulan lalu adalah alasan tidak tahu dokter gigi, bukan alasan izin hari ini.",
               "Salah (B): Balai kota hanya disebut sebagai patokan lokasi salah satu rumah sakit.",
-              "Benar (C): Kalimat 2 menjelaskan alasannya: 「朝から 歯が とても 痛いんです」.",
+              "Benar (C): Kalimat 2 menjelaskan alasannya: 「朝[あさ]から 歯[は]が とても 痛[いた]いんです」.",
               "Salah (D): Ia justru tidak bisa makan siang karena sakit gigi, bukan pergi membeli makan siang."
             ]
           },
@@ -291,8 +291,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Karena kantor sibuk setiap hari"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena di kalimat ke-4 disebutkan ia baru datang ke kota ini bulan lalu (先月 この 町に 来たので).",
-            explain: "Kalimat 4: 「先月 この 町に 来たので、いい 歯医者を よく 知らないんです。」",
+            quickAnswer: "Jawabannya A karena di kalimat ke-4 disebutkan ia baru datang ke kota ini bulan lalu (先月[せんげつ] この 町[まち]に 来[き]たので).",
+            explain: "Kalimat 4: 「先月[せんげつ] この 町[まち]に 来[き]たので、いい 歯医者[はいしゃ]を よく 知[し]らないんです。」",
             optionExplains: [
               "Benar (A): Kalimat 4 menyatakan alasannya karena baru datang ke kota ini bulan lalu.",
               "Salah (B): Teks tidak menyatakan bahwa giginya tidak pernah sakit sebelumnya.",
@@ -317,8 +317,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Peta menuju rumah sakit"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena kalimat ke-6 memohon 「地図を 書いて いただけませんか」 sebab ia tidak tahu jalan ke rumah sakit.",
-            explain: "Kalimat 6: 「病院への 道が わからないので、地図を 書いて いただけませんか。」",
+            quickAnswer: "Jawabannya D karena kalimat ke-6 memohon 「地図[ちず]を 書[か]いて いただけませんか」 sebab ia tidak tahu jalan ke rumah sakit.",
+            explain: "Kalimat 6: 「病院[びょういん]への 道[みち]が わからないので、地図[ちず]を 書[か]いて いただけませんか。」",
             optionExplains: [
               "Salah (A): Ia menanyakan pilihan antara dua rumah sakit, lalu meminta digambarkan peta.",
               "Salah (B): Tidak ada penyebutan surat izin tertulis di teks.",
@@ -343,7 +343,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Orang ini sudah memesan jadwal di rumah sakit depan stasiun."
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena kalimat terakhir menegaskan 「あしたは 朝から 会社へ 来ます」 (besok akan datang ke kantor sejak pagi).",
+            quickAnswer: "Jawabannya B karena kalimat terakhir menegaskan 「あしたは 朝[あさ]から 会社[かいしゃ]へ 来[き]ます」 (besok akan datang ke kantor sejak pagi).",
             explain: "Kalimat 7 menegaskan rencana masuk kerja seperti biasa besok pagi.",
             optionExplains: [
               "Salah (A): Jebakan kontras—kalimat 3 menyatakan ia tidak bisa makan siang karena sakit gigi.",
@@ -413,11 +413,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Suara mobil"
         ],
         answer: 1,
-        quickAnswer: "Jawabannya B karena kalimat ke-3 menyebutkan bahwa saat jendela dibuka pada pagi hari, terdengar suara burung (鳥の 声).",
-        explain: "Kalimat 3: 「鳥の 声が 聞こえます」.",
+        quickAnswer: "Jawabannya B karena kalimat ke-3 menyebutkan bahwa saat jendela dibuka pada pagi hari, terdengar suara burung (鳥[とり]の 声[こえ]).",
+        explain: "Kalimat 3: 「鳥[とり]の 声[こえ]が 聞[き]こえます」.",
         optionExplains: [
           "Salah (A): Teks menyebut stasiun dan toko di depannya, tetapi tidak menyebut suara kereta yang terdengar dari kamar.",
-          "Benar (B): Kalimat ke-3 secara langsung berbunyi 「朝、窓を 開けると、鳥の 声が 聞こえます」 (pagi hari kalau jendela dibuka, terdengar suara burung).",
+          "Benar (B): Kalimat ke-3 secara langsung berbunyi 「朝[あさ]、窓[まど]を 開[ひら]けると、鳥[とり]の 声[こえ]が 聞[き]こえます」 (pagi hari kalau jendela dibuka, terdengar suara burung).",
           "Salah (C): Tidak ada penyebutan suara anak-anak dalam bacaan.",
           "Salah (D): Teks tidak membahas suara mobil maupun lalu lintas."
         ]
@@ -425,7 +425,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d27_3",
         prompt: "「泳[およ]げません」は どんな 意味[いみ]ですか。",
-        promptId: "Apa arti 「泳げません」?",
+        promptId: "Apa arti 「泳[およ]げません」?",
         options: [
           "泳[およ]いでは いけません",
           "泳[およ]ぎたく ありません",
@@ -439,12 +439,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Tidak perlu berenang"
         ],
         answer: 2,
-        quickAnswer: "Jawabannya C karena 「泳げません」 adalah bentuk potensial negatif dari 泳ぐ yang setara dengan 「泳ぐ ことが できません」 (tidak bisa berenang).",
-        explain: "「泳げません」 adalah bentuk potensial negatif: tidak bisa berenang.",
+        quickAnswer: "Jawabannya C karena 「泳[およ]げません」 adalah bentuk potensial negatif dari 泳[およ]ぐ yang setara dengan 「泳[およ]ぐ ことが できません」 (tidak bisa berenang).",
+        explain: "「泳[およ]げません」 adalah bentuk potensial negatif: tidak bisa berenang.",
         optionExplains: [
           "Salah (A): 「～ては いけません」 berarti larangan (tidak boleh), bukan ketidakmampuan.",
           "Salah (B): 「～たく ありません」 menyatakan ketidakinginan, padahal penulis mengatakan suka air.",
-          "Benar (C): Bentuk potensial negatif 「泳げません」 berarti tidak bisa berenang, sama maknanya dengan 「泳ぐ ことが できません」.",
+          "Benar (C): Bentuk potensial negatif 「泳[およ]げません」 berarti tidak bisa berenang, sama maknanya dengan 「泳[およ]ぐ ことが できません」.",
           "Salah (D): 「～なくても いいです」 berarti tidak wajib/tidak perlu, bukan arti dari bentuk potensial."
         ]
       },
@@ -465,12 +465,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena bisa mendaki gunung"
         ],
         answer: 2,
-        quickAnswer: "Jawabannya C karena di kalimat terakhir penulis menegaskan bahwa kota ini sangat praktis (便利) sehingga ia jadi menyukainya.",
-        explain: "Kalimat terakhir: 「とても 便利なので、この 町が 好きに なりました」.",
+        quickAnswer: "Jawabannya C karena di kalimat terakhir penulis menegaskan bahwa kota ini sangat praktis (便利[べんり]) sehingga ia jadi menyukainya.",
+        explain: "Kalimat terakhir: 「とても 便利[べんり]なので、この 町[まち]が 好[す]きに なりました」.",
         optionExplains: [
           "Salah (A): Penulis hanya menyebut kolam renangnya dekat dan murah, tidak mengatakan ukurannya sangat besar.",
           "Salah (B): Teks tidak menyebutkan tentang teman-teman penulis di kota baru ini.",
-          "Benar (C): Kalimat penutup menyatakan 「とても 便利なので、この 町が 好きに なりました」 (karena sangat praktis, saya jadi suka kota ini).",
+          "Benar (C): Kalimat penutup menyatakan 「とても 便利[べんり]なので、この 町[まち]が 好[す]きに なりました」 (karena sangat praktis, saya jadi suka kota ini).",
           "Salah (D): Penulis hanya bisa melihat gunung besar dari kamarnya, bukan karena bisa mendaki gunung."
         ]
       }
@@ -508,8 +508,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Gunung tinggi dan taman"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena kalimat ke-2 menyebutkan dari jendela lantai 6 terlihat sungai besar dan jembatan (大きい 川と 橋が 見えます).",
-            explain: "Kalimat 2: 「窓から 大きい 川と 橋が 見えます。」",
+            quickAnswer: "Jawabannya A karena kalimat ke-2 menyebutkan dari jendela lantai 6 terlihat sungai besar dan jembatan (大[おお]きい 川[かわ]と 橋[はし]が 見[み]えます).",
+            explain: "Kalimat 2: 「窓[まど]から 大[おお]きい 川[かわ]と 橋[はし]が 見[み]えます。」",
             optionExplains: [
               "Benar (A): Kalimat ke-2 secara langsung menyebut pemandangan sungai besar dan jembatan.",
               "Salah (B): Stasiun disebut berjarak 5 menit jalan kaki dan suara kereta hampir tidak terdengar, bukan terlihat dari jendela.",
@@ -534,10 +534,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Mendengarkan suara kereta setiap hari"
             ],
             answer: 2,
-            quickAnswer: "Jawabannya C karena kalimat ke-4 menyatakan di apartemen ini bisa membuang sampah selama 24 jam (24時間 ごみを 出す ことが できます).",
-            explain: "Kalimat 4: 「この マンションでは、24時間 ごみを 出す ことが できます。」",
+            quickAnswer: "Jawabannya C karena kalimat ke-4 menyatakan di apartemen ini bisa membuang sampah selama 24 jam (24時間[じかん] ごみを 出[だ]す ことが できます).",
+            explain: "Kalimat 4: 「この マンションでは、24時間[じかん] ごみを 出[だ]す ことが できます。」",
             optionExplains: [
-              "Salah (A): Sepeda hanya bisa diletakkan 1 unit saja (1台しか 置けません), bukan 3 unit.",
+              "Salah (A): Sepeda hanya bisa diletakkan 1 unit saja (1台[だい]しか 置[お]けません), bukan 3 unit.",
               "Salah (B): Supermarket tutup atau melayani sampai jam 10 malam, bukan jam 12 malam.",
               "Benar (C): Kalimat 4 menyatakan penghuni dapat membuang sampah kapan saja selama 24 jam.",
               "Salah (D): Malam hari sangat tenang dan suara kereta hampir tidak terdengar."
@@ -546,7 +546,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           {
             id: "d27_s2_3",
             prompt: "「料理[りょうり]は カレーしか 作[つく]れません」は どんな 意味[いみ]ですか。",
-            promptId: "Apa arti 「料理は カレーしか 作れません」?",
+            promptId: "Apa arti 「料理[りょうり]は カレーしか 作[つく]れません」?",
             options: [
               "カレーも ほかの 料理[りょうり]も 全部[ぜんぶ] 作[つく]れます",
               "カレーだけ 作[つく]る ことが できて、ほかは 作[つく]れません",
@@ -564,7 +564,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             explain: "Pola 「～しか ～ません」 selalu berpasangan dengan bentuk negatif dan bermakna 'hanya ... saja'.",
             optionExplains: [
               "Salah (A): Penulis baru bisa membuat kari saja, belum bisa membuat masakan lainnya.",
-              "Benar (B): 「カレーしか 作れません」 berarti hanya bisa membuat kari dan belum bisa masakan lain.",
+              "Benar (B): 「カレーしか 作[つく]れません」 berarti hanya bisa membuat kari dan belum bisa masakan lain.",
               "Salah (C): Maknanya justru bisa membuat kari (hanya kari), bukan tidak bisa membuat kari.",
               "Salah (D): Ini bentuk potensial (kemampuan), bukan ungkapan ketidakinginan."
             ]
@@ -587,11 +587,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 3,
             quickAnswer: "Jawabannya D karena kalimat ke-5 menyebut hanya bisa menaruh 1 sepeda, dan kalimat ke-6 menyebut di supermarket terdekat bisa belanja sayur hingga jam 10 malam.",
-            explain: "Gabungan informasi kalimat 5 (自転車は 1台しか 置けません) dan kalimat 6 (夜 10時まで 買えます).",
+            explain: "Gabungan informasi kalimat 5 (自転車[じてんしゃ]は 1台[だい]しか 置[お]けません) dan kalimat 6 (夜[よる] 10時[じ]まで 買[か]えます).",
             optionExplains: [
-              "Salah (A): Sepeda terbatas 1 unit saja, dan supermarketnya dekat (近くの スーパー).",
-              "Salah (B): Bukan jam 10 pagi, melainkan jam 10 malam (夜 10時).",
-              "Salah (C): Jarak dari stasiun adalah 5 menit berjalan kaki (歩いて 5分), bukan naik bus.",
+              "Salah (A): Sepeda terbatas 1 unit saja, dan supermarketnya dekat (近[ちか]くの スーパー).",
+              "Salah (B): Bukan jam 10 pagi, melainkan jam 10 malam (夜[よる] 10時[じ]).",
+              "Salah (C): Jarak dari stasiun adalah 5 menit berjalan kaki (歩[ある]いて 5分[ふん]), bukan naik bus.",
               "Benar (D): Sesuai tepat dengan isi kalimat ke-5 dan ke-6."
             ]
           }
@@ -630,13 +630,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Bisa menghafal sekitar 1.000 huruf"
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena kalimat ke-2 menyatakan 「漢字は まだ 100字しか 覚えられません」 (baru bisa menghafal 100 kanji saja).",
-            explain: "Pola 「100字しか 覚えられません」 berarti hanya bisa menghafal 100 huruf kanji.",
+            quickAnswer: "Jawabannya B karena kalimat ke-2 menyatakan 「漢字[かんじ]は まだ 100字[じ]しか 覚[さ]えられません」 (baru bisa menghafal 100 kanji saja).",
+            explain: "Pola 「100字[じ]しか 覚[さ]えられません」 berarti hanya bisa menghafal 100 huruf kanji.",
             optionExplains: [
               "Salah (A): Yang bisa dibaca semua adalah hiragana dan katakana, bukan kanji.",
-              "Benar (B): Kalimat 2 menyebut 「漢字は まだ 100字しか 覚えられません」.",
+              "Benar (B): Kalimat 2 menyebut 「漢字[かんじ]は まだ 100字[じ]しか 覚[さ]えられません」.",
               "Salah (C): Tidak nol; ia sudah bisa menghafal 100 huruf kanji.",
-              "Salah (D): Angkanya adalah 100字, bukan 1.000字."
+              "Salah (D): Angkanya adalah 100字[じ], bukan 1.000字[じ]."
             ]
           },
           {
@@ -657,10 +657,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 3,
             quickAnswer: "Jawabannya D karena kalimat 6 menyebut pohon sakura terlihat indah dan kalimat 7 menyebut suara piano terdengar dari ruang sebelah tanpa mengganggu pelajaran.",
-            explain: "Kalimat 6 memakai 「見えます」 dan kalimat 7 memakai 「聞こえます」.",
+            explain: "Kalimat 6 memakai 「見[み]えます」 dan kalimat 7 memakai 「聞[き]こえます」.",
             optionExplains: [
               "Salah (A): Pohon sakura justru terlihat dengan indah dari lantai 2.",
-              "Salah (B): Kalimat 7 menegaskan bahwa suara piano tidak menjadi masalah bagi kelas (問題 ありません).",
+              "Salah (B): Kalimat 7 menegaskan bahwa suara piano tidak menjadi masalah bagi kelas (問題[もんだい] ありません).",
               "Salah (C): TV disebut terkait kemampuan mendengar berita/acara Jepang, bukan di kelas.",
               "Benar (D): Menggabungkan kalimat 6 dan 7 dengan tepat."
             ]
@@ -685,7 +685,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             quickAnswer: "Jawabannya C karena kalimat ke-5 menyebut ia mengajar bahasa Indonesia dan kalimat ke-8 menyebut ia bisa memperkenalkan masakan serta lagu Indonesia.",
             explain: "Kalimat 5 & 8: mengajar bahasa Indonesia, memperkenalkan masakan dan lagu (tidak bisa mengajar bahasa Inggris).",
             optionExplains: [
-              "Salah (A): Kalimat 8 jelas menyatakan tidak bisa mengajar bahasa Inggris (英語は 教えられません).",
+              "Salah (A): Kalimat 8 jelas menyatakan tidak bisa mengajar bahasa Inggris (英語[えいご]は 教[おし]えられません).",
               "Salah (B): Suara piano berasal dari ruang sebelah, bukan dimainkan oleh penulis.",
               "Benar (C): Sesuai dengan isi kalimat 5 dan 8.",
               "Salah (D): Penulis sendiri mengatakan acara TV Jepang masih terlalu cepat baginya."
@@ -713,8 +713,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
             optionExplains: [
               "Benar (A): Sesuai tepat dengan kalimat 2 dan 3.",
               "Salah (B): TV Jepang masih terlalu cepat sehingga belum terlalu dipahami.",
-              "Salah (C): Sudah 1 tahun (1年), bukan 1 bulan.",
-              "Salah (D): Ruang kelas berada di lantai 2 (2階), bukan lantai 1."
+              "Salah (C): Sudah 1 tahun (1年[ねん]), bukan 1 bulan.",
+              "Salah (D): Ruang kelas berada di lantai 2 (2階[かい]), bukan lantai 1."
             ]
           }
         ]
@@ -756,9 +756,9 @@ Object.assign(window.MNN_N4_DOKKAI, {
         explain: "Teks menggambarkan kakak yang sibuk tetapi rajin dan disukai banyak orang.",
         optionExplains: [
           "Benar (A): Bacaan menceritakan kakak yang sibuk bekerja paruh waktu sambil belajar, pandai memasak, baik hati, dan dihormati penulis.",
-          "Salah (B): Tokohnya adalah kakak yang berstatus mahasiswa (bukan guru), dan ia justru pandai memasak (料理も 上手).",
+          "Salah (B): Tokohnya adalah kakak yang berstatus mahasiswa (bukan guru), dan ia justru pandai memasak (料理[りょうり]も 上手[じょうず]).",
           "Salah (C): Bertentangan dengan kalimat ke-5 yang menyebut ia tidak bisa beristirahat dengan santai di rumah karena sibuk.",
-          "Salah (D): Bertentangan dengan kalimat ke-4 yang menyatakan bahwa temannya juga banyak (友達も 多いです)."
+          "Salah (D): Bertentangan dengan kalimat ke-4 yang menyatakan bahwa temannya juga banyak (友達[ともだち]も 多[おお]いです)."
         ]
       },
       {
@@ -778,11 +778,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Berjalan-jalan"
         ],
         answer: 1,
-        quickAnswer: "Jawabannya B karena kalimat ke-2 menyatakan kakak membaca koran (新聞を 読みます) setiap hari sambil sarapan.",
-        explain: "Kalimat 2: 「朝ごはんを 食べながら 新聞を 読みます」.",
+        quickAnswer: "Jawabannya B karena kalimat ke-2 menyatakan kakak membaca koran (新聞[しんぶん]を 読[よ]みます) setiap hari sambil sarapan.",
+        explain: "Kalimat 2: 「朝[あさ]ごはんを 食[た]べながら 新聞[しんぶん]を 読[よ]みます」.",
         optionExplains: [
           "Salah (A): Mendengarkan musik dilakukan sambil berjalan-jalan pada akhir pekan, bukan saat sarapan.",
-          "Benar (B): Kalimat ke-2 berbunyi 「毎日、朝ごはんを 食べながら 新聞を 読みます」 (setiap hari ia membaca koran sambil sarapan).",
+          "Benar (B): Kalimat ke-2 berbunyi 「毎日[まいにち]、朝[あさ]ごはんを 食[た]べながら 新聞[しんぶん]を 読[よ]みます」 (setiap hari ia membaca koran sambil sarapan).",
           "Salah (C): Belajar dilakukan pada malam hari sambil bekerja paruh waktu, bukan sambil sarapan.",
           "Salah (D): Berjalan-jalan dilakukan pada akhir pekan sambil mendengarkan musik."
         ]
@@ -790,7 +790,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d28_3",
         prompt: "「働[はたら]きながら 勉強[べんきょう]して います」の 意味[いみ]は どれですか。",
-        promptId: "Mana arti 「働きながら 勉強して います」?",
+        promptId: "Mana arti 「働[はたら]きながら 勉強[べんきょう]して います」?",
         options: [
           "働[はたら]いた あとで 勉強[べんきょう]します",
           "働[はたら]く 前[まえ]に 勉強[べんきょう]します",
@@ -808,7 +808,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         explain: "～ながら menyatakan dua kegiatan dilakukan bersamaan.",
         optionExplains: [
           "Salah (A): 「～た あとで」 menyatakan urutan waktu (setelah bekerja baru belajar), bukan dilakukan bersamaan.",
-          "Salah (B): 「～前に」 berarti belajar dilakukan sebelum bekerja, tidak sesuai dengan makna simultan ～ながら.",
+          "Salah (B): 「～前[まえ]に」 berarti belajar dilakukan sebelum bekerja, tidak sesuai dengan makna simultan ～ながら.",
           "Salah (C): Kakak tidak berhenti belajar; ia tetap mahasiswa yang menjalani kuliah dan kerja paruh waktu sekaligus.",
           "Benar (D): Tata bahasa 「～ながら」 menyatakan dua aktivitas berlangsung secara bersamaan pada periode yang sama."
         ]
@@ -830,10 +830,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena memasak"
         ],
         answer: 0,
-        quickAnswer: "Jawabannya A karena kalimat ke-5 menyatakan secara langsung bahwa kakak tidak bisa beristirahat santai di rumah karena sibuk (忙しいので).",
-        explain: "Kalimat 5: 「忙しいので、家で ゆっくり 休む ことが できません」.",
+        quickAnswer: "Jawabannya A karena kalimat ke-5 menyatakan secara langsung bahwa kakak tidak bisa beristirahat santai di rumah karena sibuk (忙[いそが]しいので).",
+        explain: "Kalimat 5: 「忙[いそが]しいので、家[いえ]で ゆっくり 休[やす]む ことが できません」.",
         optionExplains: [
-          "Benar (A): Kalimat ke-5 menyebutkan 「でも、忙しいので、家で ゆっくり 休む ことが できません」.",
+          "Benar (A): Kalimat ke-5 menyebutkan 「でも、忙[いそが]しいので、家[いえ]で ゆっくり 休[やす]む ことが できません」.",
           "Salah (B): Teks sama sekali tidak membahas luas atau sempitnya rumah.",
           "Salah (C): Tidak ada keterangan bahwa kakak sedang sakit; ia justru aktif kuliah, kerja paruh waktu, dan jalan-jalan.",
           "Salah (D): Meski ia pandai memasak, alasan ia tidak bisa beristirahat santai yang disebut di teks adalah kesibukannya."
@@ -876,7 +876,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             quickAnswer: "Jawabannya C karena kalimat 2 dan 3 merinci berbagai alasan dengan pola 「～し、～し」 dan 「それに」.",
             explain: "Kalimat 2–3 menyebutkan 4 keunggulan kafe: kopi enak, roti murah, pelayan ramah, dan ruangannya luas.",
             optionExplains: [
-              "Salah (A): Kafe justru berada di dekat stasiun (駅の 近く), bukan jauh.",
+              "Salah (A): Kafe justru berada di dekat stasiun (駅[えき]の 近[ちか]く), bukan jauh.",
               "Salah (B): Jam buka kafe tidak disebutkan dalam bacaan.",
               "Benar (C): Merangkum seluruh alasan yang disebut dengan pola 「～し、～し」 di kalimat 2 dan 3.",
               "Salah (D): Penulis membaca novel sendiri di sana, bukan diberi novel gratis oleh kafe."
@@ -899,7 +899,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Membuat roti yang enak"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena kalimat ke-5 menyatakan 「紅茶を 飲みながら、日本語の 小説を 読みます」.",
+            quickAnswer: "Jawabannya A karena kalimat ke-5 menyatakan 「紅茶[こうちゃ]を 飲[の]みながら、日本語[にほんご]の 小説[しょうせつ]を 読[よ]みます」.",
             explain: "Kalimat 5 menggunakan 「～ながら」 untuk menyatakan minum teh dan membaca novel secara bersamaan.",
             optionExplains: [
               "Benar (A): Kalimat 5 secara langsung menyatakan membaca novel bahasa Jepang sambil minum teh.",
@@ -951,7 +951,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Saat membaca buku di dalam stasiun yang ramai"
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena kalimat terakhir berbunyi 「静かな 音楽を 聞きながら 勉強すると、とても 集中できます」.",
+            quickAnswer: "Jawabannya B karena kalimat terakhir berbunyi 「静[しず]かな 音楽[おんがく]を 聞[き]きながら 勉強[べんきょう]すると、とても 集中[しゅうちゅう]できます」.",
             explain: "Kalimat 7 menjelaskan belajar sambil mendengarkan musik tenang membuat penulis sangat fokus.",
             optionExplains: [
               "Salah (A): Tidak ada keterangan berjalan sambil minum kopi.",
@@ -995,10 +995,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Bayaran per jamnya tinggi dan dekat dari rumah"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena kalimat ke-2 menyatakan 「時給も 高いし、家から 近いし、とても 便利です」.",
-            explain: "Jangan tertukar dengan kelebihan kedai makan (昼だけ・まかない無料・店長がやさしい).",
+            quickAnswer: "Jawabannya D karena kalimat ke-2 menyatakan 「時給[じきゅう]も 高[たか]いし、家[いえ]から 近[ちか]いし、とても 便利[べんり]です」.",
+            explain: "Jangan tertukar dengan kelebihan kedai makan (昼[ひる]だけ・まかない無料[むりょう]・店長[てんちょう]がやさしい).",
             optionExplains: [
-              "Salah (A): Bekerja siang hari saja adalah kelebihan kedai makan (食堂), bukan minimarket.",
+              "Salah (A): Bekerja siang hari saja adalah kelebihan kedai makan (食堂[しょくどう]), bukan minimarket.",
               "Salah (B): Jatah makan gratis adalah fasilitas dari kedai makan.",
               "Salah (C): Manajer yang ramah disebutkan untuk kedai makan pada kalimat ke-5.",
               "Benar (D): Kalimat ke-2 dengan tepat menyebutkan bayaran tinggi dan dekat dari rumah."
@@ -1022,7 +1022,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 1,
             quickAnswer: "Jawabannya B karena kalimat ke-3 menyebut banyak pekerjaan malam hari sehingga kuliah keesokan harinya menjadi berat.",
-            explain: "Kalimat 3: 「夜の 仕事が 多いので、次の 日の 授業が 大変です。」",
+            explain: "Kalimat 3: 「夜[よる]の 仕事[しごと]が 多[おお]いので、次[つぎ]の 日[ひ]の 授業[じゅぎょう]が 大変[たいへん]です。」",
             optionExplains: [
               "Salah (A): Berbicara dengan pelanggan justru hal positif yang Lee inginkan di kedai makan agar bahasa Jepangnya lancar.",
               "Benar (B): Alasan persis di kalimat 3 adalah banyaknya shift malam.",
@@ -1047,8 +1047,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Membuka toko masakan sendiri"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena kalimat ke-6 menyatakan 「働きながら 日本人の お客さんと たくさん 話す ことも できます」.",
-            explain: "Kalimat 6 memakai pola 「働きながら」 untuk menjelaskan peluang latihan percakapan bahasa Jepang.",
+            quickAnswer: "Jawabannya A karena kalimat ke-6 menyatakan 「働[はたら]きながら 日本人[にほんじん]の お客[きゃく]さんと たくさん 話[はな]す ことも できます」.",
+            explain: "Kalimat 6 memakai pola 「働[はたら]きながら」 untuk menjelaskan peluang latihan percakapan bahasa Jepang.",
             optionExplains: [
               "Benar (A): Kalimat 6 menyebutkan Lee bisa banyak berbicara dengan pelanggan Jepang sambil bekerja.",
               "Salah (B): Kalimat 7 menyebut Lee ingin tidur nyenyak di malam hari, bukan belajar sampai larut malam.",
@@ -1074,7 +1074,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 2,
             quickAnswer: "Jawabannya C karena kalimat 7–8 menyimpulkan dengan 「～し、～し」 lalu 「それで」: ingin mahir bahasa Jepang dan tidur nyenyak malam hari.",
-            explain: "Kalimat 7: 「日本語が 上手に なりたいし、夜は ゆっくり 寝たいです。」 lalu kalimat 8: 「それで、食堂で 働きたいと 思って います。」",
+            explain: "Kalimat 7: 「日本語[にほんご]が 上手[じょうず]に なりたいし、夜[よる]は ゆっくり 寝[ね]たいです。」 lalu kalimat 8: 「それで、食堂[しょくどう]で 働[はたら]きたいと 思[おも]って います。」",
             optionExplains: [
               "Salah (A): Yang disebut dekat dari rumah adalah minimarket, bukan kedai makan.",
               "Salah (B): Upah kedai makan justru sedikit lebih murah daripada minimarket.",
@@ -1121,8 +1121,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawabannya C karena sepanjang cerita penulis mengalami kejadian yang merepotkan, mulai dari payung tertinggal, toko tutup, hingga kunci tidak ketemu.",
         explain: "Penulis lupa payung, toko tutup, dan kunci hilang: hari yang menyulitkan.",
         optionExplains: [
-          "Salah (A): Hari itu justru diawali kalimat 「大変な ことが ありました」 (kejadian yang merepotkan), bukan hari yang menyenangkan.",
-          "Salah (B): Kalimat ke-2 jelas menyebut kejadian terjadi sepulang kerja (仕事の あとで), sehingga bukan hari libur.",
+          "Salah (A): Hari itu justru diawali kalimat 「大変[たいへん]な ことが ありました」 (kejadian yang merepotkan), bukan hari yang menyenangkan.",
+          "Salah (B): Kalimat ke-2 jelas menyebut kejadian terjadi sepulang kerja (仕事[しごと]の あとで), sehingga bukan hari libur.",
           "Benar (C): Penulis mengalami berbagai masalah berturut-turut: lupa payung di kereta, toko stasiun sudah tutup, dan kunci rumah tidak ditemukan.",
           "Salah (D): Tidak ada teman yang ditemui; orang yang sudah di rumah di akhir cerita adalah adik perempuannya."
         ]
@@ -1144,11 +1144,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Adik perempuan sedang menunggu"
         ],
         answer: 1,
-        quickAnswer: "Jawabannya B karena kalimat ke-3 menyebut saat penulis kembali ke stasiun, pintu toko sudah dalam keadaan tertutup (閉まって いました).",
-        explain: "Kalimat 3: 「店の ドアが 閉まって いました」.",
+        quickAnswer: "Jawabannya B karena kalimat ke-3 menyebut saat penulis kembali ke stasiun, pintu toko sudah dalam keadaan tertutup (閉[と]まって いました).",
+        explain: "Kalimat 3: 「店[みせ]の ドアが 閉[と]まって いました」.",
         optionExplains: [
           "Salah (A): Yang terbuka adalah pintu rumah di akhir cerita, bukan pintu toko di stasiun.",
-          "Benar (B): Kalimat ke-3 menyatakan 「駅に 戻ると、もう 店の ドアが 閉まって いました」 (pintu toko sudah tertutup).",
+          "Benar (B): Kalimat ke-3 menyatakan 「駅[えき]に 戻[もど]ると、もう 店[みせ]の ドアが 閉[と]まって いました」 (pintu toko sudah tertutup).",
           "Salah (C): Tidak ada informasi tentang kereta berhenti; penulis hanya tertinggal payung setelah naik kereta.",
           "Salah (D): Adik perempuan sudah pulang lebih dulu ke rumah, bukan menunggu di stasiun."
         ]
@@ -1156,7 +1156,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d29_3",
         prompt: "「かさを 忘[わす]れて しまいました」の 意味[いみ]は どれですか。",
-        promptId: "Mana arti 「かさを 忘れて しまいました」?",
+        promptId: "Mana arti 「かさを 忘[わす]れて しまいました」?",
         options: [
           "かさを 忘[わす]れる つもりでした",
           "かさを 忘[わす]れて 残念[ざんねん]でした(うっかり 忘[わす]れました)",
@@ -1197,11 +1197,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 2,
         quickAnswer: "Jawabannya C karena kalimat terakhir menjelaskan bahwa pintu rumah terbuka sebab adik perempuan penulis sudah pulang lebih dulu.",
-        explain: "Kalimat terakhir: 「妹が 先に 帰って いたのです」.",
+        explain: "Kalimat terakhir: 「妹[いもうと]が 先[さき]に 帰[かえ]って いたのです」.",
         optionExplains: [
           "Salah (A): Pintu terbuka bukan karena lupa dikunci, melainkan karena sudah ada anggota keluarga di dalam rumah.",
           "Salah (B): Tidak ada kejadian pencurian di dalam bacaan.",
-          "Benar (C): Kalimat terakhir menyatakan 「妹が 先に 帰って いたのです」 (adik perempuan saya sudah pulang lebih dulu).",
+          "Benar (C): Kalimat terakhir menyatakan 「妹[いもうと]が 先[さき]に 帰[かえ]って いたのです」 (adik perempuan saya sudah pulang lebih dulu).",
           "Salah (D): Ibu tidak disebut dalam cerita; yang sudah berada di rumah adalah adik perempuan."
         ]
       }
@@ -1239,10 +1239,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "AC rusak, dan lampunya menyala"
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena kalimat 2 menyebut AC menyala (ついて いました) dan kalimat 3 menyebut lampu mati (消えて いて).",
-            explain: "Kalimat 2–3 membedakan keadaan intransitif: エアコンが ついて いました, namun 電気は 消えて いました.",
+            quickAnswer: "Jawabannya B karena kalimat 2 menyebut AC menyala (ついて いました) dan kalimat 3 menyebut lampu mati (消[き]えて いて).",
+            explain: "Kalimat 2–3 membedakan keadaan intransitif: エアコンが ついて いました, namun 電気[でんき]は 消[き]えて いました.",
             optionExplains: [
-              "Salah (A): Lampu dalam keadaan mati (消えて いて), tidak menyala.",
+              "Salah (A): Lampu dalam keadaan mati (消[き]えて いて), tidak menyala.",
               "Benar (B): Sesuai tepat dengan kalimat 2 dan 3.",
               "Salah (C): AC justru menyala (ついて いました) seperti ada yang lupa mematikannya.",
               "Salah (D): Yang rusak adalah kabel proyektor, bukan AC."
@@ -1265,8 +1265,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Komputer, gelas, dan lampu"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena di teks disebut gelas pecah (割れて), halaman dokumen sobek (破れて), dan kabel proyektor rusak (壊れて).",
-            explain: "Kalimat 4–6 merinci tiga kerusakan: コップが 割れて, ページが 破れて, ケーブルが 壊れて.",
+            quickAnswer: "Jawabannya A karena di teks disebut gelas pecah (割[わ]れて), halaman dokumen sobek (破[やぶ]れて), dan kabel proyektor rusak (壊[こわ]れて).",
+            explain: "Kalimat 4–6 merinci tiga kerusakan: コップが 割[わ]れて, ページが 破[やぶ]れて, ケーブルが 壊[こわ]れて.",
             optionExplains: [
               "Benar (A): Ketiga benda tersebut disebutkan mengalami kerusakan pada kalimat 4, 5, dan 6.",
               "Salah (B): Tirai hanya tertutup, meja baik-baik saja, dan AC menyala.",
@@ -1277,7 +1277,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           {
             id: "d29_s2_3",
             prompt: "「資料[しりょう]の ページが 破[やぶ]れて しまって」は どんな 気持[きも]ちですか。",
-            promptId: "Perasaan seperti apa yang ditunjukkan 「資料の ページが 破れて しまって」?",
+            promptId: "Perasaan seperti apa yang ditunjukkan 「資料[しりょう]の ページが 破[やぶ]れて しまって」?",
             options: [
               "わざと 破[やぶ]ったので、うれしかったです",
               "とても 便利[べんり]だと 思[おも]いました",
@@ -1292,7 +1292,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 2,
             quickAnswer: "Jawabannya C karena 「～て しまいました」 menyatakan kejadian tidak diinginkan yang membuat terkejut, kecewa, atau repot.",
-            explain: "Bentuk 「～て しまいます」 pada kata kerja intransitif seperti 破れる mengekspresikan hal yang disayangkan telah terjadi.",
+            explain: "Bentuk 「～て しまいます」 pada kata kerja intransitif seperti 破[やぶ]れる mengekspresikan hal yang disayangkan telah terjadi.",
             optionExplains: [
               "Salah (A): Sobeknya dokumen penting bukan hal yang disengaja atau menyenangkan.",
               "Salah (B): Kejadian ini justru menimbulkan kepanikan sebelum rapat.",
@@ -1317,8 +1317,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Segera pergi meminjam kabel baru"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena kalimat terakhir menyatakan penulis segera pergi meminjam kabel baru (すぐに 新しい ケーブルを 借りに 行きました).",
-            explain: "Kalimat 7: 「すぐに 新しい ケーブルを 借りに 行きましたが、とても 慌てて しまいました。」",
+            quickAnswer: "Jawabannya D karena kalimat terakhir menyatakan penulis segera pergi meminjam kabel baru (すぐに 新[あたら]しい ケーブルを 借[か]りに 行[い]きました).",
+            explain: "Kalimat 7: 「すぐに 新[あたら]しい ケーブルを 借[か]りに 行[い]きましたが、とても 慌[あわ]てて しまいました。」",
             optionExplains: [
               "Salah (A): Rapat tidak dibatalkan; penulis langsung mencari kabel pengganti.",
               "Salah (B): Penulis meminjam kabel baru, bukan memperbaikinya sendiri.",
@@ -1361,13 +1361,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Kaca mesin penjual tiket pecah"
             ],
             answer: 2,
-            quickAnswer: "Jawabannya C karena kalimat 2 dan 3 menjelaskan bahwa celana menjadi kotor (汚れて しまいました) dan kerangka payung patah (折れて しまいました).",
-            explain: "Kalimat 2–3: 「ズボンが 汚れて しまいました」 dan 「傘の 骨も 折れて しまいました」.",
+            quickAnswer: "Jawabannya C karena kalimat 2 dan 3 menjelaskan bahwa celana menjadi kotor (汚[よご]れて しまいました) dan kerangka payung patah (折[お]れて しまいました).",
+            explain: "Kalimat 2–3: 「ズボンが 汚[よご]れて しまいました」 dan 「傘[かさ]の 骨[ほね]も 折[お]れて しまいました」.",
             optionExplains: [
               "Salah (A): Tas dan kacamata tidak disebutkan dalam cerita.",
               "Salah (B): Tidak disebut ban sepeda lepas; yang patah adalah kerangka payung di keranjang sepeda.",
               "Benar (C): Sesuai tepat dengan kalimat 2 dan 3.",
-              "Salah (D): Mesin di stasiun rusak (故障), bukan pecah kacanya saat terjatuh di jalan."
+              "Salah (D): Mesin di stasiun rusak (故障[こしょう]), bukan pecah kacanya saat terjatuh di jalan."
             ]
           },
           {
@@ -1387,19 +1387,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Karena sedang rusak"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena kalimat ke-6 menyebutkan 「一番 左の 機械は 故障して いて、使えませんでした」.",
-            explain: "Kalimat 6 menyatakan kondisi mesin dalam keadaan rusak (故障して いて).",
+            quickAnswer: "Jawabannya D karena kalimat ke-6 menyebutkan 「一番[いちばん] 左[ひだり]の 機械[きかい]は 故障[こしょう]して いて、使[つか]えませんでした」.",
+            explain: "Kalimat 6 menyatakan kondisi mesin dalam keadaan rusak (故障[こしょう]して いて).",
             optionExplains: [
               "Salah (A): Teks tidak menyebut tiket habis.",
               "Salah (B): Tidak disebutkan listrik mati.",
               "Salah (C): Orang memang banyak mengantre di depan mesin tiket, tetapi alasan mesin paling kiri tak bisa dipakai adalah rusak.",
-              "Benar (D): Kalimat 6 secara langsung menyebut 「故障して いて」."
+              "Benar (D): Kalimat 6 secara langsung menyebut 「故障[こしょう]して いて」."
             ]
           },
           {
             id: "d29_s3_3",
             prompt: "「電車[でんしゃ]は もう 出[で]て しまいました」の 意味[いみ]は どれですか。",
-            promptId: "Mana arti 「電車は もう 出て しまいました」?",
+            promptId: "Mana arti 「電車[でんしゃ]は もう 出[で]て しまいました」?",
             options: [
               "乗[の]りたかった 電車[でんしゃ]に 乗[の]れなくて、残念[ざんねん]でした",
               "電車[でんしゃ]に 乗[の]る ことが できて、うれしかったです",
@@ -1413,12 +1413,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Kereta tidak beroperasi sepanjang hari ini"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena 「出て しまいました」 menunjukkan kereta sudah telanjur berangkat sehingga penulis ketinggalan kereta tersebut.",
+            quickAnswer: "Jawabannya A karena 「出[で]て しまいました」 menunjukkan kereta sudah telanjur berangkat sehingga penulis ketinggalan kereta tersebut.",
             explain: "Pola 「～て しまいました」 menyatakan aksi sudah selesai terjadi di luar harapan (ketinggalan kereta).",
             optionExplains: [
               "Benar (A): Penulis akhirnya membeli tiket, tetapi kereta yang ingin dinaiki sudah telanjur berangkat.",
               "Salah (B): Justru gagal naik kereta yang diinginkan.",
-              "Salah (C): Bertentangan dengan 「出て しまいました」 (sudah keluar/berangkat).",
+              "Salah (C): Bertentangan dengan 「出[で]て しまいました」 (sudah keluar/berangkat).",
               "Salah (D): Hanya kereta tersebut yang sudah berangkat, bukan seluruh layanan berhenti."
             ]
           },
@@ -1439,12 +1439,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Kembali menyusuri jalan sendiri lalu memungutnya."
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena di kalimat 4 kartu itu jatuh di suatu tempat (どこかで 落として), namun di kalimat 8 ada orang yang mengantarkannya ke stasiun sehingga ditemukan.",
+            quickAnswer: "Jawabannya B karena di kalimat 4 kartu itu jatuh di suatu tempat (どこかで 落[お]として), namun di kalimat 8 ada orang yang mengantarkannya ke stasiun sehingga ditemukan.",
             explain: "Kalimat 4 dan 8 menjelaskan bahwa kartu jatuh di jalan tetapi berakhir ditemukan dengan selamat di stasiun.",
             optionExplains: [
               "Salah (A): Kartu sempat ada di saku lalu terjatuh entah di mana (どこかで), bukan tertinggal di meja rumah.",
               "Benar (B): Sesuai dengan gabungan kalimat 4 dan kalimat terakhir.",
-              "Salah (C): Kartu akhirnya berhasil ditemukan dengan selamat (無事に 見つかりました).",
+              "Salah (C): Kartu akhirnya berhasil ditemukan dengan selamat (無事[ぶじ]に 見[み]つかりました).",
               "Salah (D): Orang lain yang menyerahkannya ke stasiun, bukan penulis yang kembali memungutnya."
             ]
           }
@@ -1489,7 +1489,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         optionExplains: [
           "Benar (A): Teks merinci persiapan perjalanan ke Kyoto seperti memesan hotel, membeli tiket, menyiapkan paspor dan peta, serta membeli baterai kamera.",
           "Salah (B): Kyoto hanya disebut sebagai tujuan wisata minggu depan, tanpa membahas sejarahnya.",
-          "Salah (C): Hotel hanya disebut sudah dipesan (予約して おきました), tidak membahas masakannya.",
+          "Salah (C): Hotel hanya disebut sudah dipesan (予約[よやく]して おきました), tidak membahas masakannya.",
           "Salah (D): Kamera hanya disebut terkait rencana membeli baterainya sebelum berangkat, bukan cara menggunakannya."
         ]
       },
@@ -1510,11 +1510,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Kertas reservasi hotel"
         ],
         answer: 1,
-        quickAnswer: "Jawabannya B karena kalimat ke-4 menyebutkan bahwa paspor dan peta (パスポートと 地図) sudah diletakkan di atas meja.",
-        explain: "Kalimat 4: 「パスポートと 地図が 置いて あります」.",
+        quickAnswer: "Jawabannya B karena kalimat ke-4 menyebutkan bahwa paspor dan peta (パスポートと 地図[ちず]) sudah diletakkan di atas meja.",
+        explain: "Kalimat 4: 「パスポートと 地図[ちず]が 置[お]いて あります」.",
         optionExplains: [
           "Salah (A): Tiket sudah dibeli dan baterai kamera akan dibeli, tetapi tidak disebut diletakkan di atas meja.",
-          "Benar (B): Kalimat ke-4 secara eksplisit menyatakan 「机の 上には、パスポートと 地図が 置いて あります」.",
+          "Benar (B): Kalimat ke-4 secara eksplisit menyatakan 「机[つくえ]の 上[うえ]には、パスポートと 地図[ちず]が 置[お]いて あります」.",
           "Salah (C): Bunga akan disiram dan baterai kamera akan dibeli sebelum berangkat, bukan diletakkan di atas meja.",
           "Salah (D): Teks menyebut hotel sudah dipesan, tetapi tidak menyebut ada kertas reservasi di atas meja."
         ]
@@ -1522,7 +1522,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d30_3",
         prompt: "「切符[きっぷ]も もう 買[か]って あります」の 意味[いみ]は どれですか。",
-        promptId: "Mana arti 「切符も もう 買って あります」?",
+        promptId: "Mana arti 「切符[きっぷ]も もう 買[か]って あります」?",
         options: [
           "切符[きっぷ]は これから 買[か]います",
           "切符[きっぷ]は 買[か]いません",
@@ -1565,7 +1565,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawabannya A karena penulis menyiram bunga terlebih dahulu (～て おきます) sebagai persiapan agar bunga tidak layu saat rumah kosong selama perjalanan.",
         explain: "Inferensi: selama bepergian tidak ada orang di rumah, jadi bunga disiram dulu (～ておきます).",
         optionExplains: [
-          "Benar (A): Pola 「水を やって おきます」 dilakukan sebagai persiapan sebelum bepergian supaya bunga tetap terawat selama tidak ada orang di rumah.",
+          "Benar (A): Pola 「水[みず]を やって おきます」 dilakukan sebagai persiapan sebelum bepergian supaya bunga tetap terawat selama tidak ada orang di rumah.",
           "Salah (B): Jika tidak suka bunga, penulis tidak perlu menyiramnya sebelum pergi.",
           "Salah (C): Tidak ada pernyataan bahwa bunga di rumah akan diberikan kepada teman.",
           "Salah (D): Bunga tetap tinggal di rumah, bukan dibawa menginap ke hotel di Kyoto."
@@ -1605,12 +1605,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Membersihkan kantor"
             ],
             answer: 0,
-            quickAnswer: "Jawabannya A karena restoran sudah dipesan (予約して あります) dan minuman/makanan sudah dipesan sebelumnya (注文して おきました).",
+            quickAnswer: "Jawabannya A karena restoran sudah dipesan (予約[よやく]して あります) dan minuman/makanan sudah dipesan sebelumnya (注文[ちゅうもん]して おきました).",
             explain: "Kalimat 2 dan 4 menunjukkan hal yang sudah selesai dipersiapkan.",
             optionExplains: [
               "Benar (A): Restoran dipesan sejak minggu lalu, dan makanan/minuman sudah dipesan lebih dulu.",
-              "Salah (B): Hadiah kenang-kenangan justru belum dibeli (まだ 買って いません).",
-              "Salah (C): Menata kartu tempat duduk baru merupakan rencana yang akan dilakukan (並べて おく つもりです).",
+              "Salah (B): Hadiah kenang-kenangan justru belum dibeli (まだ 買[か]って いません).",
+              "Salah (C): Menata kartu tempat duduk baru merupakan rencana yang akan dilakukan (並[なら]べて おく つもりです).",
               "Salah (D): Pembersihan kantor tidak disebutkan dalam teks."
             ]
           },
@@ -1631,8 +1631,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Buku catatan direktur"
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena kalimat ke-3 menyebut nama peserta tertulis di whiteboard di dinding (壁の ホワイトボードに 書いて あります).",
-            explain: "Kalimat 3: 「壁の ホワイトボードに 参加者の 名前が 書いて あります。」",
+            quickAnswer: "Jawabannya B karena kalimat ke-3 menyebut nama peserta tertulis di whiteboard di dinding (壁[かべ]の ホワイトボードに 書[か]いて あります).",
+            explain: "Kalimat 3: 「壁[かべ]の ホワイトボードに 参加者[さんかしゃ]の 名前[なまえ]が 書[か]いて あります。」",
             optionExplains: [
               "Salah (A): Kartu tempat duduk disebut di kalimat terakhir terkait rencana menatanya di atas meja.",
               "Benar (B): Kalimat ke-3 secara langsung menyatakan nama peserta tertulis di papan tulis putih di dinding.",
@@ -1657,7 +1657,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Membeli hadiah kenang-kenangan"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena kalimat ke-5 menyatakan 「記念の プレゼントは まだ 買って いません」.",
+            quickAnswer: "Jawabannya D karena kalimat ke-5 menyatakan 「記念[きねん]の プレゼントは まだ 買[か]って いません」.",
             explain: "Kalimat 5 memakai bentuk 「まだ ～て いません」 untuk hal yang belum selesai.",
             optionExplains: [
               "Salah (A): Tempatnya adalah restoran yang sudah dipesan sejak minggu lalu.",
@@ -1669,7 +1669,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           {
             id: "d30_s2_4",
             prompt: "「仕事[しごと]が 終[お]わったら、デパートで 買[か]って おきます」の 意味[いみ]は どれですか。",
-            promptId: "Mana arti 「仕事が 終わったら、デパートで 買って おきます」?",
+            promptId: "Mana arti 「仕事[しごと]が 終[お]わったら、デパートで 買[か]って おきます」?",
             options: [
               "あしたの 歓迎会[かんげいかい]の ために、今日[きょう] 事前[じぜん]に 買[か]います",
               "仕事[しごと]の 後[あと]で、店[みせ]に プレゼントを 置[お]いて 帰[かえ]ります",
@@ -1684,7 +1684,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
             ],
             answer: 0,
             quickAnswer: "Jawabannya A karena pola 「～て おきます」 menyatakan tindakan yang dilakukan sebelumnya sebagai persiapan untuk acara berikutnya.",
-            explain: "「買って おきます」 berarti membeli lebih dulu untuk persiapan acara besok.",
+            explain: "「買[か]って おきます」 berarti membeli lebih dulu untuk persiapan acara besok.",
             optionExplains: [
               "Benar (A): Pola 「～て おきます」 di sini bermakna melakukan persiapan sebelumnya.",
               "Salah (B): 「～て おく」 adalah kata kerja bantu persiapan, bukan arti harfiah meletakkan barang di toko.",
@@ -1727,10 +1727,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Menutup semua jendela di pintu masuk"
             ],
             answer: 1,
-            quickAnswer: "Jawabannya B karena pekerja shift pagi meminta Yamada menempel stiker harga dulu (貼って おいて ください) dan memasang kantong sampah baru (入れて おいて いただけますか).",
+            quickAnswer: "Jawabannya B karena pekerja shift pagi meminta Yamada menempel stiker harga dulu (貼[は]って おいて ください) dan memasang kantong sampah baru (入[い]れて おいて いただけますか).",
             explain: "Majalah sudah ditata, uang sudah dihitung, katalog sudah dikeluarkan, dan sampah sudah dibuang. Yang belum hanya stiker harga dan kantong sampah baru.",
             optionExplains: [
-              "Salah (A): Menata majalah (並べて あります) dan menghitung uang kasir (数えて あります) sudah selesai dilakukan.",
+              "Salah (A): Menata majalah (並[なら]べて あります) dan menghitung uang kasir (数[かぞ]えて あります) sudah selesai dilakukan.",
               "Benar (B): Keduanya adalah tugas yang diminta secara eksplisit kepada Yamada di kalimat 3 dan 8.",
               "Salah (C): Katalog justru dikeluarkan untuk pelanggan dan sampah sudah dibuang sebelumnya.",
               "Salah (D): Jendela diminta dibiarkan sedikit terbuka, bukan ditutup."
@@ -1779,10 +1779,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Karena disiapkan agar pelanggan dapat melihatnya"
             ],
             answer: 3,
-            quickAnswer: "Jawabannya D karena kalimat ke-4 menyatakan 「お客さんの ために、カタログも テーブルに 出して おきました」.",
-            explain: "Katalog dikeluarkan terlebih dahulu (出して おきました) khusus untuk pelanggan (お客さんの ために).",
+            quickAnswer: "Jawabannya D karena kalimat ke-4 menyatakan 「お客[きゃく]さんの ために、カタログも テーブルに 出[だ]して おきました」.",
+            explain: "Katalog dikeluarkan terlebih dahulu (出[だ]して おきました) khusus untuk pelanggan (お客[きゃく]さんの ために).",
             optionExplains: [
-              "Salah (A): Bukan untuk Yamada, melainkan untuk pelanggan (お客さんの ために).",
+              "Salah (A): Bukan untuk Yamada, melainkan untuk pelanggan (お客[きゃく]さんの ために).",
               "Salah (B): Katalog bukan untuk dibuang.",
               "Salah (C): Rak hanya disebut untuk majalah baru, bukan alasan katalog ditaruh di meja.",
               "Benar (D): Disiapkan lebih dulu di meja untuk kepentingan pelanggan."
@@ -1805,13 +1805,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
               "Sekarang sedang banyak pelanggan datang ke toko."
             ],
             answer: 2,
-            quickAnswer: "Jawabannya C karena kalimat ke-6 menyatakan 「レジの お金は 朝 数えて ありますから、大丈夫です」.",
+            quickAnswer: "Jawabannya C karena kalimat ke-6 menyatakan 「レジの お金[かね]は 朝[あさ] 数[かぞ]えて ありますから、大丈夫[だいじょうぶ]です」.",
             explain: "Pilihan A, B, dan D berlawanan dengan isi memo.",
             optionExplains: [
-              "Salah (A): Stiker harga justru belum ditempel (まだ 貼って ありません).",
-              "Salah (B): Sampahnya sudah dibuang (もう 捨てて あります), hanya kantong barunya belum dipasang.",
+              "Salah (A): Stiker harga justru belum ditempel (まだ 貼[は]って ありません).",
+              "Salah (B): Sampahnya sudah dibuang (もう 捨[す]てて あります), hanya kantong barunya belum dipasang.",
               "Benar (C): Sesuai tepat dengan kalimat ke-6.",
-              "Salah (D): Kalimat terakhir menyebut 「お客さんが 来る 前に」 (sebelum pelanggan datang), artinya pelanggan belum berdatangan."
+              "Salah (D): Kalimat terakhir menyebut 「お客[きゃく]さんが 来[く]る 前[まえ]に」 (sebelum pelanggan datang), artinya pelanggan belum berdatangan."
             ]
           }
         ]

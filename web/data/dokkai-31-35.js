@@ -4,7 +4,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
   "31": {
     bab: 31,
     title: "Rencana Setelah Lulus",
-    grammarFocus: "意向形 + と思っています / つもりです / 予定です",
+    grammarFocus: "意向形[いこうけい] + と思[おも]っています / つもりです / 予定[よてい]です",
     passage: [
       { jp: "わたしは 今年[ことし] 大学[だいがく]を 卒業[そつぎょう]します。", id: "Tahun ini saya akan lulus dari universitas." },
       { jp: "卒業[そつぎょう]してから、日本[にほん]の 会社[かいしゃ]で 働[はたら]こうと 思[おも]っています。", id: "Setelah lulus, saya berencana bekerja di perusahaan Jepang." },
@@ -27,13 +27,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Membuka toko"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Setelah lulus, ia berencana bekerja di perusahaan Jepang (kalimat 2: 日本の会社で働こうと思っています).",
-        explain: "Kalimat 2: 日本の会社で働こうと思っています.",
+        quickAnswer: "Jawaban B: Setelah lulus, ia berencana bekerja di perusahaan Jepang (kalimat 2: 日本[にほん]の会社[かいしゃ]で働[はたら]こうと思[おも]っています).",
+        explain: "Kalimat 2: 日本[にほん]の会社[かいしゃ]で働[はたら]こうと思[おも]っています.",
         optionExplains: [
-          "Salah: Pada kalimat 6 ia justru berniat tidak pulang ke negara asal (帰らないつもりです), meski orang tuanya ingin demikian.",
-          "Benar: Kalimat 2 menyatakan 「卒業してから、日本の会社で働こうと思っています」 (setelah lulus berencana bekerja di perusahaan Jepang).",
+          "Salah: Pada kalimat 6 ia justru berniat tidak pulang ke negara asal (帰[かえ]らないつもりです), meski orang tuanya ingin demikian.",
+          "Benar: Kalimat 2 menyatakan 「卒業[そつぎょう]してから、日本[にほん]の会社[かいしゃ]で働[はたら]こうと思[おも]っています」 (setelah lulus berencana bekerja di perusahaan Jepang).",
           "Salah: Ia bukan baru akan masuk universitas, melainkan akan lulus dari universitas tahun ini (kalimat 1).",
-          "Salah: Memiliki toko sendiri adalah impian suatu hari nanti (kalimat 7: いつか自分の店を持ちたい), bukan rencana langsung setelah lulus."
+          "Salah: Memiliki toko sendiri adalah impian suatu hari nanti (kalimat 7: いつか自分[じぶん]の店[みせ]を持[も]ちたい), bukan rencana langsung setelah lulus."
         ]
       },
       {
@@ -48,19 +48,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Tahun depan"
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Ujian perusahaan Jepang dijadwalkan bulan depan (kalimat 4: 来月、日本の会社の試験を受ける予定です).",
-        explain: "Kalimat 4: 来月 ... 試験を受ける予定です.",
+        quickAnswer: "Jawaban C: Ujian perusahaan Jepang dijadwalkan bulan depan (kalimat 4: 来月[らいげつ]、日本[にほん]の会社[かいしゃ]の試験[しけん]を受[う]ける予定[よてい]です).",
+        explain: "Kalimat 4: 来月[らいげつ] ... 試験[しけん]を受[う]ける予定[よてい]です.",
         optionExplains: [
-          "Salah: Tahun ini (今年) adalah waktu ia lulus dari universitas (kalimat 1), bukan jadwal ujian perusahaan.",
-          "Salah: Bulan lalu (先月) tidak disebutkan di dalam bacaan.",
-          "Benar: Kalimat 4 menyatakan 「来月、日本の会社の試験を受ける予定です」 (bulan depan dijadwalkan mengikuti ujian perusahaan Jepang).",
-          "Salah: Tahun depan (来年) tidak disebutkan di dalam bacaan."
+          "Salah: Tahun ini (今年[ことし]) adalah waktu ia lulus dari universitas (kalimat 1), bukan jadwal ujian perusahaan.",
+          "Salah: Bulan lalu (先月[せんげつ]) tidak disebutkan di dalam bacaan.",
+          "Benar: Kalimat 4 menyatakan 「来月[らいげつ]、日本[にほん]の会社[かいしゃ]の試験[しけん]を受[う]ける予定[よてい]です」 (bulan depan dijadwalkan mengikuti ujian perusahaan Jepang).",
+          "Salah: Tahun depan (来年[らいねん]) tidak disebutkan di dalam bacaan."
         ]
       },
       {
         id: "d31_3",
         prompt: "「帰[かえ]らないつもりです」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「帰らないつもりです」?",
+        promptId: "Apa arti 「帰[かえ]らないつもりです」?",
         options: ["帰[かえ]ることが できません", "帰[かえ]らなければ なりません", "帰[かえ]るかもしれません", "帰[かえ]らないと 決[き]めています"],
         optionsId: [
           "Tidak bisa pulang",
@@ -72,10 +72,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban D: Pola 「V-ない + つもりです」 berarti sudah berniat atau memutuskan untuk tidak pulang (kalimat 6).",
         explain: "V-ない + つもりです = berniat tidak melakukan (kalimat 6).",
         optionExplains: [
-          "Salah: 「帰ることができません」 menyatakan ketidakmampuan (tidak bisa pulang), bukan niat pribadi.",
-          "Salah: 「帰らなければなりません」 menyatakan keharusan (harus pulang), berkebalikan maknanya.",
-          "Salah: 「帰るかもしれません」 menyatakan kemungkinan (mungkin pulang), bukan keputusan atau niat.",
-          "Benar: 「帰らないつもりです」 pada kalimat 6 berarti berniat atau memutuskan untuk tidak pulang (帰らないと決めています)."
+          "Salah: 「帰[かえ]ることができません」 menyatakan ketidakmampuan (tidak bisa pulang), bukan niat pribadi.",
+          "Salah: 「帰[かえ]らなければなりません」 menyatakan keharusan (harus pulang), berkebalikan maknanya.",
+          "Salah: 「帰[かえ]るかもしれません」 menyatakan kemungkinan (mungkin pulang), bukan keputusan atau niat.",
+          "Benar: 「帰[かえ]らないつもりです」 pada kalimat 6 berarti berniat atau memutuskan untuk tidak pulang (帰[かえ]らないと決[き]めています)."
         ]
       },
       {
@@ -90,12 +90,12 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Tidak mengikuti ujian"
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Jika tidak lulus ujian, ia berencana melanjutkan belajar bahasa Jepang (kalimat 5: 日本語の勉強を続けようと思っています).",
-        explain: "Kalimat 5: 勉強を続けようと思っています.",
+        quickAnswer: "Jawaban A: Jika tidak lulus ujian, ia berencana melanjutkan belajar bahasa Jepang (kalimat 5: 日本語[にほんご]の勉強[べんきょう]を続[つづ]けようと思[おも]っています).",
+        explain: "Kalimat 5: 勉強[べんきょう]を続[つづ]けようと思[おも]っています.",
         optionExplains: [
-          "Benar: Kalimat 5 menyatakan 「もし合格できなかったら、日本語の勉強を続けようと思っています」.",
-          "Salah: Pada kalimat 6 ia justru berniat tidak pulang ke negara asal (帰らないつもりです).",
-          "Salah: Perusahaannya saja belum ditentukan (kalimat 3: まだ会社は決まっていません), jadi tidak ada perusahaan untuk ditinggalkan.",
+          "Benar: Kalimat 5 menyatakan 「もし合格[ごうかく]できなかったら、日本語[にほんご]の勉強[べんきょう]を続[つづ]けようと思[おも]っています」.",
+          "Salah: Pada kalimat 6 ia justru berniat tidak pulang ke negara asal (帰[かえ]らないつもりです).",
+          "Salah: Perusahaannya saja belum ditentukan (kalimat 3: まだ会社[かいしゃ]は決[き]まっていません), jadi tidak ada perusahaan untuk ditinggalkan.",
           "Salah: Ia sudah dijadwalkan mengikuti ujian perusahaan bulan depan (kalimat 4)."
         ]
       }
@@ -376,7 +376,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
         optionExplains: [
           "Salah: Temannya hanya memberi saran untuk minum obat (kalimat 2), bukan tujuan pergi ke rumah sakit.",
           "Salah: Bacaan tidak menyebutkan tentang menjual obat di rumah sakit.",
-          "Benar: Kalimat 1 menjelaskan ia sakit kepala dan demam sejak kemarin (頭が痛くて、熱もあります), sehingga pergi ke rumah sakit pada kalimat 4.",
+          "Benar: Kalimat 1 menjelaskan ia sakit kepala dan demam sejak kemarin (頭[あたま]が痛[いた]くて、熱[あつ]もあります), sehingga pergi ke rumah sakit pada kalimat 4.",
           "Salah: Rapat penting justru membuatnya ragu meliburkan diri dari kantor (kalimat 3–4), bukan alasan pergi ke rumah sakit."
         ]
       },
@@ -392,10 +392,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Bertemu teman"
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Dokter menyarankan agar hari ini ia tidak memaksakan diri dan tidur lebih awal (kalimat 5: 早く寝たほうがいいです).",
-        explain: "Kalimat 5: 無理をしないで、早く寝たほうがいい.",
+        quickAnswer: "Jawaban A: Dokter menyarankan agar hari ini ia tidak memaksakan diri dan tidur lebih awal (kalimat 5: 早[はや]く寝[ね]たほうがいいです).",
+        explain: "Kalimat 5: 無理[むり]をしないで、早[はや]く寝[ね]たほうがいい.",
         optionExplains: [
-          "Benar: Pada kalimat 5 dokter berkata 「今日は無理をしないで、早く寝たほうがいいです」 (hari ini jangan memaksakan diri, sebaiknya tidur lebih awal).",
+          "Benar: Pada kalimat 5 dokter berkata 「今日[きょう]は無理[むり]をしないで、早[はや]く寝[ね]たほうがいいです」 (hari ini jangan memaksakan diri, sebaiknya tidur lebih awal).",
           "Salah: Dokter tidak menyuruh menghadiri rapat; justru rapatnya mungkin ditunda ke minggu depan (kalimat 7).",
           "Salah: Dokter tidak menganjurkan olahraga, melainkan menyuruh beristirahat dan tidak memaksakan diri.",
           "Salah: Bertemu teman tidak disarankan dokter dalam bacaan."
@@ -404,7 +404,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
       {
         id: "d32_3",
         prompt: "「薬[くすり]を 飲[の]んだほうがいいです」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「薬を飲んだほうがいいです」?",
+        promptId: "Apa arti 「薬[くすり]を飲[の]んだほうがいいです」?",
         options: ["薬[くすり]を 飲[の]むと いいです(おすすめ)", "薬[くすり]を 飲[の]んでは いけません", "薬[くすり]を 飲[の]まなくても いいです", "薬[くすり]を 飲[の]んで います"],
         optionsId: [
           "Sebaiknya minum obat (saran)",
@@ -416,10 +416,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban A: Pola 「V-た + ほうがいいです」 berarti sebaiknya minum obat sebagai saran atau rekomendasi (kalimat 2).",
         explain: "V-た + ほうがいい = sebaiknya melakukan (saran).",
         optionExplains: [
-          "Benar: 「薬を飲んだほうがいいです」 menyatakan saran atau anjuran agar sebaiknya minum obat (薬を飲むといいです).",
-          "Salah: 「飲んではいけません」 menyatakan larangan (tidak boleh minum), berlawanan dengan saran teman.",
-          "Salah: 「飲まなくてもいいです」 berarti tidak perlu atau tidak usah minum obat.",
-          "Salah: 「飲んでいます」 berarti sedang minum obat, bukan ungkapan saran."
+          "Benar: 「薬[くすり]を飲[の]んだほうがいいです」 menyatakan saran atau anjuran agar sebaiknya minum obat (薬[くすり]を飲[の]むといいです).",
+          "Salah: 「飲[の]んではいけません」 menyatakan larangan (tidak boleh minum), berlawanan dengan saran teman.",
+          "Salah: 「飲[の]まなくてもいいです」 berarti tidak perlu atau tidak usah minum obat.",
+          "Salah: 「飲[の]んでいます」 berarti sedang minum obat, bukan ungkapan saran."
         ]
       },
       {
@@ -434,11 +434,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Dokter juga ikut hadir"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Kalimat terakhir menyebutkan bahwa rapat mungkin akan diundur menjadi minggu depan (来週になるかもしれません).",
-        explain: "Kalimat terakhir: 来週になるかもしれません (mungkin).",
+        quickAnswer: "Jawaban B: Kalimat terakhir menyebutkan bahwa rapat mungkin akan diundur menjadi minggu depan (来週[らいしゅう]になるかもしれません).",
+        explain: "Kalimat terakhir: 来週[らいしゅう]になるかもしれません (mungkin).",
         optionExplains: [
           "Salah: Rapat belum selesai karena ia jatuh sakit pada hari rapat.",
-          "Benar: Kalimat 7 menyatakan 「会議は来週になるかもしれません」 yang berarti ada kemungkinan rapat menjadi minggu depan.",
+          "Benar: Kalimat 7 menyatakan 「会議[かいぎ]は来週[らいしゅう]になるかもしれません」 yang berarti ada kemungkinan rapat menjadi minggu depan.",
           "Salah: Tidak disebutkan rapat pasti berlangsung besok; justru kemungkinan menjadi minggu depan.",
           "Salah: Dokter hanya memeriksa di rumah sakit dan tidak ikut menghadiri rapat kantor."
         ]
@@ -636,7 +636,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           {
             id: "d32_s3_3",
             prompt: "「ほかの 病気[びょうき]かもしれません」は どういう 意味[いみ]ですか。",
-            promptId: "Apa arti 「ほかの病気かもしれません」?",
+            promptId: "Apa arti 「ほかの病気[びょうき]かもしれません」?",
             options: [
               "かならず ほかの 病気[びょうき]に なります",
               "ほかの 病気[びょうき]では ありません",
@@ -692,7 +692,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
   "33": {
     bab: 33,
     title: "Peraturan di Pabrik",
-    grammarFocus: "命令形 / 禁止形 / ～と書いてあります / ～という意味です",
+    grammarFocus: "命令形[めいれいけい] / 禁止形[きんしけい] / ～と書[か]いてあります / ～という意味[いみ]です",
     passage: [
       { jp: "アルバイトの 工場[こうじょう]には、いろいろな 注意[ちゅうい]が 貼[は]ってあります。", id: "Di pabrik tempat kerja paruh waktu saya terpampang berbagai peringatan." },
       { jp: "入口[いりぐち]の 紙[かみ]には「止[と]まれ」と 書[か]いてあります。", id: "Di kertas pintu masuk tertulis \"Berhenti!\"" },
@@ -718,8 +718,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban B: Seluruh bacaan menjelaskan berbagai peringatan dan aturan keselamatan kerja di pabrik.",
         explain: "Seluruh bacaan menjelaskan peringatan/aturan di pabrik.",
         optionExplains: [
-          "Salah: Gaji pabrik (給料) sama sekali tidak dibahas dalam teks.",
-          "Benar: Dari kalimat 1 sampai 7, teks membahas peringatan tertulis (止まれ, さわるな) serta aturan dari senior demi keselamatan di pabrik.",
+          "Salah: Gaji pabrik (給料[きゅうりょう]) sama sekali tidak dibahas dalam teks.",
+          "Benar: Dari kalimat 1 sampai 7, teks membahas peringatan tertulis (止[と]まれ, さわるな) serta aturan dari senior demi keselamatan di pabrik.",
           "Salah: Senior memang disebutkan memberi peringatan keselamatan (kalimat 5), tetapi keluarganya tidak dibahas.",
           "Salah: Mesin disebut terkait larangan menyentuh dan kewajiban mematikannya, bukan mengenai harganya."
         ]
@@ -739,16 +739,16 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban D: Di depan mesin tertulis peringatan 「さわるな」 yang berarti \"Jangan sentuh!\" (kalimat 4).",
         explain: "Kalimat 4: 「さわるな」.",
         optionExplains: [
-          "Salah: Tulisan 「止まれ」 (Berhenti!) tertempel pada kertas di pintu masuk (kalimat 2), bukan di depan mesin.",
-          "Salah: 「走るな」 (Jangan berlari!) adalah peringatan lisan dari senior (kalimat 5), bukan tulisan di depan mesin.",
-          "Salah: 「機械を切れ」 (Matikan mesin!) adalah instruksi lisan saat pekerjaan selesai (kalimat 6), bukan tulisan di depan mesin.",
-          "Benar: Kalimat 4 menyebutkan secara langsung 「機械の前には『さわるな』と書いてあります」."
+          "Salah: Tulisan 「止[と]まれ」 (Berhenti!) tertempel pada kertas di pintu masuk (kalimat 2), bukan di depan mesin.",
+          "Salah: 「走[はし]るな」 (Jangan berlari!) adalah peringatan lisan dari senior (kalimat 5), bukan tulisan di depan mesin.",
+          "Salah: 「機械[きかい]を切[き]れ」 (Matikan mesin!) adalah instruksi lisan saat pekerjaan selesai (kalimat 6), bukan tulisan di depan mesin.",
+          "Benar: Kalimat 4 menyebutkan secara langsung 「機械[きかい]の前[まえ]には『さわるな』と書[か]いてあります」."
         ]
       },
       {
         id: "d33_3",
         prompt: "「止[と]まれ」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「止まれ」?",
+        promptId: "Apa arti 「止[と]まれ」?",
         options: ["ここで 止[と]まりなさい", "止[と]まってもいいです", "止[と]まらなくてもいいです", "止[と]まっています"],
         optionsId: [
           "Berhentilah di sini",
@@ -757,13 +757,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Sedang berhenti"
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Kalimat 3 menjelaskan bahwa bentuk perintah 「止まれ」 berarti 「ここで止まりなさい」 (berhentilah di sini).",
-        explain: "Kalimat 3: 「ここで止まりなさい」という意味です (bentuk perintah).",
+        quickAnswer: "Jawaban A: Kalimat 3 menjelaskan bahwa bentuk perintah 「止[と]まれ」 berarti 「ここで止[と]まりなさい」 (berhentilah di sini).",
+        explain: "Kalimat 3: 「ここで止[と]まりなさい」という意味[いみ]です (bentuk perintah).",
         optionExplains: [
-          "Benar: Kalimat 3 menegaskan 「これは『ここで止まりなさい』という意味です」 sesuai makna bentuk perintah.",
-          "Salah: 「止まってもいいです」 menyatakan izin (boleh berhenti), bukan perintah.",
-          "Salah: 「止まらなくてもいいです」 berarti tidak perlu berhenti, bertolak belakang dengan arti 「止まれ」.",
-          "Salah: 「止まっています」 menyatakan keadaan sedang berhenti, bukan kalimat perintah."
+          "Benar: Kalimat 3 menegaskan 「これは『ここで止[と]まりなさい』という意味[いみ]です」 sesuai makna bentuk perintah.",
+          "Salah: 「止[と]まってもいいです」 menyatakan izin (boleh berhenti), bukan perintah.",
+          "Salah: 「止[と]まらなくてもいいです」 berarti tidak perlu berhenti, bertolak belakang dengan arti 「止[と]まれ」.",
+          "Salah: 「止[と]まっています」 menyatakan keadaan sedang berhenti, bukan kalimat perintah."
         ]
       },
       {
@@ -779,11 +779,11 @@ Object.assign(window.MNN_N4_DOKKAI, {
         ],
         answer: 2,
         quickAnswer: "Jawaban C: Kata-kata peringatan dibuat tegas dan keras demi keselamatan semua orang di pabrik (kalimat 7).",
-        explain: "Kalimat terakhir: みんなの安全のためです.",
+        explain: "Kalimat terakhir: みんなの安全[あんぜん]のためです.",
         optionExplains: [
           "Salah: Kata-kata keras bukan karena senior marah, melainkan gaya peringatan agar pekerja langsung waspada.",
           "Salah: Teks tidak menyebutkan kondisi mesin yang sudah tua.",
-          "Benar: Kalimat 7 menyatakan dengan jelas 「言葉は強いですが、みんなの安全のためです」.",
+          "Benar: Kalimat 7 menyatakan dengan jelas 「言葉[ことば]は強[つよ]いですが、みんなの安全[あんぜん]のためです」.",
           "Salah: Kesibukan kerja tidak disebut sebagai alasan penggunaan kata-kata keras tersebut."
         ]
       }
@@ -807,7 +807,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           {
             id: "d33_s2_1",
             prompt: "「立入禁止[たちいりきんし]」は どういう 意味[いみ]ですか。",
-            promptId: "Apa arti 「立入禁止」?",
+            promptId: "Apa arti 「立入禁止[たちいりきんし]」?",
             options: [
               "ここへ 入[はい]れ",
               "ここに 入[はい]るな",
@@ -833,7 +833,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
           {
             id: "d33_s2_2",
             prompt: "コピー機[き]に「使用中[しようちゅう]」と 書[か]いて ある とき、どう しますか。",
-            promptId: "Saat di mesin fotokopi tertulis 「使用中」, bagaimana keadaannya?",
+            promptId: "Saat di mesin fotokopi tertulis 「使用中[しようちゅう]」, bagaimana keadaannya?",
             options: [
               "壊[こわ]れていて 使[つか]えません",
               "もう 使[つか]いません",
@@ -1059,13 +1059,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Sup miso"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Kalimat 1 menyatakan orang ini membuat tamagoyaki sesuai cara yang diajarkan ibunya (卵焼きを作りました).",
-        explain: "Kalimat 1: 卵焼きを作りました.",
+        quickAnswer: "Jawaban B: Kalimat 1 menyatakan orang ini membuat tamagoyaki sesuai cara yang diajarkan ibunya (卵焼[たまごや]きを作[つく]りました).",
+        explain: "Kalimat 1: 卵焼[たまごや]きを作[つく]りました.",
         optionExplains: [
           "Salah: Kari (カレー) tidak disebutkan dalam bacaan.",
-          "Benar: Kalimat 1 menyebutkan 「先週、母に教えてもらったとおりに、卵焼きを作りました」.",
+          "Benar: Kalimat 1 menyebutkan 「先週[せんしゅう]、母[はは]に教[おし]えてもらったとおりに、卵焼[たまごや]きを作[つく]りました」.",
           "Salah: Kue (ケーキ) tidak dibuat dalam teks ini.",
-          "Salah: Sup miso (みそ汁) tidak disebutkan dalam teks."
+          "Salah: Sup miso (みそ汁[しる]) tidak disebutkan dalam teks."
         ]
       },
       {
@@ -1080,19 +1080,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Memecahkan telur"
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Setelah memasukkan gula, ia mengaduknya dengan rata (kalimat 3: 砂糖を入れたあとで、よくかきまぜます).",
-        explain: "Kalimat 3: 砂糖を入れたあとで、よくかきまぜます.",
+        quickAnswer: "Jawaban C: Setelah memasukkan gula, ia mengaduknya dengan rata (kalimat 3: 砂糖[さとう]を入[い]れたあとで、よくかきまぜます).",
+        explain: "Kalimat 3: 砂糖[さとう]を入[い]れたあとで、よくかきまぜます.",
         optionExplains: [
           "Salah: Menyalakan api dilakukan setelah menuang sedikit minyak ke wajan (kalimat 4), bukan tepat setelah memasukkan gula.",
           "Salah: Minyak dituangkan sedikit ke wajan (kalimat 4), bukan dibuang.",
-          "Benar: Kalimat 3 berbunyi 「砂糖を入れたあとで、よくかきまぜます」 (setelah memasukkan gula, aduk dengan rata).",
+          "Benar: Kalimat 3 berbunyi 「砂糖[さとう]を入[い]れたあとで、よくかきまぜます」 (setelah memasukkan gula, aduk dengan rata).",
           "Salah: Memecahkan telur dilakukan sebelum memasukkan gula (kalimat 2)."
         ]
       },
       {
         id: "d34_3",
         prompt: "「火[ひ]を 強[つよ]くしないで、焼[や]きます」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「火を強くしないで、焼きます」?",
+        promptId: "Apa arti 「火[ひ]を強[つよ]くしないで、焼[や]きます」?",
         options: ["火[ひ]を 強[つよ]くして 焼[や]きます", "火[ひ]を 消[け]して 焼[や]きます", "火[ひ]が 強[つよ]くなります", "火[ひ]を 強[つよ]くせずに 焼[や]きます"],
         optionsId: [
           "Memasak dengan membesarkan api",
@@ -1104,10 +1104,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban D: Pola 「V-ないで」 pada kalimat 5 berarti melakukan tindakan tanpa melakukan hal lain, yaitu memasak tanpa membesarkan api.",
         explain: "V-ないで = melakukan tanpa melakukan hal lain (kalimat 5).",
         optionExplains: [
-          "Salah: 「火を強くして」 berarti membesarkan api, berlawanan dengan 「強くしないで」.",
-          "Salah: 「火を消して」 berarti mematikan api, padahal tetap dimasak perlahan di atas api.",
-          "Salah: 「火が強くなります」 menyatakan apinya menjadi besar, bukan cara memasak tanpa membesarkan api.",
-          "Benar: 「火を強くしないで」 sepadan dengan 「火を強くせずに」 (tanpa membesarkan api)."
+          "Salah: 「火[ひ]を強[つよ]くして」 berarti membesarkan api, berlawanan dengan 「強[つよ]くしないで」.",
+          "Salah: 「火[ひ]を消[け]して」 berarti mematikan api, padahal tetap dimasak perlahan di atas api.",
+          "Salah: 「火[ひ]が強[つよ]くなります」 menyatakan apinya menjadi besar, bukan cara memasak tanpa membesarkan api.",
+          "Benar: 「火[ひ]を強[つよ]くしないで」 sepadan dengan 「火[ひ]を強[つよ]くせずに」 (tanpa membesarkan api)."
         ]
       },
       {
@@ -1122,10 +1122,10 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Karena selesai kursus memasak"
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Ia senang karena setelah mencicipinya, ibunya memuji dengan berkata 「上手にできたね」 (kalimat 7).",
-        explain: "Kalimat terakhir: ibu bilang 上手にできたね.",
+        quickAnswer: "Jawaban A: Ia senang karena setelah mencicipinya, ibunya memuji dengan berkata 「上手[じょうず]にできたね」 (kalimat 7).",
+        explain: "Kalimat terakhir: ibu bilang 上手[じょうず]にできたね.",
         optionExplains: [
-          "Benar: Pada kalimat 7 ia dipuji ibunya 「上手にできたね」 (bagus ya hasilnya), sehingga merasa senang sekali.",
+          "Benar: Pada kalimat 7 ia dipuji ibunya 「上手[じょうず]にできたね」 (bagus ya hasilnya), sehingga merasa senang sekali.",
           "Salah: Tidak ada teman yang datang dalam cerita ini.",
           "Salah: Wajan hanya dipakai untuk memasak (kalimat 4), tidak disebutkan membeli yang baru.",
           "Salah: Ia belajar dari ibunya sendiri (kalimat 1), bukan karena selesai mengikuti kursus memasak."
@@ -1380,7 +1380,7 @@ Object.assign(window.MNN_N4_DOKKAI, {
   "35": {
     bab: 35,
     title: "Tempat Tinggal yang Baik",
-    grammarFocus: "～ば (条件形) / ～なら / ～ば～ほど",
+    grammarFocus: "～ば (条件形[じょうけんけい]) / ～なら / ～ば～ほど",
     passage: [
       { jp: "来月[らいげつ]から 新[あたら]しい 町[まち]に 住[す]みます。", id: "Mulai bulan depan saya akan tinggal di kota baru." },
       { jp: "駅[えき]に 近[ちか]ければ 近[ちか]いほど、家賃[やちん]は 高[たか]くなります。", id: "Semakin dekat dengan stasiun, semakin mahal sewanya." },
@@ -1406,8 +1406,8 @@ Object.assign(window.MNN_N4_DOKKAI, {
         quickAnswer: "Jawaban C: Seluruh teks membahas pertimbangan dan cara mencari kamar tempat tinggal di kota baru (kalimat 1–7).",
         explain: "Seluruh teks tentang memilih tempat tinggal/kamar.",
         optionExplains: [
-          "Salah: Bacaan tidak membahas pencarian pekerjaan (仕事).",
-          "Salah: Teks membahas pindah tinggal ke kota baru bulan depan, bukan rencana wisata (旅行).",
+          "Salah: Bacaan tidak membahas pencarian pekerjaan (仕事[しごと]).",
+          "Salah: Teks membahas pindah tinggal ke kota baru bulan depan, bukan rencana wisata (旅行[りょこう]).",
           "Benar: Teks membahas pertimbangan harga sewa, jarak stasiun, bus, kondisi kamar, dan rencana pergi ke agen properti untuk mencari kamar.",
           "Salah: Tidak ada pembahasan tentang masakan baru."
         ]
@@ -1424,19 +1424,19 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Menjadi mahal"
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: Kalimat 2 menyatakan semakin dekat dengan stasiun, harga sewa semakin mahal (家賃は高くなります).",
-        explain: "Kalimat 2: 高くなります.",
+        quickAnswer: "Jawaban D: Kalimat 2 menyatakan semakin dekat dengan stasiun, harga sewa semakin mahal (家賃[やちん]は高[たか]くなります).",
+        explain: "Kalimat 2: 高[たか]くなります.",
         optionExplains: [
           "Salah: Kamar yang murah justru berada di tempat yang agak jauh dari stasiun (kalimat 3).",
           "Salah: Harga sewa berubah mengikuti jarak ke stasiun, tidak tetap.",
           "Salah: Tidak ada keterangan bahwa sewa menjadi gratis (ただ).",
-          "Benar: Kalimat 2 secara eksplisit menyebut 「駅に近ければ近いほど、家賃は高くなります」."
+          "Benar: Kalimat 2 secara eksplisit menyebut 「駅[えき]に近[ちか]ければ近[ちか]いほど、家賃[やちん]は高[たか]くなります」."
         ]
       },
       {
         id: "d35_3",
         prompt: "「バスが あれば、大丈夫[だいじょうぶ]です」は どういう 意味[いみ]ですか。",
-        promptId: "Apa arti 「バスがあれば、大丈夫です」?",
+        promptId: "Apa arti 「バスがあれば、大丈夫[だいじょうぶ]です」?",
         options: ["バスが ないと 困[こま]ります", "バスが あるなら 問題[もんだい]ありません", "バスが 来[き]ました", "バスに 乗[の]れません"],
         optionsId: [
           "Kalau tidak ada bus akan repot",
@@ -1445,13 +1445,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Tidak bisa naik bus"
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Kalimat syarat 「バスがあれば、大丈夫です」 berarti jika ada bus, tidak ada masalah meski jaraknya jauh ke stasiun (kalimat 5).",
+        quickAnswer: "Jawaban B: Kalimat syarat 「バスがあれば、大丈夫[だいじょうぶ]です」 berarti jika ada bus, tidak ada masalah meski jaraknya jauh ke stasiun (kalimat 5).",
         explain: "～ば = jika; kalau ada bus tidak masalah (kalimat 5).",
         optionExplains: [
-          "Salah: 「ないと困ります」 menyoroti kesulitan jika tidak ada bus, bukan makna langsung 「あれば大丈夫です」.",
-          "Benar: 「バスがあれば」 (jika ada bus) + 「大丈夫です」 (tidak apa-apa) sama artinya dengan 「バスがあるなら問題ありません」.",
-          "Salah: 「バスが来ました」 berarti bus sudah datang, bukan bentuk syarat/pengandaian.",
-          "Salah: 「乗れません」 berarti tidak bisa naik bus, tidak sesuai dengan isi kalimat 5."
+          "Salah: 「ないと困[こま]ります」 menyoroti kesulitan jika tidak ada bus, bukan makna langsung 「あれば大丈夫[だいじょうぶ]です」.",
+          "Benar: 「バスがあれば」 (jika ada bus) + 「大丈夫[だいじょうぶ]です」 (tidak apa-apa) sama artinya dengan 「バスがあるなら問題[もんだい]ありません」.",
+          "Salah: 「バスが来[き]ました」 berarti bus sudah datang, bukan bentuk syarat/pengandaian.",
+          "Salah: 「乗[の]れません」 berarti tidak bisa naik bus, tidak sesuai dengan isi kalimat 5."
         ]
       },
       {
@@ -1466,13 +1466,13 @@ Object.assign(window.MNN_N4_DOKKAI, {
           "Kamar yang tua dan tenang"
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Kalimat 6 menyebutkan jika kamarnya luas dan terang (広くて明るければ), ia mau menyewanya meski sedikit mahal.",
-        explain: "Kalimat 6: 広くて明るければ、少し高くても借りよう.",
+        quickAnswer: "Jawaban A: Kalimat 6 menyebutkan jika kamarnya luas dan terang (広[ひろ]くて明[あか]るければ), ia mau menyewanya meski sedikit mahal.",
+        explain: "Kalimat 6: 広[ひろ]くて明[あか]るければ、少[すこ]し高[たか]くても借[か]りよう.",
         optionExplains: [
-          "Benar: Kalimat 6 menyatakan 「広くて明るければ、少し高くても借りようと思います」.",
+          "Benar: Kalimat 6 menyatakan 「広[ひろ]くて明[あか]るければ、少[すこ]し高[たか]くても借[か]りようと思[おも]います」.",
           "Salah: Tempat agak jauh dari stasiun dicari untuk mendapatkan kamar yang murah (kalimat 3), bukan yang agak mahal.",
-          "Salah: Sempit dan gelap (狭くて暗い) bertentangan dengan syarat kamar yang diinginkannya.",
-          "Salah: Meskipun kota itu tenang (kalimat 4), kriteria kamar tua (古い) tidak disebutkan."
+          "Salah: Sempit dan gelap (狭[せば]くて暗[くら]い) bertentangan dengan syarat kamar yang diinginkannya.",
+          "Salah: Meskipun kota itu tenang (kalimat 4), kriteria kamar tua (古[ふる]い) tidak disebutkan."
         ]
       }
     ],

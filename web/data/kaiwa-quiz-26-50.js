@@ -14,11 +14,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "日曜日[にちようび]", romaji: "Nichiyoubi" }
         ],
         answer: 1,
-        quickAnswer: "Sampah tak dapat dibakar (botol & kaleng) dibuang pada hari Sabtu (土曜日).",
-        explain: "Dalam dialog Bab 26, Pengelola menjelaskan bahwa sampah yang bisa dibakar dibuang Senin, Rabu, dan Jumat pagi, sedangkan botol dan kaleng (燃えないごみ) pada hari Sabtu.",
+        quickAnswer: "Sampah tak dapat dibakar (botol & kaleng) dibuang pada hari Sabtu (土曜日[どようび]).",
+        explain: "Dalam dialog Bab 26, Pengelola menjelaskan bahwa sampah yang bisa dibakar dibuang Senin, Rabu, dan Jumat pagi, sedangkan botol dan kaleng (燃[も]えないごみ) pada hari Sabtu.",
         optionExplains: [
-          "Salah: Senin dan Rabu (bersama Jumat) adalah jadwal sampah yang bisa dibakar (燃えるごみ).",
-          "Benar: Pengelola berkata 「瓶や缶などの燃えないごみは土曜日です」.",
+          "Salah: Senin dan Rabu (bersama Jumat) adalah jadwal sampah yang bisa dibakar (燃[も]えるごみ).",
+          "Benar: Pengelola berkata 「瓶[びん]や缶[かん]などの燃[も]えないごみは土曜日[どようび]です」.",
           "Salah: Jumat pagi termasuk jadwal sampah yang bisa dibakar.",
           "Salah: Hari Minggu tidak disebut dalam jadwal pembuangan sampah."
         ]
@@ -35,10 +35,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "駅[えき]の そば", romaji: "Eki no soba" }
         ],
         answer: 0,
-        quickAnswer: "Tempat pembuangan sampah terletak di sebelah tempat parkir (駐車場の横).",
-        explain: "Saat Miller bertanya 「ごみ置き場はどこですか」, Pengelola menjawab 「駐車場の横です」 (di sebelah area parkir).",
+        quickAnswer: "Tempat pembuangan sampah terletak di sebelah tempat parkir (駐車場[ちゅうしゃじょう]の横[よこ]).",
+        explain: "Saat Miller bertanya 「ごみ置[お]き場[ば]はどこですか」, Pengelola menjawab 「駐車場[ちゅうしゃじょう]の横[よこ]です」 (di sebelah area parkir).",
         optionExplains: [
-          "Benar: Sesuai jawaban Pengelola 「駐車場の横です」.",
+          "Benar: Sesuai jawaban Pengelola 「駐車場[ちゅうしゃじょう]の横[よこ]です」.",
           "Salah: Pintu masuk depan apartemen bukan lokasi tempat sampah.",
           "Salah: Ruang pengelola bukan tempat pembuangan sampah.",
           "Salah: Lokasi di dekat stasiun tidak disebut dalam dialog."
@@ -56,11 +56,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "ガス会社[がいしゃ]に 連絡[れんらく]して もらうこと", romaji: "Gasu-gaisha ni renraku shite morau koto" }
         ],
         answer: 3,
-        quickAnswer: "Miller meminta Pengelola menghubungi perusahaan gas (連絡していただけませんか).",
-        explain: "Karena belum punya telepon dan air panas tidak keluar, Miller memohon sopan: 「すみませんが、連絡していただけませんか」.",
+        quickAnswer: "Miller meminta Pengelola menghubungi perusahaan gas (連絡[れんらく]していただけませんか).",
+        explain: "Karena belum punya telepon dan air panas tidak keluar, Miller memohon sopan: 「すみませんが、連絡[れんらく]していただけませんか」.",
         optionExplains: [
           "Salah: Untuk sampah, Miller hanya bertanya jadwal dan tempatnya.",
-          "Salah: Barang pindahan Miller sudah hampir beres sendiri (だいたい片付きました).",
+          "Salah: Barang pindahan Miller sudah hampir beres sendiri (だいたい片付[かたづ]きました).",
           "Salah: Miller tidak meminta Pengelola membelikan telepon.",
           "Benar: Miller meminta tolong agar Pengelola menghubungi perusahaan gas."
         ]
@@ -79,12 +79,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "公園[こうえん]", romaji: "Kouen" }
         ],
         answer: 2,
-        quickAnswer: "Dari kamar Miller terlihat laut (海が見えるんです) saat hari cerah.",
-        explain: "Saat Suzuki memuji kamarnya terang dan bagus, Miller berkata 「天気がいい日には海が見えるんです」.",
+        quickAnswer: "Dari kamar Miller terlihat laut (海[うみ]が見[み]えるんです) saat hari cerah.",
+        explain: "Saat Suzuki memuji kamarnya terang dan bagus, Miller berkata 「天気[てんき]がいい日[ひ]には海[うみ]が見[み]えるんです」.",
         optionExplains: [
           "Salah: Gunung Fuji muncul di dialog kasual, bukan di kamar Miller pada Bab 27 formal.",
           "Salah: Stasiun tidak disebut terlihat dari kamar Miller.",
-          "Benar: Miller menyebut laut (海) terlihat alami dari kamarnya saat cuaca cerah.",
+          "Benar: Miller menyebut laut (海[うみ]) terlihat alami dari kamarnya saat cuaca cerah.",
           "Salah: Taman tidak disebut dalam percakapan Suzuki dan Miller."
         ]
       },
@@ -100,11 +100,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "自分[じぶん]で 作[つく]りました", romaji: "Jibun de tsukurimashita" }
         ],
         answer: 3,
-        quickAnswer: "Miller membuat meja dan rak bukunya sendiri (自分で作ったんです).",
-        explain: "Hobi Miller adalah bertukang di akhir pekan (日曜大工), sehingga baik meja berdesain unik maupun rak buku dibuatnya sendiri.",
+        quickAnswer: "Miller membuat meja dan rak bukunya sendiri (自分[じぶん]で作[つく]ったんです).",
+        explain: "Hobi Miller adalah bertukang di akhir pekan (日曜大工[にちようだいく]), sehingga baik meja berdesain unik maupun rak buku dibuatnya sendiri.",
         optionExplains: [
           "Salah: Benda tersebut bukan pemberian teman.",
-          "Salah: Miller menegaskan 「買ったんじゃありません」 (bukan beli).",
+          "Salah: Miller menegaskan 「買[か]ったんじゃありません」 (bukan beli).",
           "Salah: Suzuki justru baru berkunjung dan kagum melihat karya Miller.",
           "Benar: Miller membuat sendiri meja dan rak bukunya karena hobi bertukang."
         ]
@@ -121,12 +121,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "海[うみ]の 近[ちか]くに 住[す]む こと", romaji: "Umi no chikaku ni sumu koto" }
         ],
         answer: 1,
-        quickAnswer: "Impian Miller adalah suatu hari membangun rumah sendiri (自分で家を建てること).",
-        explain: "Di akhir dialog Bab 27, Miller menjawab pujian Suzuki dengan mengatakan 「わたしの夢はいつか自分で家を建てることなんです」.",
+        quickAnswer: "Impian Miller adalah suatu hari membangun rumah sendiri (自分[じぶん]で家[いえ]を建[た]てること).",
+        explain: "Di akhir dialog Bab 27, Miller menjawab pujian Suzuki dengan mengatakan 「わたしの夢[ゆめ]はいつか自分[じぶん]で家[いえ]を建[た]てることなんです」.",
         optionExplains: [
           "Salah: Membuka toko furnitur tidak disebut dalam dialog.",
           "Benar: Miller bermimpi suatu saat membangun rumah sendiri.",
-          "Salah: Hobi Miller adalah bertukang (日曜大工), bukan melukis.",
+          "Salah: Hobi Miller adalah bertukang (日曜大工[にちようだいく]), bukan melukis.",
           "Salah: Kamarnya sekarang sudah bisa melihat laut, bukan impiannya."
         ]
       }
@@ -144,10 +144,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "英語[えいご]の 本[ほん]を 貸[か]して もらうこと", romaji: "Eigo no hon o kashite morau koto" }
         ],
         answer: 0,
-        quickAnswer: "Ogawa awalnya ingin minta diajari bahasa Inggris (英語を教えていただけないかと思って).",
+        quickAnswer: "Ogawa awalnya ingin minta diajari bahasa Inggris (英語[えいご]を教[おし]えていただけないかと思[おも]って).",
         explain: "Karena akan homestay di Australia bulan Agustus, Ogawa bertanya apakah Miller bisa mengajarinya bahasa Inggris sebelum berangkat.",
         optionExplains: [
-          "Benar: Ogawa berkata 「ミラーさんに英語を教えていただけないかと思って…」.",
+          "Benar: Ogawa berkata 「ミラーさんに英語[えいご]を教[おし]えていただけないかと思[おも]って…」.",
           "Salah: Ogawa tidak meminta bantuan mengepak barang.",
           "Salah: Ogawa pergi homestay sendiri, bukan mengajak Miller ikut ke Australia.",
           "Salah: Ia meminta diajari langsung, bukan meminjam buku."
@@ -165,12 +165,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "お 茶[ちゃ]を 飲[の]む 時間[じかん]が ないから", romaji: "Ocha o nomu jikan ga nai kara" }
         ],
         answer: 2,
-        quickAnswer: "Karena sering dinas luar kota dan ada ujian (出張も多いし、試験もあるし).",
+        quickAnswer: "Karena sering dinas luar kota dan ada ujian (出張[しゅっちょう]も多[おお]いし、試験[しけん]もあるし).",
         explain: "Miller memakai pola ～し、～し untuk menolak halus: ingin mengajari, tapi sering dinas luar kota dan ada ujian sehingga waktunya sulit.",
         optionExplains: [
           "Salah: Bukan soal kemampuan bahasa Jepang Miller.",
           "Salah: Miller berasal dari Amerika, dan yang ke Australia adalah Ogawa.",
-          "Benar: Miller menyebut dua alasan dengan ～し: 出張も多いし、試験もあるし.",
+          "Benar: Miller menyebut dua alasan dengan ～し: 出張[しゅっちょう]も多[おお]いし、試験[しけん]もあるし.",
           "Salah: Justru minum teh menjadi usulan alternatif Ogawa setelah ditolak."
         ]
       },
@@ -187,11 +187,11 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Berlatih percakapan bahasa Jepang sambil minum teh di hari libur kerja.",
-        explain: "Ogawa mengalihkan ke hal yang menguntungkan Miller: berlatih kaiwa bahasa Jepang sambil minum teh (お茶でも飲みながら) di hari libur.",
+        explain: "Ogawa mengalihkan ke hal yang menguntungkan Miller: berlatih kaiwa bahasa Jepang sambil minum teh (お茶[ちゃ]でも飲[の]みながら) di hari libur.",
         optionExplains: [
           "Salah: Tidak ada usulan tanya jawab lewat email.",
           "Salah: Tidak membahas masak makan malam.",
-          "Benar: Sesuai ajakan Ogawa 「お茶でも飲みながら、日本語の会話の練習をしていただけませんか」.",
+          "Benar: Sesuai ajakan Ogawa 「お茶[ちゃ]でも飲[の]みながら、日本語[にほんご]の会話[かいわ]の練習[れんしゅう]をしていただけませんか」.",
           "Salah: Tidak ada rencana wisata bersama setelah ujian."
         ]
       }
@@ -209,13 +209,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "網棚[あみだな]の 上[うえ]", romaji: "Amidana no ue" }
         ],
         answer: 3,
-        quickAnswer: "Tas hitam tertinggal di rak bagasi atas (網棚), dengan payung di atasnya.",
-        explain: "Saat petugas bertanya 「網棚ですか、それとも座席の下ですか」, Lee menjawab 「網棚です。上に傘も置いてありました」.",
+        quickAnswer: "Tas hitam tertinggal di rak bagasi atas (網棚[あみだな]), dengan payung di atasnya.",
+        explain: "Saat petugas bertanya 「網棚[あみだな]ですか、それとも座席[ざせき]の下[した]ですか」, Lee menjawab 「網棚[あみだな]です。上[うえ]に傘[かさ]も置[お]いてありました」.",
         optionExplains: [
           "Salah: Petugas memang menanyakan opsi bawah kursi, tetapi Lee membantahnya.",
           "Salah: Letaknya bukan di samping pintu.",
           "Salah: Toilet tidak disebut dalam percakapan ini.",
-          "Benar: Lee menaruh tasnya di rak bagasi atas (網棚) bersama payung di atasnya."
+          "Benar: Lee menaruh tasnya di rak bagasi atas (網棚[あみだな]) bersama payung di atasnya."
         ]
       },
       {
@@ -230,8 +230,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "青[あお]くて、ポケットが 一[ひと]つしか ない", romaji: "Aokute, poketto ga hitotsu shika nai" }
         ],
         answer: 1,
-        quickAnswer: "Tas berwarna hitam dengan banyak saku (黒いバッグ、ポケットがたくさん付いている).",
-        explain: "Lee mendeskripsikan barangnya memakai bentuk keadaan Bab 29: 「黒いバッグです。ポケットがたくさん付いています」.",
+        quickAnswer: "Tas berwarna hitam dengan banyak saku (黒[くろ]いバッグ、ポケットがたくさん付[つ]いている).",
+        explain: "Lee mendeskripsikan barangnya memakai bentuk keadaan Bab 29: 「黒[くろ]いバッグです。ポケットがたくさん付[つ]いています」.",
         optionExplains: [
           "Salah: Warnanya bukan putih.",
           "Benar: Tepat seperti ciri yang disebutkan Lee kepada petugas stasiun.",
@@ -252,9 +252,9 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Di dalam tas berisi dokumen dan dompet dengan uang sekitar 10.000 yen.",
-        explain: "Lee menyebut 「書類と財布です。財布の中にお金が1万円ぐらい入っています」; payung berada di atas tas di rak, bukan di dalam tas.",
+        explain: "Lee menyebut 「書類[しょるい]と財布[さいふ]です。財布[さいふ]の中[なか]にお金[かね]が1万円[まんえん]ぐらい入[はい]っています」; payung berada di atas tas di rak, bukan di dalam tas.",
         optionExplains: [
-          "Benar: Berisi dokumen (書類) serta dompet berisi sekitar 10.000 yen.",
+          "Benar: Berisi dokumen (書類[しょるい]) serta dompet berisi sekitar 10.000 yen.",
           "Salah: Buku dan kamera tidak ada di dalam daftar isi tas Lee.",
           "Salah: Payung ditaruh di atas tas, dan paspor tidak disebut.",
           "Salah: Laptop dan bekal tidak disebut dalam dialog."
@@ -274,11 +274,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "会社[かいしゃ]へ 持[も]って 行[い]く 書類[しょるい]入[い]れ", romaji: "Kaisha e motte iku shorui-ire" }
         ],
         answer: 1,
-        quickAnswer: "Itu tas siaga bencana (非常袋) yang disiapkan untuk kondisi darurat seperti gempa.",
-        explain: "Miller mengira Suzuki mau naik gunung, tetapi Suzuki menjelaskan itu 非常袋 yang disiapkan untuk keadaan darurat seperti gempa bumi.",
+        quickAnswer: "Itu tas siaga bencana (非常袋[ひじょうぶくろ]) yang disiapkan untuk kondisi darurat seperti gempa.",
+        explain: "Miller mengira Suzuki mau naik gunung, tetapi Suzuki menjelaskan itu 非常袋[ひじょうぶくろ] yang disiapkan untuk keadaan darurat seperti gempa bumi.",
         optionExplains: [
           "Salah: Itu hanya tebakan awal Miller yang langsung dibantah Suzuki.",
-          "Benar: Suzuki menjelaskan 「地震などの非常時のために準備してあるんです」.",
+          "Benar: Suzuki menjelaskan 「地震[じしん]などの非常時[ひじょうじ]のために準備[じゅんび]してあるんです」.",
           "Salah: Bukan tas untuk wisata biasa.",
           "Salah: Bukan tas dokumen kantor."
         ]
@@ -295,10 +295,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "1か月[げつ]ぐらい", romaji: "Ikkagetsu gurai" }
         ],
         answer: 0,
-        quickAnswer: "Disiapkan agar bisa bertahan sekitar 3 hari (3日ぐらい) jika listrik dan gas mati.",
-        explain: "Suzuki mengisi air, makanan darurat, dan senter supaya 「電気やガスが止まっても、3日ぐらい生活できるようにしてあるんです」.",
+        quickAnswer: "Disiapkan agar bisa bertahan sekitar 3 hari (3日[ひ]ぐらい) jika listrik dan gas mati.",
+        explain: "Suzuki mengisi air, makanan darurat, dan senter supaya 「電気[でんき]やガスが止[と]まっても、3日[ひ]ぐらい生活[せいかつ]できるようにしてあるんです」.",
         optionExplains: [
-          "Benar: Suzuki secara spesifik menyebutkan 「3日ぐらい」.",
+          "Benar: Suzuki secara spesifik menyebutkan 「3日[ひ]ぐらい」.",
           "Salah: Terlalu singkat; dialog menyebut 3 hari.",
           "Salah: Bukan 1 minggu.",
           "Salah: Bukan 1 bulan."
@@ -316,13 +316,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "玄関[げんかん]の 隅[すみ]に 置[お]いて、書類[しょるい]の コピーも 取[と]って おく", romaji: "Genkan no sumi ni oite, shorui no kopii mo totte oku" }
         ],
         answer: 3,
-        quickAnswer: "Taruh di pojok pintu masuk (玄関の隅) serta siapkan fotokopi dokumen penting.",
-        explain: "Suzuki menaruhnya di 「玄関の隅」 agar mudah dibawa keluar saat gempa, dan menyarankan 「大切な書類のコピーも取っておいたほうがいい」.",
+        quickAnswer: "Taruh di pojok pintu masuk (玄関[げんかん]の隅[すみ]) serta siapkan fotokopi dokumen penting.",
+        explain: "Suzuki menaruhnya di 「玄関[げんかん]の隅[すみ]」 agar mudah dibawa keluar saat gempa, dan menyarankan 「大切[たいせつ]な書類[しょるい]のコピーも取[と]っておいたほうがいい」.",
         optionExplains: [
           "Salah: Rak dapur tidak disebut dalam dialog.",
           "Salah: Lemari bagian dalam justru sulit dijangkau saat darurat.",
           "Salah: Tidak ditaruh di dalam mobil.",
-          "Benar: Cocok dengan isi dialog Bab 30 (玄関の隅 + 書類のコピー)."
+          "Benar: Cocok dengan isi dialog Bab 30 (玄関[げんかん]の隅[すみ] + 書類[しょるい]のコピー)."
         ]
       }
     ],
@@ -344,7 +344,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         optionExplains: [
           "Salah: Keluarga justru tetap tinggal di Tokyo.",
           "Salah: Yang tidak mau berhenti dari perusahaannya adalah istrinya, bukan Ogawa keluar kerja.",
-          "Benar: Ia menjalani mutasi terpisah dari keluarga (単身赴任) ke Osaka.",
+          "Benar: Ia menjalani mutasi terpisah dari keluarga (単身赴任[たんしんふにん]) ke Osaka.",
           "Salah: Yang mengikuti ujian masuk universitas adalah anaknya."
         ]
       },
@@ -360,8 +360,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "月[つき]に 2、3回[かい] 週末[しゅうまつ]に 帰[かえ]る つもりです", romaji: "Tsuki ni ni, sankai shuumatsu ni kaeru tsumori desu" }
         ],
         answer: 3,
-        quickAnswer: "Ia berniat pulang 2–3 kali sebulan di akhir pekan (月に2、3回週末に帰るつもり).",
-        explain: "Saat Miller bertanya apakah mereka tinggal terpisah, Ogawa menjawab 「ええ。月に2、3回週末に帰るつもりです」.",
+        quickAnswer: "Ia berniat pulang 2–3 kali sebulan di akhir pekan (月[つき]に2、3回[かい]週末[しゅうまつ]に帰[かえ]るつもり).",
+        explain: "Saat Miller bertanya apakah mereka tinggal terpisah, Ogawa menjawab 「ええ。月[つき]に2、3回[かい]週末[しゅうまつ]に帰[かえ]るつもりです」.",
         optionExplains: [
           "Salah: Jarak Osaka–Tokyo terlalu jauh untuk pulang setiap hari.",
           "Salah: Frekuensinya lebih sering dari setahun sekali.",
@@ -381,8 +381,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "部屋[へや]を 探[さが]そうと 思[おも]っています", romaji: "Heya o sagasou to omotte imasu" }
         ],
         answer: 1,
-        quickAnswer: "Mulai Sabtu ini Ogawa berencana belajar memasak (料理を習おうと思っています).",
-        explain: "Karena hidup sendiri itu merepotkan, Ogawa memakai bentuk maksud Bab 31: 「今度の土曜日から料理を習おうと思っています」.",
+        quickAnswer: "Mulai Sabtu ini Ogawa berencana belajar memasak (料理[りょうり]を習[なら]おうと思[おも]っています).",
+        explain: "Karena hidup sendiri itu merepotkan, Ogawa memakai bentuk maksud Bab 31: 「今度[こんど]の土曜日[どようび]から料理[りょうり]を習[なら]おうと思[おも]っています」.",
         optionExplains: [
           "Salah: Ogawa pindah ke kantor pusat perusahaannya sendiri, bukan cari kantor baru.",
           "Benar: Ia berencana belajar memasak mulai Sabtu ini.",
@@ -404,8 +404,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "目[め]が 疲[つか]れて、よく 見[み]えません", romaji: "Me ga tsukarete, yoku miemasen" }
         ],
         answer: 0,
-        quickAnswer: "Lambung agak sakit sejak kemarin dan ada demam (少し胃が痛い・熱もある).",
-        explain: "Ketika Karina melihatnya lesu, Schmidt mengaku 「ええ、きのうから少し胃が痛いんです。熱もあるんですが…」.",
+        quickAnswer: "Lambung agak sakit sejak kemarin dan ada demam (少[すこ]し胃[い]が痛[いた]い・熱[あつ]もある).",
+        explain: "Ketika Karina melihatnya lesu, Schmidt mengaku 「ええ、きのうから少[すこ]し胃[い]が痛[いた]いんです。熱[あつ]もあるんですが…」.",
         optionExplains: [
           "Benar: Sesuai gejala yang disebutkan Schmidt (sakit lambung dan demam).",
           "Salah: Tidak ada cedera kaki.",
@@ -426,7 +426,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Sebaiknya segera ke rumah sakit, jangan memaksakan diri, dan jangan lembur larut malam.",
-        explain: "Karina menduga mungkin stres, lalu menasihati 「すぐ病院へ行ったほうがいいですよ」「無理をしないほうがいいですよ」「今夜は遅くまで残業しないほうがいいですよ」.",
+        explain: "Karina menduga mungkin stres, lalu menasihati 「すぐ病院[びょういん]へ行[い]ったほうがいいですよ」「無理[むり]をしないほうがいいですよ」「今夜[こんや]は遅[おそ]くまで残業[ざんぎょう]しないほうがいいですよ」.",
         optionExplains: [
           "Salah: Karina menyarankan ke rumah sakit, bukan beli obat sendiri.",
           "Salah: Ia menyarankan segera pergi, bukan menunggu rapat selesai.",
@@ -446,8 +446,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "会議[かいぎ]を 中止[ちゅうし]することに しました", romaji: "Kaigi o chuushi suru koto ni shimashita" }
         ],
         answer: 2,
-        quickAnswer: "Schmidt memutuskan pulang sekitar jam 5 sore hari ini (今日は5時ごろ帰ることにします).",
-        explain: "Meski persiapan rapat belum selesai, Schmidt menerima saran Karina dan berkata 「じゃあ、今日は5時ごろ帰ることにします」.",
+        quickAnswer: "Schmidt memutuskan pulang sekitar jam 5 sore hari ini (今日[きょう]は5時[じ]ごろ帰[かえ]ることにします).",
+        explain: "Meski persiapan rapat belum selesai, Schmidt menerima saran Karina dan berkata 「じゃあ、今日[きょう]は5時[じ]ごろ帰[かえ]ることにします」.",
         optionExplains: [
           "Salah: Tidak disebutkan keputusan libur esok hari.",
           "Salah: Ia mengikuti saran untuk tidak lembur sampai larut.",
@@ -469,8 +469,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "雑誌[ざっし]を 買[か]いに 行[い]ったから", romaji: "Zasshi o kai ni itta kara" }
         ],
         answer: 3,
-        quickAnswer: "Untuk membeli majalah seharga 300 yen selama 10 menit (雑誌を買いに行って).",
-        explain: "Watt menjelaskan 「駅の前です。雑誌を買いに行って、10分だけ……」 namun tetap dianggap melanggar aturan parkir.",
+        quickAnswer: "Untuk membeli majalah seharga 300 yen selama 10 menit (雑誌[ざっし]を買[か]いに行[い]って).",
+        explain: "Watt menjelaskan 「駅[えき]の前[まえ]です。雑誌[ざっし]を買[か]いに行[い]って、10分[ぷん]だけ……」 namun tetap dianggap melanggar aturan parkir.",
         optionExplains: [
           "Salah: Tidak ada urusan menjemput teman.",
           "Salah: Tidak pergi ke bank.",
@@ -482,7 +482,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         id: "kq_f_33_2",
         prompt: "車[くるま]に 貼[は]って あった 紙[かみ]には 何[なん]と 書[か]いて ありましたか。",
         promptRomaji: "Kuruma ni hatte atta kami ni wa nan to kaite arimashita ka.",
-        sub: "Apa isi tulisan pada stiker pelanggaran parkir (駐車違反) di mobil Watt?",
+        sub: "Apa isi tulisan pada stiker pelanggaran parkir (駐車違反[ちゅうしゃいはん]) di mobil Watt?",
         options: [
           { jp: "「10分[ぷん] 以内[いない]に 車[くるま]を 動[うご]かして ください」", romaji: "\"Juppun inai ni kuruma o ugokashite kudasai\"" },
           { jp: "「1週間[しゅうかん] 以内[いない]に 警察[けいさつ]へ 来[き]て ください」", romaji: "\"Isshuukan inai ni keisatsu e kite kudasai\"" },
@@ -490,8 +490,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "「雑誌[ざっし]を 買[か]って 帰[かえ]って ください」", romaji: "\"Zasshi o katte kaette kudasai\"" }
         ],
         answer: 1,
-        quickAnswer: "Tertulis agar datang ke kantor polisi dalam 1 minggu (1週間以内に警察へ来てください).",
-        explain: "Staf membacakan isi stiker: 「1週間以内に警察へ来てください」と書いてあります.",
+        quickAnswer: "Tertulis agar datang ke kantor polisi dalam 1 minggu (1週間以内[しゅうかんいない]に警察[けいさつ]へ来[き]てください).",
+        explain: "Staf membacakan isi stiker: 「1週間以内[しゅうかんいない]に警察[けいさつ]へ来[き]てください」と書[か]いてあります.",
         optionExplains: [
           "Salah: 10 menit adalah durasi parkir Watt, bukan isi surat tilang.",
           "Benar: Persis seperti yang dibacakan staf untuk Watt.",
@@ -511,10 +511,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "300円[えん]", romaji: "Sanbyaku-en" }
         ],
         answer: 0,
-        quickAnswer: "Watt harus membayar denda 15.000 yen (1万5千円), jauh lebih mahal dari majalah 300 yen.",
-        explain: "Staf menegaskan 「あとで1万5千円払わないといけません」, yang membuat Watt terkejut karena majalahnya cuma 300 yen.",
+        quickAnswer: "Watt harus membayar denda 15.000 yen (1万[まん]5千円[せんえん]), jauh lebih mahal dari majalah 300 yen.",
+        explain: "Staf menegaskan 「あとで1万[まん]5千円[せんえん]払[はら]わないといけません」, yang membuat Watt terkejut karena majalahnya cuma 300 yen.",
         optionExplains: [
-          "Benar: Dendanya sebesar 15.000 yen (1万5千円).",
+          "Benar: Dendanya sebesar 15.000 yen (1万[まん]5千円[せんえん]).",
           "Salah: Kurang satu nol; dendanya sepuluh kali lipat.",
           "Salah: Nominalnya bukan 5.000 yen.",
           "Salah: 300 yen adalah harga majalah yang dibeli Watt."
@@ -534,8 +534,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "お茶[ちゃ]が とても 甘[あま]いから", romaji: "Ocha ga totemo amai kara" }
         ],
         answer: 1,
-        quickAnswer: "Karena tehnya sedikit pahit, jadi makan kue manis lebih dulu (少し苦いですから).",
-        explain: "Guru menjelaskan 「お茶は少し苦いですから、先に甘いお菓子を食べるんですよ」 agar rasa pahit teh seimbang.",
+        quickAnswer: "Karena tehnya sedikit pahit, jadi makan kue manis lebih dulu (少[すこ]し苦[くる]いですから).",
+        explain: "Guru menjelaskan 「お茶[ちゃ]は少[すこ]し苦[くる]いですから、先[さき]に甘[あま]いお菓子[かし]を食[た]べるんですよ」 agar rasa pahit teh seimbang.",
         optionExplains: [
           "Salah: Tidak berkaitan dengan suhu kue.",
           "Benar: Matcha terasa sedikit pahit sehingga kue manis dimakan lebih dahulu.",
@@ -556,7 +556,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Taruh mangkuk di telapak tangan kiri, putar 2 kali dengan tangan kanan, lalu minum.",
-        explain: "Instruksi guru: 「左の手の上に茶わんを載せて、右の手で2回回して、飲みます」.",
+        explain: "Instruksi guru: 「左[ひだり]の手[て]の上[うえ]に茶[ちゃ]わんを載[の]せて、右[みぎ]の手[て]で2回[かい]回[まわ]して、飲[の]みます」.",
         optionExplains: [
           "Benar: Tepat sesuai instruksi tangan kiri, putar 2 kali tangan kanan.",
           "Salah: Posisi tangan terbalik dan jumlah putaran bukan 3 kali.",
@@ -576,8 +576,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "少[すこ]し 苦[にが]いですが、とても おいしかったです", romaji: "Sukoshi nigai desu ga, totemo oishikatta desu" }
         ],
         answer: 3,
-        quickAnswer: "Agak pahit, tetapi sangat enak (少し苦いですが、とてもおいしいです).",
-        explain: "Saat guru bertanya 「いかがですか」, Karina menjawab 「少し苦いですが、とてもおいしいです」.",
+        quickAnswer: "Agak pahit, tetapi sangat enak (少[すこ]し苦[くる]いですが、とてもおいしいです).",
+        explain: "Saat guru bertanya 「いかがですか」, Karina menjawab 「少[すこ]し苦[くる]いですが、とてもおいしいです」.",
         optionExplains: [
           "Salah: Karina tetap bisa meminumnya dan menyukainya.",
           "Salah: Yang manis adalah kuenya, bukan tehnya.",
@@ -600,7 +600,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Tempat yang bisa berendam onsen santai dan melihat pemandangan indah.",
-        explain: "Miller berkata 「ゆっくり温泉に入れて、きれいな景色が見られる所がいいんですが…」 lalu Sato merekomendasikan Kusatsu.",
+        explain: "Miller berkata 「ゆっくり温泉[おんせん]に入[い]れて、きれいな景色[けしき]が見[み]られる所[ところ]がいいんですが…」 lalu Sato merekomendasikan Kusatsu.",
         optionExplains: [
           "Salah: Miller tidak menanyakan tempat belanja murah di sini.",
           "Salah: Bukan tempat kursus memasak.",
@@ -620,13 +620,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "駅前[えきまえ]の 旅行社[りょこうしゃ]", romaji: "Ekimae no ryokousha" }
         ],
         answer: 3,
-        quickAnswer: "Pergi ke agen perjalanan di depan stasiun (駅前の旅行社へ行けばわかります).",
-        explain: "Sato menjawab 「駅前の旅行社へ行けばわかりますよ」 karena di sana juga bisa mendapat brosur yang detail.",
+        quickAnswer: "Pergi ke agen perjalanan di depan stasiun (駅前[えきまえ]の旅行社[りょこうしゃ]へ行[い]けばわかります).",
+        explain: "Sato menjawab 「駅前[えきまえ]の旅行社[りょこうしゃ]へ行[い]けばわかりますよ」 karena di sana juga bisa mendapat brosur yang detail.",
         optionExplains: [
           "Salah: Balai kota tidak disebut di Bab 35.",
           "Salah: Perjalanan naik bus, bukan dari bandara.",
           "Salah: Mesin konbini tidak disebut di dialog formal Bab 35.",
-          "Benar: Sesuai saran Sato memakai bentuk syarat 行けば."
+          "Benar: Sesuai saran Sato memakai bentuk syarat 行[い]けば."
         ]
       },
       {
@@ -641,13 +641,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "連休[れんきゅう]は すいて いますから 心配[しんぱい] いりません", romaji: "Renkyuu wa suite imasu kara shinpai irimasen" }
         ],
         answer: 1,
-        quickAnswer: "Karena libur panjang ramai, memesan semakin cepat semakin baik (早ければ早いほどいい).",
-        explain: "Di kalimat penutup, Sato mengingatkan 「連休は込みますから、予約は早ければ早いほどいいですよ」.",
+        quickAnswer: "Karena libur panjang ramai, memesan semakin cepat semakin baik (早[はや]ければ早[はや]いほどいい).",
+        explain: "Di kalimat penutup, Sato mengingatkan 「連休[れんきゅう]は込[こ]みますから、予約[よやく]は早[はや]ければ早[はや]いほどいいですよ」.",
         optionExplains: [
           "Salah: Memesan hari-H justru berisiko kehabisan karena ramai.",
-          "Benar: Pola inti Bab 35 「早ければ早いほどいい」 dipakai persis oleh Sato.",
+          "Benar: Pola inti Bab 35 「早[はや]ければ早[はや]いほどいい」 dipakai persis oleh Sato.",
           "Salah: Justru perlu dipesan seawal mungkin.",
-          "Salah: Libur panjang itu ramai (込みます), bukan sepi."
+          "Salah: Libur panjang itu ramai (込[こ]みます), bukan sepi."
         ]
       }
     ],
@@ -664,10 +664,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "3年[ねん]", romaji: "Sannen" }
         ],
         answer: 0,
-        quickAnswer: "Setelah berlatih terus selama setengah tahun (半年続けたら), baru bisa berenang sedikit.",
-        explain: "Suzuki bercerita: 「最初は全然泳げませんでしたが、半年続けたら、少し泳げるようになりました」.",
+        quickAnswer: "Setelah berlatih terus selama setengah tahun (半年[はんとし]続[つづ]けたら), baru bisa berenang sedikit.",
+        explain: "Suzuki bercerita: 「最初[さいしょ]は全然[ぜんぜん]泳[およ]げませんでしたが、半年[はんとし]続[つづ]けたら、少[すこ]し泳[およ]げるようになりました」.",
         optionExplains: [
-          "Benar: Suzuki menyebut durasi 「半年」 (setengah tahun).",
+          "Benar: Suzuki menyebut durasi 「半年[はんとし]」 (setengah tahun).",
           "Salah: Bukan satu bulan.",
           "Salah: Satu minggu terlalu singkat.",
           "Salah: Bukan tiga tahun."
@@ -686,7 +686,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Agar tidak gemuk, ia berusaha tidak banyak makan makanan manis di malam hari.",
-        explain: "Suzuki memakai pola Bab 36: 「太らないように、夜はあまり甘い物を食べないようにしています」.",
+        explain: "Suzuki memakai pola Bab 36: 「太[ふと]らないように、夜[よる]はあまり甘[あま]い物[もの]を食[た]べないようにしています」.",
         optionExplains: [
           "Salah: Pantangan daging atau ikan tidak disebut.",
           "Salah: Tidak ada kebiasaan melewatkan sarapan.",
@@ -706,8 +706,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "お 菓子[かし]を たくさん 買[か]うとき", romaji: "Okashi o takusan kau toki" }
         ],
         answer: 2,
-        quickAnswer: "Ketika menantang hal-hal baru (新しいことにチャレンジすると), perasaan juga ikut muda.",
-        explain: "Di penutup dialog, Suzuki bilang 「毎日頭と体を使うようにしています。新しいことにチャレンジすると、気持ちも若くなりますよ」.",
+        quickAnswer: "Ketika menantang hal-hal baru (新[あたら]しいことにチャレンジすると), perasaan juga ikut muda.",
+        explain: "Di penutup dialog, Suzuki bilang 「毎日[まいにち]頭[あたま]と体[からだ]を使[つか]うようにしています。新[あたら]しいことにチャレンジすると、気持[きも]ちも若[わか]くなりますよ」.",
         optionExplains: [
           "Salah: Durasi tidur tidak dibahas di dialog ini.",
           "Salah: Menonton TV terus bertentangan dengan kebiasaan aktif Suzuki.",
@@ -729,13 +729,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "海[うみ]を 埋[う]め 立[た]てて 造[つく]られました", romaji: "Umi o umetatete tsukuraremashita" }
         ],
         answer: 3,
-        quickAnswer: "Dibangun dengan cara menguruk/reklamasi laut (海を埋め立てて造られました).",
-        explain: "Sato menjelaskan alasan reklamasi laut: 「海を埋め立てて造られました」 agar pesawat bisa terbang malam hari tanpa mengganggu warga.",
+        quickAnswer: "Dibangun dengan cara menguruk/reklamasi laut (海[うみ]を埋[う]め立[た]てて造[つく]られました).",
+        explain: "Sato menjelaskan alasan reklamasi laut: 「海[うみ]を埋[う]め立[た]てて造[つく]られました」 agar pesawat bisa terbang malam hari tanpa mengganggu warga.",
         optionExplains: [
           "Salah: Bukan memotong gunung.",
           "Salah: Dibangun di atas laut reklamasi, bukan di dalam sungai.",
           "Salah: Bukan renovasi stasiun lama.",
-          "Benar: Sesuai kalimat pasif 「海を埋め立てて造られました」."
+          "Benar: Sesuai kalimat pasif 「海[うみ]を埋[う]め立[た]てて造[つく]られました」."
         ]
       },
       {
@@ -750,8 +750,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "アメリカから 来[き]た エンジニア", romaji: "Amerika kara kita enjinia" }
         ],
         answer: 1,
-        quickAnswer: "Dirancang oleh arsitek terkenal dari Italia (有名なイタリアの建築家によって).",
-        explain: "Menjawab pertanyaan Miller 「だれによって設計されたんですか」, Sato berkata 「有名なイタリアの建築家によって設計されました」.",
+        quickAnswer: "Dirancang oleh arsitek terkenal dari Italia (有名[ゆうめい]なイタリアの建築家[けんちくか]によって).",
+        explain: "Menjawab pertanyaan Miller 「だれによって設計[せっけい]されたんですか」, Sato berkata 「有名[ゆうめい]なイタリアの建築家[けんちくか]によって設計[せっけい]されました」.",
         optionExplains: [
           "Salah: Bukan oleh direktur perusahaan Jepang.",
           "Benar: Sesuai jawaban Sato memakai pola ～によって + pasif.",
@@ -771,8 +771,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "駐車場[ちゅうしゃじょう]を 広[ひろ]く するため", romaji: "Chuushajou o hiroku suru tame" }
         ],
         answer: 0,
-        quickAnswer: "Dibuat baru supaya mudah dipahami oleh orang asing (外国人にわかりやすいため).",
-        explain: "Di akhir dialog, Sato menyebut papan petunjuk (案内板) juga dibuat baru 「外国人にわかりやすいために新しく作られたんですよ」.",
+        quickAnswer: "Dibuat baru supaya mudah dipahami oleh orang asing (外国人[がいこくじん]にわかりやすいため).",
+        explain: "Di akhir dialog, Sato menyebut papan petunjuk (案内板[あんないばん]) juga dibuat baru 「外国人[がいこくじん]にわかりやすいために新[あたら]しく作[つく]られたんですよ」.",
         optionExplains: [
           "Benar: Agar mudah dimengerti oleh warga/wisatawan asing.",
           "Salah: Itu manfaat dibangunnya bandara di atas laut, bukan alasan papan petunjuk.",
@@ -794,11 +794,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "会議[かいぎ]の 準備[じゅんび]を すること", romaji: "Kaigi no junbi o suru koto" }
         ],
         answer: 1,
-        quickAnswer: "Ogawa payah dalam membereskan dokumen (書類を整理するのが下手).",
-        explain: "Berbeda dengan Karina yang suka merapikan meja, Ogawa mengaku 「わたしは書類を整理するのが下手で、よく大切な紙をなくすんです」.",
+        quickAnswer: "Ogawa payah dalam membereskan dokumen (書類[しょるい]を整理[せいり]するのが下手[へた]).",
+        explain: "Berbeda dengan Karina yang suka merapikan meja, Ogawa mengaku 「わたしは書類[しょるい]を整理[せいり]するのが下手[へた]で、よく大切[たいせつ]な紙[かみ]をなくすんです」.",
         optionExplains: [
           "Salah: Yang disebut Ogawa adalah dokumen kantor, bukan membersihkan kamar.",
-          "Benar: Ia payah membereskan dokumen (書類を整理するの) sehingga sering kehilangan kertas penting.",
+          "Benar: Ia payah membereskan dokumen (書類[しょるい]を整理[せいり]するの) sehingga sering kehilangan kertas penting.",
           "Salah: Penggunaan komputer tidak dibahas di dialog ini.",
           "Salah: Persiapan rapat tidak disebut oleh Ogawa."
         ]
@@ -815,10 +815,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "窓[まど]を 全部[ぜんぶ] 開[あ]けること", romaji: "Mado o zenbu akeru koto" }
         ],
         answer: 0,
-        quickAnswer: "Karina mengingatkan agar tidak lupa mematikan daya AC (エアコンの電源を切るの).",
-        explain: "Karina berkata 「エアコンの電源を切るのを忘れないでくださいね」, lalu Ogawa menambahkan tidak lupa mengunci pintu.",
+        quickAnswer: "Karina mengingatkan agar tidak lupa mematikan daya AC (エアコンの電源[でんげん]を切[き]るの).",
+        explain: "Karina berkata 「エアコンの電源[でんげん]を切[き]るのを忘[わす]れないでくださいね」, lalu Ogawa menambahkan tidak lupa mengunci pintu.",
         optionExplains: [
-          "Benar: Karina mengingatkan mematikan daya AC memakai pola ～のを忘れないで.",
+          "Benar: Karina mengingatkan mematikan daya AC memakai pola ～のを忘[わす]れないで.",
           "Salah: Dokumen tidak disuruh dibuang, melainkan dikembalikan ke tempatnya.",
           "Salah: Mereka membahas perayaan keluar rumah sakit Pak Kabag, bukan meneleponnya.",
           "Salah: Bukan membuka semua jendela."
@@ -836,13 +836,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "来週[らいしゅう]の 金曜日[きんようび]", romaji: "Raishuu no kinyoubi" }
         ],
         answer: 3,
-        quickAnswer: "Acara perayaan keluar rumah sakit diadakan Jumat minggu depan (来週の金曜日).",
-        explain: "Di akhir dialog, Karina memberi tahu bahwa minggu depan Pak Kabag keluar RS dan 「みんなとお祝いに行くのは来週の金曜日ですよ」.",
+        quickAnswer: "Acara perayaan keluar rumah sakit diadakan Jumat minggu depan (来週[らいしゅう]の金曜日[きんようび]).",
+        explain: "Di akhir dialog, Karina memberi tahu bahwa minggu depan Pak Kabag keluar RS dan 「みんなとお祝[いわ]いに行[い]くのは来週[らいしゅう]の金曜日[きんようび]ですよ」.",
         optionExplains: [
           "Salah: Pukul 17.30 hari ini adalah waktu mereka pulang kantor.",
           "Salah: Bukan hari Senin minggu depan.",
           "Salah: Bukan bulan depan.",
-          "Benar: Sesuai kalimat penegas Karina 「来週の金曜日ですよ」."
+          "Benar: Sesuai kalimat penegas Karina 「来週[らいしゅう]の金曜日[きんようび]ですよ」."
         ]
       }
     ],
@@ -860,7 +860,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Bus dan truk bertabrakan membuat jalan macet total, sehingga Miller berjalan ke stasiun.",
-        explain: "Miller menjelaskan 「途中でバスとトラックがぶつかって、道路がぜんぜん動かなかったんです。それで駅まで歩いたので…」.",
+        explain: "Miller menjelaskan 「途中[とちゅう]でバスとトラックがぶつかって、道路[どうろ]がぜんぜん動[うご]かなかったんです。それで駅[えき]まで歩[ある]いたので…」.",
         optionExplains: [
           "Salah: Miller tidak terlambat karena kesiangan.",
           "Salah: Tidak ada kejadian lupa paspor.",
@@ -881,7 +881,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 3,
         quickAnswer: "Belum mulai; karena kereta semua orang terlambat, dijadwalkan mulai 10 menit lagi.",
-        explain: "Kepala Seksi menjawab 「いいえ、今日はみんな電車が遅れているので、あと10分してから始める予定です」.",
+        explain: "Kepala Seksi menjawab 「いいえ、今日[きょう]はみんな電車[でんしゃ]が遅[おく]れているので、あと10分[ぷん]してから始[はじ]める予定[よてい]です」.",
         optionExplains: [
           "Salah: Rapat belum dimulai saat Miller sampai.",
           "Salah: Rapat tidak dibatalkan.",
@@ -901,8 +901,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "タクシー代[だい]を もらうこと", romaji: "Takushii-dai o morau koto" }
         ],
         answer: 1,
-        quickAnswer: "Miller minta izin sebentar mencuci muka (ちょっと顔を洗って来てもいいですか).",
-        explain: "Miller berkata 「汗をかいてしまいましたから、ちょっと顔を洗って来てもいいですか」, dan Kepala Seksi mengizinkan.",
+        quickAnswer: "Miller minta izin sebentar mencuci muka (ちょっと顔[かお]を洗[あら]って来[き]てもいいですか).",
+        explain: "Miller berkata 「汗[あせ]をかいてしまいましたから、ちょっと顔[かお]を洗[あら]って来[き]てもいいですか」, dan Kepala Seksi mengizinkan.",
         optionExplains: [
           "Salah: Tidak meminta izin pergi membeli air dingin.",
           "Benar: Ia berkeringat karena berjalan kaki sehingga minta izin cuci muka sebentar.",
@@ -925,7 +925,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Karena Ichiro jarang bercerita, Ibu Hayashi khawatir apakah ia sudah punya teman.",
-        explain: "Ibu Hayashi memakai pola ～かどうか: 「あまり話してくれないので、友だちができたかどうか、心配なんです」.",
+        explain: "Ibu Hayashi memakai pola ～かどうか: 「あまり話[はな]してくれないので、友[とも]だちができたかどうか、心配[しんぱい]なんです」.",
         optionExplains: [
           "Benar: Ibu Hayashi khawatir apakah Ichiro sudah mendapat teman baru atau belum.",
           "Salah: Lomba estafet dibahas belakangan sebagai kegiatan minggu depan.",
@@ -946,10 +946,10 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Ia sering bermain bersama teman saat istirahat siang dan belajar dengan tekun.",
-        explain: "Guru menenangkan Ibu Hayashi: 「昼休みにみんなでよく遊んでいますから、大丈夫ですよ」 dan 「真面目に勉強していますよ」.",
+        explain: "Guru menenangkan Ibu Hayashi: 「昼休[ひるやす]みにみんなでよく遊[あそ]んでいますから、大丈夫[だいじょうぶ]ですよ」 dan 「真面目[まじめ]に勉強[べんきょう]していますよ」.",
         optionExplains: [
           "Salah: Justru dia bermain bersama teman-temannya saat istirahat.",
-          "Salah: Ia belajar dengan tekun (真面目に), bukan tidur.",
+          "Salah: Ia belajar dengan tekun (真面目[まじめ]に), bukan tidur.",
           "Benar: Menggabungkan dua informasi guru soal pergaulan dan belajar Ichiro.",
           "Salah: Hasil belajarnya baru akan dilihat pada tes bulan depan."
         ]
@@ -966,8 +966,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "盆踊[ぼんおど]り", romaji: "Bon'odori" }
         ],
         answer: 2,
-        quickAnswer: "Ichiro mengikuti lomba estafet (運動会のリレー) dan sedang giat berlatih lari.",
-        explain: "Ibu Hayashi bertanya 「運動会のリレーに出るんですか」 dan guru membenarkan bahwa Ichiro sedang giat berlatih lari.",
+        quickAnswer: "Ichiro mengikuti lomba estafet (運動会[うんどうかい]のリレー) dan sedang giat berlatih lari.",
+        explain: "Ibu Hayashi bertanya 「運動会[うんどうかい]のリレーに出[で]るんですか」 dan guru membenarkan bahwa Ichiro sedang giat berlatih lari.",
         optionExplains: [
           "Salah: Renang ada di dialog Bab 36 (Suzuki).",
           "Salah: Sepak bola ada di dialog Bab 43 (Hans), bukan Ichiro.",
@@ -989,11 +989,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "同僚[どうりょう]の 鈴木[すずき]さん", romaji: "Douryou no Suzuki-san" }
         ],
         answer: 3,
-        quickAnswer: "Rekan kerja Watt, Pak Suzuki, yang berkenan memesankan tempat (予約してくださいました).",
-        explain: "Watt menjawab pertanyaan Pak Rektor: 「同僚の鈴木さんが会場を予約してくださいましたし、学生たちもお祝いの絵はがきをくれました」.",
+        quickAnswer: "Rekan kerja Watt, Pak Suzuki, yang berkenan memesankan tempat (予約[よやく]してくださいました).",
+        explain: "Watt menjawab pertanyaan Pak Rektor: 「同僚[どうりょう]の鈴木[すずき]さんが会場[かいじょう]を予約[よやく]してくださいましたし、学生[がくせい]たちもお祝[いわ]いの絵[え]はがきをくれました」.",
         optionExplains: [
           "Salah: Pak Rektor justru baru bertanya siapa yang membantu resepsi.",
-          "Salah: Para mahasiswa memberi kartu pos bergambar ucapan selamat (絵はがき).",
+          "Salah: Para mahasiswa memberi kartu pos bergambar ucapan selamat (絵[え]はがき).",
           "Salah: Istri Watt tidak disebut sebagai pemesan tempat di dialog.",
           "Benar: Pak Suzuki (rekan kerja) yang memesankan tempat resepsi."
         ]
@@ -1010,8 +1010,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "素敵[すてき]な テーブル", romaji: "Suteki na teeburu" }
         ],
         answer: 1,
-        quickAnswer: "Para mahasiswa memberikan kartu pos bergambar ucapan selamat (お祝いの絵はがきをくれました).",
-        explain: "Dalam kalimat yang sama, Watt memakai くれました untuk mahasiswa: 「学生たちもお祝いの絵はがきをくれました」.",
+        quickAnswer: "Para mahasiswa memberikan kartu pos bergambar ucapan selamat (お祝[いわ]いの絵[え]はがきをくれました).",
+        explain: "Dalam kalimat yang sama, Watt memakai くれました untuk mahasiswa: 「学生[がくせい]たちもお祝[いわ]いの絵[え]はがきをくれました」.",
         optionExplains: [
           "Salah: Pak Rektor hanya bilang barang yang bisa dipakai berdua itu bagus, bukan mangkuk teh dari mahasiswa.",
           "Benar: Mahasiswa memberi kartu pos bergambar ucapan selamat.",
@@ -1026,15 +1026,15 @@ window.MNN_N4_KAIWA_QUIZ = {
         sub: "Permohonan sopan apa yang disampaikan Watt sebelum Pak Rektor berkunjung ke rumahnya?",
         options: [
           { jp: "来[き]て くださる 前[まえ]に、お 電話[でんわ]を して くださいませんか", romaji: "Kite kudasaru mae ni, odenwa o shite kudasaimasen ka" },
-          { jp: "お 土産[みやげ]を 買[か]って 来[き]ないで ください", romaji: "Omiyage o katte konaide kudasai" },
+          { jp: "お 土産[みやげ]を 買[か]って 来[こ]ないで ください", romaji: "Omiyage o katte konaide kudasai" },
           { jp: "駅[えき]まで タクシーで 来[き]て ください", romaji: "Eki made takushii de kite kudasai" },
           { jp: "鈴木[すずき]さんも 一緒[いっしょ]に 呼[よ]んで ください", romaji: "Suzuki-san mo issho ni yonde kudasai" }
         ],
         answer: 0,
         quickAnswer: "Watt memohon agar Pak Rektor menelepon terlebih dahulu sebelum berkunjung.",
-        explain: "Watt menjawab dengan sopan: 「すみませんが、来てくださる前に、お電話をしてくださいませんか」.",
+        explain: "Watt menjawab dengan sopan: 「すみませんが、来[き]てくださる前[まえ]に、お電話[でんわ]をしてくださいませんか」.",
         optionExplains: [
-          "Benar: Sesuai permohonan sopan memakai ～てくださる前に、～てくださいませんか.",
+          "Benar: Sesuai permohonan sopan memakai ～てくださる前[まえ]に、～てくださいませんか.",
           "Salah: Watt tidak melarang membawa oleh-oleh.",
           "Salah: Tidak membahas naik taksi.",
           "Salah: Tidak meminta mengajak Suzuki."
@@ -1054,8 +1054,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "スキーの 道具[どうぐ]を 買[か]うのに 使[つか]います", romaji: "Sukii no dougu o kau no ni tsukaimasu" }
         ],
         answer: 1,
-        quickAnswer: "Separuhnya dipakai membayar cicilan mobil (車のローンを払うのに使います).",
-        explain: "Miller menjawab Suzuki: 「半分は車のローンを払うのに使います。残りは旅行のために貯金しようと思っています」.",
+        quickAnswer: "Separuhnya dipakai membayar cicilan mobil (車[くるま]のローンを払[はら]うのに使[つか]います).",
+        explain: "Miller menjawab Suzuki: 「半分[はんぶん]は車[くるま]のローンを払[はら]うのに使[つか]います。残[のこ]りは旅行[りょこう]のために貯金[ちょきん]しようと思[おも]っています」.",
         optionExplains: [
           "Salah: Membangun rumah adalah impian di Bab 27, bukan rencana bonus Bab 42.",
           "Benar: Separuh untuk cicilan mobil, sisanya ditabung untuk liburan.",
@@ -1075,10 +1075,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "10万円[まんえん]は かかります", romaji: "Juuman-en wa kakarimasu" }
         ],
         answer: 0,
-        quickAnswer: "Paling sedikit membutuhkan 50.000 yen untuk 3 malam (3泊で5万円はかかります).",
-        explain: "Suzuki menjawab 「シーズンですから、3泊で5万円はかかりますよ」 memakai pola ～のに+かかります.",
+        quickAnswer: "Paling sedikit membutuhkan 50.000 yen untuk 3 malam (3泊[と]で5万円[まんえん]はかかります).",
+        explain: "Suzuki menjawab 「シーズンですから、3泊[と]で5万円[まんえん]はかかりますよ」 memakai pola ～のに+かかります.",
         optionExplains: [
-          "Benar: Tepat 50.000 yen (5万円) untuk 3 malam saat musim ski.",
+          "Benar: Tepat 50.000 yen (5万円[まんえん]) untuk 3 malam saat musim ski.",
           "Salah: Bukan 30.000 yen.",
           "Salah: 15.000 yen adalah denda parkir di Bab 33.",
           "Salah: Bukan 100.000 yen."
@@ -1096,8 +1096,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "安[やす]い 道具[どうぐ]を 探[さが]すのに 役[やく]に 立[た]ちます", romaji: "Yasui dougu o sagasu no ni yaku ni tachimasu" }
         ],
         answer: 3,
-        quickAnswer: "Katalog itu sangat berguna untuk mencari perlengkapan yang murah (安い道具を探すのに).",
-        explain: "Karena belum membeli perlengkapan ski, Miller berkata 「このカタログは安い道具を探すのにとても役に立ちますよ」.",
+        quickAnswer: "Katalog itu sangat berguna untuk mencari perlengkapan yang murah (安[やす]い道具[どうぐ]を探[さが]すのに).",
+        explain: "Karena belum membeli perlengkapan ski, Miller berkata 「このカタログは安[やす]い道具[どうぐ]を探[さが]すのにとても役[やく]に立[た]ちますよ」.",
         optionExplains: [
           "Salah: Bukan materi belajar bahasa Jepang.",
           "Salah: Bukan katalog restoran.",
@@ -1119,12 +1119,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "日本[にほん]の 生活[せいかつ]が 大変[たいへん]そうです", romaji: "Nihon no seikatsu ga taihen sou desu" }
         ],
         answer: 2,
-        quickAnswer: "Hans tampak senang setiap hari dan berwajah sangat bahagia (楽しそう・幸せそうな顔).",
-        explain: "Tanaka memuji foto Hans dengan 「毎日楽しそうですね」 dan 「本当に幸せそうな顔をしていますよ」.",
+        quickAnswer: "Hans tampak senang setiap hari dan berwajah sangat bahagia (楽[たの]しそう・幸[しあわ]せそうな顔[かお]).",
+        explain: "Tanaka memuji foto Hans dengan 「毎日[まいにち]楽[たの]しそうですね」 dan 「本当[ほんとう]に幸[しあわ]せそうな顔[かお]をしていますよ」.",
         optionExplains: [
           "Salah: Tidak terlihat mengantuk.",
           "Salah: Hans justru tampak ceria dan bersemangat.",
-          "Benar: Mengungkapkan kesan visual positif 楽しそう dan 幸せそう.",
+          "Benar: Mengungkapkan kesan visual positif 楽[たの]しそう dan 幸[しあわ]せそう.",
           "Salah: Schmidt berkata Hans sudah terbiasa dengan SD Jepang."
         ]
       },
@@ -1140,8 +1140,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "上着[うわぎ]の ボタンが 取[と]れそうです", romaji: "Uwagi no botan ga toresou desu" }
         ],
         answer: 3,
-        quickAnswer: "Kancing jas Schmidt kelihatannya hampir lepas (上着のボタンが取れそうです).",
-        explain: "Tanaka memperingatkan 「上着のボタンが取れそうですよ」, dan Schmidt melihat benangnya hampir putus (糸が今にも切れそう).",
+        quickAnswer: "Kancing jas Schmidt kelihatannya hampir lepas (上着[うわぎ]のボタンが取[と]れそうです).",
+        explain: "Tanaka memperingatkan 「上着[うわぎ]のボタンが取[と]れそうですよ」, dan Schmidt melihat benangnya hampir putus (糸[いと]が今[いま]にも切[き]れそう).",
         optionExplains: [
           "Salah: Bukan saku yang robek.",
           "Salah: Tidak membahas warna kemeja.",
@@ -1161,8 +1161,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "甘[あま]い ミルク", romaji: "Amai miruku" }
         ],
         answer: 1,
-        quickAnswer: "Ibu Tanaka memesan kopi dingin (冷たいコーヒーをお願いします).",
-        explain: "Saat Schmidt bertanya 「田中さんもどうですか」 hendak membeli kopi, Tanaka menjawab 「じゃ、冷たいコーヒーをお願いします」.",
+        quickAnswer: "Ibu Tanaka memesan kopi dingin (冷[ひ]たいコーヒーをお願[ねが]いします).",
+        explain: "Saat Schmidt bertanya 「田中[たなか]さんもどうですか」 hendak membeli kopi, Tanaka menjawab 「じゃ、冷[ひ]たいコーヒーをお願[ねが]いします」.",
         optionExplains: [
           "Salah: Bukan teh hangat.",
           "Benar: Tanaka secara spesifik meminta kopi dingin.",
@@ -1184,8 +1184,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "くせが 強[つよ]くて 整[ととの]えにくいです", romaji: "Kuse ga tsuyokute totonoenikui desu" }
         ],
         answer: 0,
-        quickAnswer: "Rambutnya terlalu panjang sehingga susah kering setelah keramas (長すぎて乾きにくい).",
-        explain: "Karina berkata 「今の髪は長すぎて、洗ったあと乾きにくいんです」 memakai pola Bab 44 ～すぎる dan ～にくい.",
+        quickAnswer: "Rambutnya terlalu panjang sehingga susah kering setelah keramas (長[なが]すぎて乾[かわ]きにくい).",
+        explain: "Karina berkata 「今[いま]の髪[かみ]は長[なが]すぎて、洗[あら]ったあと乾[かわ]きにくいんです」 memakai pola Bab 44 ～すぎる dan ～にくい.",
         optionExplains: [
           "Benar: Saat ini rambutnya kepanjangan sehingga sulit dikeringkan setelah dicuci.",
           "Salah: 'Terlalu pendek jadi susah diikat' adalah kekhawatiran jika dipotong kependekan nanti.",
@@ -1205,12 +1205,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "腰[こし]ぐらいの 長[なが]さ", romaji: "Koshi gurai no nagasa" }
         ],
         answer: 2,
-        quickAnswer: "Kira-kira sebahu (肩ぐらいの長さにしてください) supaya tidak terlalu pendek dan susah diikat.",
-        explain: "Karina meminta 「短すぎると結びにくくなりますから、肩ぐらいの長さにしてください」.",
+        quickAnswer: "Kira-kira sebahu (肩[かた]ぐらいの長[なが]さにしてください) supaya tidak terlalu pendek dan susah diikat.",
+        explain: "Karina meminta 「短[みじか]すぎると結[むす]びにくくなりますから、肩[かた]ぐらいの長[なが]さにしてください」.",
         optionExplains: [
           "Salah: Jika terlalu pendek justru jadi susah diikat.",
           "Salah: Tidak meminta sepanjang punggung.",
-          "Benar: Ia meminta panjang kira-kira sebahu (肩ぐらいの長さ).",
+          "Benar: Ia meminta panjang kira-kira sebahu (肩[かた]ぐらいの長[なが]さ).",
           "Salah: Tidak sepanjang pinggang."
         ]
       },
@@ -1227,7 +1227,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Karina menjawab suhunya pas sekali (ちょうどいいです) dan memuji pelayanannya.",
-        explain: "Menjawab pertanyaan penata rambut 「お湯は熱すぎませんか」, Karina berkata 「ちょうどいいです。とても丁寧ですね」.",
+        explain: "Menjawab pertanyaan penata rambut 「お湯[ゆ]は熱[あつ]すぎませんか」, Karina berkata 「ちょうどいいです。とても丁寧[ていねい]ですね」.",
         optionExplains: [
           "Salah: Tidak kedinginan.",
           "Salah: Tidak kepanasan.",
@@ -1249,11 +1249,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "すぐ 近[ちか]くの 係[かかり]の 人[ひと]に 聞[き]きます", romaji: "Sugu chikaku no kakari no hito ni kikimasu" }
         ],
         answer: 3,
-        quickAnswer: "Segera bertanya kepada petugas terdekat (すぐ近くの係の人に聞いてください).",
-        explain: "Suzuki menjelaskan 「そういう場合は、すぐ近くの係の人に聞いてください。案内してくれますよ」; sedangkan 中止 adalah jika kondisi fisik memburuk.",
+        quickAnswer: "Segera bertanya kepada petugas terdekat (すぐ近[ちか]くの係[かかり]の人[ひと]に聞[き]いてください).",
+        explain: "Suzuki menjelaskan 「そういう場合[ばあい]は、すぐ近[ちか]くの係[かかり]の人[ひと]に聞[き]いてください。案内[あんない]してくれますよ」; sedangkan 中止[ちゅうし] adalah jika kondisi fisik memburuk.",
         optionExplains: [
           "Salah: Terus berlari tanpa arah justru semakin tersesat.",
-          "Salah: Segera berhenti (中止) adalah prosedur bila kondisi fisik memburuk (体調が悪くなった場合).",
+          "Salah: Segera berhenti (中止[ちゅうし]) adalah prosedur bila kondisi fisik memburuk (体調[たいちょう]が悪[わる]くなった場合[ばあい]).",
           "Salah: Tidak disuruh kembali ke garis start.",
           "Benar: Bertanya kepada petugas terdekat yang akan memandu rute."
         ]
@@ -1270,8 +1270,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "コースを まちがえて 負[ま]けました", romaji: "Koosu o machigaete makemashita" }
         ],
         answer: 1,
-        quickAnswer: "Miller meraih juara 2 (2位), meski merasa sedikit kecewa kalah dari juara 1.",
-        explain: "Suzuki memuji 「えっ、2位だったんですか」, dan Miller merasa sayang karena meski sudah lari sekuat tenaga, kalah dari juara pertama.",
+        quickAnswer: "Miller meraih juara 2 (2位[い]), meski merasa sedikit kecewa kalah dari juara 1.",
+        explain: "Suzuki memuji 「えっ、2位[い]だったんですか」, dan Miller merasa sayang karena meski sudah lari sekuat tenaga, kalah dari juara pertama.",
         optionExplains: [
           "Salah: Ia kalah dari juara 1.",
           "Benar: Miller meraih peringkat ke-2 meski baru pertama kali ikut.",
@@ -1292,7 +1292,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Suzuki memuji bahwa baru ikut pertama kali saja sudah juara 2 itu luar biasa.",
-        explain: "Suzuki menghibur dengan pola ～のに: 「初めて参加したのに、2位なんて立派ですよ！ 今度みんなでお祝いしましょう」.",
+        explain: "Suzuki menghibur dengan pola ～のに: 「初[はじ]めて参加[さんか]したのに、2位[い]なんて立派[りっぱ]ですよ！ 今度[こんど]みんなでお祝[いわ]いしましょう」.",
         optionExplains: [
           "Benar: Suzuki memuji prestasinya dan mengajak merayakan bersama teman-teman.",
           "Salah: Suzuki tidak mengkritik latihannya.",
@@ -1314,8 +1314,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "ガスの においが 全然[ぜんぜん] 消[き]えません", romaji: "Gasu no nioi ga zenzen kiemasen" }
         ],
         answer: 1,
-        quickAnswer: "Saat hendak merebus air, apinya langsung mati terus (すぐ火が消えてしまうんです).",
-        explain: "Miller melapor: 「先週ガスコンロを直してもらったばかりなのに」 lalu menjelaskan 「今お湯を沸かそうとしているところなんですが、すぐ火が消えてしまうんです」.",
+        quickAnswer: "Saat hendak merebus air, apinya langsung mati terus (すぐ火[ひ]が消[き]えてしまうんです).",
+        explain: "Miller melapor: 「先週[せんしゅう]ガスコンロを直[なお]してもらったばかりなのに」 lalu menjelaskan 「今[いま]お湯[ゆ]を沸[わ]かそうとしているところなんですが、すぐ火[ひ]が消[き]えてしまうんです」.",
         optionExplains: [
           "Salah: Bukan api terlalu besar hingga tak bisa dimatikan.",
           "Benar: Apinya langsung mati saat Miller sedang mencoba merebus air.",
@@ -1335,8 +1335,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "明日[あした]の 朝[あさ] 伺[うかが]います", romaji: "Ashita no asa ukagaimasu" }
         ],
         answer: 0,
-        quickAnswer: "Teknisi seharusnya sudah berada di dekat area rumah Miller (近くに行っているはず).",
-        explain: "Petugas memakai pola dugaan kuat はず: 「担当の者はもうそちらの近くに行っているはずですから、すぐ連絡します」.",
+        quickAnswer: "Teknisi seharusnya sudah berada di dekat area rumah Miller (近[ちか]くに行[い]っているはず).",
+        explain: "Petugas memakai pola dugaan kuat はず: 「担当[たんとう]の者[もの]はもうそちらの近[ちか]くに行[い]っているはずですから、すぐ連絡[れんらく]します」.",
         optionExplains: [
           "Benar: Seharusnya sudah berada di dekat lokasi Miller dan akan tiba sekitar 30 menit lagi.",
           "Salah: Teknisi sedang bertugas di lapangan, bukan libur.",
@@ -1356,13 +1356,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "お 昼[ひる]の 買[か]い 物[もの]から 帰[かえ]って 来[き]た ところ", romaji: "Ohiru no kaimono kara kaette kita tokoro" }
         ],
         answer: 3,
-        quickAnswer: "Miller baru saja pulang dari belanja makan siang (たった今、お昼の買い物から帰って来たところ).",
-        explain: "Miller meyakinkan petugas bahwa ia ada di rumah sepanjang sore karena 「たった今、お昼の買い物から帰って来たところですから」.",
+        quickAnswer: "Miller baru saja pulang dari belanja makan siang (たった今[いま]、お昼[ひる]の買[か]い物[もの]から帰[かえ]って来[き]たところ).",
+        explain: "Miller meyakinkan petugas bahwa ia ada di rumah sepanjang sore karena 「たった今[いま]、お昼[ひる]の買[か]い物[もの]から帰[かえ]って来[き]たところですから」.",
         optionExplains: [
           "Salah: Bukan pulang dari kantor.",
           "Salah: Ia baru pulang berbelanja, bukan selesai makan.",
           "Salah: Ia menelepon teknisi karena belum bisa memperbaikinya.",
-          "Benar: Sesuai ungkapan たった今 + V-たところ di dialog Bab 46."
+          "Benar: Sesuai ungkapan たった今[いま] + V-たところ di dialog Bab 46."
         ]
       }
     ],
@@ -1379,8 +1379,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "高校[こうこう]の 同級生[どうきゅうせい]", romaji: "Koukou no doukyuusei" }
         ],
         answer: 2,
-        quickAnswer: "Seorang guru yang dikenalnya saat masih kuliah (大学のときに知り合った先生だそうです).",
-        explain: "Takahashi berkata 「田中さんの話によると、大学のときに知り合った先生だそうです」.",
+        quickAnswer: "Seorang guru yang dikenalnya saat masih kuliah (大学[だいがく]のときに知[し]り合[あ]った先生[せんせい]だそうです).",
+        explain: "Takahashi berkata 「田中[たなか]さんの話[はなし]によると、大学[だいがく]のときに知[し]り合[あ]った先生[せんせい]だそうです」.",
         optionExplains: [
           "Salah: Bukan arsitek di Kyoto (Kyoto adalah tempat dugaan pernikahannya).",
           "Salah: Bukan kepala bagian di perusahaan yang sama.",
@@ -1400,13 +1400,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "来年[らいねん]の 春[はる]、京都[きょうと]で", romaji: "Rainen no haru, Kyouto de" }
         ],
         answer: 3,
-        quickAnswer: "Kabarnya musim semi tahun depan, dan tampaknya di Kyoto (来年の春・京都でするよう).",
-        explain: "Takahashi menyampaikan 「結婚式は来年の春らしいですが、どうも京都でするようですよ」.",
+        quickAnswer: "Kabarnya musim semi tahun depan, dan tampaknya di Kyoto (来年[らいねん]の春[はる]・京都[きょうと]でするよう).",
+        explain: "Takahashi menyampaikan 「結婚式[けっこんしき]は来年[らいねん]の春[はる]らしいですが、どうも京都[きょうと]でするようですよ」.",
         optionExplains: [
           "Salah: Bukan musim dingin tahun ini atau di Tokyo.",
           "Salah: Bukan musim panas atau Osaka.",
           "Salah: Bukan bulan depan atau Nara.",
-          "Benar: Musim semi tahun depan (来年の春) dan tampaknya di Kyoto."
+          "Benar: Musim semi tahun depan (来年[らいねん]の春[はる]) dan tampaknya di Kyoto."
         ]
       },
       {
@@ -1421,11 +1421,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "雨[あめ]の 音[おと]", romaji: "Ame no oto" }
         ],
         answer: 1,
-        quickAnswer: "Terdengar suara tepuk tangan (拍手の音); tampaknya semua sedang merayakan.",
-        explain: "Watanabe mendengar 「会議室のほうから拍手の音がしますね」, lalu mereka menyimpulkan semua sudah berkumpul memberi selamat.",
+        quickAnswer: "Terdengar suara tepuk tangan (拍手[はくしゅ]の音[おと]); tampaknya semua sedang merayakan.",
+        explain: "Watanabe mendengar 「会議室[かいぎしつ]のほうから拍手[はくしゅ]の音[おと]がしますね」, lalu mereka menyimpulkan semua sudah berkumpul memberi selamat.",
         optionExplains: [
           "Salah: Tidak ada suara piano.",
-          "Benar: Suara tepuk tangan (拍手の音) menandakan rekan-rekan sedang merayakan.",
+          "Benar: Suara tepuk tangan (拍手[はくしゅ]の音[おと]) menandakan rekan-rekan sedang merayakan.",
           "Salah: Bukan suara telepon.",
           "Salah: Bukan suara hujan."
         ]
@@ -1444,10 +1444,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "空港[くうこう]へ 友[とも]だちを 迎[むか]えに 行[い]くから", romaji: "Kuukou e tomodachi o mukae ni iku kara" }
         ],
         answer: 0,
-        quickAnswer: "Karena Karina ingin pergi ke kantor imigrasi (入管へ行きたいので).",
-        explain: "Karina memohon kepada Kepala Bagian: 「来週の火曜日に入管へ行きたいので、午前中休ませていただけませんか」.",
+        quickAnswer: "Karena Karina ingin pergi ke kantor imigrasi (入管[にゅうかん]へ行[い]きたいので).",
+        explain: "Karina memohon kepada Kepala Bagian: 「来週[らいしゅう]の火曜日[かようび]に入管[にゅうかん]へ行[い]きたいので、午前中[ごぜんちゅう]休[やす]ませていただけませんか」.",
         optionExplains: [
-          "Benar: Ia perlu mengurus urusan di kantor imigrasi (入管).",
+          "Benar: Ia perlu mengurus urusan di kantor imigrasi (入管[にゅうかん]).",
           "Salah: Ia tidak sakit atau ke rumah sakit.",
           "Salah: Bukan ke bank.",
           "Salah: Bukan menjemput teman di bandara."
@@ -1465,8 +1465,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "来週[らいしゅう]の 金曜日[きんようび]まで 待[ま]って もらいます", romaji: "Raishuu no kinyoubi made matte moraimasu" }
         ],
         answer: 2,
-        quickAnswer: "Semua dokumen penting akan diselesaikan paling lambat Senin (月曜日までに全部終わらせておきます).",
-        explain: "Saat manajer menanyakan jadwal kerja, Karina menjawab 「大切な書類は月曜日までに全部終わらせておきます」.",
+        quickAnswer: "Semua dokumen penting akan diselesaikan paling lambat Senin (月曜日[げつようび]までに全部[ぜんぶ]終[お]わらせておきます).",
+        explain: "Saat manajer menanyakan jadwal kerja, Karina menjawab 「大切[たいせつ]な書類[しょるい]は月曜日[げつようび]までに全部[ぜんぶ]終[お]わらせておきます」.",
         optionExplains: [
           "Salah: Tidak dibawa pulang Selasa malam.",
           "Salah: Tidak melimpahkan tugas ke atasan.",
@@ -1486,10 +1486,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "夕方[ゆうがた]の 会議[かいぎ]の あとで 戻[もど]ります", romaji: "Yuugata no kaigi no ato de modorimasu" }
         ],
         answer: 2,
-        quickAnswer: "Karina akan kembali ke kantor sebelum rapat sore dimulai (午後の会議の前までには).",
-        explain: "Setelah diizinkan Kepala Bagian, Karina menutup dengan 「午後の会議の前までには会社へ戻ります」.",
+        quickAnswer: "Karina akan kembali ke kantor sebelum rapat sore dimulai (午後[ごご]の会議[かいぎ]の前[まえ]までには).",
+        explain: "Setelah diizinkan Kepala Bagian, Karina menutup dengan 「午後[ごご]の会議[かいぎ]の前[まえ]までには会社[かいしゃ]へ戻[もど]ります」.",
         optionExplains: [
-          "Salah: Izinnya hanya pagi hari (午前中), bukan seharian.",
+          "Salah: Izinnya hanya pagi hari (午前中[ごぜんちゅう]), bukan seharian.",
           "Salah: Tidak menyebut pukul 5 sore.",
           "Benar: Ia berjanji kembali sebelum rapat siang/sore.",
           "Salah: Justru harus kembali sebelum rapat dimulai."
@@ -1509,8 +1509,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "京都[きょうと]の 会社[かいしゃ]", romaji: "Kyouto no kaisha" }
         ],
         answer: 3,
-        quickAnswer: "Sejak bulan lalu Pak Matsumoto bekerja di perusahaan di Kyoto (京都の会社).",
-        explain: "Menjawab pertanyaan hormat Miller 「どちらにお勤めですか」, Matsumoto berkata 「先月から京都の会社に勤めています」.",
+        quickAnswer: "Sejak bulan lalu Pak Matsumoto bekerja di perusahaan di Kyoto (京都[きょうと]の会社[かいしゃ]).",
+        explain: "Menjawab pertanyaan hormat Miller 「どちらにお勤[つと]めですか」, Matsumoto berkata 「先月[せんげつ]から京都[きょうと]の会社[かいしゃ]に勤[つと]めています」.",
         optionExplains: [
           "Salah: Bukan universitas di Tokyo.",
           "Salah: Kobe tidak disebut dalam dialog.",
@@ -1522,7 +1522,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         id: "kq_f_49_2",
         prompt: "ミラーさんは どのぐらい 大阪[おおさか]へ 参[まい]りますか。",
         promptRomaji: "Miraa-san wa donogurai Oosaka e mairimasu ka.",
-        sub: "Seberapa sering Miller pergi ke Osaka (memakai kata merendah 参ります)?",
+        sub: "Seberapa sering Miller pergi ke Osaka (memakai kata merendah 参[まい]ります)?",
         options: [
           { jp: "毎週[まいしゅう] 1回[かい]ぐらい", romaji: "Maishuu ikkai gurai" },
           { jp: "月[つき]に 一度[いちど]ぐらい", romaji: "Tsuki ni ichido gurai" },
@@ -1530,11 +1530,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "年[ねん]に 2回[かい]ぐらい", romaji: "Nen ni nikai gurai" }
         ],
         answer: 1,
-        quickAnswer: "Miller pergi ke Osaka sekitar sebulan sekali (月に一度ぐらい参ります).",
-        explain: "Saat Matsumoto bertanya 「よく大阪へ行かれるんですか」, Miller merendah dengan 参ります: 「はい、月に一度ぐらい参ります」.",
+        quickAnswer: "Miller pergi ke Osaka sekitar sebulan sekali (月[つき]に一度[いちど]ぐらい参[まい]ります).",
+        explain: "Saat Matsumoto bertanya 「よく大阪[おおさか]へ行[い]かれるんですか」, Miller merendah dengan 参[まい]ります: 「はい、月[つき]に一度[いちど]ぐらい参[まい]ります」.",
         optionExplains: [
           "Salah: Bukan seminggu sekali.",
-          "Benar: Tepat 「月に一度ぐらい参ります」.",
+          "Benar: Tepat 「月[つき]に一度[いちど]ぐらい参[まい]ります」.",
           "Salah: Bukan dua minggu sekali.",
           "Salah: Bukan dua kali setahun."
         ]
@@ -1552,7 +1552,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Matsumoto berpesan agar Miller menyampaikan salam kepada Pak Kepala Bagian.",
-        explain: "Karena akan mampir ke mitra bisnis, Matsumoto menutup dengan 「そうだ、部長によろしくお伝えください」.",
+        explain: "Karena akan mampir ke mitra bisnis, Matsumoto menutup dengan 「そうだ、部長[ぶちょう]によろしくお伝[つた]えください」.",
         optionExplains: [
           "Benar: Titip salam sopan memakai pola お + V-ます + ください.",
           "Salah: Tidak mengundang ke Kyoto dalam dialog ini.",
@@ -1574,12 +1574,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "来月[らいげつ]", romaji: "Raigetsu" }
         ],
         answer: 1,
-        quickAnswer: "Miller akan pulang ke negara asalnya dua minggu lagi (さ来週).",
-        explain: "Direktur membuka pembicaraan dengan 「さ来週国へ帰られますね」 (さ来週 = dua minggu lagi / minggu setelah minggu depan).",
+        quickAnswer: "Miller akan pulang ke negara asalnya dua minggu lagi (さ来週[らいしゅう]).",
+        explain: "Direktur membuka pembicaraan dengan 「さ来週[らいしゅう]国[くに]へ帰[かえ]られますね」 (さ来週[らいしゅう] = dua minggu lagi / minggu setelah minggu depan).",
         optionExplains: [
           "Salah: Bukan Sabtu minggu ini.",
-          "Benar: Direktur menyebut 「さ来週国へ帰られますね」.",
-          "Salah: Bukan minggu depan (来週), melainkan さ来週.",
+          "Benar: Direktur menyebut 「さ来週[らいしゅう]国[くに]へ帰[かえ]られますね」.",
+          "Salah: Bukan minggu depan (来週[らいしゅう]), melainkan さ来週[らいしゅう].",
           "Salah: Bukan bulan depan."
         ]
       },
@@ -1595,11 +1595,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "大阪[おおさか]の 支社[ししゃ]", romaji: "Oosaka no shisha" }
         ],
         answer: 0,
-        quickAnswer: "Rencananya Miller bekerja di divisi penjualan kantor pusat (本社の営業部).",
-        explain: "Menjawab Direktur dengan Kenjougo, Miller berkata 「本社の営業部で働く予定でございます」.",
+        quickAnswer: "Rencananya Miller bekerja di divisi penjualan kantor pusat (本社[ほんしゃ]の営業部[えいぎょうぶ]).",
+        explain: "Menjawab Direktur dengan Kenjougo, Miller berkata 「本社[ほんしゃ]の営業部[えいぎょうぶ]で働[はたら]く予定[よてい]でございます」.",
         optionExplains: [
-          "Benar: Di bagian penjualan/sales kantor pusat (本社の営業部).",
-          "Salah: Bagian umum (総務部) adalah divisi Ibu Suzuki di Bab 47.",
+          "Benar: Di bagian penjualan/sales kantor pusat (本社[ほんしゃ]の営業部[えいぎょうぶ]).",
+          "Salah: Bagian umum (総務部[そうむぶ]) adalah divisi Ibu Suzuki di Bab 47.",
           "Salah: Miller bekerja di perusahaan, bukan pengajar bahasa Inggris.",
           "Salah: Ia pulang ke kantor pusat di Amerika, bukan cabang Osaka."
         ]
@@ -1616,10 +1616,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "最後[さいご]に 一言[ひとこと] ご 挨拶[あいさつ] させて いただけませんかと 言[い]いました", romaji: "Saigo ni hitokoto goaisatsu sasete itadakemasen ka to iimashita" }
         ],
         answer: 3,
-        quickAnswer: "Memohon izin menyampaikan sepatah kata sambutan (一言ご挨拶させていただけませんか).",
-        explain: "Miller menggabungkan Kenjougo dan kausatif: 「最後に一言ご挨拶させていただけませんか」, lalu Direktur mempersilakan hadirin mendengarkan dengan tenang.",
+        quickAnswer: "Memohon izin menyampaikan sepatah kata sambutan (一言[ひとこと]ご挨拶[あいさつ]させていただけませんか).",
+        explain: "Miller menggabungkan Kenjougo dan kausatif: 「最後[さいご]に一言[ひとこと]ご挨拶[あいさつ]させていただけませんか」, lalu Direktur mempersilakan hadirin mendengarkan dengan tenang.",
         optionExplains: [
-          "Salah: Ia bilang akan berkunjung (伺います) jika nanti ke Osaka lagi, bukan minta tugas dinas.",
+          "Salah: Ia bilang akan berkunjung (伺[うかが]います) jika nanti ke Osaka lagi, bukan minta tugas dinas.",
           "Salah: Tidak mengundang Direktur ke Amerika di bagian penutup.",
           "Salah: Tidak meminta foto kenangan.",
           "Benar: Tepat sesuai permohonan izin penutup Miller."
@@ -1633,7 +1633,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         id: "kq_c_26_1",
         prompt: "ケンジは 古[ふる]い 机[つくえ]を 出[だ]すために、まず 何[なに]を すれば いいと リナに 言[い]われましたか。",
         promptRomaji: "Kenji wa furui tsukue o dasu tame ni, mazu nani o sureba ii to Rina ni iwaremashita ka.",
-        sub: "Apa saran Rina kepada Kenji saat meja lama harus dibuang sebagai sampah besar (粗大ごみ)?",
+        sub: "Apa saran Rina kepada Kenji saat meja lama harus dibuang sebagai sampah besar (粗大[そだい]ごみ)?",
         options: [
           { jp: "そのまま ゴミ 置[お]き 場[ば]に 出[だ]す", romaji: "Sonomama gomi-okiba ni dasu" },
           { jp: "市役所[しやくしょ]の サイトで 予約[よやく]して、コンビニで シールを 買[か]う", romaji: "Shiyakusho no saito de yoyaku shite, konbini de shiiru o kau" },
@@ -1641,10 +1641,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "引[ひ]っ越[こ]し 会社[かいしゃ]に 電話[でんわ]する", romaji: "Hikkoshi-gaisha ni denwa suru" }
         ],
         answer: 1,
-        quickAnswer: "Pesan lewat situs balai kota (予約すればいいんじゃない？) dan beli stiker di konbini.",
-        explain: "Dalam dialog kasual Bab 26, Rina menyarankan memakai 「予約すればいいんじゃない？」 dan membenarkan pertanyaan Kenji 「コンビニでシールも買わなきゃダメなんだよね？」.",
+        quickAnswer: "Pesan lewat situs balai kota (予約[よやく]すればいいんじゃない？) dan beli stiker di konbini.",
+        explain: "Dalam dialog kasual Bab 26, Rina menyarankan memakai 「予約[よやく]すればいいんじゃない？」 dan membenarkan pertanyaan Kenji 「コンビニでシールも買[か]わなきゃダメなんだよね？」.",
         optionExplains: [
-          "Salah: Meja lama masuk kategori sampah besar (粗大ごみ), tidak bisa langsung ditaruh begitu saja.",
+          "Salah: Meja lama masuk kategori sampah besar (粗大[そだい]ごみ), tidak bisa langsung ditaruh begitu saja.",
           "Benar: Sesuai saran Rina lewat situs balai kota dan beli stiker di konbini.",
           "Salah: Rina hanya meminta sepeda kalau menghalangi, bukan meja.",
           "Salah: Tidak menyebut telepon perusahaan pindahan."
@@ -1667,7 +1667,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         optionExplains: [
           "Salah: ないほうがいい berarti 'sebaiknya jangan'.",
           "Salah: なくてもいい berarti 'tidak usah', kebalikan dari wajib.",
-          "Salah: たいと思います berarti 'ingin/berencana'.",
+          "Salah: たいと思[おも]います berarti 'ingin/berencana'.",
           "Benar: ～なきゃ adalah singkatan lisan akrab dari ～なければ."
         ]
       }
@@ -1685,10 +1685,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "きれいなお 月[つき]様[さま]", romaji: "Kirei na otsukisama" }
         ],
         answer: 0,
-        quickAnswer: "Pada malam hari yang cerah bisa menonton kembang api (夜に花火も見られるんだよ).",
-        explain: "Yuka kagum Gunung Fuji terlihat (見える), lalu Satoshi menambahkan bahwa malam hari cerah bisa menonton kembang api (花火も見られるんだよ).",
+        quickAnswer: "Pada malam hari yang cerah bisa menonton kembang api (夜[よる]に花火[はなび]も見[み]られるんだよ).",
+        explain: "Yuka kagum Gunung Fuji terlihat (見[み]える), lalu Satoshi menambahkan bahwa malam hari cerah bisa menonton kembang api (花火[はなび]も見[み]られるんだよ).",
         optionExplains: [
-          "Benar: Satoshi menyebut malam hari cerah bisa menonton kembang api (花火).",
+          "Benar: Satoshi menyebut malam hari cerah bisa menonton kembang api (花火[はなび]).",
           "Salah: Kapal laut tidak disebut di dialog kasual Bab 27.",
           "Salah: Festival tidak disebut di sini.",
           "Salah: Bulan tidak disebut di dialog ini."
@@ -1706,12 +1706,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "辛[から]い ものしか 食[た]べられません", romaji: "Karai mono shika taberaremasen" }
         ],
         answer: 2,
-        quickAnswer: "「ちょっとしか食べられない」 berarti hanya bisa makan sedikit (sedikit saja).",
-        explain: "Satoshi berkata 「ちょっとしか食べられないけど、辛くないものも買っておけば安心だね」; ～しか diikuti negatif berarti 'hanya sedikit'.",
+        quickAnswer: "「ちょっとしか食[た]べられない」 berarti hanya bisa makan sedikit (sedikit saja).",
+        explain: "Satoshi berkata 「ちょっとしか食[た]べられないけど、辛[つら]くないものも買[か]っておけば安心[あんしん]だね」; ～しか diikuti negatif berarti 'hanya sedikit'.",
         optionExplains: [
           "Salah: Bukan sama sekali tidak bisa, melainkan cuma sedikit.",
           "Salah: Tidak kuat makan pedas banyak.",
-          "Benar: ちょっとしか食べられない setara dengan 少しだけ食べられる (hanya bisa sedikit).",
+          "Benar: ちょっとしか食[た]べられない setara dengan 少[すこ]しだけ食[た]べられる (hanya bisa sedikit).",
           "Salah: Artinya terbalik; dia justru hampir tidak kuat pedas."
         ]
       }
@@ -1729,8 +1729,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "家[いえ]だと 眠[ねむ]くなるし、弟[おとうと]も うるさいから", romaji: "Ie da to nemuku naru shi, otouto mo urusai kara" }
         ],
         answer: 3,
-        quickAnswer: "Karena di rumah suka mengantuk dan adiknya berisik (眠くなるし、弟もうるさいし).",
-        explain: "Aki menyusun alasannya dengan 「家だと眠くなるし、弟もうるさいし、だいたい駅前のカフェに行くんだ」.",
+        quickAnswer: "Karena di rumah suka mengantuk dan adiknya berisik (眠[ねむ]くなるし、弟[おとうと]もうるさいし).",
+        explain: "Aki menyusun alasannya dengan 「家[いえ]だと眠[ねむ]くなるし、弟[おとうと]もうるさいし、だいたい駅前[えきまえ]のカフェに行[い]くんだ」.",
         optionExplains: [
           "Salah: Justru Aki membantah (ううん) saat Daiki mengira dia belajar sambil dengar musik.",
           "Salah: Wi-Fi cepat dan kopi murah adalah kelebihan kafe yang disebut Daiki, bukan alasan ketiadaan di rumah.",
@@ -1750,12 +1750,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "大学[だいがく]から 近[ちか]いし、まかないも ありそうな し", romaji: "Daigaku kara chikai shi, makanai mo arisou na shi" }
         ],
         answer: 1,
-        quickAnswer: "Untuk KS-い cukup ～いし (近いし), sedangkan Kata Benda/KS-な wajib pakai だ+し (ありそうだし).",
-        explain: "Di dialog kasual Bab 28, Daiki berkata 「大学から近いし、まかないもありそうだし」; tips menekankan wajib menyisipkan だ sebelum し untuk kata benda/KS-な.",
+        quickAnswer: "Untuk KS-い cukup ～いし (近[ちか]いし), sedangkan Kata Benda/KS-な wajib pakai だ+し (ありそうだし).",
+        explain: "Di dialog kasual Bab 28, Daiki berkata 「大学[だいがく]から近[ちか]いし、まかないもありそうだし」; tips menekankan wajib menyisipkan だ sebelum し untuk kata benda/KS-な.",
         optionExplains: [
           "Salah: ありそう (pola KS-な) tidak boleh langsung ke し tanpa だ.",
-          "Benar: KS-い memakai 近いし, sedangkan ありそう (KS-な) memakai ありそうだし.",
-          "Salah: 近い adalah KS-い, tidak boleh ditambah だ (近いだし salah).",
+          "Benar: KS-い memakai 近[ちか]いし, sedangkan ありそう (KS-な) memakai ありそうだし.",
+          "Salah: 近[ちか]い adalah KS-い, tidak boleh ditambah だ (近[ちか]いだし salah).",
           "Salah: Sebelum し dipakai だ, bukan な."
         ]
       }
@@ -1774,10 +1774,10 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 2,
         quickAnswer: "Lampu padam, proyektor tidak menyala/rusak, pintu tak terkunci, dan gelas pecah.",
-        explain: "Mei melihat lampu padam (消えてる) dan gelas pecah (割れてる), sementara Takumi mendapati pintu tak terkunci dan proyektor tampak rusak (壊れてない？).",
+        explain: "Mei melihat lampu padam (消[き]えてる) dan gelas pecah (割[わ]れてる), sementara Takumi mendapati pintu tak terkunci dan proyektor tampak rusak (壊[こわ]れてない？).",
         optionExplains: [
-          "Salah: Mei menduga belum ada orang datang (まだ誰も来てないのかな).",
-          "Salah: Lampunya mati (消えてる) dan pintunya tidak dikunci (かかってない).",
+          "Salah: Mei menduga belum ada orang datang (まだ誰[だれ]も来[き]てないのかな).",
+          "Salah: Lampunya mati (消[き]えてる) dan pintunya tidak dikunci (かかってない).",
           "Benar: Merangkum seluruh keadaan intransitif (～てる) yang ditemukan di kelas.",
           "Salah: Jendela dan meja hilang tidak disebut dalam dialog."
         ]
@@ -1794,8 +1794,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "忘[わす]れて ありました", romaji: "Wasurete arimashita" }
         ],
         answer: 0,
-        quickAnswer: "「忘れちゃった」 adalah bentuk akrab lisan dari 「忘れてしまいました」 (tidak sengaja/menyesal).",
-        explain: "Takumi menyesal lupa membawa charger laptop memakai 「忘れちゃった！」 (～てしまった → ～ちゃった).",
+        quickAnswer: "「忘[わす]れちゃった」 adalah bentuk akrab lisan dari 「忘[わす]れてしまいました」 (tidak sengaja/menyesal).",
+        explain: "Takumi menyesal lupa membawa charger laptop memakai 「忘[わす]れちゃった！」 (～てしまった → ～ちゃった).",
         optionExplains: [
           "Benar: ～てしまった berubah menjadi ～ちゃった dalam obrolan akrab.",
           "Salah: ～てみました berarti 'mencoba melakukan'.",
@@ -1839,7 +1839,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 3,
         quickAnswer: "「～とく」 adalah singkatan kasual dari 「～ておく」 (melakukan lebih dulu untuk persiapan).",
-        explain: "Tips Bab 30 kasual menjelaskan ～ておく → ～とく dan ～でおく → ～どく (貼っといた = 貼っておいた; 暗くしとく = 暗くしておく).",
+        explain: "Tips Bab 30 kasual menjelaskan ～ておく → ～とく dan ～でおく → ～どく (貼[は]っといた = 貼[は]っておいた; 暗[くら]くしとく = 暗[くら]くしておく).",
         optionExplains: [
           "Salah: ～てある tidak disingkat menjadi ～とく.",
           "Salah: ～てみる tidak disingkat menjadi ～とく.",
@@ -1861,8 +1861,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "毎日[まいにち] 午前中[ごぜんちゅう] バイトしようと 思[おも]っています", romaji: "Mainichi gozenchuu baito shiyou to omotte imasu" }
         ],
         answer: 2,
-        quickAnswer: "Koji berencana pergi ke Hokkaido untuk mencoba main ski (北海道へ行こうと思ってるんだ).",
-        explain: "Saat Ayu bertanya 「冬休み何するつもり？」, Koji menjawab 「北海道へ行こうと思ってるんだ。スキーやってみたくてさ」.",
+        quickAnswer: "Koji berencana pergi ke Hokkaido untuk mencoba main ski (北海道[ほっかいどう]へ行[い]こうと思[おも]ってるんだ).",
+        explain: "Saat Ayu bertanya 「冬休[ふゆやす]み何[なに]するつもり？」, Koji menjawab 「北海道[ほっかいどう]へ行[い]こうと思[おも]ってるんだ。スキーやってみたくてさ」.",
         optionExplains: [
           "Salah: Mutasi ke Osaka adalah cerita Ogawa di dialog formal.",
           "Salah: Belajar memasak juga dari dialog formal Ogawa.",
@@ -1882,8 +1882,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "明日[あした]の 夜[よる] カフェで", romaji: "Ashita no yoru kafe de" }
         ],
         answer: 1,
-        quickAnswer: "Minggu depan pukul 2 siang di stasiun (日曜の午後2時に駅で会おう), setelah shift pagi Ayu.",
-        explain: "Koji mengajak 「今度の日曜に一緒に見に行かない？」, lalu Ayu menjawab karena paginya ada part-time, mereka bertemu jam 2 siang di stasiun.",
+        quickAnswer: "Minggu depan pukul 2 siang di stasiun (日曜[にちよう]の午後[ごご]2時[じ]に駅[えき]で会[あ]おう), setelah shift pagi Ayu.",
+        explain: "Koji mengajak 「今度[こんど]の日曜[にちよう]に一緒[いっしょ]に見[み]に行[い]かない？」, lalu Ayu menjawab karena paginya ada part-time, mereka bertemu jam 2 siang di stasiun.",
         optionExplains: [
           "Salah: Pagi hari Ayu kerja paruh waktu, dan harinya Minggu bukan Sabtu.",
           "Benar: Tepat hari Minggu pukul 14.00 di stasiun.",
@@ -1906,7 +1906,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 1,
         quickAnswer: "「～かも」 adalah bentuk pendek lisan dari 「～かもしれません／かもしれない」 (mungkin).",
-        explain: "Mika yang kurang tidur menduga dirinya demam dengan berkata 「ちょっと熱があるかも」, versi santai dari かもしれません.",
+        explain: "Mika yang kurang tidur menduga dirinya demam dengan berkata 「ちょっと熱[あつ]があるかも」, versi santai dari かもしれません.",
         optionExplains: [
           "Salah: Tingkat keyakinan ～かも bersifat kemungkinan (~40–50%), bukan kepastian mutlak.",
           "Benar: Bentuk akrab かもしれない sering dipotong cukup menjadi かも.",
@@ -1926,8 +1926,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "夕方[ゆうがた] 雨[あめ]が 降[ふ]る かもしれないから", romaji: "Yuugata ame ga furu kamo shirenai kara" }
         ],
         answer: 3,
-        quickAnswer: "Karena sore hari mungkin akan turun hujan (夕方雨が降るかもしれないから).",
-        explain: "Selain menyarankan libur part-time dan ke klinik, Tomo berkata 「夕方雨が降るかもしれないから傘持ってて」.",
+        quickAnswer: "Karena sore hari mungkin akan turun hujan (夕方[ゆうがた]雨[あめ]が降[ふ]るかもしれないから).",
+        explain: "Selain menyarankan libur part-time dan ke klinik, Tomo berkata 「夕方[ゆうがた]雨[あめ]が降[ふ]るかもしれないから傘[かさ]持[も]ってて」.",
         optionExplains: [
           "Salah: Tidak membahas terik matahari.",
           "Salah: Belum hujan saat itu, baru kemungkinan sore nanti.",
@@ -1949,20 +1949,20 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "「立入禁止[たちいりきんし]」＝入[はい]れ ／ 「撮影禁止[さつえいきんし]」＝撮[と]れ", romaji: "\"Tachiiri kinshi\" = haire / \"Satsuei kinshi\" = tore" }
         ],
         answer: 0,
-        quickAnswer: "立入禁止 berarti 入るな (jangan masuk) dan 撮影禁止 berarti 撮るな (jangan memotret).",
-        explain: "Taro menerjemahkan rambu bagi Budi memakai bentuk larangan Bab 33 (V-kamus + な): 「芝生の中に入るな」 dan 「撮るな」.",
+        quickAnswer: "立入禁止[たちいりきんし] berarti 入[はい]るな (jangan masuk) dan 撮影禁止[さつえいきんし] berarti 撮[と]るな (jangan memotret).",
+        explain: "Taro menerjemahkan rambu bagi Budi memakai bentuk larangan Bab 33 (V-kamus + な): 「芝生[しばふ]の中[なか]に入[はい]るな」 dan 「撮[と]るな」.",
         optionExplains: [
           "Benar: Sesuai penjelasan langsung Taro dalam dialog kasual Bab 33.",
-          "Salah: 走るな (jangan lari) dikatakan Taro karena tangga licin, bukan arti rambu.",
+          "Salah: 走[はし]るな (jangan lari) dikatakan Taro karena tangga licin, bukan arti rambu.",
           "Salah: Jangan duduk / jangan buang tidak disebut di dialog ini.",
-          "Salah: 入るな／撮るな adalah larangan, sedangkan 入れ／撮れ adalah perintah."
+          "Salah: 入[はい]るな／撮[と]るな adalah larangan, sedangkan 入[い]れ／撮[と]れ adalah perintah."
         ]
       },
       {
         id: "kq_c_33_2",
         prompt: "ブディが 階段[かいだん]の ところで タロウに 「走[はし]るなよ！」と 言[い]われたのは どうしてですか。",
         promptRomaji: "Budi ga kaidan no tokoro de Tarou ni \"Hashiru na yo!\" to iwareta no wa doushite desu ka.",
-        sub: "Mengapa Taro memperingatkan sahabatnya Budi dengan bentuk larangan 「走るなよ！」?",
+        sub: "Mengapa Taro memperingatkan sahabatnya Budi dengan bentuk larangan 「走[はし]るなよ！」?",
         options: [
           { jp: "非常口[ひじょうぐち]が 閉[し]まって いるから", romaji: "Hijouguchi ga shimatte iru kara" },
           { jp: "階段[かいだん]が 壊[こわ]れて いるから", romaji: "Kaidan ga kowarete iru kara" },
@@ -1970,12 +1970,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "お 寺[てら]の 中[なか]は 撮影禁止[さつえいきんし]だから", romaji: "Otera no naka wa satsuei kinshi dakara" }
         ],
         answer: 2,
-        quickAnswer: "Karena tangganya licin (階段滑りやすいから走るなよ！).",
+        quickAnswer: "Karena tangganya licin (階段[かいだん]滑[すべ]りやすいから走[はし]るなよ！).",
         explain: "Bentuk larangan 「～な」 bersifat keras sehingga hanya dipakai antar teman akrab/situasi darurat; Taro memakainya karena tangga licin.",
         optionExplains: [
           "Salah: Pintu darurat hanya piktogram hijau yang berhasil dibaca Budi.",
           "Salah: Tangga tidak rusak, melainkan licin.",
-          "Benar: Taro memperingatkan 「階段滑りやすいから走るなよ！」.",
+          "Benar: Taro memperingatkan 「階段[かいだん]滑[すべ]りやすいから走[はし]るなよ！」.",
           "Salah: Larangan memotret tidak menyebabkan peringatan jangan lari di tangga."
         ]
       }
@@ -1993,12 +1993,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "一番上[いちばんうえ]の 板[いた]を 先[さき]に つけて、下[した]を 締[し]めないで やったから", romaji: "Ichiban ue no ita o saki ni tsukete, shita o shimenaide yatta kara" }
         ],
         answer: 3,
-        quickAnswer: "Ia memasang papan paling atas duluan tanpa mengencangkan bagian bawah (下を締めないで).",
-        explain: "Nana langsung tahu: 「一番上の板を先につけて、下を締めないでやったでしょ？」 lalu menyuruh cukup melonggarkan baut tanpa melepas semuanya (全部取らないで).",
+        quickAnswer: "Ia memasang papan paling atas duluan tanpa mengencangkan bagian bawah (下[した]を締[し]めないで).",
+        explain: "Nana langsung tahu: 「一番上[いちばんうえ]の板[いた]を先[さき]につけて、下[した]を締[し]めないでやったでしょ？」 lalu menyuruh cukup melonggarkan baut tanpa melepas semuanya (全部[ぜんぶ]取[と]らないで).",
         optionExplains: [
           "Salah: Tidak ada pemotongan papan.",
           "Salah: Bautnya tidak hilang; masih terpasang sehingga disuruh kendurkan saja.",
-          "Salah: Sari sudah membaca buku panduan (説明書のとおりにやったのに).",
+          "Salah: Sari sudah membaca buku panduan (説明書[せつめいしょ]のとおりにやったのに).",
           "Benar: Sari memasang papan atas terlebih dulu tanpa mengencangkan baut bawah."
         ]
       },
@@ -2014,11 +2014,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "お菓子[かし]を 食[た]べないで 飲[の]んでみよう", romaji: "Okashi o tabenaide nonde miyou" }
         ],
         answer: 1,
-        quickAnswer: "Nana ingin mencoba minum kopi hitam tanpa memasukkan gula (砂糖を入れないで).",
-        explain: "Di akhir dialog, Nana memakai pola Bab 34 「～ないで」 (= tanpa melakukan A): 「砂糖を入れないでブラックで飲んでみようかな」.",
+        quickAnswer: "Nana ingin mencoba minum kopi hitam tanpa memasukkan gula (砂糖[さとう]を入[い]れないで).",
+        explain: "Di akhir dialog, Nana memakai pola Bab 34 「～ないで」 (= tanpa melakukan A): 「砂糖[さとう]を入[い]れないでブラックで飲[の]んでみようかな」.",
         optionExplains: [
           "Salah: Tidak menyebut susu.",
-          "Benar: Minum kopi hitam tanpa gula (砂糖を入れないで).",
+          "Benar: Minum kopi hitam tanpa gula (砂糖[さとう]を入[い]れないで).",
           "Salah: Tidak membahas suhu kopi.",
           "Salah: Tidak membahas kue."
         ]
@@ -2037,8 +2037,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "11月[がつ]の 秋[あき]", romaji: "Juuichigatsu no aki" }
         ],
         answer: 2,
-        quickAnswer: "Awal April adalah yang terbaik (4月の初めが最高), apalagi jika berangkat pagi-pagi.",
-        explain: "Taka menyarankan 「桜を見たいなら4月の初めが最高だよ。朝早く出ればそんなに混まないしね」.",
+        quickAnswer: "Awal April adalah yang terbaik (4月[つき]の初[はじ]めが最高[さいこう]), apalagi jika berangkat pagi-pagi.",
+        explain: "Taka menyarankan 「桜[さくら]を見[み]たいなら4月[つき]の初[はじ]めが最高[さいこう]だよ。朝[あさ]早[はや]く出[で]ればそんなに混[ま]まないしね」.",
         optionExplains: [
           "Salah: Agustus bukan musim sakura.",
           "Salah: Mei sudah melewati puncak mekarnya sakura.",
@@ -2059,11 +2059,11 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Kata sifat 「いい」 wajib berubah menjadi 「よければ」 (asal cuacanya bagus).",
-        explain: "Sesuai catatan pada dialog Andi 「天気さえよければ」, いい tidak pernah menjadi いければ, melainkan wajib kembali ke akar よい → よければ.",
+        explain: "Sesuai catatan pada dialog Andi 「天気[てんき]さえよければ」, いい tidak pernah menjadi いければ, melainkan wajib kembali ke akar よい → よければ.",
         optionExplains: [
           "Benar: いい berubah menjadi よければ pada bentuk syarat ～ば.",
           "Salah: Tidak ada bentuk いいれば.",
-          "Salah: いければ tidak baku (salah konjugasi; atau mirip bentuk potensial 行く).",
+          "Salah: いければ tidak baku (salah konjugasi; atau mirip bentuk potensial 行[い]く).",
           "Salah: Tidak ada bentuk よいば."
         ]
       }
@@ -2082,7 +2082,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Rani membiasakan sarapan sambil mendengarkan berita NHK setiap pagi.",
-        explain: "Rani memakai bentuk lisan 「～ようにしてるんだ」: 「毎朝NHKのニュースを聞きながら朝ごはんを食べるようにしてるんだ」.",
+        explain: "Rani memakai bentuk lisan 「～ようにしてるんだ」: 「毎朝[まいあさ]NHKのニュースを聞[き]きながら朝[あさ]ごはんを食[た]べるようにしてるんだ」.",
         optionExplains: [
           "Benar: Kebiasaan mendengar berita NHK saat sarapan membuatnya makin paham.",
           "Salah: Rani membantah nge-gym saat ditanya Rio.",
@@ -2102,7 +2102,7 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "夜[よる] 9時[じ]すぎに 甘[あま]いものを 食[た]べないように している", romaji: "Yoru kuji sugi ni amai mono o tabenai you ni shite iru" }
         ],
         answer: 3,
-        quickAnswer: "Ia hanya berusaha tidak makan makanan manis lewat jam 9 malam (夜9時すぎに食べないようにしてる).",
+        quickAnswer: "Ia hanya berusaha tidak makan makanan manis lewat jam 9 malam (夜[よる]9時[じ]すぎに食[た]べないようにしてる).",
         explain: "Rani menjawab memakai pola negatif kebiasaan 「～ないようにしてるだけ！」 untuk ngemil manis lewat pukul 21.00.",
         optionExplains: [
           "Salah: Tidak ada kebiasaan jalan kaki 3 jam.",
@@ -2117,7 +2117,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         id: "kq_c_37_1",
         prompt: "ケンタは 今日[きょう]の 朝[あさ]、電車[でんしゃ]と 会社[かいしゃ]と 外[そと]で どんな いやな ことに あいましたか。",
         promptRomaji: "Kenta wa kyou no asa, densha to kaisha to soto de donna iya na koto ni aimashita ka.",
-        sub: "Pahami rentetan kalimat pasif kesialan (迷惑の受身) yang diceritakan Kenta kepada Shiori.",
+        sub: "Pahami rentetan kalimat pasif kesialan (迷惑[めいわく]の受身[うけみ]) yang diceritakan Kenta kepada Shiori.",
         options: [
           { jp: "後輩[こうはい]に 笑[わら]われて、カバンを 汚[よご]されました", romaji: "Kouhai ni warawarete, kaban o yogosaremashita" },
           { jp: "財布[さいふ]を すられて、電車[でんしゃ]に 乗[の]り遅[おく]れました", romaji: "Saifu o surarete, densha ni noriokuremashita" },
@@ -2125,10 +2125,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "犬[いぬ]に かまれて、傘[かさ]を 盗[ぬす]まれました", romaji: "Inu ni kamarete, kasa o nusumaremashita" }
         ],
         answer: 2,
-        quickAnswer: "Kakinya terinjak (踏まれた), dimarahi manajer (怒られちゃった), dan kehujanan (雨に降られた).",
-        explain: "Shiori merangkum kesialan Kenta memakai bentuk pasif: 「踏まれて怒られて、今日はついてないね…雨に降られなかった？」.",
+        quickAnswer: "Kakinya terinjak (踏[ふ]まれた), dimarahi manajer (怒[おこ]られちゃった), dan kehujanan (雨[あめ]に降[ふ]られた).",
+        explain: "Shiori merangkum kesialan Kenta memakai bentuk pasif: 「踏[ふ]まれて怒[おこ]られて、今日[きょう]はついてないね…雨[あめ]に降[ふ]られなかった？」.",
         optionExplains: [
-          "Salah: Juniornya justru memujinya (褒められて) sehingga Kenta agak pulih.",
+          "Salah: Juniornya justru memujinya (褒[ほ]められて) sehingga Kenta agak pulih.",
           "Salah: Tidak kecopetan dompet atau ketinggalan kereta.",
           "Benar: Tiga kejadian pasif yang menimpa Kenta pagi itu.",
           "Salah: Tidak digigit anjing atau kehilangan payung."
@@ -2146,8 +2146,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "ラーメン屋[や]で サービスされたから", romaji: "Raamen-ya de saabisusareta kara" }
         ],
         answer: 1,
-        quickAnswer: "Karena dipuji oleh juniornya 「助かりました」 (後輩に褒められて).",
-        explain: "Kenta berkata 「さっき後輩に『助かりました』って褒められてちょっと回復したよ」, lalu Shiori mengajaknya makan ramen malam ini.",
+        quickAnswer: "Karena dipuji oleh juniornya 「助[たす]かりました」 (後輩[こうはい]に褒[ほ]められて).",
+        explain: "Kenta berkata 「さっき後輩[こうはい]に『助[たす]かりました』って褒[ほ]められてちょっと回復[かいふく]したよ」, lalu Shiori mengajaknya makan ramen malam ini.",
         optionExplains: [
           "Salah: Manajer justru memarahinya karena salah dokumen.",
           "Benar: Ucapan terima kasih/pujian dari junior membuatnya lega sedikit.",
@@ -2169,8 +2169,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "財布[さいふ]を 入[い]れるの", romaji: "Saifu o ireru no" }
         ],
         answer: 1,
-        quickAnswer: "Riku lupa membawa kamera (カメラ持ってくるのを忘れた！), padahal kemarin juga lupa mengunci pintu.",
-        explain: "Saat bercerita suka keliling kafe sambil memotret, Riku tiba-tiba sadar: 「あ、待って！カメラ持ってくるのを忘れた！」.",
+        quickAnswer: "Riku lupa membawa kamera (カメラ持[も]ってくるのを忘[わす]れた！), padahal kemarin juga lupa mengunci pintu.",
+        explain: "Saat bercerita suka keliling kafe sambil memotret, Riku tiba-tiba sadar: 「あ、待[ま]って！カメラ持[も]ってくるのを忘[わす]れた！」.",
         optionExplains: [
           "Salah: Telur murah adalah info dari Yuna untuk dibeli saat pulang.",
           "Benar: Riku lupa membawa kameranya, seperti sebelumnya lupa mengunci pintu.",
@@ -2190,8 +2190,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "卵[たまご]が 安[やす]い スーパー", romaji: "Tamago ga yasui suupaa" }
         ],
         answer: 3,
-        quickAnswer: "Mampir ke supermarket karena telur sedang murah (スーパー卵が安いの知ってる？).",
-        explain: "Yuna bertanya 「今スーパー卵が安いの知ってる？」, dan Riku yang belum tahu langsung mengajak mampir saat pulang (帰りに寄ろうよ！).",
+        quickAnswer: "Mampir ke supermarket karena telur sedang murah (スーパー卵[たまご]が安[やす]いの知[し]ってる？).",
+        explain: "Yuna bertanya 「今[いま]スーパー卵[たまご]が安[やす]いの知[し]ってる？」, dan Riku yang belum tahu langsung mengajak mampir saat pulang (帰[かえ]りに寄[よ]ろうよ！).",
         optionExplains: [
           "Salah: Bioskop tidak disebut.",
           "Salah: Keliling kafe hanya hobi akhir pekan Riku.",
@@ -2213,20 +2213,20 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "用事[ようじ]が 全然[ぜんぜん] 済[す]まなかったから", romaji: "Youji ga zenzen sumanakatta kara" }
         ],
         answer: 0,
-        quickAnswer: "Karena minggu lalu ia demam tinggi (先週熱が高くて), sehingga sempat khawatir saat hari-H tes.",
-        explain: "Ayu bercerita kepada Tomi: 「先週熱が高くて、テスト当日本当に心配だったんだ」 sebelum akhirnya menerima surat lulus.",
+        quickAnswer: "Karena minggu lalu ia demam tinggi (先週[せんしゅう]熱[ねつ]が高[たか]くて), sehingga sempat khawatir saat hari-H tes.",
+        explain: "Ayu bercerita kepada Tomi: 「先週[せんしゅう]熱[ねつ]が高[たか]くて、テスト当日[とうじつ]本当[ほんとう]に心配[しんぱい]だったんだ」 sebelum akhirnya menerima surat lulus.",
         optionExplains: [
           "Benar: Minggu sebelumnya Ayu demam tinggi.",
           "Salah: Hujan deras terjadi hari ini (membuat kereta telat), bukan saat hari ujian.",
           "Salah: Surat pengumuman lulus baru saja tiba.",
-          "Salah: Urusan (用事) adalah urusan hari ini sebelum saling berkabar via LINE."
+          "Salah: Urusan (用事[ようじ]) adalah urusan hari ini sebelum saling berkabar via LINE."
         ]
       },
       {
         id: "kq_c_39_2",
         prompt: "トミの 「今日[きょう] 大雨[おおあめ]で 電車[でんしゃ]が 遅[おく]れてるから、早[はや]めに 帰[かえ]るね」について、Bab 39 の 文法[ぶんぽう]ルールとして 正[ただ]しいのは どれですか。",
         promptRomaji: "Tomi no \"Kyou ooame de densha ga okureteru kara, hayame ni kaeru ne\" ni tsuite, Bab 39 no bunpou ruuru to shite tadashii no wa dore desu ka.",
-        sub: "Cermati cara menghubungkan sebab Kata Benda (大雨) dan kalimat ajakan/kehendak di Bab 39.",
+        sub: "Cermati cara menghubungkan sebab Kata Benda (大雨[おおあめ]) dan kalimat ajakan/kehendak di Bab 39.",
         options: [
           { jp: "「～て／～で」の うしろには かならず 命令[めいれい]や 誘[さそ]いの 文[ぶん]を 置[お]く", romaji: "\"~te / ~de\" no ushiro ni wa kanarazu meirei ya sasoi no bun o oku" },
           { jp: "「大雨[おおあめ]て」と 言[い]っても 同[おな]じである", romaji: "\"Ooame te\" to ittemo onaji de aru" },
@@ -2234,12 +2234,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "「ので」は 友達[ともだち]同士[どうし]の 会話[かいわ]では 絶対[ぜったい] 使[つか]わない", romaji: "\"Node\" wa tomodachi-doushi no kaiwa de wa zettai tsukawanai" }
         ],
         answer: 2,
-        quickAnswer: "Kata benda sebab pakai ～で (大雨で), sedangkan sebelum kalimat kemauan/ajakan wajib pakai から/ので.",
-        explain: "Seperti catatan & tips Bab 39 kasual, 「大雨で」 memakai partikel で untuk sebab berupa kata benda, dan klausa ～て/～で tidak boleh langsung diikuti ajakan/perintah sehingga Tomi menutup sebab dengan から.",
+        quickAnswer: "Kata benda sebab pakai ～で (大雨[おおあめ]で), sedangkan sebelum kalimat kemauan/ajakan wajib pakai から/ので.",
+        explain: "Seperti catatan & tips Bab 39 kasual, 「大雨[おおあめ]で」 memakai partikel で untuk sebab berupa kata benda, dan klausa ～て/～で tidak boleh langsung diikuti ajakan/perintah sehingga Tomi menutup sebab dengan から.",
         optionExplains: [
           "Salah: Justru DILARANG meletakkan perintah atau ajakan di akhir klausa sebab ～て/～で.",
           "Salah: Kata benda tidak disambung dengan て (harus で).",
-          "Benar: Sesuai aturan Bab 39 (名詞+で untuk sebab; から/ので sebelum kalimat berkemauan).",
+          "Benar: Sesuai aturan Bab 39 (名詞[めいし]+で untuk sebab; から/ので sebelum kalimat berkemauan).",
           "Salah: のに/ので/から tetap dipakai wajar dalam percakapan santai."
         ]
       }
@@ -2257,13 +2257,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "悩[なや]むより 先[さき]に 着[き]てみれば いい", romaji: "Nayamu yori saki ni kite mireba ii" }
         ],
         answer: 3,
-        quickAnswer: "Daripada bingung, lebih baik coba dipakai dulu (先に着てみればいいじゃん！).",
-        explain: "Hina menyarankan 「悩むより先に着てみればいいじゃん！」 dan mengajak melihat warna mana yang bagus (どれがいいか見てみようよ).",
+        quickAnswer: "Daripada bingung, lebih baik coba dipakai dulu (先[さき]に着[き]てみればいいじゃん！).",
+        explain: "Hina menyarankan 「悩[なや]むより先[さき]に着[き]てみればいいじゃん！」 dan mengajak melihat warna mana yang bagus (どれがいいか見[み]てみようよ).",
         optionExplains: [
           "Salah: Tidak menyarankan pindah toko.",
           "Salah: Tidak menyuruh memilih yang termurah.",
           "Salah: Mereka sedang berada di toko fisik menanyakan stok ukuran M.",
-          "Benar: Hina mengajak Edo mencoba memakainya dulu (着てみる)."
+          "Benar: Hina mengajak Edo mencoba memakainya dulu (着[き]てみる)."
         ]
       },
       {
@@ -2278,12 +2278,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "スマホで 調[しら]べる ときは 「どうか」を 省[はぶ]くから", romaji: "Sumaho de shiraberu toki wa \"douka\" o habuku kara" }
         ],
         answer: 1,
-        quickAnswer: "Karena ada kata tanya 「何時」 (jam berapa), jadi cukup 「～か」 tanpa 「どうか」.",
-        explain: "Catatan Bab 40 menegaskan: pertanyaan ya/tidak memakai ～かどうか (mis. Mサイズあるかどうか), sedangkan yang memakai kata tanya (何時・どれ) cukup pakai ～か saja.",
+        quickAnswer: "Karena ada kata tanya 「何時[なんじ]」 (jam berapa), jadi cukup 「～か」 tanpa 「どうか」.",
+        explain: "Catatan Bab 40 menegaskan: pertanyaan ya/tidak memakai ～かどうか (mis. Mサイズあるかどうか), sedangkan yang memakai kata tanya (何時[なんじ]・どれ) cukup pakai ～か saja.",
         optionExplains: [
           "Salah: Festivalnya masih minggu depan.",
-          "Benar: Kalimat dengan kata tanya (何時) tidak boleh ditambah どうか.",
-          "Salah: Edo memakai かどうか dengan wajar dalam kalimat sebelumnya (Mサイズあるかどうか / 中止になるかどうか).",
+          "Benar: Kalimat dengan kata tanya (何時[なんじ]) tidak boleh ditambah どうか.",
+          "Salah: Edo memakai かどうか dengan wajar dalam kalimat sebelumnya (Mサイズあるかどうか / 中止[ちゅうし]になるかどうか).",
           "Salah: Bukan aturan khusus mengecek lewat HP."
         ]
       }
@@ -2301,8 +2301,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "インドネシアから 送[おく]られて 来[き]ました", romaji: "Indoneshia kara okurarete kimashita" }
         ],
         answer: 2,
-        quickAnswer: "Diberi oleh Kenji sebagai oleh-oleh pulang kampung dari Osaka (ケンジがお土産にくれたんだ).",
-        explain: "Kaito menjelaskan 「大阪に帰省してたケンジがお土産にくれたんだ」. Sementara Sinta berjanji membalas dengan mi instan Indonesia setelah Kaito mengecek laporannya.",
+        quickAnswer: "Diberi oleh Kenji sebagai oleh-oleh pulang kampung dari Osaka (ケンジがお土産[みやげ]にくれたんだ).",
+        explain: "Kaito menjelaskan 「大阪[おおさか]に帰省[きせい]してたケンジがお土産[みやげ]にくれたんだ」. Sementara Sinta berjanji membalas dengan mi instan Indonesia setelah Kaito mengecek laporannya.",
         optionExplains: [
           "Salah: Bukan dibeli sendiri oleh Kaito.",
           "Salah: Sinta baru mau memberi mi instan Indonesia sebagai tanda terima kasih.",
@@ -2345,8 +2345,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "車[くるま]の ローンを 払[はら]うため", romaji: "Kuruma no roon o harau tame" }
         ],
         answer: 0,
-        quickAnswer: "Demi masuk kuliah di Jepang tahun depan (来年日本で大学に入るために貯金してるんだ).",
-        explain: "Tama menggunakan pola tujuan berkehendak Bab 42: 「来年日本で大学に入るために貯金してるんだ」.",
+        quickAnswer: "Demi masuk kuliah di Jepang tahun depan (来年[らいねん]日本[にほん]で大学[だいがく]に入[はい]るために貯金[ちょきん]してるんだ).",
+        explain: "Tama menggunakan pola tujuan berkehendak Bab 42: 「来年[らいねん]日本[にほん]で大学[だいがく]に入[はい]るために貯金[ちょきん]してるんだ」.",
         optionExplains: [
           "Benar: Tujuan Tama menabung adalah masuk universitas di Jepang tahun depan.",
           "Salah: Aplikasi kanji Saki cukup diunduh, bukan tujuan menabungnya.",
@@ -2366,13 +2366,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "15分[ふん]ぐらい かかります", romaji: "Juugofun gurai kakarimasu" }
         ],
         answer: 3,
-        quickAnswer: "Satu paket kuis butuh sekitar 15 menit (全問解くのに15分くらいかかる) agar tidak kelewatan stasiun.",
-        explain: "Saki memperingatkan 「全問解くのに15分くらいかかるから気をつけてね」 karena Tama berencana memakainya di kereta komuter.",
+        quickAnswer: "Satu paket kuis butuh sekitar 15 menit (全問[ぜんもん]解[と]くのに15分[ふん]くらいかかる) agar tidak kelewatan stasiun.",
+        explain: "Saki memperingatkan 「全問[ぜんもん]解[と]くのに15分[ふん]くらいかかるから気[き]をつけてね」 karena Tama berencana memakainya di kereta komuter.",
         optionExplains: [
           "Salah: Bukan 5 menit.",
           "Salah: Bukan 1 jam.",
           "Salah: Bukan 30 menit.",
-          "Benar: Sekitar 15 menit (15分くらい) memakai pola ～のに+かかる."
+          "Benar: Sekitar 15 menit (15分[ふん]くらい) memakai pola ～のに+かかる."
         ]
       }
     ],
@@ -2389,12 +2389,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "傘[かさ]を 買[か]いたかったから", romaji: "Kasa o kaitakatta kara" }
         ],
         answer: 2,
-        quickAnswer: "Langit makin gelap dan kelihatannya bakal hujan (雨降りそうじゃない？), padahal Ryo tidak bawa payung.",
-        explain: "Mio melihat langit gelap (雨降りそうじゃない？) dan Ryo tidak membawa payung sehingga mengajak masuk sebelum hujan turun.",
+        quickAnswer: "Langit makin gelap dan kelihatannya bakal hujan (雨[あめ]降[ふ]りそうじゃない？), padahal Ryo tidak bawa payung.",
+        explain: "Mio melihat langit gelap (雨[あめ]降[ふ]りそうじゃない？) dan Ryo tidak membawa payung sehingga mengajak masuk sebelum hujan turun.",
         optionExplains: [
           "Salah: Mereka tertarik melihat panekuk, bukan hampir pingsan.",
-          "Salah: Kursi di dalam toko justru kosong dan nyaman (席も空いてて居心地よさそう).",
-          "Benar: Sesuai dugaan sesaat 「雨降りそう」 dan Ryo tidak bawa payung.",
+          "Salah: Kursi di dalam toko justru kosong dan nyaman (席[せき]も空[す]いてて居心地[いごこち]よさそう).",
+          "Benar: Sesuai dugaan sesaat 「雨[あめ]降[ふ]りそう」 dan Ryo tidak bawa payung.",
           "Salah: Ryo mengajak masuk restoran/kafe, bukan toko payung."
         ]
       },
@@ -2411,10 +2411,10 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 1,
         quickAnswer: "「いい」 berubah jadi 「よさそう」, dan kata sifat negatif 「～ない」 menjadi 「～なさそう」.",
-        explain: "Sesuai dialog Ryo (よさそうだね) dan Mio (辛くなさそう): さ wajib disisipkan pada いい → よさそう dan ない → なさそう untuk dugaan visual.",
+        explain: "Sesuai dialog Ryo (よさそうだね) dan Mio (辛[つら]くなさそう): さ wajib disisipkan pada いい → よさそう dan ない → なさそう untuk dugaan visual.",
         optionExplains: [
           "Salah: いそう berarti 'sepertinya ada orang', bukan 'kelihatannya bagus'.",
-          "Benar: Perubahan pengecualian Bab 43 (いい→よさそう, 辛くない→辛くなさそう).",
+          "Benar: Perubahan pengecualian Bab 43 (いい→よさそう, 辛[つら]くない→辛[つら]くなさそう).",
           "Salah: いいそう juga salah untuk kesan visual いい.",
           "Salah: よそう bukan bentuk dugaan visual dari いい."
         ]
@@ -2433,20 +2433,20 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "値段[ねだん]が 安[やす]すぎて 壊[こわ]れやすい", romaji: "Nedan ga yasusugite kowareyasui" }
         ],
         answer: 1,
-        quickAnswer: "Mudah digenggam (持ちやすい), susah pecah (割れにくい), dan noda tak mudah terlihat (目立ちにくい).",
-        explain: "Shun memuji casingnya 「持ちやすくていいね」, lalu Tika menambahkan 「落としても割れにくいし、汚れも目立ちにくいんだ」.",
+        quickAnswer: "Mudah digenggam (持[も]ちやすい), susah pecah (割[わ]れにくい), dan noda tak mudah terlihat (目立[めだ]ちにくい).",
+        explain: "Shun memuji casingnya 「持[も]ちやすくていいね」, lalu Tika menambahkan 「落[お]としても割[わ]れにくいし、汚[よご]れも目立[めだ]ちにくいんだ」.",
         optionExplains: [
           "Salah: Tidak disebut terbang tertiup angin.",
           "Benar: Merangkum tiga keunggulan casing memakai ～やすい dan ～にくい.",
-          "Salah: Justru kotoran tidak mudah terlihat (目立ちにくい).",
-          "Salah: Justru tahan banting/susah pecah (割れにくい)."
+          "Salah: Justru kotoran tidak mudah terlihat (目立[めだ]ちにくい).",
+          "Salah: Justru tahan banting/susah pecah (割[わ]れにくい)."
         ]
       },
       {
         id: "kq_c_44_2",
         prompt: "シュンが 「この カレー 辛[から]すぎ！」と 言[い]った 「～すぎ」の ニュアンスとして 正[ただ]しいのは どれですか。",
         promptRomaji: "Shun ga \"Kono karee karasugi!\" to itta \"~sugi\" no nyuansu to shite tadashii no wa dore desu ka.",
-        sub: "Pahami makna dan pemakaian kasual 「辛すぎ！」 serta cara menurunkan volume HP Shun.",
+        sub: "Pahami makna dan pemakaian kasual 「辛[つら]すぎ！」 serta cara menurunkan volume HP Shun.",
         options: [
           { jp: "これから 辛[から]く なりそうだ", romaji: "Kore kara karaku narisou da" },
           { jp: "ちょうど いい 辛[から]さで もっと 食[た]べたい", romaji: "Choudo ii karasa de motto tabetai" },
@@ -2454,8 +2454,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "程度[ていど]が 望[のぞ]ましい 範囲[はんい]を 超[こ]えている（kepedesan banget）", romaji: "Teido ga nozomashii hani o koete iru (kepedesan banget)" }
         ],
         answer: 3,
-        quickAnswer: "「辛すぎ！」 (辛すぎる) menyatakan kadar yang berlebihan/melampaui batas wajar.",
-        explain: "Shun sampai minum 3 gelas air karena karinya terlalu pedas (辛すぎ！), dan Tika juga bilang 「5辛頼みすぎだって！」 (pesan level 5 kebanyakan/keterlaluan).",
+        quickAnswer: "「辛[つら]すぎ！」 (辛[つら]すぎる) menyatakan kadar yang berlebihan/melampaui batas wajar.",
+        explain: "Shun sampai minum 3 gelas air karena karinya terlalu pedas (辛[つら]すぎ！), dan Tika juga bilang 「5辛[から]頼[たの]みすぎだって！」 (pesan level 5 kebanyakan/keterlaluan).",
         optionExplains: [
           "Salah: Tidak menyatakan dugaan akan menjadi pedas.",
           "Salah: Jika pas memakai ちょうどいい, bukan ～すぎ.",
@@ -2478,7 +2478,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Padahal baru minggu lalu diservis, AC-nya berbunyi aneh lagi.",
-        explain: "Maya mengeluh 「先週修理に出したばかりなのに、エアコンも変な音するんだよね」, dan Ken menyarankan jika tidak beres minta tukar ke pemilik apartemen (大家さん).",
+        explain: "Maya mengeluh 「先週[せんしゅう]修理[しゅうり]に出[だ]したばかりなのに、エアコンも変[か]な音[おと]するんだよね」, dan Ken menyarankan jika tidak beres minta tukar ke pemilik apartemen (大家[おおや]さん).",
         optionExplains: [
           "Benar: Keluhan Maya tentang AC yang baru saja diperbaiki minggu lalu.",
           "Salah: Tidak membahas HP rusak.",
@@ -2498,8 +2498,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "「だ」を 入[い]れて 「休日[きゅうじつ]だのに」に する", romaji: "\"Da\" o irete \"kyuujitsu da noni\" ni suru" }
         ],
         answer: 2,
-        quickAnswer: "Kata Benda dan KS-な wajib disambung dengan 「な」 sebelum 「のに」 → 「休日なのに」.",
-        explain: "Sesuai catatan dialog Maya: dalam kalimat kasual sekalipun, Kata Benda + のに wajib memakai な (休日なのに, bukan 休日ののに).",
+        quickAnswer: "Kata Benda dan KS-な wajib disambung dengan 「な」 sebelum 「のに」 → 「休日[きゅうじつ]なのに」.",
+        explain: "Sesuai catatan dialog Maya: dalam kalimat kasual sekalipun, Kata Benda + のに wajib memakai な (休日[きゅうじつ]なのに, bukan 休日[きゅうじつ]ののに).",
         optionExplains: [
           "Salah: Tidak memakai の sebelum のに.",
           "Salah: Tanpa な tidak gramatikal.",
@@ -2521,12 +2521,12 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "コーヒーを 淹[い]れた ところで、宅配便[たくはいびん]の 荷物[にもつ]を 開[あ]けて みる ところだった", romaji: "Koohii o ireta tokoro de, takuhaibin no nimotsu o akete miru tokoro datta" }
         ],
         answer: 3,
-        quickAnswer: "Yori pas baru menyeduh kopi (淹れたところ), paket baru tiba (来たばかり), dan mau membukanya (開けてみるところ).",
-        explain: "Yori berkata 「ちょうどコーヒー淹れたところだよ」, lalu paket datang barusan 「さっき宅配便で来たばかり！今開けてみるところだったの」.",
+        quickAnswer: "Yori pas baru menyeduh kopi (淹[い]れたところ), paket baru tiba (来[き]たばかり), dan mau membukanya (開[ひら]けてみるところ).",
+        explain: "Yori berkata 「ちょうどコーヒー淹[い]れたところだよ」, lalu paket datang barusan 「さっき宅配便[たくはいびん]で来[き]たばかり！今[いま]開[あ]けてみるところだったの」.",
         optionExplains: [
           "Salah: Kotak paketnya bahkan belum dibuka, baru hendak dibuka.",
           "Salah: Yang baru mau berangkat menuju rumah Yori adalah Tono.",
-          "Salah: Kenta belum tiba (もうすぐ着くはずだよ).",
+          "Salah: Kenta belum tiba (もうすぐ着[つ]くはずだよ).",
           "Benar: Menggambarkan tiga nuansa waktu Bab 46 secara tepat sesuai ucapan Yori."
         ]
       },
@@ -2542,11 +2542,11 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "1時間[じかん] くらい", romaji: "Ichijikan kurai" }
         ],
         answer: 1,
-        quickAnswer: "Tono memperkirakan tiba dalam waktu sekitar 10 menit (10分くらいで着くはず).",
-        explain: "Sebelum menutup telepon, Tono berkata 「じゃあ10分くらいで着くはずだからちょっと待っててね」.",
+        quickAnswer: "Tono memperkirakan tiba dalam waktu sekitar 10 menit (10分[ぷん]くらいで着[つ]くはず).",
+        explain: "Sebelum menutup telepon, Tono berkata 「じゃあ10分[ぷん]くらいで着[つ]くはずだからちょっと待[ま]っててね」.",
         optionExplains: [
           "Salah: Bukan 3 menit.",
-          "Benar: Tepat sekitar 10 menit (10分くらい).",
+          "Benar: Tepat sekitar 10 menit (10分[ぷん]くらい).",
           "Salah: 30 menit adalah waktu teknisi gas di Bab 46 formal.",
           "Salah: Bukan 1 jam."
         ]
@@ -2557,7 +2557,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         id: "kq_c_47_1",
         prompt: "ギタと ハルの 会話[かいわ]で、駅[えき]の 裏[うら]に できた 新[あたら]しい ラーメン屋[や]に ついて わかることは 何[なん]ですか。",
         promptRomaji: "Gita to Haru no kaiwa de, eki no ura ni dekita atarashii raamen-ya ni tsuite wakaru koto wa nan desu ka.",
-        sub: "Apa kabar burung (伝聞) dan bukti pengamatan mengenai kedai ramen baru tersebut?",
+        sub: "Apa kabar burung (伝聞[でんぶん]) dan bukti pengamatan mengenai kedai ramen baru tersebut?",
         options: [
           { jp: "明日[あした]の 雨[あめ]で 休[やす]みだ そうだ", romaji: "Ashita no ame de yasumi da sou da" },
           { jp: "値段[ねだん]が 高[たか]くて あまり 人[ひと]が 来[こ]ない そうだ", romaji: "Nedan ga takakute amari hito ga konai sou da" },
@@ -2565,10 +2565,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "二[ふた]人[り]は もう 3回[かい]も 食[た]べたことが ある", romaji: "Futari wa mou sankai mo tabeta koto ga aru" }
         ],
         answer: 2,
-        quickAnswer: "Katanya sangat murah (安いんだって), dan kemarin ada antrean sehingga tampak sangat populer (流行ってるみたい).",
+        quickAnswer: "Katanya sangat murah (安[やす]いんだって), dan kemarin ada antrean sehingga tampak sangat populer (流行[はや]ってるみたい).",
         explain: "Gita memakai versi kasual そうです yaitu 「～んだって」, lalu Haru memakai versi kasual ようです yaitu 「～みたいだね」 berdasar bukti antrean panjang.",
         optionExplains: [
-          "Salah: Prakiraan cuaca besok justru cerah seharian (晴れだそうだよ).",
+          "Salah: Prakiraan cuaca besok justru cerah seharian (晴[は]れだそうだよ).",
           "Salah: Justru antre panjang dan kabarnya murah.",
           "Benar: Memadukan kabar murah (～んだって) dan dugaan populer dari antrean (～みたい).",
           "Salah: Haru baru sekadar lewat kemarin dan melihat antreannya."
@@ -2587,7 +2587,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 0,
         quickAnswer: "Masuk pesan dari Risa bahwa ia sudah tiba di stasiun, jadi mereka menjemput ke gerbang tiket.",
-        explain: "Meski Haru sempat menduga Risa nyasar atau baterai HP habis, Gita mendapat pesan 『もう駅に着いた』って！ dan mereka menjemputnya ke 改札.",
+        explain: "Meski Haru sempat menduga Risa nyasar atau baterai HP habis, Gita mendapat pesan 『もう駅[えき]に着[つ]いた』って！ dan mereka menjemputnya ke 改札[かいさつ].",
         optionExplains: [
           "Benar: Risa mengabari sudah sampai stasiun dan mereka menjemput ke gerbang tiket.",
           "Salah: Pesan tetap masuk dari Risa, berarti baterainya tidak mati.",
@@ -2609,8 +2609,8 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "もう 行[い]きたくないと 断[ことわ]っている", romaji: "Mou ikitakunai to kotowatte iru" }
         ],
         answer: 0,
-        quickAnswer: "Meminta izin secara akrab kepada teman agar dibolehkan ikut (≈ 行かせてくれない？).",
-        explain: "Tio ingin ikut kegiatan motret klub Sara dan berkata 「僕も一緒に行かせてよ！」; Sara langsung mengizinkan dan membolehkannya menyentuh kamera juga (カメラも触らせてあげる).",
+        quickAnswer: "Meminta izin secara akrab kepada teman agar dibolehkan ikut (≈ 行[い]かせてくれない？).",
+        explain: "Tio ingin ikut kegiatan motret klub Sara dan berkata 「僕[ぼく]も一緒[いっしょ]に行[い]かせてよ！」; Sara langsung mengizinkan dan membolehkannya menyentuh kamera juga (カメラも触[さわ]らせてあげる).",
         optionExplains: [
           "Benar: Kausatif + て(よ) adalah cara akrab meminta izin melakukan sesuatu.",
           "Salah: Pelakunya Tio sendiri yang ingin ikut, bukan memaksa Sara.",
@@ -2631,7 +2631,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         ],
         answer: 3,
         quickAnswer: "Ibu Tio menyuruh adiknya beres-beres kamar; keluarga Sara menyuruh adiknya latihan piano.",
-        explain: "Tio bercerita ibunya menyuruh adik laki-lakinya membersihkan kamar (部屋の掃除をさせた), dan Sara menyahut di rumahnya menyuruh adik perempuannya latihan piano melulu (ピアノを練習させてばかり).",
+        explain: "Tio bercerita ibunya menyuruh adik laki-lakinya membersihkan kamar (部屋[へや]の掃除[そうじ]をさせた), dan Sara menyahut di rumahnya menyuruh adik perempuannya latihan piano melulu (ピアノを練習[れんしゅう]させてばかり).",
         optionExplains: [
           "Salah: Tidak menyuruh lari setiap hari.",
           "Salah: Tidak menyebut masak dan belanja.",
@@ -2653,13 +2653,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "コーヒーを 拝見[はいけん]しますか", romaji: "Koohii o haiken shimasu ka" }
         ],
         answer: 2,
-        quickAnswer: "「コーヒーを召し上がりますか」 — bentuk Sonkeigo khusus untuk makan/minum atasan.",
-        explain: "Saat Hiroki berperan sebagai direktur, Fajar menjawab tepat 「コーヒーを召し上がりますか」 dan langsung dipuji 「大正解！」.",
+        quickAnswer: "「コーヒーを召[め]し上[あ]がりますか」 — bentuk Sonkeigo khusus untuk makan/minum atasan.",
+        explain: "Saat Hiroki berperan sebagai direktur, Fajar menjawab tepat 「コーヒーを召[め]し上[あ]がりますか」 dan langsung dipuji 「大正解[だいせいかい]！」.",
         optionExplains: [
           "Salah: おります adalah Kenjougo dari います.",
           "Salah: いただきます adalah Kenjougo (merendah diri untuk saya), bukan untuk direktur.",
-          "Benar: 召し上がります adalah Sonkeigo dari 食べます dan 飲みます.",
-          "Salah: 拝見します adalah Kenjougo dari 見ます."
+          "Benar: 召[め]し上[あ]がります adalah Sonkeigo dari 食[た]べます dan 飲[の]みます.",
+          "Salah: 拝見[はいけん]します adalah Kenjougo dari 見[み]ます."
         ]
       },
       {
@@ -2674,10 +2674,10 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "もう 帰[かえ]らせて いただきました", romaji: "Mou kaerasete itadakimashita" }
         ],
         answer: 1,
-        quickAnswer: "「もうお帰りになりました」 — pola Sonkeigo お + V-ます + になります.",
-        explain: "Fajar menjawab 「もうお帰りになりました」 dan diingatkan tips bahwa kata hormat (召し上がります / いらっしゃいます / お帰りになります) tidak boleh dipakai untuk diri sendiri atau keluarga sendiri.",
+        quickAnswer: "「もうお帰[かえ]りになりました」 — pola Sonkeigo お + V-ます + になります.",
+        explain: "Fajar menjawab 「もうお帰[かえ]りになりました」 dan diingatkan tips bahwa kata hormat (召[め]し上[あ]がります / いらっしゃいます / お帰[かえ]りになります) tidak boleh dipakai untuk diri sendiri atau keluarga sendiri.",
         optionExplains: [
-          "Salah: 参りました adalah Kenjougo (untuk diri sendiri).",
+          "Salah: 参[まい]りました adalah Kenjougo (untuk diri sendiri).",
           "Benar: Pola Sonkeigo baku Bab 49 (お + V-ます + になります).",
           "Salah: お〜いたしました adalah Kenjougo (untuk diri sendiri).",
           "Salah: ～せていただきました adalah Kenjougo (saya izin pulang)."
@@ -2689,7 +2689,7 @@ window.MNN_N4_KAIWA_QUIZ = {
         id: "kq_c_50_1",
         prompt: "面接[めんせつ]や 相手[あいて]の 会社[かいしゃ]への 電話[でんわ]で、「資料[しりょう]、見[み]たよ」を 謙譲語[けんじょうご]に すると どう 言[い]いますか。",
         promptRomaji: "Mensetsu ya aite no kaisha e no denwa de, \"Shiryou, mita yo\" o kenjougo ni suru to dou iimasu ka.",
-        sub: "Bandingkan ucapan kasual 「見たよ」 dengan padanan Kenjougo yang dijawab Tama kepada Nisa.",
+        sub: "Bandingkan ucapan kasual 「見[み]たよ」 dengan padanan Kenjougo yang dijawab Tama kepada Nisa.",
         options: [
           { jp: "ご覧[らん]に なりました", romaji: "Goran ni narimashita" },
           { jp: "拝見[はいけん] いたしました", romaji: "Haiken itashimashita" },
@@ -2697,13 +2697,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "伺[うかが]い いたしました", romaji: "Ukagai itashimashita" }
         ],
         answer: 1,
-        quickAnswer: "「拝見いたしました」 — Kenjougo untuk 見ます (melihat/membaca berkas lawan bicara).",
-        explain: "Saat Nisa menanyakan perubahan kalimat wawancara kerja, Tama menjawab tepat 「拝見いたしました」 (melihat), serta 「お伺いいたします／参ります」 untuk pergi ke kantor tujuan.",
+        quickAnswer: "「拝見[はいけん]いたしました」 — Kenjougo untuk 見[み]ます (melihat/membaca berkas lawan bicara).",
+        explain: "Saat Nisa menanyakan perubahan kalimat wawancara kerja, Tama menjawab tepat 「拝見[はいけん]いたしました」 (melihat), serta 「お伺[うかが]いいたします／参[まい]ります」 untuk pergi ke kantor tujuan.",
         optionExplains: [
-          "Salah: ご覧になります adalah Sonkeigo (untuk aksi atasan/tamu, bukan diri sendiri).",
-          "Benar: 拝見します / 拝見いたします adalah Kenjougo dari 見ます.",
+          "Salah: ご覧[らん]になります adalah Sonkeigo (untuk aksi atasan/tamu, bukan diri sendiri).",
+          "Benar: 拝見[はいけん]します / 拝見[はいけん]いたします adalah Kenjougo dari 見[み]ます.",
           "Salah: Bukan bentuk yang benar untuk 'saya melihat'.",
-          "Salah: 伺います adalah Kenjougo untuk 行く / 聞く / 訪問する."
+          "Salah: 伺[うかが]います adalah Kenjougo untuk 行[い]く / 聞[き]く / 訪問[ほうもん]する."
         ]
       },
       {
@@ -2718,13 +2718,13 @@ window.MNN_N4_KAIWA_QUIZ = {
           { jp: "タマと 申[もう]します。よろしく お 願[ねが]い いたします", romaji: "Tama to moushimasu. Yoroshiku onegai itashimasu" }
         ],
         answer: 3,
-        quickAnswer: "「タマと申します。よろしくお願いいたします」 (言う→申す, する→いたす).",
-        explain: "Tama membandingkan bahasa teman vs wawancara kerja: 「友達には『よろしく』だけど、面接では『タマと申します。よろしくお願いいたします』って言うつもり」.",
+        quickAnswer: "「タマと申[もう]します。よろしくお願[ねが]いいたします」 (言[い]う→申[もう]す, する→いたす).",
+        explain: "Tama membandingkan bahasa teman vs wawancara kerja: 「友達[ともだち]には『よろしく』だけど、面接[めんせつ]では『タマと申[もう]します。よろしくお願[ねが]いいたします』って言[い]うつもり」.",
         optionExplains: [
-          "Salah: ご覧ください berarti 'silakan lihat', bukan salam perkenalan.",
+          "Salah: ご覧[らん]ください berarti 'silakan lihat', bukan salam perkenalan.",
           "Salah: おっしゃいます adalah Sonkeigo untuk ucapan orang lain, tidak boleh untuk nama sendiri.",
-          "Salah: 申されます keliru dan よろしくね terlalu santai untuk wawancara.",
-          "Benar: Memakai 申します (Kenjougo 言う) dan いたします (Kenjougo する)."
+          "Salah: 申[もう]されます keliru dan よろしくね terlalu santai untuk wawancara.",
+          "Benar: Memakai 申[もう]します (Kenjougo 言[い]う) dan いたします (Kenjougo する)."
         ]
       }
     ]

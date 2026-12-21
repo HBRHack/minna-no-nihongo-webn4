@@ -35,10 +35,10 @@ window.MNN_N4_BANK[49] = [
     "explain": "いらっしゃいます adalah bentuk 尊敬語[そんけいご] (bahasa hormat) dari います (berada/ada), 行[い]きます (pergi), dan 来[き]ます (datang).",
     "quickAnswer": "Sonkeigo untuk 'ada/berada' atasan adalah 「いらっしゃいます」.",
     "optionExplains": [
-      "Benar: いらっしゃいます adalah bentuk 尊敬語 dari います ('ada/berada') untuk subjek atasan (社長).",
-      "Salah: おっしゃいます adalah bentuk 尊敬語 dari 言います ('berkata'), tidak bermakna berada di ruangan.",
-      "Salah: なさいます adalah bentuk 尊敬語 dari します ('melakukan').",
-      "Salah: ご存じです adalah bentuk 尊敬語 dari 知っています ('mengetahui')."
+      "Benar: いらっしゃいます adalah bentuk 尊敬語[そんけいご] dari います ('ada/berada') untuk subjek atasan (社長[しゃちょう]).",
+      "Salah: おっしゃいます adalah bentuk 尊敬語[そんけいご] dari 言[い]います ('berkata'), tidak bermakna berada di ruangan.",
+      "Salah: なさいます adalah bentuk 尊敬語[そんけいご] dari します ('melakukan').",
+      "Salah: ご存[ぞん]じです adalah bentuk 尊敬語[そんけいご] dari 知[し]っています ('mengetahui')."
     ]
   },
   {
@@ -75,9 +75,9 @@ window.MNN_N4_BANK[49] = [
     "explain": "Untuk tindakan 'datang' (来[き]ます) yang dilakukan oleh guru/atasan, gunakan kata kerja Sonkeigo いらっしゃいます.",
     "quickAnswer": "Sonkeigo untuk 'datang' atau 'pergi' guru/atasan adalah 「いらっしゃいます」.",
     "optionExplains": [
-      "Salah: 召し上がります adalah Sonkeigo untuk 食べます/飲みます ('makan/minum').",
-      "Benar: いらっしゃいます adalah Sonkeigo untuk 来ます ('datang') maupun 行きます/います.",
-      "Salah: ご覧になります adalah Sonkeigo untuk 見ます ('melihat').",
+      "Salah: 召[め]し上[あ]がります adalah Sonkeigo untuk 食[た]べます/飲[の]みます ('makan/minum').",
+      "Benar: いらっしゃいます adalah Sonkeigo untuk 来[き]ます ('datang') maupun 行[い]きます/います.",
+      "Salah: ご覧[らん]になります adalah Sonkeigo untuk 見[み]ます ('melihat').",
       "Salah: くださいます adalah Sonkeigo untuk くれます ('memberi kepada saya')."
     ]
   },
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 召し上がります",
+    "badge": "Bab 49 · Kosakata 召[め]し上[あ]がります",
     "prompt": "部長[ぶちょう]は 昼[ひる]ごはんに いつも 何[なに]を ＿＿＿＿か。",
     "promptRomaji": "Buchou wa hirugohan ni itsumo nani o ____ ka.",
     "sub": "Pilih kata kerja Sonkeigo Bab 49 yang berarti 'makan/minum'.",
@@ -113,12 +113,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "召[め]し 上[あ]がります adalah bentuk 尊敬語[そんけいご] dari 食[た]べます (makan) dan 飲[の]みます (minum).",
-    "quickAnswer": "Sonkeigo untuk makan dan minum adalah 「召し上がります」.",
+    "quickAnswer": "Sonkeigo untuk makan dan minum adalah 「召[め]し上[あ]がります」.",
     "optionExplains": [
-      "Salah: おっしゃいます berarti 'berkata' (hormat untuk 言います).",
+      "Salah: おっしゃいます berarti 'berkata' (hormat untuk 言[い]います).",
       "Salah: なさいます berarti 'melakukan' (hormat untuk します).",
-      "Benar: 召し上がります adalah bentuk 尊敬語 dari 食べます ('makan') dan 飲みます ('minum').",
-      "Salah: 過ごします berarti 'menghabiskan (waktu)', bukan bentuk hormat untuk makan."
+      "Benar: 召[め]し上[あ]がります adalah bentuk 尊敬語[そんけいご] dari 食[た]べます ('makan') dan 飲[の]みます ('minum').",
+      "Salah: 過[す]ごします berarti 'menghabiskan (waktu)', bukan bentuk hormat untuk makan."
     ]
   },
   {
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 召し上がります",
+    "badge": "Bab 49 · Kosakata 召[め]し上[あ]がります",
     "prompt": "お 客[きゃく] 様[さま]、お 茶[ちゃ]と コーヒーと どちらを ＿＿＿＿か。",
     "promptRomaji": "O-kyakusama, ocha to koohii to dochira o ____ ka.",
     "sub": "Pilih kata kerja hormat untuk menanyakan minuman kepada tamu.",
@@ -153,12 +153,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "召[め]し 上[あ]がります dipakai untuk menanyakan atau menyebut tindakan makan maupun minum lawan bicara atau tamu secara hormat.",
-    "quickAnswer": "Menanyakan minuman tamu secara hormat memakai 「召し上がりますか」.",
+    "quickAnswer": "Menanyakan minuman tamu secara hormat memakai 「召[め]し上[あ]がりますか」.",
     "optionExplains": [
-      "Salah: ご覧になります berarti 'melihat/menonton', bukan minum.",
-      "Salah: ご存じです berarti 'mengetahui', tidak cocok untuk memilih teh atau kopi.",
+      "Salah: ご覧[らん]になります berarti 'melihat/menonton', bukan minum.",
+      "Salah: ご存[ぞん]じです berarti 'mengetahui', tidak cocok untuk memilih teh atau kopi.",
       "Salah: いらっしゃいます berarti 'ada/pergi/datang', bukan minum.",
-      "Benar: 召し上がります mencakup makan dan minum secara hormat untuk tamu."
+      "Benar: 召[め]し上[あ]がります mencakup makan dan minum secara hormat untuk tamu."
     ]
   },
   {
@@ -193,12 +193,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "おっしゃいます adalah bentuk 尊敬語[そんけいご] dari 言[い]います (berkata). Bentuk lampau sopannya adalah おっしゃいました.",
-    "quickAnswer": "Sonkeigo untuk 'berkata' (言います) adalah 「おっしゃいます」.",
+    "quickAnswer": "Sonkeigo untuk 'berkata' (言[い]います) adalah 「おっしゃいます」.",
     "optionExplains": [
-      "Benar: おっしゃいます (lampau: おっしゃいました) adalah Sonkeigo dari 言います ('berkata').",
-      "Salah: なさい berasal dari なさいます ('melakukan'), bukan berpasangan dengan 何と ('berkata apa').",
+      "Benar: おっしゃいます (lampau: おっしゃいました) adalah Sonkeigo dari 言[い]います ('berkata').",
+      "Salah: なさい berasal dari なさいます ('melakukan'), bukan berpasangan dengan 何[なに]と ('berkata apa').",
       "Salah: いらっしゃい berasal dari いらっしゃいます ('ada/pergi/datang').",
-      "Salah: ください berasal dari くださいます ('memberi'), tidak cocok dengan 何と."
+      "Salah: ください berasal dari くださいます ('memberi'), tidak cocok dengan 何[なに]と."
     ]
   },
   {
@@ -235,10 +235,10 @@ window.MNN_N4_BANK[49] = [
     "explain": "「～と おっしゃいました」 berarti '(beliau) mengatakan bahwa ～', bentuk hormat dari 「～と 言[い]いました」.",
     "quickAnswer": "Mengutip ucapan atasan secara hormat: 「～と おっしゃいました」.",
     "optionExplains": [
-      "Salah: ご存じでした berarti 'mengetahui', tidak mengutip kalimat langsung 「～」と.",
-      "Benar: ～と おっしゃいました adalah bentuk Sonkeigo dari ～と 言いました.",
-      "Salah: 召し上がりました berarti 'makan/minum'.",
-      "Salah: 勤めました berarti 'bekerja di perusahaan', bukan 'berkata'."
+      "Salah: ご存[ぞん]じでした berarti 'mengetahui', tidak mengutip kalimat langsung 「～」と.",
+      "Benar: ～と おっしゃいました adalah bentuk Sonkeigo dari ～と 言[い]いました.",
+      "Salah: 召[め]し上[あ]がりました berarti 'makan/minum'.",
+      "Salah: 勤[つと]めました berarti 'bekerja di perusahaan', bukan 'berkata'."
     ]
   },
   {
@@ -278,7 +278,7 @@ window.MNN_N4_BANK[49] = [
       "Salah: いらっしゃいます berarti 'ada/pergi/datang', tidak mengambil objek ゴルフを.",
       "Salah: おっしゃいます berarti 'berkata', tidak cocok dengan ゴルフを.",
       "Benar: なさいます adalah Sonkeigo dari します → ゴルフを なさいます.",
-      "Salah: ご覧になります berarti 'melihat/menonton', bukan bermain golf."
+      "Salah: ご覧[らん]になります berarti 'melihat/menonton', bukan bermain golf."
     ]
   },
   {
@@ -315,9 +315,9 @@ window.MNN_N4_BANK[49] = [
     "explain": "「どう なさいますか」 adalah bentuk hormat dari 「どう しますか」 (bagaimana rencana Anda melakukannya / akan berbuat apa).",
     "quickAnswer": "「どう なさいますか」 = bentuk hormat dari 「どう しますか」.",
     "optionExplains": [
-      "Salah: ご存じですか berarti 'apakah tahu?', kurang sesuai dengan kata tanya どう ('bagaimana melakukan').",
-      "Salah: 召し上がります berarti 'makan/minum', tidak cocok untuk persiapan rapat.",
-      "Salah: 寄ります berarti 'mampir', bukan bentuk hormat rencana tindakan.",
+      "Salah: ご存[ぞん]じですか berarti 'apakah tahu?', kurang sesuai dengan kata tanya どう ('bagaimana melakukan').",
+      "Salah: 召[め]し上[あ]がります berarti 'makan/minum', tidak cocok untuk persiapan rapat.",
+      "Salah: 寄[よ]ります berarti 'mampir', bukan bentuk hormat rencana tindakan.",
       "Benar: どう なさいますか menanyakan rencana/tindakan atasan secara hormat."
     ]
   },
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata ご覧になります",
+    "badge": "Bab 49 · Kosakata ご覧[らん]になります",
     "prompt": "お 客[きゃく] 様[さま]、もう 新[あたら]しい パンフレットを ＿＿＿＿か。",
     "promptRomaji": "O-kyakusama, mou atarashii panfuretto o ____ ka.",
     "sub": "Pilih kata kerja Sonkeigo Bab 49 yang berarti 'melihat/membaca brosur'.",
@@ -353,10 +353,10 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "ご 覧[らん]に なります adalah bentuk 尊敬語[そんけいご] dari 見[み]ます (melihat/membaca secara sepintas).",
-    "quickAnswer": "Sonkeigo untuk 'melihat/membaca' (見ます) adalah 「ご覧になります」.",
+    "quickAnswer": "Sonkeigo untuk 'melihat/membaca' (見[み]ます) adalah 「ご覧[らん]になります」.",
     "optionExplains": [
-      "Benar: ご覧になりました adalah bentuk lampau Sonkeigo dari 見ました ('sudah melihat brosur').",
-      "Salah: ご存じでした berarti 'mengetahui', tidak cocok dengan もう パンフレットを.",
+      "Benar: ご覧[らん]になりました adalah bentuk lampau Sonkeigo dari 見[み]ました ('sudah melihat brosur').",
+      "Salah: ご存[ぞん]じでした berarti 'mengetahui', tidak cocok dengan もう パンフレットを.",
       "Salah: おっしゃいました berarti 'berkata'.",
       "Salah: いらっしゃいました berarti 'ada/pergi/datang' (intransitif, tidak memakai を)."
     ]
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata ご覧になります",
+    "badge": "Bab 49 · Kosakata ご覧[らん]になります",
     "prompt": "先生[せんせい]は 昨日[きのう]の 夜[よる]の ニュース番組[ばんぐみ]を ＿＿＿＿か。",
     "promptRomaji": "Sensei wa kinou no yoru no nyuusu bangumi o ____ ka.",
     "sub": "Pilih bentuk hormat dari 'menonton' acara TV untuk guru.",
@@ -393,12 +393,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Untuk menggantikan テレビを 見[み]ました pada atasan atau guru, digunakan ご 覧[らん]に なりました.",
-    "quickAnswer": "Menonton acara TV untuk guru secara hormat memakai 「ご覧になりました」.",
+    "quickAnswer": "Menonton acara TV untuk guru secara hormat memakai 「ご覧[らん]になりました」.",
     "optionExplains": [
-      "Salah: 召し上がりました berarti 'makan/minum', bukan menonton TV.",
-      "Benar: ご覧になりました adalah Sonkeigo dari 見ました untuk acara berita TV.",
+      "Salah: 召[め]し上[あ]がりました berarti 'makan/minum', bukan menonton TV.",
+      "Benar: ご覧[らん]になりました adalah Sonkeigo dari 見[み]ました untuk acara berita TV.",
       "Salah: なさいました berarti 'melakukan', kurang spesifik untuk menonton berita.",
-      "Salah: お勤めでした berarti 'bekerja di perusahaan'."
+      "Salah: お勤[つと]めでした berarti 'bekerja di perusahaan'."
     ]
   },
   {
@@ -409,10 +409,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata ご存じです",
+    "badge": "Bab 49 · Kosakata ご存[ぞん]じです",
     "prompt": "すみませんが、佐藤[さとう] 先生[せんせい]の お 宅[たく]の 住所[じゅうしょ]を ＿＿＿＿か。",
     "promptRomaji": "Sumimasen ga, Satou-sensei no otaku no juusho o ____ ka.",
-    "sub": "Pilih ungkapan Sonkeigo Bab 49 yang berarti 'mengetahui' (pengganti 知っています).",
+    "sub": "Pilih ungkapan Sonkeigo Bab 49 yang berarti 'mengetahui' (pengganti 知[し]っています).",
     "options": [
       {
         "jp": "おっしゃいます",
@@ -433,12 +433,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "ご 存[ぞん]じです adalah bentuk 尊敬語[そんけいご] dari 知[し]っています (mengetahui/kenal). Diikuti partikel を atau が.",
-    "quickAnswer": "Sonkeigo untuk 'mengetahui' (知っています) adalah 「ご存じです」.",
+    "quickAnswer": "Sonkeigo untuk 'mengetahui' (知[し]っています) adalah 「ご存[ぞん]じです」.",
     "optionExplains": [
       "Salah: おっしゃいます berarti 'berkata'.",
       "Salah: なさいます berarti 'melakukan'.",
-      "Benar: ご存じですか adalah bentuk 尊敬語 dari 知っていますか ('apakah mengetahui alamat rumah guru?').",
-      "Salah: いらっしゃいます berarti 'ada/pergi/datang' (intransitif, tidak mengambil objek 住所を)."
+      "Benar: ご存[ぞん]じですか adalah bentuk 尊敬語[そんけいご] dari 知[し]っていますか ('apakah mengetahui alamat rumah guru?').",
+      "Salah: いらっしゃいます berarti 'ada/pergi/datang' (intransitif, tidak mengambil objek 住所[じゅうしょ]を)."
     ]
   },
   {
@@ -449,10 +449,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata ご存じです",
+    "badge": "Bab 49 · Kosakata ご存[ぞん]じです",
     "prompt": "社長[しゃちょう]は まだ この 大事[だいじ]な 連絡[れんらく]を ＿＿＿＿。",
     "promptRomaji": "Shachou wa mada kono daiji na renraku o ____.",
-    "sub": "Pilih bentuk negatif dari ご存じです yang berarti 'belum mengetahui'.",
+    "sub": "Pilih bentuk negatif dari ご存[ぞん]じです yang berarti 'belum mengetahui'.",
     "options": [
       {
         "jp": "ご 存[ぞん]じません",
@@ -472,13 +472,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "ご 存[ぞん]じです berpola seperti kata benda + です, sehingga bentuk negatifnya adalah ご 存[ぞん]じでは ありません (bukan ×ご存じません).",
-    "quickAnswer": "Negatif 「ご存じです」 adalah 「ご存じでは ありません」 (bukan ご存じません).",
+    "explain": "ご 存[ぞん]じです berpola seperti kata benda + です, sehingga bentuk negatifnya adalah ご 存[ぞん]じでは ありません (bukan ×ご存[ぞん]じません).",
+    "quickAnswer": "Negatif 「ご存[ぞん]じです」 adalah 「ご存[ぞん]じでは ありません」 (bukan ご存[ぞん]じません).",
     "optionExplains": [
-      "Salah: ご存じません adalah bentuk yang salah (ご存じ bukan verba berakhiran -ます).",
-      "Salah: Tidak ada bentuk ご存じていません.",
-      "Salah: お知りになりません tidak dipakai sebagai bentuk hormat 知っています.",
-      "Benar: ご存じ diperlakukan seperti kata benda + です → negatifnya ご存じでは ありません."
+      "Salah: ご存[ぞん]じません adalah bentuk yang salah (ご存[ぞん]じ bukan verba berakhiran -ます).",
+      "Salah: Tidak ada bentuk ご存[ぞん]じていません.",
+      "Salah: お知[し]りになりません tidak dipakai sebagai bentuk hormat 知[し]っています.",
+      "Benar: ご存[ぞん]じ diperlakukan seperti kata benda + です → negatifnya ご存[ぞん]じでは ありません."
     ]
   },
   {
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 勤めます",
+    "badge": "Bab 49 · Kosakata 勤[つと]めます",
     "prompt": "兄[あに]は 大学[だいがく]を 卒業[そつぎょう]してから、東京[とうきょう]の 銀行[ぎんこう]に ＿＿＿＿ います。",
     "promptRomaji": "Ani wa daigaku o sotsugyou shite kara, Toukyou no ginkou ni ____ imasu.",
     "sub": "Pilih kata kerja Bab 49 yang berarti 'bekerja di (perusahaan/bank)'.",
@@ -513,12 +513,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "勤[つと]めます (Golongan II) berarti bekerja/berdinas di suatu instansi atau perusahaan, dan selalu memakai partikel に (銀行[ぎんこう]に 勤[つと]めて います).",
-    "quickAnswer": "「会社/銀行に 勤めて います」 = bekerja di instansi/perusahaan.",
+    "quickAnswer": "「会社[かいしゃ]/銀行[ぎんこう]に 勤[つと]めて います」 = bekerja di instansi/perusahaan.",
     "optionExplains": [
-      "Benar: 勤めて (dari 勤めます, Gol. II) dipakai dengan に untuk menyatakan bekerja di bank.",
-      "Salah: 過ごして berarti 'menghabiskan (waktu)', bukan bekerja di bank.",
-      "Salah: 掛けて berarti 'duduk (di kursi)', bukan bekerja.",
-      "Salah: 寄って berarti 'mampir sejenak'."
+      "Benar: 勤[つと]めて (dari 勤[つと]めます, Gol. II) dipakai dengan に untuk menyatakan bekerja di bank.",
+      "Salah: 過[す]ごして berarti 'menghabiskan (waktu)', bukan bekerja di bank.",
+      "Salah: 掛[か]けて berarti 'duduk (di kursi)', bukan bekerja.",
+      "Salah: 寄[よ]って berarti 'mampir sejenak'."
     ]
   },
   {
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 勤めます",
+    "badge": "Bab 49 · Kosakata 勤[つと]めます",
     "prompt": "「今[いま]、どちらの 会社[かいしゃ]に ＿＿＿＿いますか。」「さくら 電気[でんき]です。」",
     "promptRomaji": "\"Ima, dochira no kaisha ni ____ imasu ka.\" \"Sakura Denki desu.\"",
     "sub": "Lengkapi kalimat tanya tempat bekerja dengan kata kerja Bab 49.",
@@ -553,12 +553,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "お 勤[つと]めに なって います adalah bentuk hormat dari 勤[つと]めて います (sedang bekerja di suatu perusahaan).",
-    "quickAnswer": "Bentuk hormat 'sedang bekerja di mana?': 「どちらに お勤めに なって いますか」.",
+    "quickAnswer": "Bentuk hormat 'sedang bekerja di mana?': 「どちらに お勤[つと]めに なって いますか」.",
     "optionExplains": [
-      "Salah: 休んでいます berarti sedang beristirahat/libur, tidak memakai bentuk biasa untuk lawan bicara.",
-      "Benar: お勤めに なっています adalah Sonkeigo dari 勤めています ('sedang bekerja di').",
-      "Salah: 掛けています berarti sedang duduk atau menelepon/memasang.",
-      "Salah: 受けています berarti sedang menerima/mengikuti (ujian/suntikan)."
+      "Salah: 休[やす]んでいます berarti sedang beristirahat/libur, tidak memakai bentuk biasa untuk lawan bicara.",
+      "Benar: お勤[つと]めに なっています adalah Sonkeigo dari 勤[つと]めています ('sedang bekerja di').",
+      "Salah: 掛[か]けています berarti sedang duduk atau menelepon/memasang.",
+      "Salah: 受[う]けています berarti sedang menerima/mengikuti (ujian/suntikan)."
     ]
   },
   {
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 休みます",
+    "badge": "Bab 49 · Kosakata 休[やす]みます",
     "prompt": "昨日[きのう]は 遅[おそ]くまで 残業[ざんぎょう]したので、今日[きょう]は 家[いえ]で ゆっくり ＿＿＿＿。",
     "promptRomaji": "Kinou wa osoku made zangyou shita node, kyou wa ie de yukkuri ____.",
     "sub": "Pilih kata kerja Bab 49 yang berarti 'beristirahat'.",
@@ -593,12 +593,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "休[やす]みます pada Bab 49 juga dipakai dalam arti 'beristirahat / tidur' (sering muncul dalam bentuk hormat お 休[やす]みに なります / お 休[やす]み ください).",
-    "quickAnswer": "「休みます」 = beristirahat / tidur (santai di rumah).",
+    "quickAnswer": "「休[やす]みます」 = beristirahat / tidur (santai di rumah).",
     "optionExplains": [
-      "Salah: 勤めます berarti bekerja di kantor, berlawanan konteks dengan istirahat setelah lembur.",
-      "Salah: 挨拶します berarti memberi salam.",
-      "Benar: 休みます berarti beristirahat di rumah dengan tenang.",
-      "Salah: 寄ります berarti mampir sejenak."
+      "Salah: 勤[つと]めます berarti bekerja di kantor, berlawanan konteks dengan istirahat setelah lembur.",
+      "Salah: 挨拶[あいさつ]します berarti memberi salam.",
+      "Benar: 休[やす]みます berarti beristirahat di rumah dengan tenang.",
+      "Salah: 寄[よ]ります berarti mampir sejenak."
     ]
   },
   {
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 掛けます",
+    "badge": "Bab 49 · Kosakata 掛[か]けます",
     "prompt": "あちらに 椅子[いす]が ございますから、どうぞ お ＿＿＿＿ ください。",
     "promptRomaji": "Achira ni isu ga gozaimasu kara, douzo o____ kudasai.",
     "sub": "Pilih kata kerja Bab 49 yang berarti 'duduk (di kursi)'.",
@@ -633,12 +633,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "椅子[いす]に 掛[か]けます berarti 'duduk di kursi'. Dalam bahasa sopan untuk mempersilakan tamu, digunakan 「どうぞ お 掛[か]け ください」.",
-    "quickAnswer": "「お 掛け ください」 = silakan duduk (dari 椅子に 掛けます).",
+    "quickAnswer": "「お 掛[か]け ください」 = silakan duduk (dari 椅子[いす]に 掛[か]けます).",
     "optionExplains": [
-      "Salah: 過ごし berasal dari 過ごします ('menghabiskan waktu').",
-      "Salah: 寄り berasal dari 寄ります ('mampir').",
-      "Salah: 勤め berasal dari 勤めます ('bekerja di').",
-      "Benar: 掛け (dari 椅子に 掛けます) dalam pola お+Vます+ください → お掛けください ('silakan duduk')."
+      "Salah: 過[す]ごし berasal dari 過[す]ごします ('menghabiskan waktu').",
+      "Salah: 寄[よ]り berasal dari 寄[よ]ります ('mampir').",
+      "Salah: 勤[つと]め berasal dari 勤[つと]めます ('bekerja di').",
+      "Benar: 掛[か]け (dari 椅子[いす]に 掛[か]けます) dalam pola お+Vます+ください → お掛[か]けください ('silakan duduk')."
     ]
   },
   {
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 過ごします",
+    "badge": "Bab 49 · Kosakata 過[す]ごします",
     "prompt": "夏休[なつやす]みは 田舎[いなか]の 祖父母[そふぼ]の 家[いえ]で 静[しず]かに ＿＿＿＿つもりです。",
     "promptRomaji": "Natsuyasumi wa inaka no sofubo no ie de shizuka ni ____ tsumori desu.",
     "sub": "Pilih kata kerja Bab 49 yang berarti 'menghabiskan (waktu/liburan)'.",
@@ -673,12 +673,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "過[す]ごします (bentuk kamus: 過[す]ごす) berarti 'menghabiskan waktu/hari/liburan' di suatu tempat atau dengan cara tertentu.",
-    "quickAnswer": "「過ごします」 = menghabiskan waktu/liburan dengan cara tertentu.",
+    "quickAnswer": "「過[す]ごします」 = menghabiskan waktu/liburan dengan cara tertentu.",
     "optionExplains": [
-      "Benar: 過ごす (bentuk kamus dari 過ごします) berarti menghabiskan liburan musim panas dengan tenang.",
-      "Salah: 勤める berarti bekerja di instansi.",
-      "Salah: 掛ける berarti duduk di kursi atau menelepon.",
-      "Salah: 寄る berarti mampir sejenak."
+      "Benar: 過[す]ごす (bentuk kamus dari 過[す]ごします) berarti menghabiskan liburan musim panas dengan tenang.",
+      "Salah: 勤[つと]める berarti bekerja di instansi.",
+      "Salah: 掛[か]ける berarti duduk di kursi atau menelepon.",
+      "Salah: 寄[よ]る berarti mampir sejenak."
     ]
   },
   {
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 寄ります",
+    "badge": "Bab 49 · Kosakata 寄[よ]ります",
     "prompt": "駅[えき]へ 行[い]く 途中[とちゅう]で、お金[かね]を おろすために 銀行[ぎんこう]に ＿＿＿＿。",
     "promptRomaji": "Eki e iku tochuu de, okane o orosu tame ni ginkou ni ____.",
     "sub": "Pilih kata kerja Bab 49 yang berarti 'mampir sejenak'.",
@@ -713,12 +713,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "寄[よ]ります (Golongan I) berarti 'mampir sejenak' di sela-sela perjalanan, memakai partikel に (銀行[ぎんこう]に 寄[よ]ります).",
-    "quickAnswer": "「銀行に 寄ります」 = mampir sejenak ke bank di tengah perjalanan.",
+    "quickAnswer": "「銀行[ぎんこう]に 寄[よ]ります」 = mampir sejenak ke bank di tengah perjalanan.",
     "optionExplains": [
-      "Salah: 掛けます berarti duduk di kursi.",
-      "Benar: 寄ります (Gol. I) berarti mampir sejenak ke bank dalam perjalanan ke stasiun.",
-      "Salah: 過ごします berarti menghabiskan waktu.",
-      "Salah: 勤めます berarti bekerja di perusahaan/bank secara tetap."
+      "Salah: 掛[か]けます berarti duduk di kursi.",
+      "Benar: 寄[よ]ります (Gol. I) berarti mampir sejenak ke bank dalam perjalanan ke stasiun.",
+      "Salah: 過[す]ごします berarti menghabiskan waktu.",
+      "Salah: 勤[つと]めます berarti bekerja di perusahaan/bank secara tetap."
     ]
   },
   {
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 挨拶",
+    "badge": "Bab 49 · Kosakata 挨拶[あいさつ]",
     "prompt": "朝[あさ] 会社[かいしゃ]に 着[つ]いたら、まず 上司[じょうし]や 同僚[どうりょう]に 元気[げんき]よく ＿＿＿＿を します。",
     "promptRomaji": "Asa kaisha ni tsuitara, mazu joushi ya douryou ni genki yoku ____ o shimasu.",
     "sub": "Pilih kata benda Bab 49 yang berarti 'salam sapaan'.",
@@ -753,12 +753,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "挨拶[あいさつ] (～を します) berarti 'memberi salam / menyapa'. Di Jepang, sapaan pagi sangat penting di tempat kerja.",
-    "quickAnswer": "「挨拶を します」 = memberi salam / menyapa.",
+    "quickAnswer": "「挨拶[あいさつ]を します」 = memberi salam / menyapa.",
     "optionExplains": [
-      "Salah: 貿易 berarti perdagangan internasional.",
-      "Salah: 受賞 berarti menerima penghargaan.",
-      "Benar: 挨拶 berarti salam sapaan yang diucapkan kepada atasan dan rekan kerja.",
-      "Salah: 会場 berarti tempat acara."
+      "Salah: 貿易[ぼうえき] berarti perdagangan internasional.",
+      "Salah: 受賞[じゅしょう] berarti menerima penghargaan.",
+      "Benar: 挨拶[あいさつ] berarti salam sapaan yang diucapkan kepada atasan dan rekan kerja.",
+      "Salah: 会場[かいじょう] berarti tempat acara."
     ]
   },
   {
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 灰皿",
+    "badge": "Bab 49 · Kosakata 灰皿[はいざら]",
     "prompt": "「すみません、この 喫煙室[きつえんしつ]に ＿＿＿＿は ありますか。」",
     "promptRomaji": "\"Sumimasen, kono kitsuenshitsu ni ____ wa arimasu ka.\"",
     "sub": "Pilih benda Bab 49 yang diperlukan di ruang merokok ('asbak').",
@@ -793,12 +793,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "灰皿[はいざら] berarti 'asbak' (gabungan 灰[はい] 'abu' + 皿[さら] 'piring', mengalami rendaku menjadi ざら).",
-    "quickAnswer": "「灰皿」 = asbak (di ruang merokok).",
+    "quickAnswer": "「灰皿[はいざら]」 = asbak (di ruang merokok).",
     "optionExplains": [
-      "Salah: 旅館 adalah penginapan tradisional Jepang.",
-      "Salah: 作品 berarti karya seni/sastra.",
-      "Salah: 講師 berarti dosen/instruktur seminar.",
-      "Benar: 灰皿 adalah asbak yang dicari di ruang merokok (喫煙室)."
+      "Salah: 旅館[りょかん] adalah penginapan tradisional Jepang.",
+      "Salah: 作品[さくひん] berarti karya seni/sastra.",
+      "Salah: 講師[こうし] berarti dosen/instruktur seminar.",
+      "Benar: 灰皿[はいざら] adalah asbak yang dicari di ruang merokok (喫煙室[きつえんしつ])."
     ]
   },
   {
@@ -809,7 +809,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 旅館",
+    "badge": "Bab 49 · Kosakata 旅館[りょかん]",
     "prompt": "箱根[はこね]へ 旅行[りょこう]した とき、畳[たたみ]の 部屋[へや]と 温泉[おんせん]が ある 伝統的[でんとうてき]な ＿＿＿＿に 泊[と]まりました。",
     "promptRomaji": "Hakone e ryokou shita toki, tatami no heya to onsen ga aru dentouteki na ____ ni tomarimashita.",
     "sub": "Pilih kosakata Bab 49 yang berarti 'penginapan tradisional Jepang'.",
@@ -833,12 +833,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "旅館[りょかん] adalah penginapan bergaya tradisional Jepang yang umumnya memiliki kamar tatami, futon, dan pemandian air panas.",
-    "quickAnswer": "「旅館」 = penginapan tradisional Jepang (tatami & onsen).",
+    "quickAnswer": "「旅館[りょかん]」 = penginapan tradisional Jepang (tatami & onsen).",
     "optionExplains": [
-      "Benar: 旅館 adalah penginapan tradisional Jepang dengan kamar tatami dan pemandian air panas.",
-      "Salah: 会場 berarti gedung/tempat acara.",
-      "Salah: 貿易 berarti perdagangan internasional.",
-      "Salah: 灰皿 adalah asbak."
+      "Benar: 旅館[りょかん] adalah penginapan tradisional Jepang dengan kamar tatami dan pemandian air panas.",
+      "Salah: 会場[かいじょう] berarti gedung/tempat acara.",
+      "Salah: 貿易[ぼうえき] berarti perdagangan internasional.",
+      "Salah: 灰皿[はいざら] adalah asbak."
     ]
   },
   {
@@ -849,7 +849,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 会場",
+    "badge": "Bab 49 · Kosakata 会場[かいじょう]",
     "prompt": "スピーチ 大会[たいかい]の ＿＿＿＿は 駅[えき]の 北口[きたぐち]に ある 市民[しみん]ホールです。",
     "promptRomaji": "Supiichi taikai no ____ wa eki no kitaguchi ni aru shimin hooru desu.",
     "sub": "Pilih kata benda Bab 49 yang berarti 'tempat berlangsungnya acara'.",
@@ -873,12 +873,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "会場[かいじょう] berarti 'tempat acara / lokasi pertemuan/lomba'.",
-    "quickAnswer": "「会場」 = tempat berlangsungnya acara / lomba.",
+    "quickAnswer": "「会場[かいじょう]」 = tempat berlangsungnya acara / lomba.",
     "optionExplains": [
-      "Salah: バス停 adalah halte bus.",
-      "Benar: 大会の 会場 berarti lokasi berlangsungnya lomba pidato.",
-      "Salah: 作家 berarti pengarang/penulis.",
-      "Salah: 旅館 adalah penginapan tradisional."
+      "Salah: バス停[てい] adalah halte bus.",
+      "Benar: 大会[たいかい]の 会場[かいじょう] berarti lokasi berlangsungnya lomba pidato.",
+      "Salah: 作家[さっか] berarti pengarang/penulis.",
+      "Salah: 旅館[りょかん] adalah penginapan tradisional."
     ]
   },
   {
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata バス停",
+    "badge": "Bab 49 · Kosakata バス停[てい]",
     "prompt": "雨[あめ]が 降[ふ]っているので、傘[かさ]を さして ＿＿＿＿で バスを 待[ま]っています。",
     "promptRomaji": "Ame ga futte iru node, kasa o sashite ____ de basu o matte imasu.",
     "sub": "Pilih kosakata Bab 49 yang berarti 'halte bus'.",
@@ -913,12 +913,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "バス 停[てい] adalah kependekan dari バス停留所[ていりゅうじょ] yang berarti 'halte bus'.",
-    "quickAnswer": "「バス停」 = halte bus (tempat menunggu bus).",
+    "quickAnswer": "「バス停[てい]」 = halte bus (tempat menunggu bus).",
     "optionExplains": [
-      "Salah: 会場 berarti tempat acara.",
-      "Salah: 貿易 berarti perdagangan internasional.",
-      "Benar: バス停 berarti halte bus tempat menunggu bus sambil memakai payung.",
-      "Salah: 灰皿 adalah asbak."
+      "Salah: 会場[かいじょう] berarti tempat acara.",
+      "Salah: 貿易[ぼうえき] berarti perdagangan internasional.",
+      "Benar: バス停[てい] berarti halte bus tempat menunggu bus sambil memakai payung.",
+      "Salah: 灰皿[はいざら] adalah asbak."
     ]
   },
   {
@@ -929,7 +929,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 貿易",
+    "badge": "Bab 49 · Kosakata 貿易[ぼうえき]",
     "prompt": "私[わたし]の 会社[かいしゃ]は 日本[にほん]と インドネシアの 間[あいだ]で ＿＿＿＿の 仕事[しごと]を しています。",
     "promptRomaji": "Watashi no kaisha wa Nihon to Indoneshia no aida de ____ no shigoto o shite imasu.",
     "sub": "Pilih kata benda Bab 49 yang berarti 'perdagangan internasional'.",
@@ -953,12 +953,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "貿易[ぼうえき] berarti 'perdagangan internasional (ekspor-impor antarnegara)'.",
-    "quickAnswer": "「貿易」 = perdagangan internasional antarnegara (ekspor-impor).",
+    "quickAnswer": "「貿易[ぼうえき]」 = perdagangan internasional antarnegara (ekspor-impor).",
     "optionExplains": [
-      "Salah: 挨拶 berarti salam sapaan.",
-      "Salah: 作品 berarti karya seni/sastra.",
-      "Salah: 受賞 berarti penerimaan penghargaan.",
-      "Benar: 貿易 berarti perdagangan internasional antara Jepang dan Indonesia."
+      "Salah: 挨拶[あいさつ] berarti salam sapaan.",
+      "Salah: 作品[さくひん] berarti karya seni/sastra.",
+      "Salah: 受賞[じゅしょう] berarti penerimaan penghargaan.",
+      "Benar: 貿易[ぼうえき] berarti perdagangan internasional antara Jepang dan Indonesia."
     ]
   },
   {
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata ～様",
+    "badge": "Bab 49 · Kosakata ～様[さま]",
     "prompt": "ホテルや デパートでは、お客[きゃく]の ことを 「お 客[きゃく]＿＿＿＿」と 丁寧[ていねい]に 呼[よ]びます。",
     "promptRomaji": "Hoteru ya depaato dewa, okyaku no koto o \"o-kyaku____\" to teinei ni yobimasu.",
     "sub": "Pilih akhiran hormat Bab 49 yang lebih sopan daripada 「～さん」.",
@@ -993,12 +993,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "～様[さま] adalah gelar panggilan hormat (lebih sopan daripada ～さん), dipakai untuk pelanggan (お 客[きゃく] 様[さま]), surat resmi, dan tamu.",
-    "quickAnswer": "「～様」 = gelar panggilan sangat sopan (お客様 = pelanggan terhormat).",
+    "quickAnswer": "「～様[さま]」 = gelar panggilan sangat sopan (お客様[きゃくさま] = pelanggan terhormat).",
     "optionExplains": [
-      "Benar: 様 adalah akhiran hormat yang lebih sopan dari さん → お客様.",
-      "Salah: 停 adalah akhiran kata 'halte/berhenti' (seperti バス停).",
-      "Salah: 師 adalah akhiran profesi/guru (seperti 講師/医師).",
-      "Salah: 家 adalah akhiran profesi/ahli (seperti 作家/小説家)."
+      "Benar: 様[さま] adalah akhiran hormat yang lebih sopan dari さん → お客様[きゃくさま].",
+      "Salah: 停[てい] adalah akhiran kata 'halte/berhenti' (seperti バス停[てい]).",
+      "Salah: 師[し] adalah akhiran profesi/guru (seperti 講師[こうし]/医師[いし]).",
+      "Salah: 家[いえ] adalah akhiran profesi/ahli (seperti 作家[さっか]/小説家[しょうせつか])."
     ]
   },
   {
@@ -1009,7 +1009,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 帰りに",
+    "badge": "Bab 49 · Kosakata 帰[かえ]りに",
     "prompt": "会社[かいしゃ]の ＿＿＿＿、駅前[えきまえ]の 本屋[ほんや]に 寄[よ]って 新[あたら]しい 雑誌[ざっし]を 買[か]いました。",
     "promptRomaji": "Kaisha no ____, ekimae no hon'ya ni yotte atarashii zasshi o kaimashita.",
     "sub": "Pilih ungkapan Bab 49 yang berarti 'dalam perjalanan pulang dari ～'.",
@@ -1033,12 +1033,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "「N の 帰[かえ]りに」 berarti 'saat perjalanan pulang dari N' (seperti 会社[かいしゃ]の 帰[かえ]りに / 学校[がっこう]の 帰[かえ]りに).",
-    "quickAnswer": "「N の 帰りに」 = dalam perjalanan pulang dari N.",
+    "quickAnswer": "「N の 帰[かえ]りに」 = dalam perjalanan pulang dari N.",
     "optionExplains": [
-      "Salah: たまに berarti sesekali, tidak disambung dengan 会社の.",
-      "Benar: 会社の 帰りに berarti dalam perjalanan pulang dari kantor lalu mampir ke toko buku.",
+      "Salah: たまに berarti sesekali, tidak disambung dengan 会社[かいしゃ]の.",
+      "Benar: 会社[かいしゃ]の 帰[かえ]りに berarti dalam perjalanan pulang dari kantor lalu mampir ke toko buku.",
       "Salah: ちっとも selalu berpasangan dengan kalimat negatif ('sama sekali tidak').",
-      "Salah: 世界的に berarti secara mendunia."
+      "Salah: 世界的[せかいてき]に berarti secara mendunia."
     ]
   },
   {
@@ -1075,10 +1075,10 @@ window.MNN_N4_BANK[49] = [
     "explain": "たまに berarti 'sesekali / kadang-kadang sekali' (frekuensinya lebih jarang daripada ときどき).",
     "quickAnswer": "「たまに」 = sesekali / sekali-sekali (lebih jarang dari ときどき).",
     "optionExplains": [
-      "Salah: ちっとも harus diikuti kata kerja negatif, sedangkan kalimat ini positif (食べます).",
-      "Salah: 遠慮なく berarti tanpa sungkan-sungkan.",
+      "Salah: ちっとも harus diikuti kata kerja negatif, sedangkan kalimat ini positif (食[た]べます).",
+      "Salah: 遠慮[えんりょ]なく berarti tanpa sungkan-sungkan.",
       "Benar: たまに berarti sesekali makan di restoran ketika sibuk.",
-      "Salah: 世界的に berarti secara mendunia."
+      "Salah: 世界的[せかいてき]に berarti secara mendunia."
     ]
   },
   {
@@ -1116,9 +1116,9 @@ window.MNN_N4_BANK[49] = [
     "quickAnswer": "「ちっとも + V-ません/ない」 = sama sekali tidak ~.",
     "optionExplains": [
       "Salah: たまに berarti sesekali (umumnya kalimat positif).",
-      "Salah: 遠慮なく berarti jangan sungkan-sungkan.",
+      "Salah: 遠慮[えんりょ]なく berarti jangan sungkan-sungkan.",
       "Salah: ゆっくり berarti pelan-pelan/santai, tidak sesuai konteks demam tak kunjung turun.",
-      "Benar: ちっとも berpasangan dengan bentuk negatif 下がりません ('sama sekali tidak turun')."
+      "Benar: ちっとも berpasangan dengan bentuk negatif 下[さ]がりません ('sama sekali tidak turun')."
     ]
   },
   {
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 遠慮なく",
+    "badge": "Bab 49 · Kosakata 遠慮[えんりょ]なく",
     "prompt": "お菓子[かし]を たくさん 用意[ようい]しましたから、どうぞ ＿＿＿＿ 召[め]し 上[あ]がって ください。",
     "promptRomaji": "Okashi o takusan youi shimashita kara, douzo ____ meshiagatte kudasai.",
     "sub": "Pilih ungkapan Bab 49 yang berarti 'tanpa sungkan-sungkan'.",
@@ -1153,12 +1153,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "遠慮[えんりょ]なく berasal dari 遠慮[えんりょ] (segan/sungkan) + なく (tanpa), berarti 'jangan sungkan-sungkan / silakan ambil sesuka hati'.",
-    "quickAnswer": "「遠慮なく」 = tanpa sungkan-sungkan / silakan ambil leluasa.",
+    "quickAnswer": "「遠慮[えんりょ]なく」 = tanpa sungkan-sungkan / silakan ambil leluasa.",
     "optionExplains": [
-      "Benar: 遠慮なく 召し上がってください berarti silakan dinikmati tanpa sungkan-sungkan.",
+      "Benar: 遠慮[えんりょ]なく 召[め]し上[あ]がってください berarti silakan dinikmati tanpa sungkan-sungkan.",
       "Salah: ちっとも berpasangan dengan kalimat negatif ('sama sekali tidak').",
       "Salah: たまに berarti sesekali.",
-      "Salah: 帰りに berarti dalam perjalanan pulang."
+      "Salah: 帰[かえ]りに berarti dalam perjalanan pulang."
     ]
   },
   {
@@ -1169,7 +1169,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 講師",
+    "badge": "Bab 49 · Kosakata 講師[こうし]",
     "prompt": "今日[きょう]の 日本語[にほんご] セミナーの ＿＿＿＿は、有名[ゆうめい]な 大学[だいがく]の 先生[せんせい]です。",
     "promptRomaji": "Kyou no Nihongo seminaa no ____ wa, yuumei na daigaku no sensei desu.",
     "sub": "Pilih kata benda Bab 49 yang berarti 'dosen/instruktur/pembicara'.",
@@ -1193,12 +1193,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "講師[こうし] berarti 'dosen, instruktur, atau pengajar seminar/kursus'.",
-    "quickAnswer": "「講師」 = dosen / instruktur / pembicara seminar.",
+    "quickAnswer": "「講師[こうし]」 = dosen / instruktur / pembicara seminar.",
     "optionExplains": [
-      "Salah: 作家 berarti pengarang/penulis karya sastra.",
-      "Benar: セミナーの 講師 berarti instruktur/pembicara seminar bahasa Jepang.",
-      "Salah: 受賞 berarti menerima penghargaan.",
-      "Salah: 作品 berarti karya seni/tulisan."
+      "Salah: 作家[さっか] berarti pengarang/penulis karya sastra.",
+      "Benar: セミナーの 講師[こうし] berarti instruktur/pembicara seminar bahasa Jepang.",
+      "Salah: 受賞[じゅしょう] berarti menerima penghargaan.",
+      "Salah: 作品[さくひん] berarti karya seni/tulisan."
     ]
   },
   {
@@ -1209,7 +1209,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 作家",
+    "badge": "Bab 49 · Kosakata 作家[さっか]",
     "prompt": "木村[きむら]さんは 日本[にほん]で とても 人気[にんき]が ある 小説[しょうせつ]の ＿＿＿＿です。",
     "promptRomaji": "Kimura-san wa Nihon de totemo ninki ga aru shousetsu no ____ desu.",
     "sub": "Pilih profesi Bab 49 yang berarti 'pengarang / penulis karya sastra'.",
@@ -1233,12 +1233,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "作家[さっか] berarti 'pengarang atau penulis novel/karya sastra'.",
-    "quickAnswer": "「作家」 = pengarang / penulis novel atau karya sastra.",
+    "quickAnswer": "「作家[さっか]」 = pengarang / penulis novel atau karya sastra.",
     "optionExplains": [
-      "Salah: 講師 berarti instruktur/pembicara seminar.",
-      "Salah: 会場 berarti tempat berlangsungnya acara.",
-      "Benar: 小説の 作家 berarti pengarang/penulis novel populer di Jepang.",
-      "Salah: 貿易 berarti perdagangan internasional."
+      "Salah: 講師[こうし] berarti instruktur/pembicara seminar.",
+      "Salah: 会場[かいじょう] berarti tempat berlangsungnya acara.",
+      "Benar: 小説[しょうせつ]の 作家[さっか] berarti pengarang/penulis novel populer di Jepang.",
+      "Salah: 貿易[ぼうえき] berarti perdagangan internasional."
     ]
   },
   {
@@ -1249,7 +1249,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 作品",
+    "badge": "Bab 49 · Kosakata 作品[さくひん]",
     "prompt": "美術館[びじゅつかん]で その 画家[がか]の 素晴[すば]らしい ＿＿＿＿を いくつも 見[み]ました。",
     "promptRomaji": "Bijutsukan de sono gaka no subarashii ____ o ikutsumo mimashita.",
     "sub": "Pilih kata benda Bab 49 yang berarti 'karya (seni/sastra)'.",
@@ -1273,12 +1273,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "作品[さくひん] berarti 'karya', baik karya tulis (novel, puisi), karya seni lukis, maupun film.",
-    "quickAnswer": "「作品」 = karya (seni lukis, sastra, film).",
+    "quickAnswer": "「作品[さくひん]」 = karya (seni lukis, sastra, film).",
     "optionExplains": [
-      "Salah: 挨拶 berarti salam sapaan.",
-      "Salah: 灰皿 adalah asbak.",
-      "Salah: 旅館 adalah penginapan tradisional Jepang.",
-      "Benar: 画家の 作品 berarti karya lukisan dari pelukis tersebut di museum."
+      "Salah: 挨拶[あいさつ] berarti salam sapaan.",
+      "Salah: 灰皿[はいざら] adalah asbak.",
+      "Salah: 旅館[りょかん] adalah penginapan tradisional Jepang.",
+      "Benar: 画家[がか]の 作品[さくひん] berarti karya lukisan dari pelukis tersebut di museum."
     ]
   },
   {
@@ -1289,7 +1289,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 受賞",
+    "badge": "Bab 49 · Kosakata 受賞[じゅしょう]",
     "prompt": "あの 映画[えいが]は 国際[こくさい] 映画祭[えいがさい]で 最優秀[さいゆうしゅう] 賞[しょう]を ＿＿＿＿しました。",
     "promptRomaji": "Ano eiga wa kokusai eigasai de saiyuushuushou o ____ shimashita.",
     "sub": "Pilih kata Bab 49 yang berarti 'menerima penghargaan'.",
@@ -1313,12 +1313,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "受賞[じゅしょう]します berarti 'menerima penghargaan/hadiah'. Kanji 受[じゅ] (menerima) + 賞[しょう] (penghargaan).",
-    "quickAnswer": "「賞を 受賞します」 = menerima penghargaan.",
+    "quickAnswer": "「賞[しょう]を 受賞[じゅしょう]します」 = menerima penghargaan.",
     "optionExplains": [
-      "Benar: 受賞しました berarti menerima penghargaan terbaik di festival film internasional.",
-      "Salah: 挨拶 berarti memberi salam, tidak berpasangan dengan 賞を.",
-      "Salah: 貿易 berarti perdagangan.",
-      "Salah: 遠慮 berarti sikap sungkan/menahan diri."
+      "Benar: 受賞[じゅしょう]しました berarti menerima penghargaan terbaik di festival film internasional.",
+      "Salah: 挨拶[あいさつ] berarti memberi salam, tidak berpasangan dengan 賞[しょう]を.",
+      "Salah: 貿易[ぼうえき] berarti perdagangan.",
+      "Salah: 遠慮[えんりょ] berarti sikap sungkan/menahan diri."
     ]
   },
   {
@@ -1329,7 +1329,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 世界的に",
+    "badge": "Bab 49 · Kosakata 世界的[せかいてき]に",
     "prompt": "この アニメは 子どもだけでなく 大人[おとな]の間[あいだ]でも ＿＿＿＿ 有名[ゆうめい]に なりました。",
     "promptRomaji": "Kono anime wa kodomo dake de naku otona no aida demo ____ yuumei ni narimashita.",
     "sub": "Pilih kata keterangan Bab 49 yang berarti 'secara mendunia / di seluruh dunia'.",
@@ -1353,12 +1353,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "世界的[せかいてき]に berarti 'secara mendunia / secara global'.",
-    "quickAnswer": "「世界的に」 = secara mendunia / di seluruh dunia.",
+    "quickAnswer": "「世界的[せかいてき]に」 = secara mendunia / di seluruh dunia.",
     "optionExplains": [
       "Salah: ちっとも berpasangan dengan kalimat negatif ('sama sekali tidak').",
-      "Benar: 世界的に 有名に なりました berarti menjadi terkenal di seluruh dunia.",
+      "Benar: 世界的[せかいてき]に 有名[ゆうめい]に なりました berarti menjadi terkenal di seluruh dunia.",
       "Salah: たまに berarti sesekali.",
-      "Salah: 遠慮なく berarti tanpa sungkan."
+      "Salah: 遠慮[えんりょ]なく berarti tanpa sungkan."
     ]
   },
   {
@@ -1369,7 +1369,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kosakata 失礼いたします",
+    "badge": "Bab 49 · Kosakata 失礼[しつれい]いたします",
     "prompt": "「では、時間[じかん]に なりましたので、お 先[さき]に ＿＿＿＿。」",
     "promptRomaji": "\"Dewa, jikan ni narimashita node, osaki ni ____.\"",
     "sub": "Pilih ungkapan pamit yang sangat sopan dari Bab 49.",
@@ -1393,11 +1393,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "失礼[しつれい] いたします adalah bentuk yang lebih sopan dari 失礼[しつれい]します, dipakai saat masuk ruangan, menutup telepon, atau berpamitan.",
-    "quickAnswer": "Pamit lebih sopan dari 失礼します: 「お 先に 失礼 いたします」.",
+    "quickAnswer": "Pamit lebih sopan dari 失礼[しつれい]します: 「お 先[さき]に 失礼[しつれい] いたします」.",
     "optionExplains": [
       "Salah: いらっしゃいます adalah Sonkeigo untuk orang lain, bukan pamit diri sendiri.",
-      "Salah: ご存じです adalah Sonkeigo 'mengetahui'.",
-      "Benar: お先に 失礼 いたします adalah ungkapan pamit yang sangat sopan dari Bab 49.",
+      "Salah: ご存[ぞん]じです adalah Sonkeigo 'mengetahui'.",
+      "Benar: お先[さき]に 失礼[しつれい] いたします adalah ungkapan pamit yang sangat sopan dari Bab 49.",
       "Salah: おっしゃいます adalah Sonkeigo 'berkata'."
     ]
   },
@@ -1409,7 +1409,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (いらっしゃいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (いらっしゃいます)",
     "prompt": "「部長[ぶちょう]は もう お 帰[かえ]りに なりましたか。」「いいえ、まだ 部屋[へや]に ＿＿＿＿。」",
     "promptRomaji": "\"Buchou wa mou okaeri ni narimashita ka.\" \"Iie, mada heya ni ____.\"",
     "sub": "Pilih bentuk Sonkeigo yang tepat untuk menyatakan kepala bagian 'masih berada' di ruangan.",
@@ -1435,10 +1435,10 @@ window.MNN_N4_BANK[49] = [
     "explain": "Karena masih ada di ruangan (まだ 部屋[へや]に います), bentuk positif hormatnya adalah いらっしゃいます.",
     "quickAnswer": "Sonkeigo positif 'masih berada di ruangan': 「いらっしゃいます」.",
     "optionExplains": [
-      "Salah: いらっしゃいません berarti 'tidak ada', bertentangan dengan いいえ、まだ 部屋に.",
+      "Salah: いらっしゃいません berarti 'tidak ada', bertentangan dengan いいえ、まだ 部屋[へや]に.",
       "Salah: なさっています berarti 'sedang melakukan' (butuh objek を), bukan berada di ruangan.",
       "Salah: おっしゃっています berarti 'sedang mengatakan'.",
-      "Benar: まだ 部屋に いらっしゃいます berarti beliau masih berada di ruangan."
+      "Benar: まだ 部屋[へや]に いらっしゃいます berarti beliau masih berada di ruangan."
     ]
   },
   {
@@ -1449,7 +1449,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (いらっしゃいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (いらっしゃいます)",
     "prompt": "「先生[せんせい]は 今[いま] 研究室[けんきゅうしつ]に ＿＿＿＿か。」「いいえ、今[いま]は ＿＿＿＿。」",
     "promptRomaji": "\"Sensei wa ima kenkyuushitsu ni ____ ka.\" \"Iie, ima wa ____.\"",
     "sub": "Pilih pasangan tanya-jawab negatif untuk いらっしゃいます ('tidak ada').",
@@ -1478,7 +1478,7 @@ window.MNN_N4_BANK[49] = [
       "Benar: Pasangan tanya-jawab Sonkeigo 'ada' yang benar adalah いらっしゃいます / いらっしゃいません.",
       "Salah: Tidak ada bentuk ×いらっしゃります (akhiran baku adalah -しゃいます).",
       "Salah: Tidak ada ungkapan ×おいりになります untuk 'berada'.",
-      "Salah: ご存じです berarti 'mengetahui', tidak cocok dengan 研究室に."
+      "Salah: ご存[ぞん]じです berarti 'mengetahui', tidak cocok dengan 研究室[けんきゅうしつ]に."
     ]
   },
   {
@@ -1489,10 +1489,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (いらっしゃいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (いらっしゃいます)",
     "prompt": "来週[らいしゅう]の 日曜日[にちようび]、先生[せんせい]は どちらへ ＿＿＿＿と 思[おも]いますか。",
     "promptRomaji": "Raishuu no nichiyoubi, sensei wa dochira e ____ to omoimasu ka.",
-    "sub": "Gunakan bentuk biasa (普通形) dari いらっしゃいます sebelum 「と 思いますか」.",
+    "sub": "Gunakan bentuk biasa (普通形[ふつうけい]) dari いらっしゃいます sebelum 「と 思[おも]いますか」.",
     "options": [
       {
         "jp": "いらっしゃって",
@@ -1513,12 +1513,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "Sebelum 「と 思[おも]います」 wajib memakai bentuk biasa (kamus). Bentuk kamus dari いらっしゃいます adalah いらっしゃる.",
-    "quickAnswer": "Bentuk kamus dari いらっしゃいます sebelum 「と 思います」 adalah 「いらっしゃる」.",
+    "quickAnswer": "Bentuk kamus dari いらっしゃいます sebelum 「と 思[おも]います」 adalah 「いらっしゃる」.",
     "optionExplains": [
-      "Salah: Bentuk-て (いらっしゃって) tidak bisa langsung sebelum と 思いますか.",
-      "Salah: Bentuk sopan いらっしゃいます tidak dipakai sebelum と 思います (wajib bentuk biasa).",
+      "Salah: Bentuk-て (いらっしゃって) tidak bisa langsung sebelum と 思[おも]いますか.",
+      "Salah: Bentuk sopan いらっしゃいます tidak dipakai sebelum と 思[おも]います (wajib bentuk biasa).",
       "Salah: いらっしゃい adalah bentuk perintah/akar, bukan bentuk biasa kamus.",
-      "Benar: Bentuk biasa kamus いらっしゃる + と 思いますか."
+      "Benar: Bentuk biasa kamus いらっしゃる + と 思[おも]いますか."
     ]
   },
   {
@@ -1529,7 +1529,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (召し上がります)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (召[め]し上[あ]がります)",
     "prompt": "日本[にほん]の 伝統的[でんとうてき]な 料理[りょうり]を もう ＿＿＿＿か。",
     "promptRomaji": "Nihon no dentouteki na ryouri o mou ____ ka.",
     "sub": "Pilih bentuk lampau hormat untuk menanyakan apakah lawan bicara sudah pernah makan.",
@@ -1553,11 +1553,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Bentuk lampau Sonkeigo dari 食[た]べました adalah 召[め]し 上[あ]がりました.",
-    "quickAnswer": "Sonkeigo lampau dari 'makan': 「召し 上がりましたか」.",
+    "quickAnswer": "Sonkeigo lampau dari 'makan': 「召[め]し 上[あ]がりましたか」.",
     "optionExplains": [
-      "Salah: お食べくださいました berarti '(atasan) memakan untuk saya', tidak masuk akal.",
-      "Benar: Menanyakan apakah tamu/lawan bicara sudah makan memakai 召し 上がりましたか.",
-      "Salah: ご覧になりました berarti 'sudah melihat/menonton', bukan makan.",
+      "Salah: お食[た]べくださいました berarti '(atasan) memakan untuk saya', tidak masuk akal.",
+      "Benar: Menanyakan apakah tamu/lawan bicara sudah makan memakai 召[め]し 上[あ]がりましたか.",
+      "Salah: ご覧[らん]になりました berarti 'sudah melihat/menonton', bukan makan.",
       "Salah: おっしゃいました berarti 'berkata'."
     ]
   },
@@ -1569,7 +1569,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (召し上がります)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (召[め]し上[あ]がります)",
     "prompt": "課長[かちょう]は 今[いま]、お 客[きゃく] 様[さま]と コーヒーを ＿＿＿＿。",
     "promptRomaji": "Kachou wa ima, o-kyakusama to koohii o ____.",
     "sub": "Pilih bentuk sedang berlangsung ('sedang minum') secara hormat.",
@@ -1593,11 +1593,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "召[め]し 上[あ]がります adalah kata kerja Golongan I (召[め]し 上[あ]がる), sehingga bentuk ～て-nya adalah 召[め]し 上[あ]がって います.",
-    "quickAnswer": "「召し 上がります」 (Gol. I) → bentuk sedang berlangsung 「召し 上がって います」.",
+    "quickAnswer": "「召[め]し 上[あ]がります」 (Gol. I) → bentuk sedang berlangsung 「召[め]し 上[あ]がって います」.",
     "optionExplains": [
-      "Salah: Bentuk-て dari 召し上がる bukan ×上がりて (mengikuti pola Gol. I -る → -って).",
-      "Salah: ご覧になっています berarti sedang melihat, tidak cocok dengan コーヒーを.",
-      "Benar: 召し上がる (Gol. I) → 召し 上がって います ('sedang minum kopi').",
+      "Salah: Bentuk-て dari 召[め]し上[あ]がる bukan ×上[あ]がりて (mengikuti pola Gol. I -る → -って).",
+      "Salah: ご覧[らん]になっています berarti sedang melihat, tidak cocok dengan コーヒーを.",
+      "Benar: 召[め]し上[あ]がる (Gol. I) → 召[め]し 上[あ]がって います ('sedang minum kopi').",
       "Salah: なさっています berarti 'sedang melakukan', tidak alami untuk minum kopi."
     ]
   },
@@ -1609,10 +1609,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (おっしゃいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (おっしゃいます)",
     "prompt": "社長[しゃちょう]が 先[さき]ほど ＿＿＿＿ ことを もう一度[いちど] 確認[かくにん]しましょう。",
     "promptRomaji": "Shachou ga sakihodo ____ koto o mou ichido kakunin shimashou.",
-    "sub": "Gunakan bentuk biasa lampau (普通形 た) dari おっしゃいます sebelum kata benda 「こと」.",
+    "sub": "Gunakan bentuk biasa lampau (普通形[ふつうけい] た) dari おっしゃいます sebelum kata benda 「こと」.",
     "options": [
       {
         "jp": "おっしゃります",
@@ -1637,8 +1637,8 @@ window.MNN_N4_BANK[49] = [
     "optionExplains": [
       "Salah: Tidak ada bentuk ×おっしゃります (baku: おっしゃいます / kamus: おっしゃる).",
       "Salah: Bentuk-て (おっしゃって) tidak bisa langsung menerangkan kata benda こと.",
-      "Benar: Penanda lampau 先ほど + pewatas こと memakai bentuk-た biasa → おっしゃった.",
-      "Salah: Bentuk kamus おっしゃる merujuk non-lampau, kurang tepat untuk 先ほど ('tadi')."
+      "Benar: Penanda lampau 先[さき]ほど + pewatas こと memakai bentuk-た biasa → おっしゃった.",
+      "Salah: Bentuk kamus おっしゃる merujuk non-lampau, kurang tepat untuk 先[さき]ほど ('tadi')."
     ]
   },
   {
@@ -1649,7 +1649,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (おっしゃいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (おっしゃいます)",
     "prompt": "先生[せんせい]は 何[なん]と ＿＿＿＿ いましたか。よく 聞[き]こえませんでした。",
     "promptRomaji": "Sensei wa nan to ____ imashita ka. Yoku kikoemasen deshita.",
     "sub": "Pilih bentuk ～ていました yang tepat dari おっしゃいます.",
@@ -1689,7 +1689,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (なさいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (なさいます)",
     "prompt": "顔色[かおいろ]が 悪[わる]いですが、どう ＿＿＿＿ましたか。",
     "promptRomaji": "Kaoiro ga warui desu ga, dou ____ mashita ka.",
     "sub": "Lengkapi ungkapan sopan 'Ada apa / Kenapa (Anda)?' (pengganti どうしましたか).",
@@ -1729,7 +1729,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (なさいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (なさいます)",
     "prompt": "ご 主人[しゅじん]は 今[いま]、どんな お 仕事[しごと]を ＿＿＿＿ いますか。",
     "promptRomaji": "Go-shujin wa ima, donna o-shigoto o ____ imasu ka.",
     "sub": "Pilih bentuk ～ています dari なさいます ('sedang melakukan pekerjaan').",
@@ -1769,7 +1769,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (なさいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (なさいます)",
     "prompt": "夏休[なつやす]みに 家族[かぞく]で 北海道[ほっかいどう]へ 旅行[りょこう] ＿＿＿＿んですか。",
     "promptRomaji": "Natsuyasumi ni kazoku de Hokkaidou e ryokou ____ n desu ka.",
     "sub": "Gunakan bentuk biasa dari なさいます sebelum 「んですか」 untuk kata kerja N+します.",
@@ -1793,12 +1793,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Kata kerja golongan III 「旅行[りょこう]します」 ditinggikan menjadi 「旅行[りょこう] なさいます」 (atau 「ご 旅行[りょこう]に なります」 / 「旅行[りょこう]されます」). Sebelum 「んですか」, dipakai bentuk kamus なさる.",
-    "quickAnswer": "「旅行します」 ditinggikan dengan 「旅行 なさいます」 (kamus: なさる + んですか).",
+    "quickAnswer": "「旅行[りょこう]します」 ditinggikan dengan 「旅行[りょこう] なさいます」 (kamus: なさる + んですか).",
     "optionExplains": [
       "Salah: Bentuk akar なさい tidak bisa langsung disambung ke んですか.",
       "Salah: Kata kerja N+します tidak boleh memakai ×お～になる.",
-      "Benar: Bentuk kamus dari なさいます adalah なさる → 旅行 なさるんですか.",
-      "Salah: ご存じ berarti 'mengetahui', tidak cocok dengan 旅行."
+      "Benar: Bentuk kamus dari なさいます adalah なさる → 旅行[りょこう] なさるんですか.",
+      "Salah: ご存[ぞん]じ berarti 'mengetahui', tidak cocok dengan 旅行[りょこう]."
     ]
   },
   {
@@ -1809,7 +1809,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (ご覧になります)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (ご覧[らん]になります)",
     "prompt": "今朝[けさ]の 新聞[しんぶん]を もう ＿＿＿＿か。田中[たなか]さんの 記事[きじ]が 載[の]っていましたよ。",
     "promptRomaji": "Kesa no shinbun o mou ____ ka. Tanaka-san no kiji ga notte imashita yo.",
     "sub": "Pilih bentuk Sonkeigo yang tepat untuk 'sudah membaca/melihat koran'.",
@@ -1832,13 +1832,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "Kata kerja 「見[み]ます」 tidak boleh memakai ×お見になります; wajib memakai kata kerja khusus ご 覧[らん]に なります (atau bentuk pasif 見[み]られます).",
-    "quickAnswer": "Sonkeigo 'melihat/membaca': wajib 「ご覧に なりました」 (dilarang ×お見に).",
+    "explain": "Kata kerja 「見[み]ます」 tidak boleh memakai ×お見[み]になります; wajib memakai kata kerja khusus ご 覧[らん]に なります (atau bentuk pasif 見[み]られます).",
+    "quickAnswer": "Sonkeigo 'melihat/membaca': wajib 「ご覧[らん]に なりました」 (dilarang ×お見[み]に).",
     "optionExplains": [
-      "Salah: Pantangan 1 suku kata: ×お見になりました tidak gramatikal untuk 見ます.",
-      "Salah: ご存じ tidak disambung dengan になりました (baku: ご存じですか).",
-      "Salah: 召し上がりました berarti 'makan/minum', bukan membaca koran.",
-      "Benar: Bentuk khusus Sonkeigo dari 見ました adalah ご覧に なりました."
+      "Salah: Pantangan 1 suku kata: ×お見[み]になりました tidak gramatikal untuk 見[み]ます.",
+      "Salah: ご存[ぞん]じ tidak disambung dengan になりました (baku: ご存[ぞん]じですか).",
+      "Salah: 召[め]し上[あ]がりました berarti 'makan/minum', bukan membaca koran.",
+      "Benar: Bentuk khusus Sonkeigo dari 見[み]ました adalah ご覧[らん]に なりました."
     ]
   },
   {
@@ -1849,7 +1849,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (ご覧になります)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (ご覧[らん]になります)",
     "prompt": "「写真[しゃしん]を 見[み]ても いいですか。」「ええ、どうぞ ＿＿＿＿。」",
     "promptRomaji": "\"Shashin o mite mo ii desu ka.\" \"Ee, douzo ____.\"",
     "sub": "Pilih ungkapan mempersilakan melihat foto secara sangat sopan.",
@@ -1872,12 +1872,12 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "Untuk mempersilakan tamu melihat sesuatu, dipakai 「ご 覧[らん]に なって ください」 atau 「ご 覧[らん] ください」 (bukan ×お見ください).",
-    "quickAnswer": "Mempersilakan melihat secara sopan: 「ご覧に なって ください」.",
+    "explain": "Untuk mempersilakan tamu melihat sesuatu, dipakai 「ご 覧[らん]に なって ください」 atau 「ご 覧[らん] ください」 (bukan ×お見[み]ください).",
+    "quickAnswer": "Mempersilakan melihat secara sopan: 「ご覧[らん]に なって ください」.",
     "optionExplains": [
-      "Benar: ご覧に なって ください (atau ご覧ください) adalah ungkapan baku mempersilakan melihat.",
-      "Salah: Kata kerja 見ます dilarang memakai ×お見ください.",
-      "Salah: ご存じください bukan ungkapan mempersilakan melihat foto.",
+      "Benar: ご覧[らん]に なって ください (atau ご覧[らん]ください) adalah ungkapan baku mempersilakan melihat.",
+      "Salah: Kata kerja 見[み]ます dilarang memakai ×お見[み]ください.",
+      "Salah: ご存[ぞん]じください bukan ungkapan mempersilakan melihat foto.",
       "Salah: おっしゃってください berarti 'silakan katakan'."
     ]
   },
@@ -1889,10 +1889,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (ご存じです)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (ご存[ぞん]じです)",
     "prompt": "すみませんが、この 建物[たてもの]の 歴史[れきし]を ＿＿＿＿ 方[かた]は いらっしゃいませんか。",
     "promptRomaji": "Sumimasen ga, kono tatemono no rekishi o ____ kata wa irasshaimasen ka.",
-    "sub": "Gunakan kata kerja hormat 'mengetahui' sebelum kata benda 「方」.",
+    "sub": "Gunakan kata kerja hormat 'mengetahui' sebelum kata benda 「方[かた]」.",
     "options": [
       {
         "jp": "ご 存[ぞん]じだ",
@@ -1913,12 +1913,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Karena ご 存[ぞん]じ bertingkah seperti kata benda, ketika menerangkan kata benda di belakangnya (方[かた]) digunakan partikel の: 「ご 存[ぞん]じの 方[かた]」.",
-    "quickAnswer": "「ご存じ」 bertingkah seperti kata benda → sebelum 「方」 pakai の: 「ご存じの 方」.",
+    "quickAnswer": "「ご存[ぞん]じ」 bertingkah seperti kata benda → sebelum 「方[かた]」 pakai の: 「ご存[ぞん]じの 方[かた]」.",
     "optionExplains": [
-      "Salah: ご存じだ adalah predikat, tidak bisa langsung menerangkan kata benda 方.",
-      "Benar: ご存じ memakai partikel の untuk menerangkan nomina → ご存じの 方.",
-      "Salah: Tidak ada bentuk kata kerja ×ご存じる.",
-      "Salah: 知っています dalam Sonkeigo tidak memakai ×お知りになる."
+      "Salah: ご存[ぞん]じだ adalah predikat, tidak bisa langsung menerangkan kata benda 方[かた].",
+      "Benar: ご存[ぞん]じ memakai partikel の untuk menerangkan nomina → ご存[ぞん]じの 方[かた].",
+      "Salah: Tidak ada bentuk kata kerja ×ご存[ぞん]じる.",
+      "Salah: 知[し]っています dalam Sonkeigo tidak memakai ×お知[し]りになる."
     ]
   },
   {
@@ -1929,7 +1929,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (くださいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (くださいます)",
     "prompt": "山田[やまだ] 先生[せんせい]が 私[わたし]に 難[むずか]しい 漢字[かんじ]の 意味[いみ]を 教[おし]えて ＿＿＿＿ました。",
     "promptRomaji": "Yamada-sensei ga watashi ni muzukashii kanji no imi o oshiete ____ mashita.",
     "sub": "Pilih bentuk Sonkeigo dari 「くれます」 ('guru berkenan mengajarkan kepada saya').",
@@ -1953,10 +1953,10 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "くださいます adalah bentuk 尊敬語[そんけいご] dari くれます (memberi/berbuat untuk saya). 「教[おし]えて くださいました」 berarti '(guru) berkenan mengajarkan'.",
-    "quickAnswer": "Sonkeigo dari 「くれます」 adalah 「くださいます」 → 教えて くださいました.",
+    "quickAnswer": "Sonkeigo dari 「くれます」 adalah 「くださいます」 → 教[おし]えて くださいました.",
     "optionExplains": [
       "Salah: いらし bukan konjugasi baku (baku: いらっしゃい) dan tidak bermakna memberi.",
-      "Salah: 教えて なさり tidak bermakna 'mengajarkan kepada saya'.",
+      "Salah: 教[おし]えて なさり tidak bermakna 'mengajarkan kepada saya'.",
       "Benar: くださいます (lampau: くださいました) = guru berkenan mengajarkan kepada saya.",
       "Salah: おっしゃい berasal dari おっしゃいます ('berkata')."
     ]
@@ -1969,7 +1969,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou 尊敬語 Khusus (くださいます)",
+    "badge": "Bab 49 · Bunpou 尊敬語[そんけいご] Khusus (くださいます)",
     "prompt": "社長[しゃちょう]が 誕生[たんじょう]日[び]に 素敵[すてき]な 万年筆[まんねんひつ]を ＿＿＿＿。",
     "promptRomaji": "Shachou ga tanjoubi ni suteki na mannenhitsu o ____.",
     "sub": "Pilih bentuk hormat dari 'memberikan (kepada saya)' oleh direktur.",
@@ -1995,8 +1995,8 @@ window.MNN_N4_BANK[49] = [
     "explain": "Saat atasan memberikan barang kepada kita, kata kerja くれました ditinggikan menjadi くださいました.",
     "quickAnswer": "Atasan memberi sesuatu kepada pembicara: 「くださいました」.",
     "optionExplains": [
-      "Salah: ご覧になりました berarti 'melihat', bukan memberi.",
-      "Salah: 召し上がりました berarti 'makan/minum'.",
+      "Salah: ご覧[らん]になりました berarti 'melihat', bukan memberi.",
+      "Salah: 召[め]し上[あ]がりました berarti 'makan/minum'.",
       "Salah: なさいました berarti 'melakukan', tidak menandai arah pemberian ke saya.",
       "Benar: Bentuk hormat dari くれました (atasan memberi kepada saya) adalah くださいました."
     ]
@@ -2012,7 +2012,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "「部長[ぶちょう]は もう ＿＿＿＿か。」「はい、5時[じ]ごろ 帰[かえ]られました。」",
     "promptRomaji": "\"Buchou wa mou ____ ka.\" \"Hai, goji goro kaeraremashita.\"",
-    "sub": "Gunakan pola produktif 「お + V-ます + に なります」 dari 「帰ります」.",
+    "sub": "Gunakan pola produktif 「お + V-ます + に なります」 dari 「帰[かえ]ります」.",
     "options": [
       {
         "jp": "お 帰[かえ]りに なりました",
@@ -2032,13 +2032,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "Pola 「お + V-ます(tanpa ます) + に なります」 untuk kata kerja 帰[かえ]ります menjadi お 帰[かえ]りに なります (lampau: お 帰[かえ]りに なりました). Jangan tertukar dengan ×お帰りします (Kenjougo!).",
-    "quickAnswer": "Rumus Sonkeigo: 「お + V-ます(tanpa ます) + に なります」 → お帰りに なりました.",
+    "explain": "Pola 「お + V-ます(tanpa ます) + に なります」 untuk kata kerja 帰[かえ]ります menjadi お 帰[かえ]りに なります (lampau: お 帰[かえ]りに なりました). Jangan tertukar dengan ×お帰[かえ]りします (Kenjougo!).",
+    "quickAnswer": "Rumus Sonkeigo: 「お + V-ます(tanpa ます) + に なります」 → お帰[かえ]りに なりました.",
     "optionExplains": [
-      "Benar: Rumus 尊敬語 untuk 帰ります adalah お + 帰り + に なりました.",
-      "Salah: お帰りしました adalah bentuk 謙譲語 (merendah), bukan Sonkeigo untuk atasan.",
-      "Salah: Kata kerja asli Jepang memakai awalan お, bukan ご (×ご帰りに salah).",
-      "Salah: お帰りくださいました berarti 'pulang demi saya', tidak cocok untuk menanyakan pulang kantor."
+      "Benar: Rumus 尊敬語[そんけいご] untuk 帰[かえ]ります adalah お + 帰[かえ]り + に なりました.",
+      "Salah: お帰[かえ]りしました adalah bentuk 謙譲語[けんじょうご] (merendah), bukan Sonkeigo untuk atasan.",
+      "Salah: Kata kerja asli Jepang memakai awalan お, bukan ご (×ご帰[かえ]りに salah).",
+      "Salah: お帰[かえ]りくださいました berarti 'pulang demi saya', tidak cocok untuk menanyakan pulang kantor."
     ]
   },
   {
@@ -2052,7 +2052,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "先生[せんせい]は もう この 新[あたら]しい 小説[しょうせつ]を ＿＿＿＿か。",
     "promptRomaji": "Sensei wa mou kono atarashii shousetsu o ____ ka.",
-    "sub": "Ubah 「読みました」 ke pola Sonkeigo 「お + V-ます + に なりました」.",
+    "sub": "Ubah 「読[よ]みました」 ke pola Sonkeigo 「お + V-ます + に なりました」.",
     "options": [
       {
         "jp": "お 読[よ]み しました",
@@ -2073,12 +2073,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Dari 読[よ]みます, hilangkan ます menjadi 読[よ]み, lalu masuk pola 「お + 読[よ]み + に なりました」.",
-    "quickAnswer": "「読みました」 → pola Sonkeigo 「お + 読み + に なりました」.",
+    "quickAnswer": "「読[よ]みました」 → pola Sonkeigo 「お + 読[よ]み + に なりました」.",
     "optionExplains": [
-      "Salah: お読みしました adalah pola 謙譲語 (merendah untuk aksi diri sendiri).",
-      "Benar: Hilangkan ます dari 読みます → お 読みに なりましたか.",
-      "Salah: Pola memakai akar V-ます (読み), bukan bentuk kamus (読む).",
-      "Salah: お読みください adalah perintah sopan ('silakan baca'), tidak cocok dengan もう ～か."
+      "Salah: お読[よ]みしました adalah pola 謙譲語[けんじょうご] (merendah untuk aksi diri sendiri).",
+      "Benar: Hilangkan ます dari 読[よ]みます → お 読[よ]みに なりましたか.",
+      "Salah: Pola memakai akar V-ます (読[よ]み), bukan bentuk kamus (読[よ]む).",
+      "Salah: お読[よ]みください adalah perintah sopan ('silakan baca'), tidak cocok dengan もう ～か."
     ]
   },
   {
@@ -2092,7 +2092,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "「奥様[おくさま]は いらっしゃいますか。」「すみません、先[さき]ほど 買[か]い 物[もの]に ＿＿＿＿。」",
     "promptRomaji": "\"Okusama wa irasshaimasu ka.\" \"Sumimasen, sakihodo kaimono ni ____.\"",
-    "sub": "Ubah 「出かけました」 ke pola 「お + V-ます + に なりました」.",
+    "sub": "Ubah 「出[で]かけました」 ke pola 「お + V-ます + に なりました」.",
     "options": [
       {
         "jp": "お 出[で]かけ しました",
@@ -2113,12 +2113,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "出[で]かけます adalah kata kerja asli Jepang Golongan II (3 suku kata), sehingga memakai awalan お: 「お 出[で]かけに なりました」.",
-    "quickAnswer": "「出かけました」 → kata kerja Jepang asli memakai お: 「お 出かけに なりました」.",
+    "quickAnswer": "「出[で]かけました」 → kata kerja Jepang asli memakai お: 「お 出[で]かけに なりました」.",
     "optionExplains": [
-      "Salah: お出かけしました adalah bentuk Kenjougo (merendah), tidak dipakai untuk istri orang lain.",
-      "Salah: 出かけます adalah kata kerja asli Jepang (Wago), memakai お, bukan ご.",
-      "Benar: Pola Sonkeigo yang tepat untuk 出かけます adalah お 出かけに なりました.",
-      "Salah: Hilang partikel に なりました pada ×お出かけました."
+      "Salah: お出[で]かけしました adalah bentuk Kenjougo (merendah), tidak dipakai untuk istri orang lain.",
+      "Salah: 出[で]かけます adalah kata kerja asli Jepang (Wago), memakai お, bukan ご.",
+      "Benar: Pola Sonkeigo yang tepat untuk 出[で]かけます adalah お 出[で]かけに なりました.",
+      "Salah: Hilang partikel に なりました pada ×お出[で]かけました."
     ]
   },
   {
@@ -2132,7 +2132,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "「ご 主人[しゅじん]は もう ＿＿＿＿か。」「ええ、30分[ぷん] 前[まえ]に 寝[ね]ました。」",
     "promptRomaji": "\"Go-shujin wa mou ____ ka.\" \"Ee, sanjuppun mae ni nemashita.\"",
-    "sub": "Ubah 「休みます (tidur/istirahat)」 ke pola 「お + V-ます + に なりました」.",
+    "sub": "Ubah 「休[やす]みます (tidur/istirahat)」 ke pola 「お + V-ます + に なりました」.",
     "options": [
       {
         "jp": "お 寝[ね]に なりました",
@@ -2152,13 +2152,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "Karena 寝[ね]ます hanya punya 1 suku kata (×お寝になります dilarang), maka untuk menanyakan apakah atasan/pasangan lawan bicara sudah tidur dipakai お 休[やす]みに なりましたか.",
-    "quickAnswer": "Pantangan ×お寝になります: gunakan 「お 休みに なりました」.",
+    "explain": "Karena 寝[ね]ます hanya punya 1 suku kata (×お寝[ね]になります dilarang), maka untuk menanyakan apakah atasan/pasangan lawan bicara sudah tidur dipakai お 休[やす]みに なりましたか.",
+    "quickAnswer": "Pantangan ×お寝[ね]になります: gunakan 「お 休[やす]みに なりました」.",
     "optionExplains": [
-      "Salah: 寝ます (1 suku kata) terlarang memakai pola ×お寝になります.",
-      "Salah: お休みしました adalah bentuk Kenjougo untuk diri sendiri, bukan menanyakan suami orang lain.",
-      "Salah: 休み adalah kata asli Jepang sehingga memakai お, bukan ご.",
-      "Benar: Bentuk sopan untuk tidur/beristirahat atasan atau pasangan adalah お 休みに なりましたか."
+      "Salah: 寝[ね]ます (1 suku kata) terlarang memakai pola ×お寝[ね]になります.",
+      "Salah: お休[やす]みしました adalah bentuk Kenjougo untuk diri sendiri, bukan menanyakan suami orang lain.",
+      "Salah: 休[やす]み adalah kata asli Jepang sehingga memakai お, bukan ご.",
+      "Benar: Bentuk sopan untuk tidur/beristirahat atasan atau pasangan adalah お 休[やす]みに なりましたか."
     ]
   },
   {
@@ -2172,7 +2172,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "お 客[きゃく] 様[さま]が ロビーで お ＿＿＿＿です。すぐ 参[まい]りましょう。",
     "promptRomaji": "O-kyakusama ga robii de o____ desu. Sugu mairimashou.",
-    "sub": "Lengkapi pola hormat 「お + V-ます + です」 atau pilih opsi yang tepat dengan 「お待ちになって」.",
+    "sub": "Lengkapi pola hormat 「お + V-ます + です」 atau pilih opsi yang tepat dengan 「お待[ま]ちになって」.",
     "options": [
       {
         "jp": "待[ま]ち",
@@ -2193,12 +2193,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "「お 待[ま]ちです」 (serupa dengan お 勤[つと]めです di Kaiwa Bab 49) merupakan bentuk singkat sopan dari 「お 待[ま]ちに なって います」 yang berasal dari V-ます tanpa ます (待[ま]ち).",
-    "quickAnswer": "Bentuk singkat sopan 「お + V-ます(akar) + です」 → お 待ちです.",
+    "quickAnswer": "Bentuk singkat sopan 「お + V-ます(akar) + です」 → お 待[ま]ちです.",
     "optionExplains": [
-      "Benar: お + akar V-ます (待ち) + です = お待ちです ('sedang menunggu').",
-      "Salah: Bentuk kamus 待つ tidak dipakai dalam pola お + V-ます + です.",
-      "Salah: Bentuk lengkap 待ちます tidak disisipkan setelah prefiks お.",
-      "Salah: Bentuk-て (待って) tidak masuk ke pola お～です."
+      "Benar: お + akar V-ます (待[ま]ち) + です = お待[ま]ちです ('sedang menunggu').",
+      "Salah: Bentuk kamus 待[ま]つ tidak dipakai dalam pola お + V-ます + です.",
+      "Salah: Bentuk lengkap 待[ま]ちます tidak disisipkan setelah prefiks お.",
+      "Salah: Bentuk-て (待[ま]って) tidak masuk ke pola お～です."
     ]
   },
   {
@@ -2212,7 +2212,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "遠[とお]い ところから いらっしゃったので、とても ＿＿＿＿でしょう。",
     "promptRomaji": "Tooi tokoro kara irasshatta node, totemo ____ deshou.",
-    "sub": "Ubah 「疲れました」 ke pola 「お + V-ます + に なった」.",
+    "sub": "Ubah 「疲[つか]れました」 ke pola 「お + V-ます + に なった」.",
     "options": [
       {
         "jp": "お 疲[つか]れ になった",
@@ -2233,12 +2233,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Dari 疲[つか]れます, akar kata V-ます-nya adalah 疲[つか]れ. Sebelum でしょう, dipakai bentuk biasa lampau 「お 疲[つか]れに なった」.",
-    "quickAnswer": "「お + 疲れ + に なった」 + でしょう (hilang に itu salah!).",
+    "quickAnswer": "「お + 疲[つか]れ + に なった」 + でしょう (hilang に itu salah!).",
     "optionExplains": [
-      "Salah: Pola wajib memakai partikel に sebelum なった (×お疲れになった tanpa に salah).",
-      "Benar: Akar 疲れます (疲れ) + お～に なった + でしょう → お疲れに なったでしょう.",
-      "Salah: Tidak ada gabungan pasif ×お疲れされた.",
-      "Salah: Kata kerja asli Jepang memakai お, bukan ご (×ご疲れに salah)."
+      "Salah: Pola wajib memakai partikel に sebelum なった (×お疲[つか]れになった tanpa に salah).",
+      "Benar: Akar 疲[つか]れます (疲[つか]れ) + お～に なった + でしょう → お疲[つか]れに なったでしょう.",
+      "Salah: Tidak ada gabungan pasif ×お疲[つか]れされた.",
+      "Salah: Kata kerja asli Jepang memakai お, bukan ご (×ご疲[つか]れに salah)."
     ]
   },
   {
@@ -2252,7 +2252,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "お 客[きゃく] 様[さま]、お 飲[の]み 物[もの]は もう ＿＿＿＿か。",
     "promptRomaji": "O-kyakusama, onomimono wa mou ____ ka.",
-    "sub": "Ubah 「決めました (sudah memutuskan/memilih)」 ke bentuk Sonkeigo.",
+    "sub": "Ubah 「決[き]めました (sudah memutuskan/memilih)」 ke bentuk Sonkeigo.",
     "options": [
       {
         "jp": "お 決[き]め しました",
@@ -2273,12 +2273,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Dari 決[き]めます (memutuskan), menjadi 「お 決[き]めに なりましたか」 (Apakah Anda sudah memutuskan pesanan?).",
-    "quickAnswer": "「決めました」 → pola Sonkeigo 「お + 決め + に なりました」.",
+    "quickAnswer": "「決[き]めました」 → pola Sonkeigo 「お + 決[き]め + に なりました」.",
     "optionExplains": [
-      "Salah: お決めしました adalah bentuk Kenjougo, tidak dipakai untuk tamu (お客様).",
-      "Salah: Yang dipakai adalah bentuk transitif 決め (memutuskan pesanan), bukan 決まる.",
-      "Benar: Dari 決めます → お 決めに なりましたか ('Apakah sudah memilih/memutuskan?').",
-      "Salah: 決めます adalah kata kerja asli Jepang sehingga memakai お, bukan ご."
+      "Salah: お決[き]めしました adalah bentuk Kenjougo, tidak dipakai untuk tamu (お客様[きゃくさま]).",
+      "Salah: Yang dipakai adalah bentuk transitif 決[き]め (memutuskan pesanan), bukan 決[き]まる.",
+      "Benar: Dari 決[き]めます → お 決[き]めに なりましたか ('Apakah sudah memilih/memutuskan?').",
+      "Salah: 決[き]めます adalah kata kerja asli Jepang sehingga memakai お, bukan ご."
     ]
   },
   {
@@ -2292,7 +2292,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "社長[しゃちょう]は 先[さき]ほど 会議室[かいぎしつ]の 椅子[いす]に ＿＿＿＿。",
     "promptRomaji": "Shachou wa sakihodo kaigishitsu no isu ni ____.",
-    "sub": "Ubah 「掛けました (duduk)」 ke pola 「お + V-ます + に なりました」.",
+    "sub": "Ubah 「掛[か]けました (duduk)」 ke pola 「お + V-ます + に なりました」.",
     "options": [
       {
         "jp": "お 掛[か]け しました",
@@ -2313,12 +2313,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "掛[か]けます (duduk) dalam pola produktif Sonkeigo menjadi 「お 掛[か]けに なりました」.",
-    "quickAnswer": "「掛けました」 → 「お + 掛け + に なりました」 (duduk).",
+    "quickAnswer": "「掛[か]けました」 → 「お + 掛[か]け + に なりました」 (duduk).",
     "optionExplains": [
-      "Salah: お掛けしました adalah pola Kenjougo untuk aksi diri sendiri.",
-      "Salah: Kata kerja asli Jepang memakai お, bukan ご (×ご掛けに salah).",
-      "Salah: お掛けくださいました berarti 'berkenan duduk demi saya', tidak alami di sini.",
-      "Benar: 椅子に 掛けます dalam pola Sonkeigo menjadi お 掛けに なりました."
+      "Salah: お掛[か]けしました adalah pola Kenjougo untuk aksi diri sendiri.",
+      "Salah: Kata kerja asli Jepang memakai お, bukan ご (×ご掛[か]けに salah).",
+      "Salah: お掛[か]けくださいました berarti 'berkenan duduk demi saya', tidak alami di sini.",
+      "Benar: 椅子[いす]に 掛[か]けます dalam pola Sonkeigo menjadi お 掛[か]けに なりました."
     ]
   },
   {
@@ -2332,7 +2332,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+になります",
     "prompt": "この 傘[かさ]、どなたが ＿＿＿＿ものですか。玄関[げんかん]に ありました。",
     "promptRomaji": "Kono kasa, donata ga ____ mono desu ka. Genkan ni arimashita.",
-    "sub": "Ubah 「忘れました (lupa/tertinggal)」 ke bentuk biasa dalam pola 「お + V-ます + に なった」.",
+    "sub": "Ubah 「忘[わす]れました (lupa/tertinggal)」 ke bentuk biasa dalam pola 「お + V-ます + に なった」.",
     "options": [
       {
         "jp": "お 忘[わす]れに なった",
@@ -2353,12 +2353,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "Saat menerangkan kata benda 「もの」, kata kerja 「お 忘[わす]れに なりました」 diubah menjadi bentuk た biasa: 「お 忘[わす]れに なった」.",
-    "quickAnswer": "Pewatas kata benda 「もの」 memakai bentuk-た biasa: 「お 忘れに なった もの」.",
+    "quickAnswer": "Pewatas kata benda 「もの」 memakai bentuk-た biasa: 「お 忘[わす]れに なった もの」.",
     "optionExplains": [
-      "Benar: お忘れになりました diubah ke bentuk-た biasa sebelum もの → お 忘れに なった.",
-      "Salah: お忘れした adalah bentuk Kenjougo, bukan Sonkeigo untuk menanyakan milik orang lain.",
-      "Salah: お忘れた adalah penggabungan prefiks お yang salah tanpa ～になった.",
-      "Salah: 忘れます memakai お, bukan ご (×ご忘れに salah)."
+      "Benar: お忘[わす]れになりました diubah ke bentuk-た biasa sebelum もの → お 忘[わす]れに なった.",
+      "Salah: お忘[わす]れした adalah bentuk Kenjougo, bukan Sonkeigo untuk menanyakan milik orang lain.",
+      "Salah: お忘[わす]れた adalah penggabungan prefiks お yang salah tanpa ～になった.",
+      "Salah: 忘[わす]れます memakai お, bukan ご (×ご忘[わす]れに salah)."
     ]
   },
   {
@@ -2369,10 +2369,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "部長[ぶちょう]は 明日[あした]の 朝[あさ] 東京[とうきょう]へ ＿＿＿＿。",
     "promptRomaji": "Buchou wa ashita no asa Toukyou e ____.",
-    "sub": "Gunakan bentuk pasif (受身形) sebagai bahasa hormat serbaguna untuk 「行きます」.",
+    "sub": "Gunakan bentuk pasif (受身形[うけみけい]) sebagai bahasa hormat serbaguna untuk 「行[い]きます」.",
     "options": [
       {
         "jp": "行[い]きられます",
@@ -2393,12 +2393,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Bentuk 尊敬語[そんけいご] tipe ketiga memakai pola yang sama dengan bentuk pasif (受身形[うけみけい]). Golongan I 行[い]きます → 行[い]かれます.",
-    "quickAnswer": "Sonkeigo pasif Gol. I 「行きます」 (-i → -a + れます) = 「行かれます」.",
+    "quickAnswer": "Sonkeigo pasif Gol. I 「行[い]きます」 (-i → -a + れます) = 「行[い]かれます」.",
     "optionExplains": [
-      "Salah: Gol. I tidak disambung dari bentuk-ます + られます (×行きられます salah).",
-      "Benar: Gol. I 行きます (-ki) → -ka + れます = 行かれます.",
-      "Salah: 行け adalah bentuk potensial, tidak ditambah られます (×行けられます salah).",
-      "Salah: ×行っられます adalah konjugasi yang tidak gramatikal."
+      "Salah: Gol. I tidak disambung dari bentuk-ます + られます (×行[い]きられます salah).",
+      "Benar: Gol. I 行[い]きます (-ki) → -ka + れます = 行[い]かれます.",
+      "Salah: 行[い]け adalah bentuk potensial, tidak ditambah られます (×行[い]けられます salah).",
+      "Salah: ×行[い]っられます adalah konjugasi yang tidak gramatikal."
     ]
   },
   {
@@ -2409,10 +2409,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "先生[せんせい]は 来週[らいしゅう]の 火曜日[かようび]に 日本[にほん]へ ＿＿＿＿。",
     "promptRomaji": "Sensei wa raishuu no kayoubi ni Nihon e ____.",
-    "sub": "Pilih bentuk Sonkeigo pasif yang tepat dari 「来ます (datang)」.",
+    "sub": "Pilih bentuk Sonkeigo pasif yang tepat dari 「来[き]ます (datang)」.",
     "options": [
       {
         "jp": "来[き]られます",
@@ -2433,11 +2433,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Kata kerja Golongan III 来[き]ます menjadi 来[こ]られます dalam bentuk pasif/Sonkeigo (ingat vokal き berubah menjadi こ).",
-    "quickAnswer": "Sonkeigo pasif Gol. III 「来ます」 dibaca 「来[こ]られます」 (kora-).",
+    "quickAnswer": "Sonkeigo pasif Gol. III 「来[き]ます」 dibaca 「来[こ]られます」 (kora-).",
     "optionExplains": [
       "Salah: Bacaan き pada 来[き]られます keliru (harus こ).",
       "Salah: Bacaan か pada 来[か]れます keliru (harus こ).",
-      "Benar: 来ます dalam bentuk pasif/Sonkeigo dibaca 来[こ]られます.",
+      "Benar: 来[き]ます dalam bentuk pasif/Sonkeigo dibaca 来[こ]られます.",
       "Salah: Bacaan く pada 来[く]られます adalah bacaan bentuk kamus, bukan pasif."
     ]
   },
@@ -2449,7 +2449,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "社長[しゃちょう]は 来月[らいげつ] アメリカへ 出張[しゅっちょう]＿＿＿＿そうです。",
     "promptRomaji": "Shachou wa raigetsu Amerika e shucchou ____ sou desu.",
     "sub": "Pilih bentuk biasa dari Sonkeigo pasif untuk 「します」 sebelum 「そうです」.",
@@ -2489,10 +2489,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "佐藤[さとう] 先生[せんせい]は いつも パソコンを 使[つか]って 資料[しりょう]を 作[つく]＿＿＿＿。",
     "promptRomaji": "Satou-sensei wa itsumo pasokon o tsukatte shiryou o ____.",
-    "sub": "Pilih bentuk Sonkeigo pasif yang tepat dari 「作ります」.",
+    "sub": "Pilih bentuk Sonkeigo pasif yang tepat dari 「作[つく]ります」.",
     "options": [
       {
         "jp": "作[つく]られます",
@@ -2513,12 +2513,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "Golongan I 作[つく]ります → 作[つく]られます. Hati-hati tertukar dengan bentuk potensial 作[つく]れます ('bisa membuat')!",
-    "quickAnswer": "Sonkeigo pasif Gol. I 「作ります」 (-ri → -ra + れます) = 「作られます」.",
+    "quickAnswer": "Sonkeigo pasif Gol. I 「作[つく]ります」 (-ri → -ra + れます) = 「作[つく]られます」.",
     "optionExplains": [
-      "Benar: 作ります (Gol. I) → 作られます (bahasa hormat 'membuat').",
-      "Salah: Gol. I tidak membentuk pasif dari bentuk-ます (×作りられます salah).",
-      "Salah: 作らされます adalah bentuk kausatif-pasif ('dipaksa membuat'), bukan Sonkeigo.",
-      "Salah: 作れます adalah bentuk potensial ('bisa membuat'), bukan Sonkeigo."
+      "Benar: 作[つく]ります (Gol. I) → 作[つく]られます (bahasa hormat 'membuat').",
+      "Salah: Gol. I tidak membentuk pasif dari bentuk-ます (×作[つく]りられます salah).",
+      "Salah: 作[つく]らされます adalah bentuk kausatif-pasif ('dipaksa membuat'), bukan Sonkeigo.",
+      "Salah: 作[つく]れます adalah bentuk potensial ('bisa membuat'), bukan Sonkeigo."
     ]
   },
   {
@@ -2529,10 +2529,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "この 本[ほん]は 有名[ゆうめい]な 作家[さっか]が 若[わか]い ときに ＿＿＿＿ 作品[さくひん]です。",
     "promptRomaji": "Kono hon wa yuumei na sakka ga wakai toki ni ____ sakuhin desu.",
-    "sub": "Pilih bentuk lampau biasa Sonkeigo pasif dari 「書きます」 ('yang ditulis beliau').",
+    "sub": "Pilih bentuk lampau biasa Sonkeigo pasif dari 「書[か]きます」 ('yang ditulis beliau').",
     "options": [
       {
         "jp": "書[か]きられた",
@@ -2553,12 +2553,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Golongan I 書[か]きます dalam bentuk Sonkeigo pasif lampau menjadi 書[か]かれた (作家[さっか]が 書[か]かれた 作品[さくひん] = karya yang ditulis oleh sang penulis).",
-    "quickAnswer": "Sonkeigo pasif lampau 「書きます」 (-ki → -ka + れた) = 「書かれた」.",
+    "quickAnswer": "Sonkeigo pasif lampau 「書[か]きます」 (-ki → -ka + れた) = 「書[か]かれた」.",
     "optionExplains": [
-      "Salah: Gol. I tidak memakai akar-ます + られた (×書きられた salah).",
-      "Benar: 書きます → bentuk-た biasa Sonkeigo pasif menjadi 書かれた 作品.",
-      "Salah: 書けた adalah bentuk lampau potensial ('bisa menulis'), bukan Sonkeigo.",
-      "Salah: 書かした adalah bentuk kausatif informal, bukan Sonkeigo."
+      "Salah: Gol. I tidak memakai akar-ます + られた (×書[か]きられた salah).",
+      "Benar: 書[か]きます → bentuk-た biasa Sonkeigo pasif menjadi 書[か]かれた 作品[さくひん].",
+      "Salah: 書[か]けた adalah bentuk lampau potensial ('bisa menulis'), bukan Sonkeigo.",
+      "Salah: 書[か]かした adalah bentuk kausatif informal, bukan Sonkeigo."
     ]
   },
   {
@@ -2569,10 +2569,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "先生[せんせい]は その 映画[えいが]を もう ＿＿＿＿ましたか。",
     "promptRomaji": "Sensei wa sono eiga o mou ____ mashita ka.",
-    "sub": "Pilih bentuk Sonkeigo pasif yang sah untuk kata kerja 「見ます」.",
+    "sub": "Pilih bentuk Sonkeigo pasif yang sah untuk kata kerja 「見[み]ます」.",
     "options": [
       {
         "jp": "見[み]れ",
@@ -2592,13 +2592,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 2,
-    "explain": "Walau 「見ます」 dilarang memakai ×お見になります, bentuk pasif Sonkeigo-nya (見[み]られます) tetap boleh dipakai secara gramatikal.",
-    "quickAnswer": "Sonkeigo pasif 「見ます」 (Gol. II) = 「見られます」 (sah walau ×お見に terlarang).",
+    "explain": "Walau 「見[み]ます」 dilarang memakai ×お見[み]になります, bentuk pasif Sonkeigo-nya (見[み]られます) tetap boleh dipakai secara gramatikal.",
+    "quickAnswer": "Sonkeigo pasif 「見[み]ます」 (Gol. II) = 「見[み]られます」 (sah walau ×お見[み]に terlarang).",
     "optionExplains": [
-      "Salah: 見れ adalah potensial pendek (ら抜き言葉), bukan bentuk hormat baku.",
-      "Salah: 見させられ adalah bentuk kausatif-pasif ('dipaksa melihat').",
-      "Benar: 見ます (Gol. II) → 見られます ('apakah Anda sudah menonton?').",
-      "Salah: Gabungan ganda ×お見になられ salah secara tata bahasa dan melanggar pantangan 1 suku kata."
+      "Salah: 見[み]れ adalah potensial pendek (ら抜[ぬ]き言葉[ことば]), bukan bentuk hormat baku.",
+      "Salah: 見[み]させられ adalah bentuk kausatif-pasif ('dipaksa melihat').",
+      "Benar: 見[み]ます (Gol. II) → 見[み]られます ('apakah Anda sudah menonton?').",
+      "Salah: Gabungan ganda ×お見[み]になられ salah secara tata bahasa dan melanggar pantangan 1 suku kata."
     ]
   },
   {
@@ -2609,10 +2609,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "部長[ぶちょう]は 毎日[まいにち] 会社[かいしゃ]へ 来[く]る 途中[とちゅう]で カフェに ＿＿＿＿。",
     "promptRomaji": "Buchou wa mainichi kaisha e kuru tochuu de kafe ni ____.",
-    "sub": "Pilih bentuk Sonkeigo pasif dari 「寄ります (mampir)」.",
+    "sub": "Pilih bentuk Sonkeigo pasif dari 「寄[よ]ります (mampir)」.",
     "options": [
       {
         "jp": "寄[よ]りられます",
@@ -2633,12 +2633,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "Golongan I 寄[よ]ります → 寄[よ]られます (り berubah ke baris あ menjadi ら + れます).",
-    "quickAnswer": "Sonkeigo pasif Gol. I 「寄ります」 (-ri → -ra + れます) = 「寄られます」.",
+    "quickAnswer": "Sonkeigo pasif Gol. I 「寄[よ]ります」 (-ri → -ra + れます) = 「寄[よ]られます」.",
     "optionExplains": [
-      "Salah: Gol. I tidak memakai bentuk-ます + られます (×寄りられます salah).",
-      "Salah: 寄れます adalah bentuk potensial ('bisa mampir'), bukan Sonkeigo.",
-      "Salah: 寄らされます adalah kausatif-pasif ('dipaksa mampir').",
-      "Benar: 寄ります (Gol. I) → 寄られます ('mampir' — hormat)."
+      "Salah: Gol. I tidak memakai bentuk-ます + られます (×寄[よ]りられます salah).",
+      "Salah: 寄[よ]れます adalah bentuk potensial ('bisa mampir'), bukan Sonkeigo.",
+      "Salah: 寄[よ]らされます adalah kausatif-pasif ('dipaksa mampir').",
+      "Benar: 寄[よ]ります (Gol. I) → 寄[よ]られます ('mampir' — hormat)."
     ]
   },
   {
@@ -2649,10 +2649,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou V-られます (尊敬語)",
+    "badge": "Bab 49 · Bunpou V-られます (尊敬語[そんけいご])",
     "prompt": "山田[やまだ] 先生[せんせい]は 何時[なんじ]ごろ ホテルへ ＿＿＿＿んでしょうか。",
     "promptRomaji": "Yamada-sensei wa nanji goro hoteru e ____ n deshou ka.",
-    "sub": "Pilih bentuk biasa dari 「戻られます (kembali)」 sebelum 「んでしょうか」.",
+    "sub": "Pilih bentuk biasa dari 「戻[もど]られます (kembali)」 sebelum 「んでしょうか」.",
     "options": [
       {
         "jp": "戻[もど]られる",
@@ -2673,12 +2673,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "Golongan I 戻[もど]ります → bentuk kamus Sonkeigo pasif: 戻[もど]られる.",
-    "quickAnswer": "Sonkeigo pasif Gol. I 「戻ります」 → bentuk kamus 「戻られる」.",
+    "quickAnswer": "Sonkeigo pasif Gol. I 「戻[もど]ります」 → bentuk kamus 「戻[もど]られる」.",
     "optionExplains": [
-      "Benar: 戻ります (-ri → -ra + れる) → bentuk kamus 戻られる sebelum んでしょうか.",
-      "Salah: ×戻りられる adalah konjugasi yang salah untuk Gol. I.",
-      "Salah: 戻れる adalah bentuk potensial ('bisa kembali'), bukan Sonkeigo.",
-      "Salah: 戻らせる adalah bentuk kausatif ('menyuruh kembali')."
+      "Benar: 戻[もど]ります (-ri → -ra + れる) → bentuk kamus 戻[もど]られる sebelum んでしょうか.",
+      "Salah: ×戻[もど]りられる adalah konjugasi yang salah untuk Gol. I.",
+      "Salah: 戻[もど]れる adalah bentuk potensial ('bisa kembali'), bukan Sonkeigo.",
+      "Salah: 戻[もど]らせる adalah bentuk kausatif ('menyuruh kembali')."
     ]
   },
   {
@@ -2713,12 +2713,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Meminta tamu/atasan melakukan sesuatu dengan sopan memakai pola 「お + V-ます(tanpa ます) + ください」: 「お 待[ま]ち ください」.",
-    "quickAnswer": "Mempersilakan/meminta menunggu sopan: 「お + 待ち + ください」.",
+    "quickAnswer": "Mempersilakan/meminta menunggu sopan: 「お + 待[ま]ち + ください」.",
     "optionExplains": [
-      "Salah: お待ちします adalah bentuk Kenjougo ('saya akan menunggu Anda'), terbalik subjeknya.",
-      "Benar: Mempersilakan tamu menunggu memakai お + V-ます + ください → お 待ち ください.",
-      "Salah: 待たれます memakai verba asli Jepang sehingga memakai お, bukan ご.",
-      "Salah: Tidak ada pola pasif + ください (×待たれてください salah)."
+      "Salah: お待[ま]ちします adalah bentuk Kenjougo ('saya akan menunggu Anda'), terbalik subjeknya.",
+      "Benar: Mempersilakan tamu menunggu memakai お + V-ます + ください → お 待[ま]ち ください.",
+      "Salah: 待[ま]たれます memakai verba asli Jepang sehingga memakai お, bukan ご.",
+      "Salah: Tidak ada pola pasif + ください (×待[ま]たれてください salah)."
     ]
   },
   {
@@ -2753,12 +2753,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "入[はい]ります adalah kata kerja asli Jepang sehingga memakai awalan お: 「お 入[はい]り ください」 (Silakan masuk).",
-    "quickAnswer": "Mempersilakan masuk: 「お + 入り + ください」 (verba asli Jepang pakai お).",
+    "quickAnswer": "Mempersilakan masuk: 「お + 入[はい]り + ください」 (verba asli Jepang pakai お).",
     "optionExplains": [
-      "Salah: 入ります adalah kata kerja asli Jepang sehingga memakai お, bukan ご.",
-      "Salah: Pola memakai akar V-ます (入り), bukan bentuk kamus (入る).",
-      "Benar: Silakan masuk = どうぞ お 入り ください.",
-      "Salah: お入りします adalah pola Kenjougo ('saya masuk'), bukan mempersilakan tamu."
+      "Salah: 入[はい]ります adalah kata kerja asli Jepang sehingga memakai お, bukan ご.",
+      "Salah: Pola memakai akar V-ます (入[はい]り), bukan bentuk kamus (入[はい]る).",
+      "Benar: Silakan masuk = どうぞ お 入[はい]り ください.",
+      "Salah: お入[はい]りします adalah pola Kenjougo ('saya masuk'), bukan mempersilakan tamu."
     ]
   },
   {
@@ -2772,7 +2772,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou ご+N+ください",
     "prompt": "お 名前[なまえ]と 住所[じゅうしょ]に 間違[まちが]いが ないか、もう一度[いちど] ＿＿＿＿。",
     "promptRomaji": "O-namae to juusho ni machigai ga nai ka, mou ichido ____.",
-    "sub": "Pilih pola 「ご + Kata Benda する + ください」 untuk 「確認します」.",
+    "sub": "Pilih pola 「ご + Kata Benda する + ください」 untuk 「確認[かくにん]します」.",
     "options": [
       {
         "jp": "お 確認[かくにん] ください",
@@ -2793,12 +2793,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "Kata benda serapan Tiongkok (漢語[かんご]) seperti 確認[かくにん]します memakai awalan ご menjadi 「ご 確認[かくにん] ください」 (Mohon diperiksa/konfirmasi).",
-    "quickAnswer": "Kata benda Kango 「確認」 memakai ご: 「ご + 確認 + ください」.",
+    "quickAnswer": "Kata benda Kango 「確認[かくにん]」 memakai ご: 「ご + 確認[かくにん] + ください」.",
     "optionExplains": [
-      "Salah: 確認 adalah kata serapan Tiongkok (漢語), sehingga memakai ご, bukan お.",
-      "Salah: ご確認します adalah bentuk Kenjougo ('saya yang memeriksa'), bukan meminta lawan bicara.",
-      "Salah: Urutan prefiks salah (お/ご harus sebelum 確認, bukan setelahnya).",
-      "Benar: Mohon periksa kembali = もう一度 ご 確認 ください."
+      "Salah: 確認[かくにん] adalah kata serapan Tiongkok (漢語[かんご]), sehingga memakai ご, bukan お.",
+      "Salah: ご確認[かくにん]します adalah bentuk Kenjougo ('saya yang memeriksa'), bukan meminta lawan bicara.",
+      "Salah: Urutan prefiks salah (お/ご harus sebelum 確認[かくにん], bukan setelahnya).",
+      "Benar: Mohon periksa kembali = もう一度[いちど] ご 確認[かくにん] ください."
     ]
   },
   {
@@ -2812,7 +2812,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou ご+N+ください",
     "prompt": "雨[あめ]で 床[ゆか]が 滑[すべ]りやすく なって いますので、足元[あしもと]に ＿＿＿＿。",
     "promptRomaji": "Ame de yuka ga suberiyasuku natte imasu node, ashimoto ni ____.",
-    "sub": "Pilih pola 「ご + Kata Benda する + ください」 untuk 「注意します」.",
+    "sub": "Pilih pola 「ご + Kata Benda する + ください」 untuk 「注意[ちゅうい]します」.",
     "options": [
       {
         "jp": "ご 注意[ちゅうい] ください",
@@ -2833,12 +2833,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "注意[ちゅうい]します (hati-hati/waspada) adalah kata kerja Kango (N+します), sehingga bentuk sopannya adalah 「ご 注意[ちゅうい] ください」.",
-    "quickAnswer": "Kata benda Kango 「注意」 memakai ご: 「ご + 注意 + ください」.",
+    "quickAnswer": "Kata benda Kango 「注意[ちゅうい]」 memakai ご: 「ご + 注意[ちゅうい] + ください」.",
     "optionExplains": [
-      "Benar: 注意 adalah Kango sehingga memakai ご → 足元に ご 注意 ください.",
-      "Salah: Kango 注意 tidak memakai awalan お (×お注意 salah).",
-      "Salah: ご注意します adalah bentuk Kenjougo untuk diri sendiri, bukan imbauan ke tamu.",
-      "Salah: Pola 注意になります bukan bentuk hormat sopan untuk mengimbau tamu."
+      "Benar: 注意[ちゅうい] adalah Kango sehingga memakai ご → 足元[あしもと]に ご 注意[ちゅうい] ください.",
+      "Salah: Kango 注意[ちゅうい] tidak memakai awalan お (×お注意[ちゅうい] salah).",
+      "Salah: ご注意[ちゅうい]します adalah bentuk Kenjougo untuk diri sendiri, bukan imbauan ke tamu.",
+      "Salah: Pola 注意[ちゅうい]になります bukan bentuk hormat sopan untuk mengimbau tamu."
     ]
   },
   {
@@ -2852,7 +2852,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou お+Vます+ください",
     "prompt": "資料[しりょう]は 机[つくえ]の 上[うえ]に 置[お]いて ありますから、ご 自由[じゆう]に ＿＿＿＿。",
     "promptRomaji": "Shiryou wa tsukue no ue ni oite arimasu kara, go-jiyuu ni ____.",
-    "sub": "Lengkapi dengan pola 「お + V-ます + ください」 dari 「取ります (mengambil)」.",
+    "sub": "Lengkapi dengan pola 「お + V-ます + ください」 dari 「取[と]ります (mengambil)」.",
     "options": [
       {
         "jp": "ご 取[と]り ください",
@@ -2873,12 +2873,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "取[と]ります menjadi 「お 取[と]り ください」 (Silakan ambil bebas).",
-    "quickAnswer": "Mempersilakan mengambil: 「お + 取り + ください」 (verba asli Jepang pakai お).",
+    "quickAnswer": "Mempersilakan mengambil: 「お + 取[と]り + ください」 (verba asli Jepang pakai お).",
     "optionExplains": [
-      "Salah: 取ります adalah kata kerja asli Jepang sehingga memakai お, bukan ご.",
-      "Benar: Silakan ambil bebas = ご自由に お 取り ください.",
-      "Salah: Pola membutuhkan akar V-ます (取り), bukan bentuk kamus (取る).",
-      "Salah: お取りします adalah Kenjougo ('saya mengambilkan untuk Anda')."
+      "Salah: 取[と]ります adalah kata kerja asli Jepang sehingga memakai お, bukan ご.",
+      "Benar: Silakan ambil bebas = ご自由[じゆう]に お 取[と]り ください.",
+      "Salah: Pola membutuhkan akar V-ます (取[と]り), bukan bentuk kamus (取[と]る).",
+      "Salah: お取[と]りします adalah Kenjougo ('saya mengambilkan untuk Anda')."
     ]
   },
   {
@@ -2892,7 +2892,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou ご+N+ください",
     "prompt": "質問[しつもん]が ございましたら、いつでも 受付[うけつけ]まで ＿＿＿＿。",
     "promptRomaji": "Shitsumon ga gozaimashitara, itsudemo uketsuke made ____.",
-    "sub": "Pilih bentuk 「ご + N + ください」 dari 「連絡します (menghubungi)」.",
+    "sub": "Pilih bentuk 「ご + N + ください」 dari 「連絡[れんらく]します (menghubungi)」.",
     "options": [
       {
         "jp": "お 連絡[れんらく] ください",
@@ -2913,11 +2913,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "連絡[れんらく] adalah kata benda Kango, sehingga memakai ご: 「ご 連絡[れんらく] ください」 (Silakan hubungi kami).",
-    "quickAnswer": "Kata benda Kango 「連絡」 memakai ご: 「ご + 連絡 + ください」.",
+    "quickAnswer": "Kata benda Kango 「連絡[れんらく]」 memakai ご: 「ご + 連絡[れんらく] + ください」.",
     "optionExplains": [
-      "Salah: 連絡 adalah kata benda Kango sehingga wajib memakai ご, bukan お.",
-      "Salah: ご連絡します berarti 'saya akan menghubungi Anda' (Kenjougo), bukan meminta tamu menghubungi.",
-      "Benar: Silakan hubungi resepsionis = 受付まで ご 連絡 ください.",
+      "Salah: 連絡[れんらく] adalah kata benda Kango sehingga wajib memakai ご, bukan お.",
+      "Salah: ご連絡[れんらく]します berarti 'saya akan menghubungi Anda' (Kenjougo), bukan meminta tamu menghubungi.",
+      "Benar: Silakan hubungi resepsionis = 受付[うけつけ]まで ご 連絡[れんらく] ください.",
       "Salah: Kata benda + します tidak memakai pola ～になってください."
     ]
   },
@@ -2929,10 +2929,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou Pantangan お見になります",
+    "badge": "Bab 49 · Bunpou Pantangan お見[み]になります",
     "prompt": "部長[ぶちょう]に 「もう ニュースを 見[み]ましたか」と 丁寧[ていねい]に 聞[き]きたい とき、正[ただ]しいのは どれですか。",
     "promptRomaji": "Buchou ni \"mou nyuusu o mimashita ka\" to teinei ni kikitai toki, tadashii no wa dore desu ka.",
-    "sub": "Waspadai pantangan Bab 49 untuk kata kerja 1 suku kata 「見ます」.",
+    "sub": "Waspadai pantangan Bab 49 untuk kata kerja 1 suku kata 「見[み]ます」.",
     "options": [
       {
         "jp": "もう ニュースを お 見[み]に なりましたか。",
@@ -2952,13 +2952,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "Pantangan Bab 49: kata kerja 1 suku kata seperti 見[み]ます TIDAK boleh memakai ×お見になります. Gunakan bentuk khusus ご 覧[らん]に なります (perhatikan awalan ご, bukan お).",
-    "quickAnswer": "Pantangan 「見ます」: dilarang ×お見になります → wajib 「ご覧に なりましたか」.",
+    "explain": "Pantangan Bab 49: kata kerja 1 suku kata seperti 見[み]ます TIDAK boleh memakai ×お見[み]になります. Gunakan bentuk khusus ご 覧[らん]に なります (perhatikan awalan ご, bukan お).",
+    "quickAnswer": "Pantangan 「見[み]ます」: dilarang ×お見[み]になります → wajib 「ご覧[らん]に なりましたか」.",
     "optionExplains": [
-      "Salah: Kata kerja 1 suku kata 見ます dilarang memakai ×お見になります.",
-      "Salah: Tidak ada bentuk ×ご見になります.",
-      "Salah: 覧 adalah bacaan Kango (らん) yang wajib memakai awalan ご, bukan お (×お覧 salah).",
-      "Benar: Bentuk Sonkeigo khusus dari 見ました adalah ご覧に なりましたか (pakai ご)."
+      "Salah: Kata kerja 1 suku kata 見[み]ます dilarang memakai ×お見[み]になります.",
+      "Salah: Tidak ada bentuk ×ご見[み]になります.",
+      "Salah: 覧[らん] adalah bacaan Kango (らん) yang wajib memakai awalan ご, bukan お (×お覧[らん] salah).",
+      "Benar: Bentuk Sonkeigo khusus dari 見[み]ました adalah ご覧[らん]に なりましたか (pakai ご)."
     ]
   },
   {
@@ -2969,10 +2969,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou Pantangan お寝になります",
+    "badge": "Bab 49 · Bunpou Pantangan お寝[ね]になります",
     "prompt": "「先生[せんせい]は もう 寝[ね]ましたか」を 正[ただ]しい 尊敬語[そんけいご]に 直[なお]した 文[ぶん]は どれですか。",
     "promptRomaji": "\"Sensei wa mou nemashita ka\" o tadashii sonkeigo ni naoshita bun wa dore desu ka.",
-    "sub": "Waspadai pantangan Bab 49 untuk kata kerja 1 suku kata 「寝ます」.",
+    "sub": "Waspadai pantangan Bab 49 untuk kata kerja 1 suku kata 「寝[ね]ます」.",
     "options": [
       {
         "jp": "先生[せんせい]は もう お 休[やす]みに なりましたか。",
@@ -2992,13 +2992,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "Pantangan Bab 49: ×お寝になります tidak ada dalam bahasa Jepang! Gunakan お 休[やす]みに なりましたか (atau bentuk pasif 寝[ね]られましたか).",
-    "quickAnswer": "Pantangan 「寝ます」: dilarang ×お寝になります → wajib 「お 休みに なりましたか」.",
+    "explain": "Pantangan Bab 49: ×お寝[ね]になります tidak ada dalam bahasa Jepang! Gunakan お 休[やす]みに なりましたか (atau bentuk pasif 寝[ね]られましたか).",
+    "quickAnswer": "Pantangan 「寝[ね]ます」: dilarang ×お寝[ね]になります → wajib 「お 休[やす]みに なりましたか」.",
     "optionExplains": [
-      "Benar: Pengganti Sonkeigo untuk 寝ました adalah お 休みに なりましたか.",
-      "Salah: Kata kerja 1 suku kata 寝ます dilarang keras memakai ×お寝になります.",
-      "Salah: Tidak ada bentuk ×ご寝になります.",
-      "Salah: Konjugasi ×寝さりました tidak ada dalam bahasa Jepang."
+      "Benar: Pengganti Sonkeigo untuk 寝[ね]ました adalah お 休[やす]みに なりましたか.",
+      "Salah: Kata kerja 1 suku kata 寝[ね]ます dilarang keras memakai ×お寝[ね]になります.",
+      "Salah: Tidak ada bentuk ×ご寝[ね]になります.",
+      "Salah: Konjugasi ×寝[ね]さりました tidak ada dalam bahasa Jepang."
     ]
   },
   {
@@ -3012,7 +3012,7 @@ window.MNN_N4_BANK[49] = [
     "badge": "Bab 49 · Bunpou Pantangan V-します",
     "prompt": "「お 客[きゃく] 様[さま]が 空港[くうこう]から ホテルへ ＿＿＿＿。」の 空欄[くうらん]に 入[はい]らない 間違[まちが]った 形[かたち]は どれですか。",
     "promptRomaji": "\"O-kyakusama ga kuukou kara hoteru e ____.\" no kuuran ni hairanai machigatta katachi wa dore desu ka.",
-    "sub": "Cari bentuk Sonkeigo yang TIDAK gramatikal untuk 「来ます」.",
+    "sub": "Cari bentuk Sonkeigo yang TIDAK gramatikal untuk 「来[き]ます」.",
     "options": [
       {
         "jp": "いらっしゃいます",
@@ -3032,13 +3032,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 1,
-    "explain": "来[き]ます hanya punya 1 suku kata pada akar ます-nya (き), sehingga ×お来になります dilarang keras! Pakailah いらっしゃいます atau 来[こ]られます.",
-    "quickAnswer": "Pantangan 「来ます」 (1 suku kata): bentuk salah adalah 「お 来に なります」.",
+    "explain": "来[き]ます hanya punya 1 suku kata pada akar ます-nya (き), sehingga ×お来[き]になります dilarang keras! Pakailah いらっしゃいます atau 来[こ]られます.",
+    "quickAnswer": "Pantangan 「来[き]ます」 (1 suku kata): bentuk salah adalah 「お 来[き]に なります」.",
     "optionExplains": [
-      "Salah: いらっしゃいます adalah Sonkeigo khusus yang sah untuk 来ます (bukan bentuk salah yang dicari).",
-      "Benar: 来ます hanya 1 suku kata (き) sehingga ×お来になります dilarang dan tidak gramatikal.",
-      "Salah: 来られます adalah Sonkeigo pasif yang sah untuk 来ます (bukan bentuk salah yang dicari).",
-      "Salah: お越しになります adalah bentuk hormat sopan yang sah untuk 'datang' (bukan bentuk yang salah)."
+      "Salah: いらっしゃいます adalah Sonkeigo khusus yang sah untuk 来[き]ます (bukan bentuk salah yang dicari).",
+      "Benar: 来[き]ます hanya 1 suku kata (き) sehingga ×お来[き]になります dilarang dan tidak gramatikal.",
+      "Salah: 来[こ]られます adalah Sonkeigo pasif yang sah untuk 来[き]ます (bukan bentuk salah yang dicari).",
+      "Salah: お越[こ]しになります adalah bentuk hormat sopan yang sah untuk 'datang' (bukan bentuk yang salah)."
     ]
   },
   {
@@ -3073,12 +3073,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Kata kerja gabungan ～します (seperti 散歩[さんぽ]します, 勉強[べんきょう]します) tidak memakai ×お～になります. Ubah します menjadi なさいます (atau されます).",
-    "quickAnswer": "Verba gabungan 「N+します」 (散歩します) memakai 「散歩 なさいます」 (bukan ×お散歩に).",
+    "quickAnswer": "Verba gabungan 「N+します」 (散歩[さんぽ]します) memakai 「散歩[さんぽ] なさいます」 (bukan ×お散歩[さんぽ]に).",
     "optionExplains": [
       "Salah: Kata kerja N+します tidak memakai pola ×お～になります.",
-      "Salah: お散歩いたします adalah bahasa merendah (Kenjougo), tidak boleh untuk subjek 先生.",
-      "Benar: 散歩します ditinggikan dengan mengubah します → なさいます (散歩 なさいます).",
-      "Salah: 散歩くださいます berarti 'berjalan-jalan demi saya', salah makna."
+      "Salah: お散歩[さんぽ]いたします adalah bahasa merendah (Kenjougo), tidak boleh untuk subjek 先生[せんせい].",
+      "Benar: 散歩[さんぽ]します ditinggikan dengan mengubah します → なさいます (散歩[さんぽ] なさいます).",
+      "Salah: 散歩[さんぽ]くださいます berarti 'berjalan-jalan demi saya', salah makna."
     ]
   },
   {
@@ -3112,13 +3112,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "Pantangan terbesar 尊敬語[そんけいご]: DILARANG memakai Sonkeigo (いらっしゃいます / 行かれます) untuk tindakan diri sendiri (私[わたし])! Untuk diri sendiri, pakai bentuk sopan biasa 行[い]きます (atau bahasa merendah 参[まい]ります).",
-    "quickAnswer": "Subjek 「私」 dilarang memakai Sonkeigo! Gunakan 「行きます」 (bukan いらっしゃいます).",
+    "explain": "Pantangan terbesar 尊敬語[そんけいご]: DILARANG memakai Sonkeigo (いらっしゃいます / 行[い]かれます) untuk tindakan diri sendiri (私[わたし])! Untuk diri sendiri, pakai bentuk sopan biasa 行[い]きます (atau bahasa merendah 参[まい]ります).",
+    "quickAnswer": "Subjek 「私[わたし]」 dilarang memakai Sonkeigo! Gunakan 「行[い]きます」 (bukan いらっしゃいます).",
     "optionExplains": [
-      "Salah: いらっしゃいます adalah Sonkeigo dan terlarang untuk subjek diri sendiri (私).",
-      "Salah: 行かれます adalah Sonkeigo pasif untuk orang lain/atasan, bukan untuk 私.",
-      "Salah: お行きになります adalah Sonkeigo yang terlarang untuk aksi diri sendiri.",
-      "Benar: Untuk tindakan diri sendiri (私), pakai bentuk sopan biasa 行きます (atau Kenjougo 参ります)."
+      "Salah: いらっしゃいます adalah Sonkeigo dan terlarang untuk subjek diri sendiri (私[わたし]).",
+      "Salah: 行[い]かれます adalah Sonkeigo pasif untuk orang lain/atasan, bukan untuk 私[わたし].",
+      "Salah: お行[い]きになります adalah Sonkeigo yang terlarang untuk aksi diri sendiri.",
+      "Benar: Untuk tindakan diri sendiri (私[わたし]), pakai bentuk sopan biasa 行[い]きます (atau Kenjougo 参[まい]ります)."
     ]
   },
   {
@@ -3152,13 +3152,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "Untuk tindakan makan diri sendiri (私[わたし]), jangan pernah memakai 召[め]し 上[あ]がりました atau ×お召し上がりになりました (double keigo + salah subjek). Gunakan 食[た]べました.",
-    "quickAnswer": "Subjek 「私」 tidak boleh memakai Sonkeigo 「召し上がりました」 → pakai 「食べました」.",
+    "explain": "Untuk tindakan makan diri sendiri (私[わたし]), jangan pernah memakai 召[め]し 上[あ]がりました atau ×お召[め]し上[あ]がりになりました (double keigo + salah subjek). Gunakan 食[た]べました.",
+    "quickAnswer": "Subjek 「私[わたし]」 tidak boleh memakai Sonkeigo 「召[め]し上[あ]がりました」 → pakai 「食[た]べました」.",
     "optionExplains": [
-      "Benar: Karena subjeknya 私 (diri sendiri), wajib memakai 食べました (atau Kenjougo いただきました).",
-      "Salah: 召し上がりました adalah Sonkeigo yang dilarang untuk tindakan diri sendiri.",
-      "Salah: ×お召し上がりになりました adalah double keigo yang salah sekaligus salah subjek.",
-      "Salah: お食べになりました adalah Sonkeigo dan juga terlarang untuk aksi diri sendiri."
+      "Benar: Karena subjeknya 私[わたし] (diri sendiri), wajib memakai 食[た]べました (atau Kenjougo いただきました).",
+      "Salah: 召[め]し上[あ]がりました adalah Sonkeigo yang dilarang untuk tindakan diri sendiri.",
+      "Salah: ×お召[め]し上[あ]がりになりました adalah double keigo yang salah sekaligus salah subjek.",
+      "Salah: お食[た]べになりました adalah Sonkeigo dan juga terlarang untuk aksi diri sendiri."
     ]
   },
   {
@@ -3169,7 +3169,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Bunpou Jebakan 尊敬語",
+    "badge": "Bab 49 · Bunpou Jebakan 尊敬語[そんけいご]",
     "prompt": "次[つぎ]の 4つの 文[ぶん]の 中[なか]で、尊敬語[そんけいご]の 使[つか]い 方[かた]が 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Tsugi no yottsu no bun no naka de, sonkeigo no tsukaikata ga tadashii bun wa dore desu ka.",
     "sub": "Periksa kesesuaian subjek (atasan vs diri sendiri) dan rumus pembentukan Sonkeigo.",
@@ -3192,13 +3192,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 1,
-    "explain": "Kalimat ke-2 benar: subjeknya atasan (課長[かちょう]) dan memakai お 休[やす]みに なりました. Opsi 1 salah subjek (わたし), opsi 3 memakai ×お見に, opsi 4 memakai ×ご存じません (seharusnya ご存[ぞん]じでは ありません).",
-    "quickAnswer": "Subjek atasan 「課長」 memakai 「お休みに なりました」 benar.",
+    "explain": "Kalimat ke-2 benar: subjeknya atasan (課長[かちょう]) dan memakai お 休[やす]みに なりました. Opsi 1 salah subjek (わたし), opsi 3 memakai ×お見[み]に, opsi 4 memakai ×ご存[ぞん]じません (seharusnya ご存[ぞん]じでは ありません).",
+    "quickAnswer": "Subjek atasan 「課長[かちょう]」 memakai 「お休[やす]みに なりました」 benar.",
     "optionExplains": [
-      "Salah: Subjek 私 tidak boleh memakai Sonkeigo お読みになりました.",
-      "Benar: 課長 adalah atasan sehingga お休みに なりました ('sudah tidur/istirahat') tepat.",
-      "Salah: 見ます dilarang memakai ×お見になって (wajib ご覧になって).",
-      "Salah: Negatif dari ご存じです adalah ご存じでは ありません, bukan ×ご存じません."
+      "Salah: Subjek 私[わたし] tidak boleh memakai Sonkeigo お読[よ]みになりました.",
+      "Benar: 課長[かちょう] adalah atasan sehingga お休[やす]みに なりました ('sudah tidur/istirahat') tepat.",
+      "Salah: 見[み]ます dilarang memakai ×お見[み]になって (wajib ご覧[らん]になって).",
+      "Salah: Negatif dari ご存[ぞん]じです adalah ご存[ぞん]じでは ありません, bukan ×ご存[ぞん]じません."
     ]
   },
   {
@@ -3208,7 +3208,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "ミラー：「あっ、松本[まつもと]さん！ 久[ひさ]しぶりですね。今[いま] どちらに ＿＿＿＿ですか。」",
     "promptRomaji": "Miraa: \"A', Matsumoto-san! Hisashiburi desu ne. Ima dochira ni ____ desu ka.\"",
     "sub": "Lengkapi pertanyaan sopan Pak Miller saat bertemu Pak Matsumoto di Kaiwa Bab 49.",
@@ -3232,12 +3232,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Di awal Kaiwa Bab 49, Pak Miller menyapa Pak Matsumoto dan bertanya tempat kerjanya sekarang dengan sopan: 「今[いま] どちらに お 勤[つと]めですか。」",
-    "quickAnswer": "Kaiwa Bab 49: Miller bertanya tempat kerja Matsumoto dengan 「どちらに お 勤めですか」.",
+    "quickAnswer": "Kaiwa Bab 49: Miller bertanya tempat kerja Matsumoto dengan 「どちらに お 勤[つと]めですか」.",
     "optionExplains": [
-      "Salah: お休みですか menanyakan apakah libur/tidur, tidak cocok dengan jawaban tempat kerja.",
-      "Salah: お伝えですか tidak sesuai konteks menanyakan perusahaan tempat bekerja.",
-      "Benar: Dalam Kaiwa Bab 49, Miller bertanya: 「今 どちらに お 勤めですか」.",
-      "Salah: お掛けですか berarti duduk atau menelepon."
+      "Salah: お休[やす]みですか menanyakan apakah libur/tidur, tidak cocok dengan jawaban tempat kerja.",
+      "Salah: お伝[つた]えですか tidak sesuai konteks menanyakan perusahaan tempat bekerja.",
+      "Benar: Dalam Kaiwa Bab 49, Miller bertanya: 「今[いま] どちらに お 勤[つと]めですか」.",
+      "Salah: お掛[か]けですか berarti duduk atau menelepon."
     ]
   },
   {
@@ -3247,7 +3247,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "松本[まつもと]：「先月[せんげつ]から 京都[きょうと]の 会社[かいしゃ]に 勤[つと]めています。ミラーさんは 相変[あいか]わらず ＿＿＿＿そうですね。」",
     "promptRomaji": "Matsumoto: \"Sengetsu kara Kyouto no kaisha ni tsutomete imasu. Miraa-san wa aikawarazu ____ sou desu ne.\"",
     "sub": "Lengkapi komentar hangat Pak Matsumoto tentang kondisi kerja Pak Miller.",
@@ -3271,12 +3271,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "Pak Matsumoto berkomentar: 「ミラーさんは 相変[あいか]わらず お 忙[いそが]しそうですね。」 (Pak Miller seperti biasa kelihatannya sibuk sekali ya).",
-    "quickAnswer": "Kaiwa Bab 49: komentar Matsumoto kepada Miller: 「相変わらず お 忙しそうですね」.",
+    "quickAnswer": "Kaiwa Bab 49: komentar Matsumoto kepada Miller: 「相変[あいか]わらず お 忙[いそが]しそうですね」.",
     "optionExplains": [
-      "Salah: Dalam dialog bukan お静か (tenang), melainkan sibuk.",
-      "Salah: お暇 (senggang) bertentangan dengan isi Kaiwa Bab 49.",
-      "Salah: Bukan お楽しそうですね.",
-      "Benar: Matsumoto berkata: 「ミラーさんは 相変わらず お 忙しそうですね」."
+      "Salah: Dalam dialog bukan お静[しず]か (tenang), melainkan sibuk.",
+      "Salah: お暇[ひま] (senggang) bertentangan dengan isi Kaiwa Bab 49.",
+      "Salah: Bukan お楽[たの]しそうですね.",
+      "Benar: Matsumoto berkata: 「ミラーさんは 相変[あいか]わらず お 忙[いそが]しそうですね」."
     ]
   },
   {
@@ -3286,7 +3286,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "ミラー：「ええ。あ、うちの 部長[ぶちょう]が 大阪[おおさか]へ 転勤[てんきん]したのを ＿＿＿＿か。」",
     "promptRomaji": "Miraa: \"Ee. A, uchi no buchou ga Oosaka e tenkin shita no o ____ ka.\"",
     "sub": "Lengkapi pertanyaan Pak Miller mengenai kabar mutasi kepala bagiannya.",
@@ -3310,10 +3310,10 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "Pak Miller bertanya kepada seniornya menggunakan Sonkeigo: 「～のを ご 存[ぞん]じですか。」 (Apakah Bapak tahu bahwa ～?).",
-    "quickAnswer": "Kaiwa Bab 49: Miller bertanya sopan apakah tahu: 「～のを ご 存じですか」.",
+    "quickAnswer": "Kaiwa Bab 49: Miller bertanya sopan apakah tahu: 「～のを ご 存[ぞん]じですか」.",
     "optionExplains": [
-      "Benar: Miller bertanya kepada Matsumoto: 「うちの 部長が 大阪へ 転勤したのを ご 存じですか」.",
-      "Salah: ご覧になります berarti melihat/menonton, tidak cocok dengan fakta kabar mutasi.",
+      "Benar: Miller bertanya kepada Matsumoto: 「うちの 部長[ぶちょう]が 大阪[おおさか]へ 転勤[てんきん]したのを ご 存[ぞん]じですか」.",
+      "Salah: ご覧[らん]になります berarti melihat/menonton, tidak cocok dengan fakta kabar mutasi.",
       "Salah: おっしゃいます berarti berkata.",
       "Salah: なさいました berarti melakukan."
     ]
@@ -3325,7 +3325,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "松本[まつもと]：「いいえ、＿＿＿＿。では、ミラーさんも よく 大阪[おおさか]へ 行[い]かれるんですか。」",
     "promptRomaji": "Matsumoto: \"Iie, ____. Dewa, Miraa-san mo yoku Oosaka e ikareru n desu ka.\"",
     "sub": "Ingat! Pak Matsumoto menjawab tentang dirinya sendiri ('Saya belum tahu').",
@@ -3349,10 +3349,10 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Di Kaiwa Bab 49, ketika menjawab pertanyaan 「ご 存[ぞん]じですか」, Pak Matsumoto memakai 「知[し]りませんでした」 karena tidak boleh memakai Sonkeigo untuk diri sendiri.",
-    "quickAnswer": "Menjawab 「ご存じですか」 untuk diri sendiri: 「いいえ、知りませんでした」.",
+    "quickAnswer": "Menjawab 「ご存[ぞん]じですか」 untuk diri sendiri: 「いいえ、知[し]りませんでした」.",
     "optionExplains": [
-      "Salah: ご存じではありませんでした adalah Sonkeigo, tidak boleh dipakai untuk diri sendiri.",
-      "Benar: Untuk menjawab tentang diri sendiri, Matsumoto memakai 知りませんでした.",
+      "Salah: ご存[ぞん]じではありませんでした adalah Sonkeigo, tidak boleh dipakai untuk diri sendiri.",
+      "Benar: Untuk menjawab tentang diri sendiri, Matsumoto memakai 知[し]りませんでした.",
       "Salah: おっしゃいませんでした berarti 'tidak berkata'.",
       "Salah: いらっしゃいませんでした berarti 'tidak ada/tidak pergi'."
     ]
@@ -3364,7 +3364,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "ミラー：「はい、月[つき]に 一度[いちど] ぐらい ＿＿＿＿。松本[まつもと]さんは 今[いま] どちらへ いらっしゃるんですか。」",
     "promptRomaji": "Miraa: \"Hai, tsuki ni ichido gurai ____. Matsumoto-san wa ima dochira e irassharu n desu ka.\"",
     "sub": "Lengkapi jawaban Pak Miller tentang perjalanannya sendiri ke Osaka.",
@@ -3388,12 +3388,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Kontras penting di Kaiwa Bab 49: untuk dirinya sendiri yang pergi ke Osaka, Pak Miller memakai kata merendah 参[まい]ります, lalu untuk Pak Matsumoto ia memakai いらっしゃるんですか.",
-    "quickAnswer": "Di Kaiwa Bab 49, Miller merendah untuk perjalanannya sendiri ke Osaka: 「参ります」.",
+    "quickAnswer": "Di Kaiwa Bab 49, Miller merendah untuk perjalanannya sendiri ke Osaka: 「参[まい]ります」.",
     "optionExplains": [
       "Salah: いらっしゃいます adalah Sonkeigo dan terlarang untuk aksi diri sendiri.",
-      "Salah: 行かれます adalah Sonkeigo pasif untuk orang lain, bukan diri sendiri.",
-      "Benar: Miller memakai kata merendah (Kenjougo) 参ります untuk perjalanannya sendiri ke Osaka.",
-      "Salah: お越しになります adalah Sonkeigo untuk tamu/lawan bicara."
+      "Salah: 行[い]かれます adalah Sonkeigo pasif untuk orang lain, bukan diri sendiri.",
+      "Benar: Miller memakai kata merendah (Kenjougo) 参[まい]ります untuk perjalanannya sendiri ke Osaka.",
+      "Salah: お越[こ]しになります adalah Sonkeigo untuk tamu/lawan bicara."
     ]
   },
   {
@@ -3403,7 +3403,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "ミラー：「松本[まつもと]さんは 今[いま] どちらへ ＿＿＿＿んですか。」",
     "promptRomaji": "Miraa: \"Matsumoto-san wa ima dochira e ____ n desu ka.\"",
     "sub": "Pilih kata kerja Sonkeigo dalam bentuk kamus sebelum 「んですか」.",
@@ -3429,10 +3429,10 @@ window.MNN_N4_BANK[49] = [
     "explain": "Pak Miller menanyakan tujuan pergi Pak Matsumoto dengan bentuk kamus dari いらっしゃいます: 「今[いま] どちらへ いらっしゃるんですか。」",
     "quickAnswer": "Bertanya tujuan pergi lawan bicara secara hormat: 「どちらへ いらっしゃるんですか」.",
     "optionExplains": [
-      "Salah: 参る adalah Kenjougo untuk diri sendiri, tidak boleh dipakai untuk lawan bicara (松本さん).",
+      "Salah: 参[まい]る adalah Kenjougo untuk diri sendiri, tidak boleh dipakai untuk lawan bicara (松本[まつもと]さん).",
       "Salah: おっしゃる berarti berkata, tidak cocok dengan どちらへ ('ke mana').",
       "Salah: なさる berarti melakukan.",
-      "Benar: Bentuk kamus Sonkeigo 'pergi' untuk松本さん adalah いらっしゃる → いらっしゃるんですか."
+      "Benar: Bentuk kamus Sonkeigo 'pergi' untuk松本[まつもと]さん adalah いらっしゃる → いらっしゃるんですか."
     ]
   },
   {
@@ -3442,7 +3442,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "松本[まつもと]：「ちょっと 取引先[とりひきさき]へ 行[い]って 来[き]ます。そうだ、部長[ぶちょう]に ＿＿＿＿。」",
     "promptRomaji": "Matsumoto: \"Chotto torihikisaki e itte kimasu. Sou da, buchou ni ____.\"",
     "sub": "Lengkapi titipan salam Pak Matsumoto kepada kepala bagian di akhir dialog.",
@@ -3466,12 +3466,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 0,
     "explain": "Sesuai judul Kaiwa Bab 49, Pak Matsumoto menitip salam: 「部長[ぶちょう]に よろしく お 伝[つた]え ください。」 (Tolong sampaikan salam hormat saya kepada Pak Kepala Bagian).",
-    "quickAnswer": "Titipan salam sopan (judul Kaiwa Bab 49): 「部長に よろしく お 伝え ください」.",
+    "quickAnswer": "Titipan salam sopan (judul Kaiwa Bab 49): 「部長[ぶちょう]に よろしく お 伝[つた]え ください」.",
     "optionExplains": [
-      "Benar: Matsumoto menitipkan salam untuk kepala bagian: 「部長に よろしく お 伝え ください」.",
-      "Salah: 失礼いたします dipakai untuk berpamitan, bukan menitip salam ke pihak ketiga.",
-      "Salah: お休みください berarti 'silakan istirahat/tidur'.",
-      "Salah: ご存じください bukan ungkapan menitip salam."
+      "Benar: Matsumoto menitipkan salam untuk kepala bagian: 「部長[ぶちょう]に よろしく お 伝[つた]え ください」.",
+      "Salah: 失礼[しつれい]いたします dipakai untuk berpamitan, bukan menitip salam ke pihak ketiga.",
+      "Salah: お休[やす]みください berarti 'silakan istirahat/tidur'.",
+      "Salah: ご存[ぞん]じください bukan ungkapan menitip salam."
     ]
   },
   {
@@ -3481,7 +3481,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "ミラー：「ありがとうございます。では、気[き]をつけて ＿＿＿＿。失礼[しつれい] いたします。」",
     "promptRomaji": "Miraa: \"Arigatou gozaimasu. Dewa, ki o tsukete ____. Shitsurei itashimasu.\"",
     "sub": "Lengkapi ucapan sopan 'hati-hati di jalan' dari Pak Miller.",
@@ -3505,11 +3505,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 1,
     "explain": "Di penutup dialog, Pak Miller berkata: 「気[き]をつけて いらっしゃって ください。」 (Hati-hati di jalan, Pak).",
-    "quickAnswer": "Ucapan sopan 'hati-hati di jalan' di Kaiwa Bab 49: 「気をつけて いらっしゃって ください」.",
+    "quickAnswer": "Ucapan sopan 'hati-hati di jalan' di Kaiwa Bab 49: 「気[き]をつけて いらっしゃって ください」.",
     "optionExplains": [
-      "Salah: 行ってください memakai verba biasa, kurang hormat dibanding ucapan asli di Kaiwa Bab 49.",
-      "Benar: Di penutup dialog, Miller berkata: 「気をつけて いらっしゃって ください」.",
-      "Salah: 参ってください memakai Kenjougo yang terlarang ditujukan kepada lawan bicara.",
+      "Salah: 行[い]ってください memakai verba biasa, kurang hormat dibanding ucapan asli di Kaiwa Bab 49.",
+      "Benar: Di penutup dialog, Miller berkata: 「気[き]をつけて いらっしゃって ください」.",
+      "Salah: 参[まい]ってください memakai Kenjougo yang terlarang ditujukan kepada lawan bicara.",
       "Salah: なさってください berarti 'silakan lakukan'."
     ]
   },
@@ -3520,7 +3520,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "Kaiwa Bab 49で、松本[まつもと]さんは 先月[せんげつ]から どこの 会社[かいしゃ]に 勤[つと]めて いますか。",
     "promptRomaji": "Kaiwa Bab 49 de, Matsumoto-san wa sengetsu kara doko no kaisha ni tsutomete imasu ka.",
     "sub": "Uji pemahaman isi percakapan Bab 49 antara Pak Miller dan Pak Matsumoto.",
@@ -3544,11 +3544,11 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 2,
     "explain": "Pak Matsumoto menjawab: 「先月[せんげつ]から 京都[きょうと]の 会社[かいしゃ]に 勤[つと]めています。」 (Sedangkan kepala bagian Pak Miller yang pindah ke Osaka).",
-    "quickAnswer": "Dalam Kaiwa Bab 49, sejak bulan lalu Matsumoto bekerja di 「京都の 会社」.",
+    "quickAnswer": "Dalam Kaiwa Bab 49, sejak bulan lalu Matsumoto bekerja di 「京都[きょうと]の 会社[かいしゃ]」.",
     "optionExplains": [
       "Salah: Bukan perusahaan Tokyo.",
       "Salah: Osaka adalah kota tujuan mutasi kepala bagian Miller, bukan tempat kerja Matsumoto.",
-      "Benar: Matsumoto menjawab: 「先月から 京都の 会社に 勤めています」.",
+      "Benar: Matsumoto menjawab: 「先月[せんげつ]から 京都[きょうと]の 会社[かいしゃ]に 勤[つと]めています」.",
       "Salah: Kobe tidak disebut sebagai tempat kerja Matsumoto."
     ]
   },
@@ -3559,7 +3559,7 @@ window.MNN_N4_BANK[49] = [
     "ed": [
       2
     ],
-    "badge": "Bab 49 · Kaiwa よろしく お伝え ください",
+    "badge": "Bab 49 · Kaiwa よろしく お伝[つた]え ください",
     "prompt": "Kaiwa Bab 49で、大阪[おおさか]へ 転勤[てんきん]したのは だれですか。",
     "promptRomaji": "Kaiwa Bab 49 de, Oosaka e tenkin shita no wa dare desu ka.",
     "sub": "Ingat siapa yang pindah tugas ke Osaka menurut cerita Pak Miller.",
@@ -3583,12 +3583,12 @@ window.MNN_N4_BANK[49] = [
     ],
     "answer": 3,
     "explain": "Pak Miller memberi tahu bahwa kepala bagiannya (うちの 部長[ぶちょう]) yang pindah tugas ke Osaka, dan Pak Matsumoto menitip salam untuk beliau.",
-    "quickAnswer": "Yang dimutasi ke Osaka dalam Kaiwa Bab 49 adalah 「ミラーさんの 会社の 部長」.",
+    "quickAnswer": "Yang dimutasi ke Osaka dalam Kaiwa Bab 49 adalah 「ミラーさんの 会社[かいしゃ]の 部長[ぶちょう]」.",
     "optionExplains": [
       "Salah: Matsumoto bekerja di Kyoto sejak bulan lalu, bukan dimutasi ke Osaka.",
       "Salah: Miller hanya rutin ke Osaka sebulan sekali, bukan yang pindah tugas.",
       "Salah: Tidak ada cerita direktur mitra bisnis pindah ke Osaka.",
-      "Benar: Miller menyebut 「うちの 部長が 大阪へ 転勤したのを ご存じですか」."
+      "Benar: Miller menyebut 「うちの 部長[ぶちょう]が 大阪[おおさか]へ 転勤[てんきん]したのを ご存[ぞん]じですか」."
     ]
   },
   {
@@ -3599,10 +3599,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 召 (召し上がります)",
+    "badge": "Bab 49 · Kanji 召[め] (召[め]し上[あ]がります)",
     "prompt": "「召し上がります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"召し上がります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「召」 pada kata kerja Sonkeigo.",
+    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「召[め]」 pada kata kerja Sonkeigo.",
     "options": [
       {
         "jp": "めしあがります",
@@ -3622,13 +3622,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "「召し上がります」 dibaca めしあがります (kun'yomi 召 = め; artinya makan/minum dalam ragam 尊敬語[そんけいご]).",
-    "quickAnswer": "「召し上がります」 dibaca めしあがります (kun'yomi 召 = め).",
+    "explain": "「召[め]し上[あ]がります」 dibaca めしあがります (kun'yomi 召[め] = め; artinya makan/minum dalam ragam 尊敬語[そんけいご]).",
+    "quickAnswer": "「召[め]し上[あ]がります」 dibaca めしあがります (kun'yomi 召[め] = め).",
     "optionExplains": [
-      "Benar: 召し上がります dibaca めしあがります ('makan/minum' ragam Sonkeigo).",
-      "Salah: しょう adalah on'yomi kanji 召 (seperti 召喚), bukan untuk 召し上がります.",
-      "Salah: もし tidak ada dalam bacaan kanji 召.",
-      "Salah: みし bukan bacaan kanji 召."
+      "Benar: 召[め]し上[あ]がります dibaca めしあがります ('makan/minum' ragam Sonkeigo).",
+      "Salah: しょう adalah on'yomi kanji 召[め] (seperti 召喚[しょうかん]), bukan untuk 召[め]し上[あ]がります.",
+      "Salah: もし tidak ada dalam bacaan kanji 召[め].",
+      "Salah: みし bukan bacaan kanji 召[め]."
     ]
   },
   {
@@ -3639,10 +3639,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 覧 (ご覧になります)",
+    "badge": "Bab 49 · Kanji 覧[らん] (ご覧[らん]になります)",
     "prompt": "「ご覧になります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"ご覧になります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「覧」 (melihat — hormat).",
+    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「覧[らん]」 (melihat — hormat).",
     "options": [
       {
         "jp": "ごけんに なります",
@@ -3662,13 +3662,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 1,
-    "explain": "「ご覧になります」 dibaca ごらんに なります (on'yomi 覧 = ラン). Waspadai bentuk kanji 覧 yang mirip dengan 覚 atau 見.",
-    "quickAnswer": "「ご覧になります」 dibaca ごらんに なります (覧 = らん).",
+    "explain": "「ご覧[らん]になります」 dibaca ごらんに なります (on'yomi 覧[らん] = ラン). Waspadai bentuk kanji 覧[らん] yang mirip dengan 覚[さ] atau 見[み].",
+    "quickAnswer": "「ご覧[らん]になります」 dibaca ごらんに なります (覧[らん] = らん).",
     "optionExplains": [
-      "Salah: けん adalah bacaan untuk 見/検, bukan kanji 覧.",
-      "Benar: ご覧になります dibaca ごらんに なります ('melihat' ragam Sonkeigo).",
-      "Salah: かん adalah bacaan untuk 観/感, bukan 覧.",
-      "Salah: しん adalah bacaan untuk 親/新, bukan 覧."
+      "Salah: けん adalah bacaan untuk 見[み]/検[けん], bukan kanji 覧[らん].",
+      "Benar: ご覧[らん]になります dibaca ごらんに なります ('melihat' ragam Sonkeigo).",
+      "Salah: かん adalah bacaan untuk 観[み]/感[かん], bukan 覧[らん].",
+      "Salah: しん adalah bacaan untuk 親[した]/新[あたら], bukan 覧[らん]."
     ]
   },
   {
@@ -3679,10 +3679,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 存 (ご存じです)",
+    "badge": "Bab 49 · Kanji 存[ぞん] (ご存[ぞん]じです)",
     "prompt": "「ご存じです」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"ご存じです\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「存」 (mengetahui — hormat).",
+    "sub": "Pilih bacaan hiragana yang tepat untuk kanji 「存[ぞん]」 (mengetahui — hormat).",
     "options": [
       {
         "jp": "ごそんじです",
@@ -3702,13 +3702,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 2,
-    "explain": "「ご存じです」 dibaca ごぞんじです (ada tenten pada ぞ dan じ; jangan tertukar dengan ごそんじ atau ごぞんち).",
-    "quickAnswer": "「ご存じです」 dibaca ごぞんじです (ada tenten pada ぞ dan じ).",
+    "explain": "「ご存[ぞん]じです」 dibaca ごぞんじです (ada tenten pada ぞ dan じ; jangan tertukar dengan ごそんじ atau ごぞんち).",
+    "quickAnswer": "「ご存[ぞん]じです」 dibaca ごぞんじです (ada tenten pada ぞ dan じ).",
     "optionExplains": [
-      "Salah: 存 memakai tenten ぞ (bukan そ).",
+      "Salah: 存[ぞん] memakai tenten ぞ (bukan そ).",
       "Salah: Suku kata terakhir memakai tenten じ (bukan ち).",
-      "Benar: ご存じです dibaca ごぞんじです (dengan ぞ dan じ).",
-      "Salah: 存 dibaca ぞん, bukan ざん."
+      "Benar: ご存[ぞん]じです dibaca ごぞんじです (dengan ぞ dan じ).",
+      "Salah: 存[ぞん] dibaca ぞん, bukan ざん."
     ]
   },
   {
@@ -3719,10 +3719,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 勤 (勤めます)",
+    "badge": "Bab 49 · Kanji 勤[つと] (勤[つと]めます)",
     "prompt": "「会社に 勤めます」の 「勤めます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Kaisha ni 勤めます\" no \"勤めます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「勤」 (bekerja di perusahaan).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「勤[つと]」 (bekerja di perusahaan).",
     "options": [
       {
         "jp": "はたらきます",
@@ -3742,13 +3742,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "「勤めます」 dibaca つとめます (勤 = つと, bekerja di kantor/perusahaan). Beda dengan 働[はたら]きます (bekerja secara umum) dan 動[うご]きます (bergerak).",
-    "quickAnswer": "「勤めます」 dibaca つとめます (bekerja di perusahaan/instansi).",
+    "explain": "「勤[つと]めます」 dibaca つとめます (勤[つと] = つと, bekerja di kantor/perusahaan). Beda dengan 働[はたら]きます (bekerja secara umum) dan 動[うご]きます (bergerak).",
+    "quickAnswer": "「勤[つと]めます」 dibaca つとめます (bekerja di perusahaan/instansi).",
     "optionExplains": [
-      "Salah: はたらきます adalah bacaan untuk 働きます ('bekerja' umum).",
-      "Salah: うごきます adalah bacaan untuk 動きます ('bergerak').",
-      "Salah: とめます adalah bacaan untuk 止めます ('menghentikan').",
-      "Benar: 勤めます dibaca つとめます (kun'yomi 勤 = つと)."
+      "Salah: はたらきます adalah bacaan untuk 働[はたら]きます ('bekerja' umum).",
+      "Salah: うごきます adalah bacaan untuk 動[うご]きます ('bergerak').",
+      "Salah: とめます adalah bacaan untuk 止[と]めます ('menghentikan').",
+      "Benar: 勤[つと]めます dibaca つとめます (kun'yomi 勤[つと] = つと)."
     ]
   },
   {
@@ -3759,10 +3759,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 過 (過ごします)",
+    "badge": "Bab 49 · Kanji 過[す] (過[す]ごします)",
     "prompt": "「休みを 過ごします」の 「過ごします」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Yasumi o 過ごします\" no \"過ごします\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan yang tepat untuk 「過ごします」 (menghabiskan waktu), beda dengan 「過ぎます」.",
+    "sub": "Pilih bacaan yang tepat untuk 「過[す]ごします」 (menghabiskan waktu), beda dengan 「過[す]ぎます」.",
     "options": [
       {
         "jp": "すごします",
@@ -3782,13 +3782,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "「過ごします」 dibaca すごします (過 = す, menghabiskan waktu). Perhatikan okurigana 「ごします」 vs 「ぎます」 pada 過[す]ぎます (lewat/melampaui).",
-    "quickAnswer": "「過ごします」 dibaca すごします (beda okurigana dari 過ぎます = すぎます).",
+    "explain": "「過[す]ごします」 dibaca すごします (過[す] = す, menghabiskan waktu). Perhatikan okurigana 「ごします」 vs 「ぎます」 pada 過[す]ぎます (lewat/melampaui).",
+    "quickAnswer": "「過[す]ごします」 dibaca すごします (beda okurigana dari 過[す]ぎます = すぎます).",
     "optionExplains": [
-      "Benar: 過ごします dibaca すごします ('menghabiskan waktu').",
-      "Salah: すぎます adalah bacaan untuk 過ぎます ('lewat/melampaui'), beda okurigana.",
-      "Salah: か adalah on'yomi kanji 過 (seperti 過去), bukan kata kerja 過ごします.",
-      "Salah: とおします adalah bacaan untuk 通します."
+      "Benar: 過[す]ごします dibaca すごします ('menghabiskan waktu').",
+      "Salah: すぎます adalah bacaan untuk 過[す]ぎます ('lewat/melampaui'), beda okurigana.",
+      "Salah: か adalah on'yomi kanji 過[す] (seperti 過去[かこ]), bukan kata kerja 過[す]ごします.",
+      "Salah: とおします adalah bacaan untuk 通[とお]します."
     ]
   },
   {
@@ -3799,10 +3799,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 寄 (寄ります)",
+    "badge": "Bab 49 · Kanji 寄[よ] (寄[よ]ります)",
     "prompt": "「銀行に 寄ります」の 「寄ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Ginkou ni 寄ります\" no \"寄ります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「寄」 (mampir sejenak).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「寄[よ]」 (mampir sejenak).",
     "options": [
       {
         "jp": "とまります",
@@ -3822,13 +3822,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 1,
-    "explain": "「寄ります」 dibaca よります (kun'yomi 寄 = よ, artinya mampir). Jangan tertukar dengan on'yomi-nya yaitu キ.",
-    "quickAnswer": "「寄ります」 dibaca よります ('mampir sejenak').",
+    "explain": "「寄[よ]ります」 dibaca よります (kun'yomi 寄[よ] = よ, artinya mampir). Jangan tertukar dengan on'yomi-nya yaitu キ.",
+    "quickAnswer": "「寄[よ]ります」 dibaca よります ('mampir sejenak').",
     "optionExplains": [
-      "Salah: とまります adalah bacaan untuk 止まります ('berhenti') atau 泊まります ('menginap').",
-      "Benar: 寄ります dibaca よります (kun'yomi 寄 = よ).",
-      "Salah: き adalah on'yomi kanji 寄 (seperti 寄付), bukan kun'yomi 寄ります.",
-      "Salah: おきます adalah bacaan untuk 置きます atau 起きます."
+      "Salah: とまります adalah bacaan untuk 止[と]まります ('berhenti') atau 泊[と]まります ('menginap').",
+      "Benar: 寄[よ]ります dibaca よります (kun'yomi 寄[よ] = よ).",
+      "Salah: き adalah on'yomi kanji 寄[よ] (seperti 寄付[きふ]), bukan kun'yomi 寄[よ]ります.",
+      "Salah: おきます adalah bacaan untuk 置[お]きます atau 起[お]きます."
     ]
   },
   {
@@ -3839,10 +3839,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 様 (お客様)",
+    "badge": "Bab 49 · Kanji 様[さま] (お客様[きゃくさま])",
     "prompt": "「お客様」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"お客様\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan yang tepat untuk 「様」 pada kata panggilan hormat.",
+    "sub": "Pilih bacaan yang tepat untuk 「様[さま]」 pada kata panggilan hormat.",
     "options": [
       {
         "jp": "おきゃくよう",
@@ -3862,13 +3862,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 3,
-    "explain": "「お客様」 dibaca おきゃくさま (客 = きゃく dengan ゃ kecil, dan 様 = さま).",
-    "quickAnswer": "「お客様」 dibaca おきゃくさま (きゃ kecil + さま).",
+    "explain": "「お客様[きゃくさま]」 dibaca おきゃくさま (客[きゃく] = きゃく dengan ゃ kecil, dan 様[さま] = さま).",
+    "quickAnswer": "「お客様[きゃくさま]」 dibaca おきゃくさま (きゃ kecil + さま).",
     "optionExplains": [
-      "Salah: よう adalah on'yomi kanji 様 (seperti 様子), bukan akhiran panggilan さま.",
-      "Salah: 客 dibaca きゃく dengan ゃ kecil, bukan きやく.",
-      "Salah: 様 dalam お客様 dibaca さま (bukan さん).",
-      "Benar: お客様 dibaca おきゃくさま."
+      "Salah: よう adalah on'yomi kanji 様[さま] (seperti 様子[ようす]), bukan akhiran panggilan さま.",
+      "Salah: 客[きゃく] dibaca きゃく dengan ゃ kecil, bukan きやく.",
+      "Salah: 様[さま] dalam お客様[きゃくさま] dibaca さま (bukan さん).",
+      "Benar: お客様[きゃくさま] dibaca おきゃくさま."
     ]
   },
   {
@@ -3879,7 +3879,7 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 講 (講師) & 賞 (受賞)",
+    "badge": "Bab 49 · Kanji 講[こう] (講師[こうし]) & 賞[しょう] (受賞[じゅしょう])",
     "prompt": "「講師」と 「受賞」の 正[ただ]しい 読[よ]み 方[かた]の 組[く]み 合[あ]わせは どれですか。",
     "promptRomaji": "\"講師\" to \"受賞\" no tadashii yomikata no kumiawase wa dore desu ka.",
     "sub": "Perhatikan vokal panjang 「こう」 dan 「しょう」 pada kedua kosakata Bab 49.",
@@ -3902,13 +3902,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 0,
-    "explain": "「講師」 dibaca こうし (講 = こう, 師 = し) dan 「受賞」 dibaca じゅしょう (受 = じゅ pendek, 賞 = しょう panjang).",
-    "quickAnswer": "「講師」 = こうし; 「受賞」 = じゅしょう.",
+    "explain": "「講師[こうし]」 dibaca こうし (講[こう] = こう, 師[し] = し) dan 「受賞[じゅしょう]」 dibaca じゅしょう (受[う] = じゅ pendek, 賞[しょう] = しょう panjang).",
+    "quickAnswer": "「講師[こうし]」 = こうし; 「受賞[じゅしょう]」 = じゅしょう.",
     "optionExplains": [
-      "Benar: 講師 dibaca こうし (こう panjang) dan 受賞 dibaca じゅしょう (じゅ pendek, しょう panjang).",
-      "Salah: 講 bervokal panjang こう dan 賞 bervokal panjang しょう (bukan こ/じゅしょ).",
-      "Salah: 講 dibaca こう (bukan きょう) dan 受 dibaca じゅ dengan tenten (bukan しゅ).",
-      "Salah: 師 dibaca し tanpa tenten (bukan じ) dan 受 bervokal pendek じゅ (bukan じゅう)."
+      "Benar: 講師[こうし] dibaca こうし (こう panjang) dan 受賞[じゅしょう] dibaca じゅしょう (じゅ pendek, しょう panjang).",
+      "Salah: 講[こう] bervokal panjang こう dan 賞[しょう] bervokal panjang しょう (bukan こ/じゅしょ).",
+      "Salah: 講[こう] dibaca こう (bukan きょう) dan 受[う] dibaca じゅ dengan tenten (bukan しゅ).",
+      "Salah: 師[し] dibaca し tanpa tenten (bukan じ) dan 受[う] bervokal pendek じゅ (bukan じゅう)."
     ]
   },
   {
@@ -3919,10 +3919,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 伝 (お伝えください)",
+    "badge": "Bab 49 · Kanji 伝[つた] (お伝[つた]えください)",
     "prompt": "「お伝えください」の 「伝え」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"お伝えください\" no \"伝え\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「伝」 (menyampaikan).",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「伝[つた]」 (menyampaikan).",
     "options": [
       {
         "jp": "てつだ",
@@ -3942,13 +3942,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 1,
-    "explain": "「伝え」 dari kata kerja 伝[つた]えます dibaca つたえ (kun'yomi 伝 = つた; sedangkan on'yomi-nya デン seperti pada 伝言[でんごん]).",
-    "quickAnswer": "「伝え」 (dari 伝えます) dibaca つたえ (kun'yomi 伝 = つた).",
+    "explain": "「伝[つた]え」 dari kata kerja 伝[つた]えます dibaca つたえ (kun'yomi 伝[つた] = つた; sedangkan on'yomi-nya デン seperti pada 伝言[でんごん]).",
+    "quickAnswer": "「伝[つた]え」 (dari 伝[つた]えます) dibaca つたえ (kun'yomi 伝[つた] = つた).",
     "optionExplains": [
-      "Salah: てつだ adalah bacaan dari 手伝います ('membantu'), beda kanji.",
-      "Benar: 伝え dalam お伝えください dibaca つたえ ('menyampaikan').",
-      "Salah: でん adalah on'yomi kanji 伝 (seperti 伝言), bukan kata kerja 伝えます.",
-      "Salah: つかえ adalah bacaan untuk 仕えます atau 使えます."
+      "Salah: てつだ adalah bacaan dari 手伝[てつだ]います ('membantu'), beda kanji.",
+      "Benar: 伝[つた]え dalam お伝[つた]えください dibaca つたえ ('menyampaikan').",
+      "Salah: でん adalah on'yomi kanji 伝[つた] (seperti 伝言[でんごん]), bukan kata kerja 伝[つた]えます.",
+      "Salah: つかえ adalah bacaan untuk 仕[し]えます atau 使[つか]えます."
     ]
   },
   {
@@ -3959,10 +3959,10 @@ window.MNN_N4_BANK[49] = [
       1,
       2
     ],
-    "badge": "Bab 49 · Kanji 伝 & Jebakan N4 尊敬語",
+    "badge": "Bab 49 · Kanji 伝[つた] & Jebakan N4 尊敬語[そんけいご]",
     "prompt": "Jebakan JLPT N4: 「伝」を 「つた」と 読[よ]み、尊敬語[そんけいご]の 文法[ぶんぽう]も 正[ただ]しい 文[ぶん]は どれですか。",
     "promptRomaji": "Jebakan JLPT N4: \"伝\" o \"tsuta\" to yomi, sonkeigo no bunpou mo tadashii bun wa dore desu ka.",
-    "sub": "Gabungan ujian kanji 「伝」 dan aturan pantangan 尊敬語 Bab 49.",
+    "sub": "Gabungan ujian kanji 「伝[つた]」 dan aturan pantangan 尊敬語[そんけいご] Bab 49.",
     "options": [
       {
         "jp": "私[わたし]は 昨日[きのう] 先生[せんせい]に お 伝[つた]えに なりました。",
@@ -3982,13 +3982,13 @@ window.MNN_N4_BANK[49] = [
       }
     ],
     "answer": 2,
-    "explain": "Kalimat ke-3 benar: memakai 伝[つた] dengan pola 「よろしく お 伝[つた]え ください」 dan bentuk hormat pasif 「帰[かえ]られましたか」. Opsi 1 salah subjek (わたし), opsi 2 memakai ×お寝になり, opsi 4 memakai ×お見になり.",
-    "quickAnswer": "「よろしく お 伝え ください」 & 「帰られましたか」 benar; hindari 私+Sonkeigo / ×お寝に / ×お見に.",
+    "explain": "Kalimat ke-3 benar: memakai 伝[つた] dengan pola 「よろしく お 伝[つた]え ください」 dan bentuk hormat pasif 「帰[かえ]られましたか」. Opsi 1 salah subjek (わたし), opsi 2 memakai ×お寝[ね]になり, opsi 4 memakai ×お見[み]になり.",
+    "quickAnswer": "「よろしく お 伝[つた]え ください」 & 「帰[かえ]られましたか」 benar; hindari 私[わたし]+Sonkeigo / ×お寝[ね]に / ×お見[み]に.",
     "optionExplains": [
-      "Salah: Subjek 私は dilarang keras memakai Sonkeigo (お伝えになりました).",
-      "Salah: Kata kerja 1 suku kata 寝ます dilarang memakai ×お寝になりました (wajib お休みになりました).",
-      "Benar: 伝え dibaca つたえ dalam お伝えください, dan 帰られましたか adalah Sonkeigo pasif yang tepat untuk 先生.",
-      "Salah: Kata kerja 1 suku kata 見ます dilarang memakai ×お見になりました (wajib ご覧になりました)."
+      "Salah: Subjek 私[わたし]は dilarang keras memakai Sonkeigo (お伝[つた]えになりました).",
+      "Salah: Kata kerja 1 suku kata 寝[ね]ます dilarang memakai ×お寝[ね]になりました (wajib お休[やす]みになりました).",
+      "Benar: 伝[つた]え dibaca つたえ dalam お伝[つた]えください, dan 帰[かえ]られましたか adalah Sonkeigo pasif yang tepat untuk 先生[せんせい].",
+      "Salah: Kata kerja 1 suku kata 見[み]ます dilarang memakai ×お見[み]になりました (wajib ご覧[らん]になりました)."
     ]
   }
 ];

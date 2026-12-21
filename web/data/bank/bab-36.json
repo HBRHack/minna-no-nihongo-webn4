@@ -7,7 +7,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 届きます",
+    "badge": "Bab 36 · Kosakata 届[とど]きます",
     "prompt": "きのう インターネットで 注文[ちゅうもん]した 荷物[にもつ]が やっと ＿＿＿＿。",
     "promptRomaji": "Kinou intaanetto de chuumon shita nimotsu ga yatto ____.",
     "sub": "Pilih kata kerja intransitif Bab 36 yang berarti 'sampai / tiba (paket)'.",
@@ -47,7 +47,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 届きます (Partikel)",
+    "badge": "Bab 36 · Kosakata 届[とど]きます (Partikel)",
     "prompt": "ふるさとから おいしい りんご＿＿＿＿ 届[とど]きました。",
     "promptRomaji": "Furusato kara oishii ringo ____ todokimashita.",
     "sub": "Pilih partikel yang tepat untuk kata kerja intransitif 「届[とど]きます」.",
@@ -87,7 +87,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 出ます",
+    "badge": "Bab 36 · Kosakata 出[で]ます",
     "prompt": "来月[らいげつ]、学校[がっこう]の テニスの 試合[しあい]に ＿＿＿＿ つもりです。",
     "promptRomaji": "Raigetsu, gakkou no tenisu no shiai ni ____ tsumori desu.",
     "sub": "Pilih kata kerja Bab 36 yang berkolokasi dengan 「試合[しあい]に」 ('ikut serta dalam pertandingan').",
@@ -127,7 +127,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 打ちます",
+    "badge": "Bab 36 · Kosakata 打[う]ちます",
     "prompt": "レポートは 手[て]で 書[か]かないで、パソコンで ＿＿＿＿ ください。",
     "promptRomaji": "Repooto wa te de kakanaide, pasokon de ____ kudasai.",
     "sub": "Pilih kata kerja Bab 36 yang berarti 'mengetik'.",
@@ -167,7 +167,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 貯金します",
+    "badge": "Bab 36 · Kosakata 貯金[ちょきん]します",
     "prompt": "来年[らいねん] 日本[にほん]へ 旅行[りょこう]できるように、毎月[まいつき] ＿＿＿＿ います。",
     "promptRomaji": "Rainen Nihon e ryokou dekiru you ni, maitsuki ____ imasu.",
     "sub": "Pilih kata kerja Bab 36 yang berarti 'menabung uang'.",
@@ -207,7 +207,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 太ります",
+    "badge": "Bab 36 · Kosakata 太[ふと]ります",
     "prompt": "最近[さいきん]、甘[あま]い 物[もの]を よく 食[た]べているから、少[すこ]し ＿＿＿＿ しまいました。",
     "promptRomaji": "Saikin, amai mono o yoku tabete iru kara, sukoshi ____ shimaimashita.",
     "sub": "Pilih kata kerja Bab 36 yang berarti 'menjadi gemuk'.",
@@ -287,7 +287,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 済みます",
+    "badge": "Bab 36 · Kosakata 済[す]みます",
     "prompt": "きょうの 仕事[しごと]が 全部[ぜんぶ] ＿＿＿＿ ら、みんなと 食事[しょくじ]に 行[い]きます。",
     "promptRomaji": "Kyou no shigoto ga zenbu ____ ra, minna to shokuji ni ikimasu.",
     "sub": "Pilih kata kerja Bab 36 yang berarti 'selesai / beres (tanpa kendala)'.",
@@ -327,7 +327,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 過ぎます",
+    "badge": "Bab 36 · Kosakata 過[す]ぎます",
     "prompt": "もう 夜[よる]の 10時[じゅうじ]＿＿＿＿ 過[す]ぎましたから、そろそろ 帰[かえ]りましょう。",
     "promptRomaji": "Mou yoru no juuji ____ sugimashita kara, sorosoro kaerimashou.",
     "sub": "Pilih partikel yang tepat sebelum 「過[す]ぎます」 ('melewati jam 10').",
@@ -367,7 +367,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 慣れます",
+    "badge": "Bab 36 · Kosakata 慣[な]れます",
     "prompt": "日本[にほん]へ 来[き]て 半年[はんとし]に なって、やっと 日本[にほん]の 生活[せいかつ]に ＿＿＿＿。",
     "promptRomaji": "Nihon e kite hantoshi ni natte, yatto Nihon no seikatsu ni ____.",
     "sub": "Pilih kata kerja Bab 36 yang berarti 'terbiasa (dengan suatu lingkungan/kebiasaan)'.",
@@ -407,7 +407,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 硬い",
+    "badge": "Bab 36 · Kosakata 硬[かた]い",
     "prompt": "この パンは ３日[みっか] 前[まえ]に 買[か]ったので、石[いし]のように ＿＿＿＿ なって しまいました。",
     "promptRomaji": "Kono pan wa mikka mae ni katta node, ishi no you ni ____ natte shimaimashita.",
     "sub": "Pilih bentuk adverbia kata sifat-い Bab 36 yang berarti 'keras'.",
@@ -447,7 +447,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 軟らかい",
+    "badge": "Bab 36 · Kosakata 軟[やわ]らかい",
     "prompt": "この ケーキは 焼[や]いた ばかりですから、とても ＿＿＿＿ おいしいです。",
     "promptRomaji": "Kono keeki wa yaita bakari desu kara, totemo ____ oishii desu.",
     "sub": "Pilih kata sifat Bab 36 yang berarti 'lembut / empuk'.",
@@ -487,7 +487,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 電子～",
+    "badge": "Bab 36 · Kosakata 電子[でんし]～",
     "prompt": "漢字[かんじ]を 調[しら]べやすいように、軽[かる]い ＿＿＿＿ 辞書[じしょ]を 買[か]いました。",
     "promptRomaji": "Kanji o shirabeyasui you ni, karui ____ jisho o kaimashita.",
     "sub": "Pilih awalan Bab 36 yang berarti 'elektronik' untuk melengkapi 'kamus elektronik'.",
@@ -516,7 +516,7 @@
       "Benar: Awalan 電子[でんし]～ berarti elektronik, membentuk istilah baku 電子[でんし]辞書[じしょ] (kamus elektronik).",
       "Salah kolokasi: 携帯[けいたい]～ berarti portabel/genggam (umumnya 携帯[けいたい]電話[でんわ]), bukan kamus elektronik.",
       "Salah arti: 世紀[せいき] berarti abad, tidak membentuk istilah kamus elektronik.",
-      "Salah arti: 工場[こうじょう] berarti pabrik, tidak bisa digabung menjadi 「工場辞書」."
+      "Salah arti: 工場[こうじょう] berarti pabrik, tidak bisa digabung menjadi 「工場辞書[こうじょうじしょ]」."
     ]
   },
   {
@@ -527,7 +527,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 携帯～",
+    "badge": "Bab 36 · Kosakata 携帯[けいたい]～",
     "prompt": "どこへ でも 持[も]って 行[い]ける ＿＿＿＿ 電話[でんわ]は 本当[ほんとう]に 便利[べんり]ですね。",
     "promptRomaji": "Doko e demo motte ikeru ____ denwa wa hontou ni benri desu ne.",
     "sub": "Pilih awalan Bab 36 yang berarti 'portabel / genggam' untuk melengkapi 'ponsel'.",
@@ -551,7 +551,7 @@
     ],
     "answer": 1,
     "explain": "携帯[けいたい]～ berarti 'mudah dibawa / portabel', dan 携帯[けいたい]電話[でんわ] berarti telepon genggam (ponsel).",
-    "quickAnswer": "「携帯[けいたい]電話[でんわ]」 berarti telepon genggam/ponsel (携帯 = portabel).",
+    "quickAnswer": "「携帯[けいたい]電話[でんわ]」 berarti telepon genggam/ponsel (携帯[けいたい] = portabel).",
     "optionExplains": [
       "Salah kolokasi: 電子[でんし]～ dipakai untuk 電子[でんし]辞書[じしょ]/メール, bukan telepon genggam.",
       "Benar: 携帯[けいたい]～ berarti mudah dibawa (portabel) dan membentuk kata baku 携帯[けいたい]電話[でんわ] (ponsel).",
@@ -567,7 +567,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 工場",
+    "badge": "Bab 36 · Kosakata 工場[こうじょう]",
     "prompt": "兄[あに]は 自動車[じどうしゃ]を 作[つく]る ＿＿＿＿ で 働[はたら]いて います。",
     "promptRomaji": "Ani wa jidousha o tsukuru ____ de hataraite imasu.",
     "sub": "Pilih kata benda Bab 36 yang berarti 'pabrik'.",
@@ -607,7 +607,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 健康",
+    "badge": "Bab 36 · Kosakata 健康[けんこう]",
     "prompt": "祖母[そぼ]は ＿＿＿＿ のために、毎朝[まいあさ] 公園[こうえん]を 散歩[さんぽ]して います。",
     "promptRomaji": "Sobo wa ____ no tame ni, maiasa kouen o sanpo shite imasu.",
     "sub": "Pilih kata benda Bab 36 yang berarti 'kesehatan'.",
@@ -647,7 +647,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 剣道",
+    "badge": "Bab 36 · Kosakata 剣道[けんどう]",
     "prompt": "田中[たなか]さんは 毎週[まいしゅう] 土曜日[どようび]に 日本[にほん]の 武道[ぶどう]の ＿＿＿＿ を 習[なら]って います。",
     "promptRomaji": "Tanaka-san wa maishuu doyoubi ni Nihon no budou no ____ o naratte imasu.",
     "sub": "Pilih nama seni bela diri pedang bambu Jepang pada kosakata Bab 36.",
@@ -674,7 +674,7 @@
     "quickAnswer": "Seni bela diri pedang bambu Jepang pada kosakata Bab 36 adalah 「剣道[けんどう]」.",
     "optionExplains": [
       "Benar: 剣道[けんどう] adalah seni bela diri anggar bambu Jepang, sesuai keterangan 「日本[にほん]の 武道[ぶどう]」.",
-      "Salah arti: 水泳[すいえい] berarti olahraga berenang, bukan seni bela diri tradisional Jepang (武道).",
+      "Salah arti: 水泳[すいえい] berarti olahraga berenang, bukan seni bela diri tradisional Jepang (武道[ぶどう]).",
       "Salah arti: 工場[こうじょう] berarti pabrik, bukan nama cabang bela diri.",
       "Salah arti: 貯金[ちょきん] berarti menabung uang, bukan nama seni bela diri."
     ]
@@ -687,7 +687,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 毎週・毎月・毎年",
+    "badge": "Bab 36 · Kosakata 毎週[まいしゅう]・毎月[まいつき]・毎年[まいとし]",
     "prompt": "わたしたちの 会社[かいしゃ]では、＿＿＿＿ １日[ついたち]に 全体[ぜんたい]の 会議[かいぎ]が あります。",
     "promptRomaji": "Watashitachi no kaisha dewa, ____ tsuitachi ni zentai no kaigi ga arimasu.",
     "sub": "Pilih kata keterangan waktu Bab 36 yang berarti 'setiap bulan'.",
@@ -715,7 +715,7 @@
     "optionExplains": [
       "Salah frekuensi: 毎週[まいしゅう] berarti setiap minggu, tidak cocok dengan penanda tanggal bulanan 「１日[ついたち]」.",
       "Benar: 毎月[まいつき] berarti setiap bulan, tepat dipasangkan dengan tanggal 「１日[ついたち]に」 (setiap tanggal 1).",
-      "Salah frekuensi: 毎年[まいとし] berarti setiap tahun; rapat bulanan tiap tanggal 1 memakai 毎月[まいつき], bukan 毎年.",
+      "Salah frekuensi: 毎年[まいとし] berarti setiap tahun; rapat bulanan tiap tanggal 1 memakai 毎月[まいつき], bukan 毎年[まいとし].",
       "Salah frekuensi: 毎日[まいにち] berarti setiap hari, tidak bisa dipasangkan dengan tanggal spesifik １日[ついたち]."
     ]
   },
@@ -727,7 +727,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 毎年",
+    "badge": "Bab 36 · Kosakata 毎年[まいとし]",
     "prompt": "家族[かぞく]と ＿＿＿＿ お 正月[しょうがつ]に 京都[きょうと]へ 行[い]くように して います。",
     "promptRomaji": "Kazoku to ____ oshougatsu ni Kyouto e iku you ni shite imasu.",
     "sub": "Pilih kata keterangan waktu Bab 36 yang berarti 'setiap tahun'.",
@@ -793,7 +793,7 @@
     "explain": "やっと berarti 'akhirnya' dengan nuansa hasil yang dicapai setelah berjuang atau menunggu cukup lama.",
     "quickAnswer": "「やっと」 berarti akhirnya setelah berusaha/menunggu lama (3 tahun latihan).",
     "optionExplains": [
-      "Salah fungsi: まだ berarti masih/belum (biasanya diikuti ～ていません), tidak cocok dengan 「読めるようになりました」.",
+      "Salah fungsi: まだ berarti masih/belum (biasanya diikuti ～ていません), tidak cocok dengan 「読[よ]めるようになりました」.",
       "Salah fungsi: ぜんぜん hanya dipakai dalam kalimat negatif (tidak sama sekali), sedangkan ini kalimat positif.",
       "Salah arti: 絶対[ぜったい]に berarti pasti/mutlak, bukan 'akhirnya berhasil setelah usaha panjang'.",
       "Benar: やっと berarti 'akhirnya' dengan nuansa hasil yang diraih setelah kerja keras 3 tahun."
@@ -835,7 +835,7 @@
     "optionExplains": [
       "Benar: かなり berarti cukup/lumayan tinggi tingkatannya dan berpasangan dengan predikat positif 寒[さむ]いです.",
       "Salah fungsi: やっと berarti akhirnya (setelah penantian/usaha), tidak menerangkan derajat dinginnya musim dingin.",
-      "Salah fungsi: あまり hanya dipakai bersama bentuk negatif (あまり 寒くない = tidak begitu dingin).",
+      "Salah fungsi: あまり hanya dipakai bersama bentuk negatif (あまり 寒[さむ]くない = tidak begitu dingin).",
       "Salah arti: 少[すこ]しずつ berarti sedikit demi sedikit, menerangkan proses bertahap, bukan tingkat kedinginan."
     ]
   },
@@ -847,7 +847,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 必ず",
+    "badge": "Bab 36 · Kosakata 必[かなら]ず",
     "prompt": "うちへ 帰[かえ]ったら、＿＿＿＿ 手[て]を 洗[あら]うように して います。",
     "promptRomaji": "Uchi e kaettara, ____ te o arau you ni shite imasu.",
     "sub": "Pilih adverbia Bab 36 yang berarti 'pasti / selalu tanpa kecuali'.",
@@ -887,7 +887,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 絶対に",
+    "badge": "Bab 36 · Kosakata 絶対[ぜったい]に",
     "prompt": "あしたは 大切[たいせつ]な 試験[しけん]が ありますから、＿＿＿＿ 遅刻[ちこく]しないように して ください。",
     "promptRomaji": "Ashita wa taisetsu na shiken ga arimasu kara, ____ chikoku shinai you ni shite kudasai.",
     "sub": "Pilih adverbia Bab 36 yang menekankan keharusan mutlak dalam kalimat negatif ('sama sekali jangan').",
@@ -927,7 +927,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 上手に",
+    "badge": "Bab 36 · Kosakata 上手[じょうず]に",
     "prompt": "妹[いもうと]は 毎日[まいにち] ピアノを 練習[れんしゅう]して、＿＿＿＿ 弾[ひ]けるように なりました。",
     "promptRomaji": "Imouto wa mainichi piano o renshuu shite, ____ hikeru you ni narimashita.",
     "sub": "Pilih keterangan cara Bab 36 yang berarti 'dengan pandai / terampil'.",
@@ -1074,7 +1074,7 @@
     "quickAnswer": "「５つずつ」 memakai akhiran ～ずつ untuk menyatakan jumlah bertahap (5 buah per hari).",
     "optionExplains": [
       "Salah nuansa: だけ berarti 'hanya 5 buah', tidak bermakna rutinitas bertahap 5 demi 5 setiap hari.",
-      "Salah bentuk: しか harus diikuti kalimat negatif (～しか 覚えません), sedangkan di sini kalimat positif.",
+      "Salah bentuk: しか harus diikuti kalimat negatif (～しか 覚[さ]えません), sedangkan di sini kalimat positif.",
       "Benar: ～ずつ menempel pada bilangan untuk menyatakan jumlah merata/bertahap ('lima per hari').",
       "Salah arti: ほど berarti 'kira-kira/sekitar', tidak menyatakan pembagian jumlah rutin per hari."
     ]
@@ -1127,7 +1127,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata お客様",
+    "badge": "Bab 36 · Kosakata お客様[きゃくさま]",
     "prompt": "デパートの 店員[てんいん]は 「＿＿＿＿、いらっしゃいませ」と 挨拶[あいさつ]します。",
     "promptRomaji": "Depaato no ten'in wa \"____, irasshaimase\" to aisatsu shimasu.",
     "sub": "Pilih sapaan sangat sopan untuk 'tamu / pelanggan' di Bab 36.",
@@ -1167,7 +1167,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 特別な",
+    "badge": "Bab 36 · Kosakata 特別[とくべつ]な",
     "prompt": "母[はは]の 誕生日[たんじょうび]なので、レストランで ＿＿＿＿ 料理[りょうり]を 注文[ちゅうもん]しました。",
     "promptRomaji": "Haha no tanjoubi na node, resutoran de ____ ryouri o chuumon shimashita.",
     "sub": "Pilih kata sifat-な Bab 36 yang berarti 'khusus / istimewa' dengan sambungan yang tepat.",
@@ -1207,7 +1207,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 水泳",
+    "badge": "Bab 36 · Kosakata 水泳[すいえい]",
     "prompt": "夏[なつ]は 暑[あつ]いので、プールで ＿＿＿＿ を するのが 一番[いちばん] 気持[きも]ちが いいです。",
     "promptRomaji": "Natsu wa atsui node, puuru de ____ o suru no ga ichiban kimochi ga ii desu.",
     "sub": "Pilih kata benda Bab 36 yang berarti 'olahraga renang'.",
@@ -1247,7 +1247,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 違い",
+    "badge": "Bab 36 · Kosakata 違[ちが]い",
     "prompt": "日本語[にほんご]の 「ように」と 「ために」の ＿＿＿＿ が わかるように なりましたか。",
     "promptRomaji": "Nihongo no \"you ni\" to \"tame ni\" no ____ ga wakaru you ni narimashita ka.",
     "sub": "Pilih kata benda Bab 36 yang berarti 'perbedaan'.",
@@ -1326,7 +1326,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 気持ち・乗り物",
+    "badge": "Bab 36 · Kosakata 気持[きも]ち・乗[の]り物[もの]",
     "prompt": "電車[でんしゃ]や バスなどの ＿＿＿＿ に 乗[の]ると、ときどき 気持[きも]ちが 悪[わる]く なります。",
     "promptRomaji": "Densha ya basu nado no ____ ni noru to, tokidoki kimochi ga waruku narimasu.",
     "sub": "Pilih kata benda Bab 36 yang berarti 'kendaraan / alat transportasi'.",
@@ -1366,7 +1366,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kosakata 世紀",
+    "badge": "Bab 36 · Kosakata 世紀[せいき]",
     "prompt": "21＿＿＿＿ に なって、パソコンや 携帯電話[けいたいでんわ]が とても 便利[べんり]に なりました。",
     "promptRomaji": "Nijuu-ichi ____ ni natte, pasokon ya keitai denwa ga totemo benri ni narimashita.",
     "sub": "Pilih kata bilangan/satuan waktu Bab 36 yang berarti 'abad'.",
@@ -1390,11 +1390,11 @@
     ],
     "answer": 2,
     "explain": "世紀[せいき] berarti 'abad' (21世紀[にじゅういっせいき] = abad ke-21).",
-    "quickAnswer": "「21世紀[せいき]」 berarti abad ke-21 (世紀 = abad).",
+    "quickAnswer": "「21世紀[せいき]」 berarti abad ke-21 (世紀[せいき] = abad).",
     "optionExplains": [
       "Salah arti: 習慣[しゅうかん] berarti kebiasaan, tidak bisa menempel pada angka 21 untuk penanda zaman.",
       "Salah arti: 違[ちが]い berarti perbedaan, bukan satuan waktu sejarah.",
-      "Benar: 世紀[せいき] adalah kata satuan waktu yang berarti 'abad' (21世紀 = abad ke-21).",
+      "Benar: 世紀[せいき] adalah kata satuan waktu yang berarti 'abad' (21世紀[せいき] = abad ke-21).",
       "Salah arti: 健康[けんこう] berarti kesehatan, bukan satuan penghitung abad."
     ]
   },
@@ -1409,7 +1409,7 @@
     "badge": "Bab 36 · Tujuan ～ように (Potensial)",
     "prompt": "早[はや]く 泳[およ]＿＿＿＿ ように、毎日[まいにち] プールで 練習[れんしゅう]して います。",
     "promptRomaji": "Hayaku oyo____ you ni, mainichi puuru de renshuu shite imasu.",
-    "sub": "Lengkapi pola tujuan 「V-辞書形 + ように」 memakai bentuk potensial dari 「泳[およ]ぎます」.",
+    "sub": "Lengkapi pola tujuan 「V-辞書形[じしょけい] + ように」 memakai bentuk potensial dari 「泳[およ]ぎます」.",
     "options": [
       {
         "jp": "ぐ",
@@ -1474,7 +1474,7 @@
     "optionExplains": [
       "Benar: Golongan I akhiran -みます berubah menjadi -める → 読[よ]めるように ('agar bisa membaca koran').",
       "Salah makna: 読[よ]む adalah bentuk kamus aktif biasa, tidak cocok dengan partikel が di 「新聞[しんぶん]が」.",
-      "Salah konjugasi: 「読[よ]みれる」 adalah bentuk ら抜き yang tidak baku; potensial Gol. I langsung 読[よ]める.",
+      "Salah konjugasi: 「読[よ]みれる」 adalah bentuk ら抜[ぬ]き yang tidak baku; potensial Gol. I langsung 読[よ]める.",
       "Salah bentuk: 読[よ]んだ adalah bentuk lampau, bukan tujuan kemampuan di depan ように."
     ]
   },
@@ -1509,7 +1509,7 @@
       }
     ],
     "answer": 1,
-    "explain": "Untuk tujuan 'agar tidak terjadi sesuatu', gunakan V-ない形 + ように → 忘[わす]れないように.",
+    "explain": "Untuk tujuan 'agar tidak terjadi sesuatu', gunakan V-ない形[けい] + ように → 忘[わす]れないように.",
     "quickAnswer": "Tujuan 'agar tidak lupa' memakai bentuk ない + ように → 「忘[わす]れないように」.",
     "optionExplains": [
       "Salah makna: 忘[わす]れる berarti 'lupa', bertolak belakang dengan maksud mencatat di buku agenda.",
@@ -1913,7 +1913,7 @@
     "quickAnswer": "Potensial 「楽[たの]しみます」 (Gol. I -m) adalah 「楽[たの]しめる」 + ように (agar bisa menikmati).",
     "optionExplains": [
       "Salah makna: 楽[たの]しむ adalah aksi biasa, padahal konteksnya kemampuan menikmati anime tanpa takarir (アニメが).",
-      "Salah konjugasi: Golongan I tidak memakai akhiran ～れる (bentuk ら抜き), melainkan ubah bunyi -mi ke -me + ru.",
+      "Salah konjugasi: Golongan I tidak memakai akhiran ～れる (bentuk ら抜[ぬ]き), melainkan ubah bunyi -mi ke -me + ru.",
       "Salah bentuk: 楽[たの]しま adalah pangkal bentuk ない, tidak bisa berdiri sendiri sebelum ように.",
       "Benar: Golongan I akhiran -みます berubah menjadi -める → 楽[たの]しめるように ('agar bisa menikmati')."
     ]
@@ -1949,7 +1949,7 @@
       }
     ],
     "answer": 0,
-    "explain": "V-辞書形 (potensial/non-kemauan) + ように なりました menyatakan perubahan kemampuan dari tidak bisa menjadi bisa.",
+    "explain": "V-辞書形[じしょけい] (potensial/non-kemauan) + ように なりました menyatakan perubahan kemampuan dari tidak bisa menjadi bisa.",
     "quickAnswer": "Perubahan kemampuan ('mulai bisa berbicara') memakai pola 「V-potensial + ように なりました」.",
     "optionExplains": [
       "Benar: Pola ～ように なりました menyatakan perubahan keadaan/kemampuan dari belum bisa menjadi bisa.",
@@ -2246,7 +2246,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Perubahan ～ようになります (来る)",
+    "badge": "Bab 36 · Perubahan ～ようになります (来[く]る)",
     "prompt": "新[あたら]しい 店[みせ]が オープンしてから、お 客[きゃく]さんが たくさん ＿＿＿＿ ように なりました。",
     "promptRomaji": "Atarashii mise ga oopun shite kara, okyakusan ga takusan ____ you ni narimashita.",
     "sub": "Pilih bentuk kamus 「来[き]ます」 untuk menyatakan keadaan pelanggan mulai banyak datang.",
@@ -2286,7 +2286,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Perubahan ～ようになります (慣れる)",
+    "badge": "Bab 36 · Perubahan ～ようになります (慣[な]れる)",
     "prompt": "日本[にほん]の 食[しょく]生活[せいかつ]に 慣[な]れて、納豆[なっとう]も ＿＿＿＿ ように なりました。",
     "promptRomaji": "Nihon no shokuseikatsu ni narete, nattou mo ____ you ni narimashita.",
     "sub": "Pilih bentuk potensial dari 「食[た]べます」 untuk 'akhirnya bisa makan natto'.",
@@ -2429,8 +2429,8 @@
       }
     ],
     "answer": 0,
-    "explain": "V-辞書形 + ように して います menyatakan usaha sadar yang rutin dilakukan untuk menjaga suatu kebiasaan baik.",
-    "quickAnswer": "Usaha sadar menjaga kebiasaan rutin setiap hari memakai pola 「V-辞書形 + ように して います」.",
+    "explain": "V-辞書形[じしょけい] + ように して います menyatakan usaha sadar yang rutin dilakukan untuk menjaga suatu kebiasaan baik.",
+    "quickAnswer": "Usaha sadar menjaga kebiasaan rutin setiap hari memakai pola 「V-辞書形[じしょけい] + ように して います」.",
     "optionExplains": [
       "Benar: ～ように して います menyatakan upaya rutin yang sadar dilakukan (berolahraga 30 menit tiap hari).",
       "Salah pola: ことに して います menyatakan aturan/keputusan pribadi yang ditetapkan, bukan pola target Bab 36 ini.",
@@ -2469,7 +2469,7 @@
       }
     ],
     "answer": 1,
-    "explain": "V-ない形 + ように して います menyatakan kebiasaan rutin untuk menghindari suatu perbuatan (tidak makan malam-malam).",
+    "explain": "V-ない形[けい] + ように して います menyatakan kebiasaan rutin untuk menghindari suatu perbuatan (tidak makan malam-malam).",
     "quickAnswer": "Kebiasaan rutin menghindari sesuatu memakai pola 「V-ない + ように して います」.",
     "optionExplains": [
       "Salah pola: ために menyatakan tujuan/alasan, tidak membentuk ungkapan usaha kebiasaan bersama して います.",
@@ -2590,7 +2590,7 @@
     ],
     "answer": 0,
     "explain": "貯金[ちょきん]します menjadi bentuk kamus 貯金[ちょきん]する + ように して います.",
-    "quickAnswer": "Kebiasaan rutin menabung setiap gajian memakai V-辞書形 + ように して います → 「するように」.",
+    "quickAnswer": "Kebiasaan rutin menabung setiap gajian memakai V-辞書形[じしょけい] + ように して います → 「するように」.",
     "optionExplains": [
       "Benar: Bentuk kamus 貯金[ちょきん]する + ように して います menyatakan kebiasaan baik yang rutin diusahakan.",
       "Salah bentuk: Bentuk lampau した tidak dipakai sebelum ように して います untuk kebiasaan berulang.",
@@ -2709,8 +2709,8 @@
       }
     ],
     "answer": 3,
-    "explain": "V-辞書形 + ように して ください digunakan dokter/guru untuk menganjurkan kebiasaan rutin: 飲[の]むように して ください.",
-    "quickAnswer": "Instruksi rutin minum obat memakai V-辞書形 + ように して ください → 「飲[の]む」.",
+    "explain": "V-辞書形[じしょけい] + ように して ください digunakan dokter/guru untuk menganjurkan kebiasaan rutin: 飲[の]むように して ください.",
+    "quickAnswer": "Instruksi rutin minum obat memakai V-辞書形[じしょけい] + ように して ください → 「飲[の]む」.",
     "optionExplains": [
       "Salah bentuk: 飲[の]み adalah stem-ます, tidak boleh langsung ditempelkan ke ように.",
       "Salah bentuk: 飲[の]んで adalah bentuk-て, tidak bisa diikuti oleh ように して ください.",
@@ -2870,7 +2870,7 @@
     ],
     "answer": 3,
     "explain": "Anjuran agar rutin menghubungi perusahaan memakai kata kerja aksi bentuk kamus: 連絡[れんらく]するように して ください.",
-    "quickAnswer": "Aturan agar selalu menghubungi kantor memakai V-辞書形 + ように して ください → 「連絡[れんらく]する」.",
+    "quickAnswer": "Aturan agar selalu menghubungi kantor memakai V-辞書形[じしょけい] + ように して ください → 「連絡[れんらく]する」.",
     "optionExplains": [
       "Salah bentuk: Bentuk lampau 連絡[れんらく]した tidak bisa dipakai sebelum ように して ください.",
       "Salah makna: 連絡[れんらく]できる adalah bentuk potensial ('bisa menghubungi'), padahal anjuran kebiasaan memakai kata kerja aksi.",
@@ -2953,7 +2953,7 @@
     "quickAnswer": "Kata kerja kemauan subjek sendiri (働[はたら]く, non-potensial) memakai 「ために」, bukan ように.",
     "optionExplains": [
       "Salah pola: Karena 働[はたら]く adalah kata kerja kemauan subjek yang sama dan bukan potensial, tujuan tidak memakai ように.",
-      "Benar: V-辞書形 (aksi kemauan dengan subjek sama) + ために menyatakan tujuan langsung ('demi bekerja di Jepang').",
+      "Benar: V-辞書形[じしょけい] (aksi kemauan dengan subjek sama) + ために menyatakan tujuan langsung ('demi bekerja di Jepang').",
       "Salah pola: ことに tidak menyatakan tujuan; biasanya dipakai dalam ことにします/ことになります.",
       "Salah pola: ほどに berarti 'sampai batas/sejauh...', bukan penghubung tujuan."
     ]
@@ -3005,7 +3005,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "カリナ：「鈴木[すずき]さん、お 元気[げんき]ですね。毎週[まいしゅう] ＿＿＿＿ を しているんですか。」",
     "promptRomaji": "Karina: \"Suzuki-san, o-genki desu ne. Maishuu ____ o shite iru n desu ka.\"",
     "sub": "Lengkapi pertanyaan pembuka Karina tentang olahraga rutin Pak Suzuki di Kaiwa Bab 36.",
@@ -3044,7 +3044,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "鈴木[すずき]：「ええ。健康[けんこう]のために、できるだけ 体[からだ]を ＿＿＿＿ ように しているんです。」",
     "promptRomaji": "Suzuki: \"Ee. Kenkou no tame ni, dekiru dake karada o ____ you ni shite iru n desu.\"",
     "sub": "Lengkapi penjelasan Pak Suzuki tentang usahanya menjaga kebugaran tubuh.",
@@ -3083,7 +3083,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "カリナ：「すごいですね。泳[およ]げる＿＿＿＿、どのぐらい かかりましたか。」",
     "promptRomaji": "Karina: \"Sugoi desu ne. Oyogeru ____, dono gurai kakarimashita ka.\"",
     "sub": "Lengkapi pertanyaan Karina tentang berapa lama waktu yang dibutuhkan sampai bisa berenang.",
@@ -3122,7 +3122,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "会話[かいわ]の 中[なか]で、鈴木[すずき]さんは どのぐらい 続[つづ]けて 少[すこ]し 泳[およ]げるように なりましたか。",
     "promptRomaji": "Kaiwa no naka de, Suzuki-san wa dono gurai tsuzukete sukoshi oyogeru you ni narimashita ka.",
     "sub": "Ingat durasi latihan berenang Pak Suzuki di Kaiwa Bab 36.",
@@ -3161,7 +3161,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "カリナ：「お 食事[しょくじ]でも 気[き]を つけていることが ありますか。」に 対[たい]して、鈴木[すずき]さんは 何[なに]を しないように していると 言[い]いましたか。",
     "promptRomaji": "Karina no \"O-shokuji demo ki o tsukete iru koto ga arimasu ka\" ni taishite, Suzuki-san wa nani o shinai you ni shite iru to iimashita ka.",
     "sub": "Pilih kebiasaan makan malam Pak Suzuki dalam Kaiwa Bab 36.",
@@ -3200,7 +3200,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "鈴木[すずき]さんが 夜[よる]に あまり 甘[あま]い 物[もの]を 食[た]べない 理由[りゆう]は 何[なん]ですか。",
     "promptRomaji": "Suzuki-san ga yoru ni amari amai mono o tabenai riyuu wa nan desu ka.",
     "sub": "Pahami tujuan di balik kebiasaan makan Pak Suzuki.",
@@ -3239,7 +3239,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "鈴木[すずき]：「毎日[まいにち] ＿＿＿＿ と 体[からだ]を 使[つか]うように しています。」",
     "promptRomaji": "Suzuki: \"Mainichi ____ to karada o tsukau you ni shite imasu.\"",
     "sub": "Lengkapi judul sekaligus kutipan utama Kaiwa Bab 36.",
@@ -3278,7 +3278,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "鈴木[すずき]：「新[あたら]しいことに ＿＿＿＿ と、気持[きも]ちも 若[わか]く なりますよ。」",
     "promptRomaji": "Suzuki: \"Atarashii koto ni ____ to, kimochi mo wakaku narimasu yo.\"",
     "sub": "Lengkapi nasihat penutup Pak Suzuki memakai kata kerja Edisi 2 Bab 36.",
@@ -3317,7 +3317,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "鈴木[すずき]さんに よると、新[あたら]しいことに チャレンジすると、どう なりますか。",
     "promptRomaji": "Suzuki-san ni yoru to, atarashii koto ni charenji suru to, dou narimasu ka.",
     "sub": "Pilih dampak positif menantang hal baru menurut Kaiwa Bab 36.",
@@ -3356,7 +3356,7 @@
     "ed": [
       2
     ],
-    "badge": "Bab 36 · Kaiwa 頭と 体を 使うように しています",
+    "badge": "Bab 36 · Kaiwa 頭[あたま]と 体[からだ]を 使[つか]うように しています",
     "prompt": "最初[さいしょ]、鈴木[すずき]さんは 水泳[すいえい]が 上手[じょうず]でしたか。",
     "promptRomaji": "Saisho, Suzuki-san wa suiei ga jouzu deshita ka.",
     "sub": "Simpulkan kondisi awal Pak Suzuki saat mulai berenang berdasarkan Kaiwa Bab 36.",
@@ -3396,7 +3396,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 届きます",
+    "badge": "Bab 36 · Kanji 届[とど]きます",
     "prompt": "「届きます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"届きます\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja intransitif Bab 36 ('sampai / tiba').",
@@ -3419,13 +3419,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「届きます」 dibaca とどきます (sampai/tiba, seperti 「荷物[にもつ]が とどきます」).",
-    "quickAnswer": "Kanji 「届きます」 (sampai/tiba) dibaca 「とどきます」.",
+    "explain": "「届[とど]きます」 dibaca とどきます (sampai/tiba, seperti 「荷物[にもつ]が とどきます」).",
+    "quickAnswer": "Kanji 「届[とど]きます」 (sampai/tiba) dibaca 「とどきます」.",
     "optionExplains": [
-      "Salah bacaan: ときます adalah bacaan kata lain (mis. 解[と]きます 'memecahkan soal'), bukan 届きます.",
-      "Benar: 「届きます」 dibaca とどきます dan berarti sampai/tiba untuk barang atau pesan.",
-      "Salah bacaan: うごきます adalah bacaan untuk 動[うご]きます (bergerak), bukan 届きます.",
-      "Salah bacaan: つづきます adalah bacaan untuk 続[つづ]きます (berlanjut), bukan 届きます."
+      "Salah bacaan: ときます adalah bacaan kata lain (mis. 解[と]きます 'memecahkan soal'), bukan 届[とど]きます.",
+      "Benar: 「届[とど]きます」 dibaca とどきます dan berarti sampai/tiba untuk barang atau pesan.",
+      "Salah bacaan: うごきます adalah bacaan untuk 動[うご]きます (bergerak), bukan 届[とど]きます.",
+      "Salah bacaan: つづきます adalah bacaan untuk 続[つづ]きます (berlanjut), bukan 届[とど]きます."
     ]
   },
   {
@@ -3436,7 +3436,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 貯金",
+    "badge": "Bab 36 · Kanji 貯金[ちょきん]",
     "prompt": "「貯金」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"貯金\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan panjang-pendek vokal untuk kosakata Bab 36 ('tabungan uang').",
@@ -3459,13 +3459,13 @@
       }
     ],
     "answer": 2,
-    "explain": "「貯金」 dibaca ちょきん (ちょ pendek, きん tanpa tenten).",
-    "quickAnswer": "「貯金」 dibaca 「ちょきん」 (vokal ちょ pendek, きん tanpa tenten).",
+    "explain": "「貯金[ちょきん]」 dibaca ちょきん (ちょ pendek, きん tanpa tenten).",
+    "quickAnswer": "「貯金[ちょきん]」 dibaca 「ちょきん」 (vokal ちょ pendek, きん tanpa tenten).",
     "optionExplains": [
       "Salah panjang vokal: ちょうきん terlalu panjang pada suku kata pertama (seharusnya ちょ pendek).",
-      "Salah konsonan: Kanji 貯 dibaca ちょ, bukan しょ (しょきん salah).",
-      "Benar: 「貯金」 dibaca ちょきん (貯 = ちょ, 金 = きん) dan berarti tabungan.",
-      "Salah dakuten: 金 pada 貯金 dibaca きん tanpa tenten, bukan ぎん."
+      "Salah konsonan: Kanji 貯[た] dibaca ちょ, bukan しょ (しょきん salah).",
+      "Benar: 「貯金[ちょきん]」 dibaca ちょきん (貯[た] = ちょ, 金[かね] = きん) dan berarti tabungan.",
+      "Salah dakuten: 金[かね] pada 貯金[ちょきん] dibaca きん tanpa tenten, bukan ぎん."
     ]
   },
   {
@@ -3476,7 +3476,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 太ります",
+    "badge": "Bab 36 · Kanji 太[ふと]ります",
     "prompt": "「太ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"太ります\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 36 ('menjadi gemuk').",
@@ -3499,13 +3499,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「太ります」 dibaca ふとります (kun'yomi dari 太 adalah ふと-る / ふと-い).",
-    "quickAnswer": "Kanji 「太ります」 (menjadi gemuk) dibaca 「ふとります」.",
+    "explain": "「太[ふと]ります」 dibaca ふとります (kun'yomi dari 太[ふと] adalah ふと-る / ふと-い).",
+    "quickAnswer": "Kanji 「太[ふと]ります」 (menjadi gemuk) dibaca 「ふとります」.",
     "optionExplains": [
-      "Salah bacaan: たります berasal dari 足[た]ります (cukup), bukan 太ります.",
-      "Salah bacaan: だいります bukan kata kerja yang tepat; おお/タイ tidak dibaca だい pada 太ります.",
-      "Salah bacaan: とおります berasal dari 通[とお]ります (melewati), bukan 太ります.",
-      "Benar: Kun'yomi 太 dalam 「太ります」 adalah ふと, sehingga dibaca ふとります."
+      "Salah bacaan: たります berasal dari 足[た]ります (cukup), bukan 太[ふと]ります.",
+      "Salah bacaan: だいります bukan kata kerja yang tepat; おお/タイ tidak dibaca だい pada 太[ふと]ります.",
+      "Salah bacaan: とおります berasal dari 通[とお]ります (melewati), bukan 太[ふと]ります.",
+      "Benar: Kun'yomi 太[ふと] dalam 「太[ふと]ります」 adalah ふと, sehingga dibaca ふとります."
     ]
   },
   {
@@ -3516,7 +3516,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 慣れます",
+    "badge": "Bab 36 · Kanji 慣[な]れます",
     "prompt": "「慣れます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"慣れます\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk kata kerja Bab 36 ('terbiasa').",
@@ -3539,13 +3539,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「慣れます」 dibaca なれます (kun'yomi dari 慣 adalah な-れる; on'yomi-nya adalah カン).",
-    "quickAnswer": "Kanji 「慣れます」 (terbiasa) dibaca 「なれます」.",
+    "explain": "「慣[な]れます」 dibaca なれます (kun'yomi dari 慣[な] adalah な-れる; on'yomi-nya adalah カン).",
+    "quickAnswer": "Kanji 「慣[な]れます」 (terbiasa) dibaca 「なれます」.",
     "optionExplains": [
-      "Benar: Kun'yomi 慣 adalah な, sehingga 「慣れます」 dibaca なれます ('terbiasa').",
-      "Salah bacaan: カン adalah on'yomi dari 慣 (mis. 習慣[しゅうかん]), tidak dipakai pada kata kerja 慣れます.",
-      "Salah bacaan: わすれます adalah bacaan dari 忘[わす]れます (lupa), bukan 慣れます.",
-      "Salah bacaan: ぬれます adalah bacaan dari 濡[ぬ]れます (basah), bukan 慣れます."
+      "Benar: Kun'yomi 慣[な] adalah な, sehingga 「慣[な]れます」 dibaca なれます ('terbiasa').",
+      "Salah bacaan: カン adalah on'yomi dari 慣[な] (mis. 習慣[しゅうかん]), tidak dipakai pada kata kerja 慣[な]れます.",
+      "Salah bacaan: わすれます adalah bacaan dari 忘[わす]れます (lupa), bukan 慣[な]れます.",
+      "Salah bacaan: ぬれます adalah bacaan dari 濡[ぬ]れます (basah), bukan 慣[な]れます."
     ]
   },
   {
@@ -3556,7 +3556,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 硬い",
+    "badge": "Bab 36 · Kanji 硬[かた]い",
     "prompt": "「硬い」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"硬い\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana untuk kata sifat-い Bab 36 ('keras / kaku').",
@@ -3579,13 +3579,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「硬い」 dibaca かたい (keras/kaku), lawan kata dari 軟[やわ]らかい / 柔[やわ]らかい.",
-    "quickAnswer": "Kanji 「硬い」 (keras/kaku) dibaca 「かたい」.",
+    "explain": "「硬[かた]い」 dibaca かたい (keras/kaku), lawan kata dari 軟[やわ]らかい / 柔[やわ]らかい.",
+    "quickAnswer": "Kanji 「硬[かた]い」 (keras/kaku) dibaca 「かたい」.",
     "optionExplains": [
-      "Salah bacaan: コウ adalah on'yomi dari 硬, bukan bacaan kata sifat berdiri sendiri 硬い.",
-      "Benar: 「硬い」 dibaca かたい (keras/kaku), berlawanan dengan 軟[やわ]らかい.",
-      "Salah bacaan: からい adalah bacaan dari 辛[から]い (pedas/asin), bukan 硬い.",
-      "Salah bacaan: こわい adalah bacaan dari 怖[こわ]い (menakutkan), bukan 硬い."
+      "Salah bacaan: コウ adalah on'yomi dari 硬[かた], bukan bacaan kata sifat berdiri sendiri 硬[かた]い.",
+      "Benar: 「硬[かた]い」 dibaca かたい (keras/kaku), berlawanan dengan 軟[やわ]らかい.",
+      "Salah bacaan: からい adalah bacaan dari 辛[から]い (pedas/asin), bukan 硬[かた]い.",
+      "Salah bacaan: こわい adalah bacaan dari 怖[こわ]い (menakutkan), bukan 硬[かた]い."
     ]
   },
   {
@@ -3596,7 +3596,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 柔らかい",
+    "badge": "Bab 36 · Kanji 柔[やわ]らかい",
     "prompt": "「柔らかい」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"柔らかい\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana untuk kata sifat-い Bab 36 ('lembut / empuk').",
@@ -3619,12 +3619,12 @@
       }
     ],
     "answer": 2,
-    "explain": "「柔らかい」 (juga ditulis 「軟らかい」) dibaca やわらかい. Jangan tertukar dengan 弱[よわ]い (lemah).",
-    "quickAnswer": "Kanji 「柔らかい」 (lembut/empuk) dibaca 「やわらかい」.",
+    "explain": "「柔[やわ]らかい」 (juga ditulis 「軟[やわ]らかい」) dibaca やわらかい. Jangan tertukar dengan 弱[よわ]い (lemah).",
+    "quickAnswer": "Kanji 「柔[やわ]らかい」 (lembut/empuk) dibaca 「やわらかい」.",
     "optionExplains": [
-      "Salah bacaan: ジュウ adalah on'yomi dari 柔, tidak dipakai pada kata sifat 柔らかい.",
+      "Salah bacaan: ジュウ adalah on'yomi dari 柔[やわ], tidak dipakai pada kata sifat 柔[やわ]らかい.",
       "Salah bacaan: Bunyi suku kata kedua adalah わ, bukan さ (やさらかい salah).",
-      "Benar: 「柔らかい」 (atau 「軟らかい」) dibaca やわらかい.",
+      "Benar: 「柔[やわ]らかい」 (atau 「軟[やわ]らかい」) dibaca やわらかい.",
       "Salah bacaan: Jangan tertukar dengan よわい (lemah); huruf keduanya わ, bukan よわらかい."
     ]
   },
@@ -3636,7 +3636,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 工場",
+    "badge": "Bab 36 · Kanji 工場[こうじょう]",
     "prompt": "「工場」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"工場\" no tadashii yomikata wa dore desu ka.",
     "sub": "Perhatikan vokal panjang dan dakuten pada kosakata Bab 36 ('pabrik').",
@@ -3659,13 +3659,13 @@
       }
     ],
     "answer": 3,
-    "explain": "「工場」 dibaca こうじょう (工 = こう panjang, 場 = じょう dengan tenten dan vokal panjang).",
-    "quickAnswer": "「工場」 dibaca 「こうじょう」 (keduanya vokal panjang, 場 memakai tenten).",
+    "explain": "「工場[こうじょう]」 dibaca こうじょう (工[こう] = こう panjang, 場[ば] = じょう dengan tenten dan vokal panjang).",
+    "quickAnswer": "「工場[こうじょう]」 dibaca 「こうじょう」 (keduanya vokal panjang, 場[ば] memakai tenten).",
     "optionExplains": [
-      "Salah panjang vokal: 工 harus dibaca こう panjang, bukan こ pendek (こじょう salah).",
-      "Salah dakuten: 場 pada 工場 dibaca じょう dengan tenten, bukan しょう.",
-      "Salah vokal: 工 dibaca こう, bukan くう (くうじょう salah).",
-      "Benar: 「工場」 dibaca こうじょう (工 = こう, 場 = じょう)."
+      "Salah panjang vokal: 工[こう] harus dibaca こう panjang, bukan こ pendek (こじょう salah).",
+      "Salah dakuten: 場[ば] pada 工場[こうじょう] dibaca じょう dengan tenten, bukan しょう.",
+      "Salah vokal: 工[こう] dibaca こう, bukan くう (くうじょう salah).",
+      "Benar: 「工場[こうじょう]」 dibaca こうじょう (工[こう] = こう, 場[ば] = じょう)."
     ]
   },
   {
@@ -3676,7 +3676,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 健康",
+    "badge": "Bab 36 · Kanji 健康[けんこう]",
     "prompt": "「健康」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"健康\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk kosakata inti Bab 36 ('kesehatan').",
@@ -3699,13 +3699,13 @@
       }
     ],
     "answer": 0,
-    "explain": "「健康」 dibaca けんこう (健 = けん tanpa tenten, 康 = こう dengan vokal panjang).",
-    "quickAnswer": "「健康」 (kesehatan) dibaca 「けんこう」 (健 tanpa tenten, 康 vokal panjang).",
+    "explain": "「健康[けんこう]」 dibaca けんこう (健[けん] = けん tanpa tenten, 康[こう] = こう dengan vokal panjang).",
+    "quickAnswer": "「健康[けんこう]」 (kesehatan) dibaca 「けんこう」 (健[けん] tanpa tenten, 康[こう] vokal panjang).",
     "optionExplains": [
-      "Benar: 「健康」 dibaca けんこう (健 = けん, 康 = こう).",
-      "Salah dakuten: 健 dibaca けん tanpa tenten, bukan げん (げんこう biasanya 原稿 'naskah').",
-      "Salah panjang vokal: 康 dibaca こう panjang, bukan こ pendek.",
-      "Salah bacaan: 康 dibaca こう, bukan きょう."
+      "Benar: 「健康[けんこう]」 dibaca けんこう (健[けん] = けん, 康[こう] = こう).",
+      "Salah dakuten: 健[けん] dibaca けん tanpa tenten, bukan げん (げんこう biasanya 原稿[げんこう] 'naskah').",
+      "Salah panjang vokal: 康[こう] dibaca こう panjang, bukan こ pendek.",
+      "Salah bacaan: 康[こう] dibaca こう, bukan きょう."
     ]
   },
   {
@@ -3716,7 +3716,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 必ず",
+    "badge": "Bab 36 · Kanji 必[かなら]ず",
     "prompt": "「必ず」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"必ず\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan hiragana yang tepat untuk adverbia Bab 36 ('pasti / selalu').",
@@ -3739,13 +3739,13 @@
       }
     ],
     "answer": 1,
-    "explain": "「必ず」 dibaca かならず (diakhiri ず dengan tenten).",
-    "quickAnswer": "「必ず」 (pasti/selalu) dibaca 「かならず」 (diakhiri ず).",
+    "explain": "「必[かなら]ず」 dibaca かならず (diakhiri ず dengan tenten).",
+    "quickAnswer": "「必[かなら]ず」 (pasti/selalu) dibaca 「かならず」 (diakhiri ず).",
     "optionExplains": [
-      "Salah bacaan: ヒツ adalah on'yomi dari 必 (mis. 必要[ひつよう]), bukan bacaan 必ず.",
-      "Benar: 「必ず」 dibaca かならず dan berarti pasti/selalu tanpa kecuali.",
+      "Salah bacaan: ヒツ adalah on'yomi dari 必[かなら] (mis. 必要[ひつよう]), bukan bacaan 必[かなら]ず.",
+      "Benar: 「必[かなら]ず」 dibaca かならず dan berarti pasti/selalu tanpa kecuali.",
       "Salah dakuten: Huruf terakhirnya ず (dengan tenten), bukan す.",
-      "Salah bacaan: Kun'yomi 必 adalah かなら, bukan ながら (ながらず salah)."
+      "Salah bacaan: Kun'yomi 必[かなら] adalah かなら, bukan ながら (ながらず salah)."
     ]
   },
   {
@@ -3756,7 +3756,7 @@
       1,
       2
     ],
-    "badge": "Bab 36 · Kanji 特別な",
+    "badge": "Bab 36 · Kanji 特別[とくべつ]な",
     "prompt": "「特別な」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"特別な\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk kata sifat-な Bab 36 ('khusus / istimewa').",
@@ -3779,13 +3779,13 @@
       }
     ],
     "answer": 2,
-    "explain": "「特別な」 dibaca とくべつな (特 = とく tanpa tenten, 別 = べつ dengan tenten).",
-    "quickAnswer": "「特別な」 (khusus/istimewa) dibaca 「とくべつな」.",
+    "explain": "「特別[とくべつ]な」 dibaca とくべつな (特[とく] = とく tanpa tenten, 別[わ] = べつ dengan tenten).",
+    "quickAnswer": "「特別[とくべつ]な」 (khusus/istimewa) dibaca 「とくべつな」.",
     "optionExplains": [
-      "Salah dakuten: 特 dibaca とく tanpa tenten, bukan どく (どく biasanya 毒/独).",
-      "Salah bunyi: 別 dalam 特別 dibaca べつ dengan tenten, bukan ぺつ (handakuten).",
-      "Benar: 「特別な」 dibaca とくべつな (特 = とく, 別 = べつ).",
-      "Salah dakuten: 別 memerlukan tenten menjadi べつ, bukan へつ."
+      "Salah dakuten: 特[とく] dibaca とく tanpa tenten, bukan どく (どく biasanya 毒[どく]/独[どく]).",
+      "Salah bunyi: 別[わ] dalam 特別[とくべつ] dibaca べつ dengan tenten, bukan ぺつ (handakuten).",
+      "Benar: 「特別[とくべつ]な」 dibaca とくべつな (特[とく] = とく, 別[わ] = べつ).",
+      "Salah dakuten: 別[わ] memerlukan tenten menjadi べつ, bukan へつ."
     ]
   },
   {
@@ -3939,7 +3939,7 @@
       }
     ],
     "answer": 2,
-    "explain": "Sebelum 「ように して ください」 wajib bentuk biasa kamus atau ない形 (忘[わす]れないように して ください). Jangan menambahkan で (ないでように) ataupun memakai bentuk ます/ません.",
+    "explain": "Sebelum 「ように して ください」 wajib bentuk biasa kamus atau ない形[けい] (忘[わす]れないように して ください). Jangan menambahkan で (ないでように) ataupun memakai bentuk ます/ません.",
     "quickAnswer": "Sebelum 「ように して ください」 pakai bentuk ない langsung tanpa で/ません → 「忘[わす]れないように」.",
     "optionExplains": [
       "Salah sambungan: Tidak boleh menambahkan で di antara bentuk ない dan ように (ないでように salah).",

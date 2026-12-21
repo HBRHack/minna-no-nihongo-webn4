@@ -4,8 +4,8 @@ Object.assign(window.MNN_N4_KAIWA, {
   "26": {
     "bab": 26,
     "ed": [1, 2],
-    "title": "ごみは どこに 出したら いいですか — Aturan Sampah & Minta Tolong",
-    "scene": "Mike Miller baru selesai pindahan apartemen dan bertanya kepada Pengelola (管理人) tentang jadwal serta lokasi buang sampah, lalu meminta bantuan menghubungi perusahaan gas karena air panas belum keluar.",
+    "title": "ごみは どこに 出[だ]したら いいですか — Aturan Sampah & Minta Tolong",
+    "scene": "Mike Miller baru selesai pindahan apartemen dan bertanya kepada Pengelola (管理人[かんりにん]) tentang jadwal serta lokasi buang sampah, lalu meminta bantuan menghubungi perusahaan gas karena air panas belum keluar.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
       "gender": "female",
@@ -50,7 +50,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ミラーさん、荷物[にもつ]は 片付[かたづ]きましたか。",
         "romaji": "Miraa-san, nimotsu wa katazukimashita ka.",
         "id": "Pak Miller, apakah barang-barangnya sudah beres?",
-        "note": "片付きます (intransitif) = beres/tertata rapi dengan sendirinya."
+        "note": "片付[かたづ]きます (intransitif) = beres/tertata rapi dengan sendirinya."
       },
       {
         "speakerId": "miller",
@@ -68,7 +68,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "燃[も]える ごみは 月曜日[げつようび]と 水曜日[すいようび]と 金曜日[きんようび]の 朝[あさ]、ごみ 置[お]き 場[ば]へ 出[だ]して ください。",
         "romaji": "Moeru gomi wa getsuyoubi to suiyoubi to kinyoubi no asa, gomi-okiba e dashite kudasai.",
         "id": "Sampah yang bisa dibakar silakan taruh di tempat sampah pada hari Senin, Rabu, dan Jumat pagi.",
-        "note": "燃えるごみ (kosakata baru Ed. 2) = sampah yang bisa dibakar."
+        "note": "燃[も]えるごみ (kosakata baru Ed. 2) = sampah yang bisa dibakar."
       },
       {
         "speakerId": "miller",
@@ -77,7 +77,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ごみ 置[お]き 場[ば]は どこですか。",
         "romaji": "Gomi-okiba wa doko desu ka.",
         "id": "Tempat pembuangan sampahnya di mana ya?",
-        "note": "置き場 = tempat menaruh/meletakkan sesuatu."
+        "note": "置[お]き場[ば] = tempat menaruh/meletakkan sesuatu."
       },
       {
         "speakerId": "kanrinin",
@@ -86,7 +86,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "駐車場[ちゅうしゃじょう]の 横[よこ]です。瓶[びん]や 缶[かん]などの 燃[も]えない ごみは 土曜日[どようび]です。",
         "romaji": "Chuushajou no yoko desu. Bin ya kan nado no moenai gomi wa doyoubi desu.",
         "id": "Di sebelah tempat parkir. Sampah yang tidak bisa dibakar seperti botol dan kaleng hari Sabtu.",
-        "note": "横 (yoko) = sebelah/samping; 燃えないごみ = sampah tak dapat dibakar."
+        "note": "横[よこ] (yoko) = sebelah/samping; 燃[も]えないごみ = sampah tak dapat dibakar."
       },
       {
         "speakerId": "miller",
@@ -131,19 +131,19 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "すみません。よろしく お 願[ねが]いします。",
         "romaji": "Sumimasen. Yoroshiku onegaishimasu.",
         "id": "Maaf merepotkan. Terima kasih banyak bantuannya.",
-        "note": "よろしく お願いします di akhir permintaan = mohon bantuannya."
+        "note": "よろしく お願[ねが]いします di akhir permintaan = mohon bantuannya."
       }
     ],
     "tips": [
-      "Selalu awali permintaan tolong dengan latar belakang `～んですが、` agar terdengar halus dan tidak mendadak.",
-      "Pahami klasifikasi sampah di Jepang: `燃えるごみ` (bisa dibakar) vs `燃えないごみ` (`瓶` botol kaca & `缶` kaleng)."
+      "Selalu awali permintaan tolong dengan latar belakang ～んですが、 agar terdengar halus dan tidak mendadak.",
+      "Pahami klasifikasi sampah di Jepang: 燃[も]えるごみ (bisa dibakar) vs 燃[も]えないごみ (瓶[びん] botol kaca & 缶[かん] kaleng)."
     ]
   },
 
   "27": {
     "bab": 27,
     "ed": [1, 2],
-    "title": "何でも 作れるんですね — Hobi Pertukangan & Bentuk Potensial",
+    "title": "何[なに]でも 作[つく]れるんですね — Hobi Pertukangan & Bentuk Potensial",
     "scene": "Suzuki berkunjung ke kamar Mike Miller yang terang dengan pemandangan laut, lalu terkesan melihat meja dan rak buku buatan tangan Miller sendiri.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
@@ -189,7 +189,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "わあ、明[あか]るくて、いい 部屋[へや]ですね。",
         "romaji": "Waa, akarukute, ii heya desu ne.",
         "id": "Wah, ruangannya terang dan bagus sekali ya!",
-        "note": "明るい → 明るくて (sambungan 2 kata sifat-い)."
+        "note": "明[あか]るい → 明[あか]るくて (sambungan 2 kata sifat-い)."
       },
       {
         "speakerId": "miller",
@@ -198,7 +198,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ。天気[てんき]が いい 日[ひ]には 海[うみ]が 見[み]えるんです。",
         "romaji": "Ee. Tenki ga ii hi ni wa umi ga mieru n desu.",
         "id": "Iya. Pada hari yang cerah, laut bisa terlihat dari sini.",
-        "note": "見えます dipakai karena laut otomatis terlihat alami tanpa usaha khusus."
+        "note": "見[み]えます dipakai karena laut otomatis terlihat alami tanpa usaha khusus."
       },
       {
         "speakerId": "suzuki",
@@ -207,7 +207,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "おもしろい デザインの テーブルですね。どこで 買[か]ったんですか。",
         "romaji": "Omoshiroi dezain no teeburu desu ne. Doko de katta n desu ka.",
         "id": "Mejanya berdesain unik ya. Beli di mana?",
-        "note": "どこで 買ったんですか = meminta informasi detail mengenai benda yang dilihat."
+        "note": "どこで 買[か]ったんですか = meminta informasi detail mengenai benda yang dilihat."
       },
       {
         "speakerId": "miller",
@@ -216,7 +216,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "買[か]ったんじゃ ありません。自分[じぶん]で 作[つく]ったんです。",
         "romaji": "Katta n ja arimasen. Jibun de tsukutta n desu.",
         "id": "Bukan beli. Saya membuatnya sendiri.",
-        "note": "自分で = oleh diri sendiri."
+        "note": "自分[じぶん]で = oleh diri sendiri."
       },
       {
         "speakerId": "suzuki",
@@ -235,7 +235,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ。日曜大工[にちようだいく]が 趣味[しゅみ]なんです。あの 本棚[ほんだな]も わたしが 作[つく]ったんですよ。",
         "romaji": "Ee. Nichiyoudaiku ga shumi na n desu. Ano hondana mo watashi ga tsukutta n desu yo.",
         "id": "Iya. Hobi saya bertukang di akhir pekan. Rak buku itu juga saya yang buat lho.",
-        "note": "趣味 (kata benda) + な + んです."
+        "note": "趣味[しゅみ] (kata benda) + な + んです."
       },
       {
         "speakerId": "suzuki",
@@ -244,7 +244,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "すごいですね。ミラーさん、何[なん]でも 作[つく]れるんですね。",
         "romaji": "Sugoi desu ne. Miraa-san, nandemo tsukureru n desu ne.",
         "id": "Hebat sekali ya! Pak Miller bisa membuat apa saja ternyata.",
-        "note": "Bentuk Potensial Bab 27: 作ります (Grp I) → 作れます → 作れる (Grp II)."
+        "note": "Bentuk Potensial Bab 27: 作[つく]ります (Grp I) → 作[つく]れます → 作[つく]れる (Grp II)."
       },
       {
         "speakerId": "miller",
@@ -262,19 +262,19 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "すばらしいですね。じゃあ、家[いえ]が できたら、ぜひ 呼[よ]んで ください。",
         "romaji": "Subarashii desu ne. Jaa, ie ga dekitara, zehi yonde kudasai.",
         "id": "Keren sekali! Kalau rumahnya sudah jadi nanti, pastikan undang saya ya!",
-        "note": "家が できます = rumah selesai dibangun / rampung."
+        "note": "家[いえ]が できます = rumah selesai dibangun / rampung."
       }
     ],
     "tips": [
-      "Gunakan `いえ、まだまだです` sebagai balasan sopan dan rendah hati ketika menerima pujian.",
-      "Semua kata kerja potensial (`作れます`, `読めます`) berubah menjadi Golongan II saat dikonjugasikan ke bentuk biasa (`作れる`, `作れない`, `作れた`)."
+      "Gunakan いえ、まだまだです sebagai balasan sopan dan rendah hati ketika menerima pujian.",
+      "Semua kata kerja potensial (作[つく]れます, 読[よ]めます) berubah menjadi Golongan II saat dikonjugasikan ke bentuk biasa (作[つく]れる, 作[つく]れない, 作[つく]れた)."
     ]
   },
 
   "28": {
     "bab": 28,
     "ed": [1, 2],
-    "title": "出張も 多いし、試験も あるし…… — Meminta Tolong & Menolak Halus",
+    "title": "出張[しゅっちょう]も 多[おお]いし、試験[しけん]も あるし…… — Meminta Tolong & Menolak Halus",
     "scene": "Sachiko Ogawa akan homestay ke Australia di bulan Agustus dan mencoba meminta Mike Miller mengajarinya bahasa Inggris, namun Miller sibuk sehingga Ogawa menawarkan latihan percakapan bahasa Jepang sambil minum teh.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
@@ -339,7 +339,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "tts": "じつは はちがつに オーストラリアへ ホームステイに いくんです。それで、しゅっぱつする まえに、ミラーさんに えいごを おしえて いただけないかと おもって。",
         "romaji": "Jitsu wa hachigatsu ni Oosutoraria e hoomusutei ni iku n desu. Sorede, shuppatsu suru mae ni, Miraa-san ni eigo o oshiete itadakenaika to omotte......",
         "id": "Sebenarnya bulan Agustus saya akan pergi homestay ke Australia. Jadi, sebelum berangkat, saya pikir barangkali Pak Miller bersedia mengajari saya bahasa Inggris...",
-        "note": "実は (sebenarnya) + それで (karena itu) menghubungkan latar belakang dan permintaan."
+        "note": "実[じつ]は (sebenarnya) + それで (karena itu) menghubungkan latar belakang dan permintaan."
       },
       {
         "speakerId": "miller",
@@ -393,7 +393,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "あのう、じゃあ、仕事[しごと]が 休[やす]みの 日[ひ]に、お 茶[ちゃ]でも 飲[の]みながら、日本語[にほんご]の 会話[かいわ]の 練習[れんしゅう]を して いただけませんか。",
         "romaji": "Anou, jaa, shigoto ga yasumi no hi ni, ocha demo nominagara, nihongo no kaiwa no renshuu o shite itadakemasen ka.",
         "id": "Kalau begitu, bagaimana jika di hari libur kerja, sambil minum teh, kita berlatih percakapan bahasa Jepang?",
-        "note": "Pola Bab 28: V-ます形 + ながら (飲みながら = sambil minum)."
+        "note": "Pola Bab 28: V-ます形[けい] + ながら (飲[の]みながら = sambil minum)."
       },
       {
         "speakerId": "miller",
@@ -415,16 +415,16 @@ Object.assign(window.MNN_N4_KAIWA, {
       }
     ],
     "tips": [
-      "Untuk menolak permintaan secara sopan di Jepang, hindari langsung berkata `できません`; jelaskan alasan dengan `～し、～し` lalu gantungkan akhir kalimat dengan `ちょっと……`.",
-      "Ingat kata kerja di depan `ながら` wajib berbentuk **ます tanpa ます** (`飲みます` → `飲みながら`), dan aksi utamanya berada di kata kerja belakang."
+      "Untuk menolak permintaan secara sopan di Jepang, hindari langsung berkata できません; jelaskan alasan dengan ～し、～し lalu gantungkan akhir kalimat dengan ちょっと…….",
+      "Ingat kata kerja di depan ながら wajib berbentuk ます tanpa ます (飲[の]みます → 飲[の]みながら), dan aksi utamanya berada di kata kerja belakang."
     ]
   },
 
   "29": {
     "bab": 29,
     "ed": [1, 2],
-    "title": "忘れ物を して しまったんです — Lapor Barang Tertinggal di Stasiun",
-    "scene": "Lee panik melapor kepada petugas stasiun (駅員) karena tas hitam berisi dokumen dan dompetnya tertinggal di rak bagasi atas kereta yang baru saja lewat.",
+    "title": "忘[わす]れ物[もの]を して しまったんです — Lapor Barang Tertinggal di Stasiun",
+    "scene": "Lee panik melapor kepada petugas stasiun (駅員[えきいん]) karena tas hitam berisi dokumen dan dompetnya tertinggal di rak bagasi atas kereta yang baru saja lewat.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
       "gender": "female",
@@ -487,7 +487,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええと、黒[くろ]い バッグです。ポケットが たくさん 付[つ]いて います。",
         "romaji": "Eeto, kuroi baggu desu. Poketto ga takusan tsuite imasu.",
         "id": "Ehm, tas hitam. Ada banyak sakunya.",
-        "note": "Pola Bab 29: N が [自動詞] ています (ポケットが 付いています = terdapat saku)."
+        "note": "Pola Bab 29: N が 自動詞[じどうし] ています (ポケットが 付[つ]いています = terdapat saku)."
       },
       {
         "speakerId": "ekiin",
@@ -496,7 +496,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "網棚[あみだな]ですか、それとも 座席[ざせき]の 下[した]ですか。",
         "romaji": "Amidana desu ka, soretomo zaseki no shita desu ka.",
         "id": "Di rak atas, atau di bawah kursi?",
-        "note": "網棚 (amidana) = rak bagasi atas di dalam gerbong kereta."
+        "note": "網棚[あみだな] (amidana) = rak bagasi atas di dalam gerbong kereta."
       },
       {
         "speakerId": "lee",
@@ -505,7 +505,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "網棚[あみだな]です。上[うえ]に 傘[かさ]も 置[お]いて ありました。",
         "romaji": "Amidana desu. Ue ni kasa mo oite arimashita.",
         "id": "Di rak atas. Di atasnya ada payung yang ditaruh juga.",
-        "note": "置いて ありました = keadaan hasil menaruh (pengantar halus menuju Bab 30)."
+        "note": "置[お]いて ありました = keadaan hasil menaruh (pengantar halus menuju Bab 30)."
       },
       {
         "speakerId": "ekiin",
@@ -514,7 +514,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "カバンの 中[なか]には 何[なに]が 入[はい]っていますか。",
         "romaji": "Kaban no naka ni wa nani ga haitte imasu ka.",
         "id": "Di dalam tasnya ada apa saja?",
-        "note": "入っています = berisi / ada di dalam (intransitif)."
+        "note": "入[はい]っています = berisi / ada di dalam (intransitif)."
       },
       {
         "speakerId": "lee",
@@ -524,7 +524,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "tts": "しょるいと さいふです。さいふの なかに おかねが いちまんえんぐらい はいっています。",
         "romaji": "Shorui to saifu desu. Saifu no naka ni okane ga ichiman-en gurai haitte imasu.",
         "id": "Dokumen dan dompet. Di dalam dompet ada uang sekitar 10.000 yen.",
-        "note": "書類 (dokumen) = kosakata penting Bab 29 Ed. 2."
+        "note": "書類[しょるい] (dokumen) = kosakata penting Bab 29 Ed. 2."
       },
       {
         "speakerId": "ekiin",
@@ -533,7 +533,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "そうですか。ちょっと 待[ま]って ください。今[いま] 電車[でんしゃ]が 着[つ]きますから、調[しら]べて 来[き]ます。",
         "romaji": "Sou desu ka. Chotto matte kudasai. Ima densha ga tsukimasu kara, shirabete kimasu.",
         "id": "Begitu ya. Tunggu sebentar ya. Sekarang keretanya tiba di stasiun berikutnya, jadi saya cek sebentar.",
-        "note": "調べて 来ます = pergi mengecek lalu kembali lagi."
+        "note": "調[しら]べて 来[き]ます = pergi mengecek lalu kembali lagi."
       },
       {
         "speakerId": "ekiin",
@@ -555,16 +555,16 @@ Object.assign(window.MNN_N4_KAIWA, {
       }
     ],
     "tips": [
-      "Saat melapor barang tertinggal di stasiun, sebutkan 4 info cepat: kereta (`今の電車`), posisi (`網棚`), ciri (`～が付いています`), dan isi (`～が入っています`).",
-      "Bedakan `～て しまいました` (penyesalan / tak sengaja) dengan `～て います` (menggambarkan keadaan yang tampak)."
+      "Saat melapor barang tertinggal di stasiun, sebutkan 4 info cepat: kereta (今[いま]の電車[でんしゃ]), posisi (網棚[あみだな]), ciri (～が付[つ]いています), dan isi (～が入[はい]っています).",
+      "Bedakan ～て しまいました (penyesalan / tak sengaja) dengan ～て います (menggambarkan keadaan yang tampak)."
     ]
   },
 
   "30": {
     "bab": 30,
     "ed": [2],
-    "title": "非常袋を 準備して おかないと — Kesiapsiagaan Bencana & ～てあります / ～ておきます",
-    "scene": "Mike Miller mampir ke rumah Suzuki dan melihat ransel besar diletakkan di sudut ruangan; Suzuki menjelaskan bahwa itu tas siaga bencana (非常袋) yang sudah dipersiapkan untuk keadaan darurat.",
+    "title": "非常袋[ひじょうぶくろ]を 準備[じゅんび]して おかないと — Kesiapsiagaan Bencana & ～てあります / ～ておきます",
+    "scene": "Mike Miller mampir ke rumah Suzuki dan melihat ransel besar diletakkan di sudut ruangan; Suzuki menjelaskan bahwa itu tas siaga bencana (非常袋[ひじょうぶくろ]) yang sudah dipersiapkan untuk keadaan darurat.",
     "intro": {
       "speaker": "ナレーター (Narator CD)",
       "gender": "female",
@@ -609,7 +609,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "鈴木[すずき]さん、そこに 大[おお]きい リュックが 置[お]いて ありますね。山[やま]へ 行[い]くんですか。",
         "romaji": "Suzuki-san, soko ni ookii ryukku ga oite arimasu ne. Yama e iku n desu ka.",
         "id": "Pak Suzuki, di situ ditaruh ransel besar ya. Mau pergi mendaki gunung?",
-        "note": "Pola Bab 30: [Tempat] に N が [他動詞] てあります (hasil tindakan sengaja)."
+        "note": "Pola Bab 30: [Tempat] に N が 他動詞[たどうし] てあります (hasil tindakan sengaja)."
       },
       {
         "speakerId": "suzuki",
@@ -618,7 +618,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "いいえ、あれは 非常袋[ひじょうぶくろ]です。地震[じしん]などの 非常時[ひじょうじ]の ために 準備[じゅんび]して あるんです。",
         "romaji": "Iie, are wa hijoubukuro desu. Jishin nado no hijouji no tame ni junbi shite aru n desu.",
         "id": "Bukan, itu tas darurat. Sudah saya persiapkan untuk keadaan darurat seperti gempa bumi.",
-        "note": "準備して あるんです = sudah dipersiapkan sebelumnya dan kini dalam keadaan siap."
+        "note": "準備[じゅんび]して あるんです = sudah dipersiapkan sebelumnya dan kini dalam keadaan siap."
       },
       {
         "speakerId": "miller",
@@ -627,7 +627,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "なるほど。中[なか]に 何[なに]が 入[い]れて あるんですか。",
         "romaji": "Naruhodo. Naka ni nani ga irete aru n desu ka.",
         "id": "Oh begitu! Di dalamnya sudah diisi apa saja?",
-        "note": "入れて ある (transitif = sengaja dimasukkan) kontras dengan 入って いる (intransitif = berisi)."
+        "note": "入[い]れて ある (transitif = sengaja dimasukkan) kontras dengan 入[はい]って いる (intransitif = berisi)."
       },
       {
         "speakerId": "suzuki",
@@ -646,7 +646,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "なるほど。もし 地震[じしん]が 起[お]きたら、すぐ 持[も]って 出[で]られるんですね。",
         "romaji": "Naruhodo. Moshi jishin ga okitara, sugu motte derareru n desu ne.",
         "id": "Oh begitu. Kalau sewaktu-waktu terjadi gempa, bisa langsung dibawa keluar ya.",
-        "note": "出られます = bentuk potensial dari 出ます (Bab 27)."
+        "note": "出[で]られます = bentuk potensial dari 出[で]ます (Bab 27)."
       },
       {
         "speakerId": "suzuki",
@@ -655,7 +655,7 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ。玄関[げんかん]の 隅[すみ]に 置[お]いて おけば、暗[くら]くても すぐ 見[み]つかりますよ。",
         "romaji": "Ee. Genkan no sumi ni oite okeba, kurakute mo sugu mitsukarimasu yo.",
         "id": "Iya. Kalau ditaruh siap di pojok pintu masuk, biar gelap pun langsung ketemu kok.",
-        "note": "玄関 (pintu masuk) dan 隅 (pojok) adalah kosakata kunci lokasi Bab 30."
+        "note": "玄関[げんかん] (pintu masuk) dan 隅[すみ] (pojok) adalah kosakata kunci lokasi Bab 30."
       },
       {
         "speakerId": "miller",
@@ -673,12 +673,12 @@ Object.assign(window.MNN_N4_KAIWA, {
         "jp": "ええ、その 方[ほう]が いいですよ。大切[たいせつ]な 書類[しょるい]の コピーも 取[と]って おいた ほうが いいですよ。",
         "romaji": "Ee, sono hou ga ii desu yo. Taisetsu na shorui no kopii mo totte oita hou ga ii desu yo.",
         "id": "Iya, sebaiknya begitu. Sebaiknya fotokopi dokumen-dokumen penting juga disiapkan terlebih dahulu ya.",
-        "note": "取って おく = mengambil/membuat salinan jauh-jauh hari untuk jaga-jaga."
+        "note": "取[と]って おく = mengambil/membuat salinan jauh-jauh hari untuk jaga-jaga."
       }
     ],
     "tips": [
-      "Hafalkan kontras wajib JLPT N4: `入って いる` (keadaan terisi secara alami) vs `入れて ある` (sengaja dimasukkan seseorang demi tujuan tertentu).",
-      "Gunakan `V-ておきます` untuk 3 aksi kemauan: persiapan sebelumnya, merapikan setelah pakai, dan membiarkan tetap begitu (`そのままにしておきます`)."
+      "Hafalkan kontras wajib JLPT N4: 入[はい]って いる (keadaan terisi secara alami) vs 入[い]れて ある (sengaja dimasukkan seseorang demi tujuan tertentu).",
+      "Gunakan V-ておきます untuk 3 aksi kemauan: persiapan sebelumnya, merapikan setelah pakai, dan membiarkan tetap begitu (そのままにしておきます)."
     ]
   }
 });

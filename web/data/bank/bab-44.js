@@ -9,7 +9,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 泣きます",
+    "badge": "Bab 44 · Kosakata 泣[な]きます",
     "prompt": "迷子[まいご]に なった 小[ちい]さい 子[こ]どもが、道[みち]で ＿＿＿＿ います。",
     "promptRomaji": "Maigo ni natta chiisai kodomo ga, michi de ____ imasu.",
     "sub": "Pilih kata kerja Bab 44 yang berarti 'menangis'.",
@@ -33,7 +33,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "泣[な]きます (Golongan I) berarti 'menangis'. Bentuk-て adalah 泣[な]いて.",
-    "quickAnswer": "Anak tersesat menangis di jalan memakai bentuk-て 泣いて います.",
+    "quickAnswer": "Anak tersesat menangis di jalan memakai bentuk-て 泣[な]いて います.",
     "optionExplains": [
       "Benar: 泣[な]きます (bentuk-て: 泣[な]いて) berarti menangis, cocok dengan konteks anak kecil yang tersesat.",
       "Salah: 笑[わら]って berasal dari 笑[わら]います ('tertawa'), bertolak belakang dengan kondisi tersesat.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 笑います",
+    "badge": "Bab 44 · Kosakata 笑[わら]います",
     "prompt": "おもしろい 話[はなし]を 聞[き]いて、みんな 大[おお]きな 声[こえ]で ＿＿＿＿。",
     "promptRomaji": "Omoshiroi hanashi o kiite, minna ookina koe de ____.",
     "sub": "Pilih kata kerja Bab 44 yang berarti 'tertawa'.",
@@ -73,7 +73,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "笑[わら]います (Golongan I) berarti 'tertawa' atau 'tersenyum'.",
-    "quickAnswer": "Mendengar cerita lucu lalu tertawa keras memakai 笑いました.",
+    "quickAnswer": "Mendengar cerita lucu lalu tertawa keras memakai 笑[わら]いました.",
     "optionExplains": [
       "Salah: 泣[な]きました berarti menangis, bertentangan dengan cerita lucu (おもしろい 話[はなし]).",
       "Benar: 笑[わら]います (lampau: 笑[わら]いました) berarti tertawa atau tersenyum.",
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 乾きます",
+    "badge": "Bab 44 · Kosakata 乾[かわ]きます",
     "prompt": "今日[きょう]は よく 晴[は]れて いますから、洗濯物[せんたくもの]が すぐ ＿＿＿＿。",
     "promptRomaji": "Kyou wa yoku harete imasu kara, sentakumono ga sugu ____.",
     "sub": "Pilih kata kerja intransitif yang berarti 'menjadi kering'.",
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "乾[かわ]きます (Golongan I, intransitif) berarti 'menjadi kering', berlawanan dengan 濡[ぬ]れます (menjadi basah).",
-    "quickAnswer": "Cuaca cerah membuat cucian cepat kering (乾きます).",
+    "quickAnswer": "Cuaca cerah membuat cucian cepat kering (乾[かわ]きます).",
     "optionExplains": [
       "Salah: 濡[ぬ]れます berarti menjadi basah, berlawanan dengan cuaca cerah (よく 晴[は]れています).",
       "Salah: 滑[すべ]ります berarti terpeleset/licin.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 濡れます",
+    "badge": "Bab 44 · Kosakata 濡[ぬ]れます",
     "prompt": "傘[かさ]を 忘[わす]れて 出[で]かけたので、雨[あめ]に ＿＿＿＿ しまいました。",
     "promptRomaji": "Kasa o wasurete dekaketa node, ame ni ____ shimaimashita.",
     "sub": "Pilih kata kerja Bab 44 yang berarti 'menjadi basah'.",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "濡[ぬ]れます (Golongan II, intransitif) berarti 'menjadi basah', sering dipakai dengan pola 雨[あめ]に 濡[ぬ]れます.",
-    "quickAnswer": "Lupa membawa payung sehingga kehujanan (雨に 濡れて しまいました).",
+    "quickAnswer": "Lupa membawa payung sehingga kehujanan (雨[あめ]に 濡[ぬ]れて しまいました).",
     "optionExplains": [
       "Salah: 乾[かわ]いて berarti menjadi kering, tidak masuk akal saat kehujanan tanpa payung.",
       "Salah: 笑[わら]って berarti tertawa.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 滑ります",
+    "badge": "Bab 44 · Kosakata 滑[すべ]ります",
     "prompt": "冬[ふゆ]は 道[みち]が 凍[こお]って ＿＿＿＿ から、気[き]を つけて 歩[ある]いて ください。",
     "promptRomaji": "Fuyu wa michi ga kootte ____ kara, ki o tsukete aruite kudasai.",
     "sub": "Pilih kata kerja yang berarti 'terpeleset / licin'.",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "滑[すべ]ります (Golongan I) berarti 'terpeleset' atau 'licin'.",
-    "quickAnswer": "Jalanan beku licin/mudah terpeleset di musim dingin memakai 滑ります.",
+    "quickAnswer": "Jalanan beku licin/mudah terpeleset di musim dingin memakai 滑[すべ]ります.",
     "optionExplains": [
       "Benar: 滑[すべ]ります berarti licin atau terpeleset di jalan yang membeku.",
       "Salah: 乾[かわ]きます berarti menjadi kering.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 起きます［事故が～］",
+    "badge": "Bab 44 · Kosakata 起[お]きます［事故[じこ]が～］",
     "prompt": "朝[あさ]、駅[えき]の 近[ちか]くの 交差点[こうさてん]で 交通[こうつう] 事故[じこ]が ＿＿＿＿。",
     "promptRomaji": "Asa, eki no chikaku no kousaten de koutsuu jiko ga ____.",
     "sub": "Pilih kata kerja yang tepat untuk menyatakan 'terjadi (kecelakaan)'.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "事故[じこ]が 起[お]きます berarti 'terjadi kecelakaan'. Di sini 起[お]きます (Golongan II) bermakna peristiwa/insiden terjadi.",
-    "quickAnswer": "Terjadinya kecelakaan lalu lintas (交通事故が) memakai kata kerja 起きました.",
+    "quickAnswer": "Terjadinya kecelakaan lalu lintas (交通事故[こうつうじこ]が) memakai kata kerja 起[お]きました.",
     "optionExplains": [
       "Salah: 滑[すべ]りました berarti terpeleset, bukan kata kerja untuk terjadinya kecelakaan.",
       "Benar: 事故[じこ]が 起[お]きます (lampau: 起[お]きました) adalah kolokasi baku untuk 'terjadi kecelakaan'.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 調節します",
+    "badge": "Bab 44 · Kosakata 調節[ちょうせつ]します",
     "prompt": "部屋[へや]が 少[すこ]し 寒[さむ]いですから、エアコンの 温度[おんど]を ＿＿＿＿。",
     "promptRomaji": "Heya ga sukoshi samui desu kara, eakon no ondo o ____.",
     "sub": "Pilih kata kerja yang berarti 'mengatur / menyetel (suhu/volume)'.",
@@ -273,7 +273,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "調節[ちょうせつ]します (Golongan III) berarti 'mengatur' atau 'menyetel' suhu, cahaya, volume, dan sejenisnya.",
-    "quickAnswer": "Menyetel/mengatur suhu AC (エアコンの 温度を) memakai 調節します.",
+    "quickAnswer": "Menyetel/mengatur suhu AC (エアコンの 温度[おんど]を) memakai 調節[ちょうせつ]します.",
     "optionExplains": [
       "Salah: 嫌[いや]がります berarti tampak tidak suka/enggan (dipakai untuk sikap orang/hewan).",
       "Salah: 表現[ひょうげん]します berarti mengungkapkan/mengekspresikan.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 安全［な］",
+    "badge": "Bab 44 · Kosakata 安全[あんぜん]［な］",
     "prompt": "この 町[まち]は 夜[よる] 遅[おそ]く 一人[ひとり]で 歩[ある]いても ＿＿＿＿ です。",
     "promptRomaji": "Kono machi wa yoru osoku hitori de aruitemo ____ desu.",
     "sub": "Pilih kata sifat-な Bab 44 yang berarti 'aman'.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "安全[あんぜん]［な］ adalah kata sifat-な yang berarti 'aman' (lawan dari 危険[きけん]).",
-    "quickAnswer": "Kota yang aman meski berjalan sendirian larut malam memakai 安全 (KS-な).",
+    "quickAnswer": "Kota yang aman meski berjalan sendirian larut malam memakai 安全[あんぜん] (KS-な).",
     "optionExplains": [
       "Salah: 丁寧[ていねい] berarti sopan/rapi/teliti (untuk sikap/pekerjaan, bukan keamanan kota malam hari).",
       "Salah: 細[こま]かい berarti kecil/rinci (uang receh/tulisan).",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 丁寧［な］",
+    "badge": "Bab 44 · Kosakata 丁寧[ていねい]［な］",
     "prompt": "あの 店[みせ]の 店員[てんいん]は 言葉[ことば]も 仕事[しごと]も とても ＿＿＿＿ です。",
     "promptRomaji": "Ano mise no ten'in wa kotoba mo shigoto mo totemo ____ desu.",
     "sub": "Pilih kata sifat-な yang berarti 'sopan, rapi, teliti'.",
@@ -353,7 +353,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "丁寧[ていねい]［な］ berarti 'sopan' dalam berbicara serta 'rapi dan teliti' dalam melakukan pekerjaan.",
-    "quickAnswer": "Pelayan toko yang sopan tutur katanya dan rapi kerjanya memakai 丁寧.",
+    "quickAnswer": "Pelayan toko yang sopan tutur katanya dan rapi kerjanya memakai 丁寧[ていねい].",
     "optionExplains": [
       "Benar: 丁寧[ていねい]［な］ berarti sopan dalam berbicara serta teliti/rapi dalam bekerja.",
       "Salah: 安全[あんぜん] berarti aman (bebas bahaya).",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 細かい（お金）",
+    "badge": "Bab 44 · Kosakata 細[ほそ]かい（お金[かね]）",
     "prompt": "バスに 乗[の]る とき、一万円札[いちまんえんさつ]しか なくて、＿＿＿＿ お 金[かね]が ありませんでした。",
     "promptRomaji": "Basu ni noru toki, ichiman'en-satsu shika nakute, ____ o-kane ga arimasen deshita.",
     "sub": "Pilih kata sifat-い yang dipakai untuk menyebut 'uang receh / kecil'.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "細[こま]かい お 金[かね] berarti 'uang receh / uang pecahan kecil'.",
-    "quickAnswer": "Uang receh / pecahan kecil memakai ungkapan baku 細かい お金.",
+    "quickAnswer": "Uang receh / pecahan kecil memakai ungkapan baku 細[ほそ]かい お金[かね].",
     "optionExplains": [
       "Salah: 濃[こ]い berarti pekat/kental, tidak dipakai untuk uang.",
       "Benar: 細[こま]かい お金[かね] berarti uang pecahan kecil atau uang receh.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 細かい（字・説明）",
+    "badge": "Bab 44 · Kosakata 細[ほそ]かい（字[じ]・説明[せつめい]）",
     "prompt": "この 地図[ちず]は 名前[なまえ]が ＿＿＿＿ すぎて、メガネなしでは 読[よ]めません。",
     "promptRomaji": "Kono chizu wa namae ga ____ sugite, megane nashi dewa yomemasen.",
     "sub": "Pilih kata sifat-い yang berarti 'kecil dan terperinci'.",
@@ -433,7 +433,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "細[こま]かい berarti 'kecil/halus/rinci'. Bersama すぎます, akhiran い dibuang menjadi 細[こま]かすぎて.",
-    "quickAnswer": "Tulisan nama di peta terlalu kecil/rinci (細かすぎて) hingga tak terbaca.",
+    "quickAnswer": "Tulisan nama di peta terlalu kecil/rinci (細[ほそ]かすぎて) hingga tak terbaca.",
     "optionExplains": [
       "Salah: 濃[こ]い berarti pekat/kental; 濃[こ]いすぎて juga salah bentuk (harus 濃[こ]すぎて) dan salah makna.",
       "Salah: 薄[うす]いすぎて salah mempertahankan い sebelum すぎて dan kurang pas dibanding tulisan rinci.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 濃い",
+    "badge": "Bab 44 · Kosakata 濃[こ]い",
     "prompt": "この コーヒーは 苦[にが]くて 味[あじ]が ＿＿＿＿ ですから、ミルクを 入[い]れます。",
     "promptRomaji": "Kono koohii wa nigakute aji ga ____ desu kara, miruku o iremasu.",
     "sub": "Pilih kata sifat-い yang berarti 'pekat / kental / kuat (rasa/warna)'.",
@@ -473,7 +473,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "濃[こ]い berarti 'kental, pekat, tua, atau kuat rasanya', berlawanan dengan 薄[うす]い.",
-    "quickAnswer": "Kopi pahit dan rasanya pekat/kuat memakai kata sifat-い 濃い.",
+    "quickAnswer": "Kopi pahit dan rasanya pekat/kuat memakai kata sifat-い 濃[こ]い.",
     "optionExplains": [
       "Salah: 薄[うす]い berarti encer/hambar, bertentangan dengan rasa kopi pahit yang perlu ditambah susu.",
       "Salah: 細[こま]かい berarti kecil/rinci, bukan kepekatan rasa.",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 薄い",
+    "badge": "Bab 44 · Kosakata 薄[うす]い",
     "prompt": "この スープは 塩[しお]が 少[すく]なくて、少[すこ]し 味[あじ]が ＿＿＿＿ です。",
     "promptRomaji": "Kono suupu wa shio ga sukunakute, sukoshi aji ga ____ desu.",
     "sub": "Pilih lawan kata 濃[こ]い yang berarti 'encer / hambar / tipis'.",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "薄[うす]い berarti 'encer, hambar (rasa), muda (warna), atau tipis'.",
-    "quickAnswer": "Sup kurang garam sehingga rasanya hambar/encer memakai 薄い.",
+    "quickAnswer": "Sup kurang garam sehingga rasanya hambar/encer memakai 薄[うす]い.",
     "optionExplains": [
       "Benar: 薄[うす]い berarti hambar/encer (rasa) atau tipis, tepat karena kurang garam.",
       "Salah: 濃[こ]い berarti pekat/asin kuat, bertentangan dengan garam yang sedikit.",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 空気",
+    "badge": "Bab 44 · Kosakata 空気[くうき]",
     "prompt": "田舎[いなか]は 緑[みどり]が 多[おお]くて、＿＿＿＿ が とても きれいです。",
     "promptRomaji": "Inaka wa midori ga ookute, ____ ga totemo kirei desu.",
     "sub": "Pilih kata benda Bab 44 yang berarti 'udara'.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "空気[くうき] berarti 'udara' (atau suasana). Kalimat ini bermakna 'Di pedesaan banyak pepohonan dan udaranya sangat bersih'.",
-    "quickAnswer": "Banyak pepohonan hijau di desa membuat udaranya bersih → 空気.",
+    "quickAnswer": "Banyak pepohonan hijau di desa membuat udaranya bersih → 空気[くうき].",
     "optionExplains": [
       "Salah: 涙[なみだ] berarti air mata.",
       "Benar: 空気[くうき] berarti udara (di pedesaan banyak pepohonan sehingga udaranya bersih).",
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 涙",
+    "badge": "Bab 44 · Kosakata 涙[なみだ]",
     "prompt": "悲[かな]しい 映画[えいが]を 見[み]て いたら、＿＿＿＿ が 出[で]て きました。",
     "promptRomaji": "Kanashii eiga o mite itara, ____ ga dete kimashita.",
     "sub": "Pilih kata benda Bab 44 yang berarti 'air mata'.",
@@ -593,7 +593,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "涙[なみだ] berarti 'air mata'. Ungkapan 涙[なみだ]が 出[で]ます berarti 'air mata menetes/keluar'.",
-    "quickAnswer": "Menonton film sedih hingga air mata keluar (～が 出て きました) → 涙.",
+    "quickAnswer": "Menonton film sedih hingga air mata keluar (～が 出[で]て きました) → 涙[なみだ].",
     "optionExplains": [
       "Salah: 空気[くうき] berarti udara.",
       "Salah: おかず berarti lauk pauk.",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 和食",
+    "badge": "Bab 44 · Kosakata 和食[わしょく]",
     "prompt": "日本[にほん]へ 来[き]てから、すしや 天[てん]ぷらなどの ＿＿＿＿ が 大好[だいす]きに なりました。",
     "promptRomaji": "Nihon e kite kara, sushi ya tenpura nado no ____ ga daisuki ni narimashita.",
     "sub": "Pilih istilah yang berarti 'masakan Jepang'.",
@@ -632,8 +632,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 3,
-    "explain": "和食[わしょく] adalah masakan tradisional Jepang (和 = Jepang, 食 = makanan).",
-    "quickAnswer": "Sushi dan tempura termasuk kelompok masakan Jepang (和食).",
+    "explain": "和食[わしょく] adalah masakan tradisional Jepang (和[わ] = Jepang, 食[た] = makanan).",
+    "quickAnswer": "Sushi dan tempura termasuk kelompok masakan Jepang (和食[わしょく]).",
     "optionExplains": [
       "Salah: 洋食[ようしょく] berarti masakan Barat (steak, roti, dll.), bukan sushi dan tempura.",
       "Salah: おかず berarti lauk pauk secara umum.",
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 洋食",
+    "badge": "Bab 44 · Kosakata 洋食[ようしょく]",
     "prompt": "妹[いもうと]は ご飯[はん]より パンや ステーキなどの ＿＿＿＿ のほうが 好[す]きです。",
     "promptRomaji": "Imouto wa gohan yori pan ya suteeki nado no ____ no hou ga suki desu.",
     "sub": "Pilih istilah yang berarti 'masakan Barat'.",
@@ -673,7 +673,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "洋食[ようしょく] berarti 'masakan gaya Barat', berpasangan dengan 和食[わしょく] (masakan Jepang).",
-    "quickAnswer": "Roti dan steak termasuk kelompok masakan gaya Barat (洋食).",
+    "quickAnswer": "Roti dan steak termasuk kelompok masakan gaya Barat (洋食[ようしょく]).",
     "optionExplains": [
       "Benar: 洋食[ようしょく] berarti masakan Barat seperti roti dan steak.",
       "Salah: 和食[わしょく] berarti masakan Jepang (nasi, ikan, dll.).",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 量",
+    "badge": "Bab 44 · Kosakata 量[はか]",
     "prompt": "この 定食[ていしょく]は ＿＿＿＿ が 多[おお]すぎて、一人[ひとり]では 全部[ぜんぶ] 食[た]べられません。",
     "promptRomaji": "Kono teishoku wa ____ ga oosugite, hitori dewa zenbu taberaremasen.",
     "sub": "Pilih kata benda yang berarti 'jumlah / porsi / kuantitas'.",
@@ -753,7 +753,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "量[りょう] berarti 'jumlah, porsi, atau kuantitas' (misalnya porsi makanan).",
-    "quickAnswer": "Porsi/kuantitas paket makanan terlalu banyak (～が 多すぎて) memakai 量.",
+    "quickAnswer": "Porsi/kuantitas paket makanan terlalu banyak (～が 多[おお]すぎて) memakai 量[はか].",
     "optionExplains": [
       "Salah: 理由[りゆう] berarti alasan.",
       "Salah: 表現[ひょうげん] berarti ungkapan/ekspresi.",
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata ～倍",
+    "badge": "Bab 44 · Kosakata ～倍[ばい]",
     "prompt": "お客[きゃく]さんが 増[ふ]えたので、お 米[こめ]を いつもの ＿＿＿＿ 買[か]いました。",
     "promptRomaji": "O-kyakusan ga fueta node, o-kome o itsumo no ____ kaimashita.",
     "sub": "Pilih kata yang berarti 'dua kali lipat'.",
@@ -793,12 +793,12 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "～倍[ばい] berarti '～ kali lipat'; 二倍[にばい] berarti 'dua kali lipat'.",
-    "quickAnswer": "Pelanggan bertambah sehingga beli beras dua kali lipat biasanya → 二倍.",
+    "quickAnswer": "Pelanggan bertambah sehingga beli beras dua kali lipat biasanya → 二倍[にばい].",
     "optionExplains": [
       "Salah: 半分[はんぶん] berarti setengah/separuh, bertentangan dengan pelanggan yang bertambah.",
       "Salah: 順序[じゅんじょ] berarti urutan.",
       "Salah: シングル berarti kamar single (untuk 1 orang).",
-      "Benar: 二倍[にばい] berarti dua kali lipat (～倍 = ～ kali lipat)."
+      "Benar: 二倍[にばい] berarti dua kali lipat (～倍[ばい] = ～ kali lipat)."
     ]
   },
   {
@@ -809,7 +809,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 半分",
+    "badge": "Bab 44 · Kosakata 半分[はんぶん]",
     "prompt": "ケーキが 1つしか ないので、＿＿＿＿ に 切[き]って 二人[ふたり]で 食[た]べましょう。",
     "promptRomaji": "Keeki ga hitotsu shika nai node, ____ ni kitte futari de tabemashou.",
     "sub": "Pilih kata yang berarti 'setengah / separuh'.",
@@ -833,7 +833,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "半分[はんぶん] berarti 'setengah / separuh'. 半分[はんぶん]に 切[き]ります berarti 'memotong jadi dua bagian sama besar'.",
-    "quickAnswer": "Kue hanya 1 lalu dipotong jadi separuh untuk berdua → 半分に 切って.",
+    "quickAnswer": "Kue hanya 1 lalu dipotong jadi separuh untuk berdua → 半分[はんぶん]に 切[き]って.",
     "optionExplains": [
       "Benar: 半分[はんぶん] berarti setengah/separuh (半分[はんぶん]に 切[き]ります = memotong menjadi dua bagian sama).",
       "Salah: 二倍[にばい] berarti dua kali lipat (bukan membagi 1 kue menjadi 2).",
@@ -929,7 +929,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 洗濯物",
+    "badge": "Bab 44 · Kosakata 洗濯物[せんたくもの]",
     "prompt": "空[そら]が 暗[くら]く なって きましたよ。早[はや]く ベランダの ＿＿＿＿ を 取[と]り込[こ]みましょう。",
     "promptRomaji": "Sora ga kuraku natte kimashita yo. Hayaku beranda no ____ o torikomimashou.",
     "sub": "Pilih kata benda Bab 44 yang berarti 'cucian (pakaian yang dijemur)'.",
@@ -953,7 +953,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "洗濯物[せんたくもの] berarti 'cucian' (pakaian yang dicuci atau sedang dijemur).",
-    "quickAnswer": "Langit mendung → segera mengangkat jemuran/cucian di balkon (洗濯物).",
+    "quickAnswer": "Langit mendung → segera mengangkat jemuran/cucian di balkon (洗濯物[せんたくもの]).",
     "optionExplains": [
       "Salah: たんす adalah lemari laci pakaian di dalam kamar, bukan barang jemuran di balkon.",
       "Salah: 空気[くうき] berarti udara.",
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 理由",
+    "badge": "Bab 44 · Kosakata 理由[りゆう]",
     "prompt": "どうして アルバイトを 辞[や]めたのか、その ＿＿＿＿ を 聞[き]きました。",
     "promptRomaji": "Doushite arubaito o yameta no ka, sono ____ o kikimashita.",
     "sub": "Pilih kata benda yang berarti 'alasan'.",
@@ -993,7 +993,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "理由[りゆう] berarti 'alasan'.",
-    "quickAnswer": "Menanyakan alasan mengapa berhenti kerja paruh waktu memakai 理由.",
+    "quickAnswer": "Menanyakan alasan mengapa berhenti kerja paruh waktu memakai 理由[りゆう].",
     "optionExplains": [
       "Benar: 理由[りゆう] berarti alasan (どうして ～ のか、その 理由[りゆう]).",
       "Salah: 順序[じゅんじょ] berarti urutan.",
@@ -1009,7 +1009,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 嫌がります",
+    "badge": "Bab 44 · Kosakata 嫌[いや]がります",
     "prompt": "うちの 犬[いぬ]は お 風[ふ]呂[ろ]に 入[はい]るのを いつも ＿＿＿＿。",
     "promptRomaji": "Uchi no inu wa o-furo ni hairu no o itsumo ____.",
     "sub": "Pilih kata kerja untuk menyatakan orang/hewan lain 'merasa tidak suka / enggan'.",
@@ -1033,7 +1033,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "嫌[いや]がります (Golongan I) dipakai untuk menggambarkan pihak ketiga yang tampak tidak suka/enggan melakukan sesuatu.",
-    "quickAnswer": "Anjing tampak tidak suka/enggan mandi memakai kata kerja 嫌がります.",
+    "quickAnswer": "Anjing tampak tidak suka/enggan mandi memakai kata kerja 嫌[いや]がります.",
     "optionExplains": [
       "Salah: 笑[わら]います berarti tertawa, tidak cocok dengan konteks hewan tidak suka mandi.",
       "Benar: 嫌[いや]がります menggambarkan pihak ketiga (orang lain/hewan) yang tampak enggan/tidak suka.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 順序",
+    "badge": "Bab 44 · Kosakata 順序[じゅんじょ]",
     "prompt": "漢字[かんじ]を 書[か]く ときは、正[ただ]しい ＿＿＿＿ で 書[か]かなければ なりません。",
     "promptRomaji": "Kanji o kaku toki wa, tadashii ____ de kakanakereba narimasen.",
     "sub": "Pilih kata benda Bab 44 yang berarti 'urutan'.",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "順序[じゅんじょ] berarti 'urutan' (langkah atau tata urutan).",
-    "quickAnswer": "Menulis kanji dengan urutan goresan yang benar memakai 順序 (urutan).",
+    "quickAnswer": "Menulis kanji dengan urutan goresan yang benar memakai 順序[じゅんじょ] (urutan).",
     "optionExplains": [
       "Salah: 理由[りゆう] berarti alasan.",
       "Salah: 表現[ひょうげん] berarti ungkapan.",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 表現",
+    "badge": "Bab 44 · Kosakata 表現[ひょうげん]",
     "prompt": "日本語[にほんご]には、気持[きも]ちを やさしく 伝[つた]える ＿＿＿＿ が たくさん あります。",
     "promptRomaji": "Nihongo niwa, kimochi o yasashiku tsutaeru ____ ga takusan arimasu.",
     "sub": "Pilih kata benda yang berarti 'ungkapan / ekspresi'.",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "表現[ひょうげん] berarti 'ungkapan' atau 'ekspresi' dalam bahasa/tulisan.",
-    "quickAnswer": "Ungkapan/ekspresi bahasa untuk menyampaikan perasaan memakai 表現.",
+    "quickAnswer": "Ungkapan/ekspresi bahasa untuk menyampaikan perasaan memakai 表現[ひょうげん].",
     "optionExplains": [
       "Salah: 順序[じゅんじょ] berarti urutan.",
       "Salah: 理由[りゆう] berarti alasan.",
@@ -1129,7 +1129,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 例えば",
+    "badge": "Bab 44 · Kosakata 例[たと]えば",
     "prompt": "日本[にほん]の 古[ふる]い 建物[たてもの]、＿＿＿＿ お 寺[てら]や 神社[じんじゃ]を 見[み]に 行[い]きたいです。",
     "promptRomaji": "Nihon no furui tatemono, ____ o-tera ya jinja o mi ni ikitai desu.",
     "sub": "Pilih kata sambung Bab 44 yang berarti 'misalnya / contohnya'.",
@@ -1153,7 +1153,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "例[たと]えば berarti 'misalnya' atau 'contohnya', dipakai saat memberi contoh konkret.",
-    "quickAnswer": "Memberi contoh bangunan tua seperti kuil memakai kata sambung 例えば.",
+    "quickAnswer": "Memberi contoh bangunan tua seperti kuil memakai kata sambung 例[たと]えば.",
     "optionExplains": [
       "Benar: 例[たと]えば berarti 'misalnya / contohnya', tepat sebelum menyebut お寺[てら]や 神社[じんじゃ].",
       "Salah: 理由[りゆう] berarti alasan.",
@@ -1169,7 +1169,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 別れます",
+    "badge": "Bab 44 · Kosakata 別[わ]れます",
     "prompt": "駅[えき]の 改札口[かいさつぐち]で 友[とも]だちと ＿＿＿＿、一人[ひとり]で 電車[でんしゃ]に 乗[の]りました。",
     "promptRomaji": "Eki no kaisatsuguchi de tomodachi to ____, hitori de densha ni norimashita.",
     "sub": "Pilih kata kerja Bab 44 yang berarti 'berpisah'.",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "別[わ]かれます (Golongan II) berarti 'berpisah' (dengan orang atau pasangan).",
-    "quickAnswer": "Berpisah dengan teman di gerbang tiket stasiun memakai 別れて.",
+    "quickAnswer": "Berpisah dengan teman di gerbang tiket stasiun memakai 別[わ]れて.",
     "optionExplains": [
       "Salah: 泣[な]いて berarti menangis, tidak selalu terjadi saat berpisah di stasiun lalu naik kereta sendiri.",
       "Benar: 別[わ]かれます (bentuk-て: 別[わ]かれて) berarti berpisah (dengan teman/orang).",
@@ -1209,7 +1209,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 縁起が悪い",
+    "badge": "Bab 44 · Kosakata 縁起[えんぎ]が悪[わる]い",
     "prompt": "日本[にほん]では、お 皿[さら]や お 茶碗[ちゃわん]が 割[わ]れると ＿＿＿＿ と 言[い]う 人[ひと]も います。",
     "promptRomaji": "Nihon dewa, o-sara ya o-chawan ga wareru to ____ to iu hito mo imasu.",
     "sub": "Pilih ungkapan Bab 44 yang berarti 'pertanda buruk / membawa sial'.",
@@ -1233,7 +1233,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "縁起[えんぎ]が 悪[わる]い berarti 'pertanda buruk / membawa sial' (misalnya terkait angka 4 atau piring pecah).",
-    "quickAnswer": "Piring atau mangkuk pecah dianggap pertanda buruk/sial → 縁起が 悪い.",
+    "quickAnswer": "Piring atau mangkuk pecah dianggap pertanda buruk/sial → 縁起[えんぎ]が 悪[わる]い.",
     "optionExplains": [
       "Salah: 安全[あんぜん]だ berarti aman, berlawanan dengan mitos piring pecah.",
       "Salah: 丁寧[ていねい]だ berarti sopan/teliti.",
@@ -1288,7 +1288,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kosakata 美容院 (Ed. 2)",
+    "badge": "Bab 44 · Kosakata 美容院[びよういん] (Ed. 2)",
     "prompt": "週末[しゅうまつ]に ＿＿＿＿ へ 行[い]って、髪[かみ]を 少[すこ]し 短[みじか]く 切って もらいます。",
     "promptRomaji": "Shuumatsu ni ____ e itte, kami o sukoshi mijikaku kitte moraimasu.",
     "sub": "Pilih kosakata Edisi 2 yang berarti 'salon kecantikan / salon rambut'.",
@@ -1312,7 +1312,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "美容院[びよういん] adalah kosakata Edisi 2 Bab 44 yang berarti 'salon kecantikan / salon rambut'.",
-    "quickAnswer": "Pergi potong rambut ke salon kecantikan (Edisi 2) memakai 美容院.",
+    "quickAnswer": "Pergi potong rambut ke salon kecantikan (Edisi 2) memakai 美容院[びよういん].",
     "optionExplains": [
       "Benar: 美容院[びよういん] (kosakata Edisi 2 Bab 44) berarti salon kecantikan / salon rambut.",
       "Salah: 洗濯物[せんたくもの] berarti cucian.",
@@ -1327,7 +1327,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kosakata 美容師 (Ed. 2)",
+    "badge": "Bab 44 · Kosakata 美容師[びようし] (Ed. 2)",
     "prompt": "カリナさんは ＿＿＿＿ に 雑誌[ざっし]の 写真[しゃしん]を 見[み]せて、髪型[かみがた]を 相談[そうだん]しました。",
     "promptRomaji": "Karina-san wa ____ ni zasshi no shashin o misete, kamigata o soudan shimashita.",
     "sub": "Pilih kosakata Edisi 2 yang berarti 'penata rambut (hairstylist)'.",
@@ -1351,7 +1351,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "美容師[びようし] berarti 'penata rambut' di salon kecantikan (美容院[びよういん]).",
-    "quickAnswer": "Berkonsultasi gaya rambut dengan penata rambut (Edisi 2) memakai 美容師.",
+    "quickAnswer": "Berkonsultasi gaya rambut dengan penata rambut (Edisi 2) memakai 美容師[びようし].",
     "optionExplains": [
       "Salah: たんす adalah lemari laci.",
       "Benar: 美容師[びようし] berarti penata rambut (hairstylist) di salon kecantikan.",
@@ -1367,7 +1367,7 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kosakata 床屋",
+    "badge": "Bab 44 · Kosakata 床屋[とこや]",
     "prompt": "父[ちち]は 毎月[まいつき] 近所[きんじょ]の ＿＿＿＿ で 髪[かみ]を 切[き]って、ひげも そって もらいます。",
     "promptRomaji": "Chichi wa maitsuki kinjo no ____ de kami o kitte, hige mo sotte moraimasu.",
     "sub": "Pilih kata benda yang berarti 'tukang cukur / pangkas rambut pria'.",
@@ -1391,7 +1391,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "床屋[とこや] berarti 'tempat pangkas rambut / barbershop' (umumnya melayani potong rambut & cukur jenggot pria).",
-    "quickAnswer": "Ayah potong rambut dan cukur jenggot di pangkas rambut pria → 床屋.",
+    "quickAnswer": "Ayah potong rambut dan cukur jenggot di pangkas rambut pria → 床屋[とこや].",
     "optionExplains": [
       "Salah: シングル adalah kamar single hotel.",
       "Salah: 表現[ひょうげん] berarti ungkapan.",
@@ -1431,7 +1431,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "「～すぎます」 selalu menempel pada akar V-ます (飲[の]みます → 飲[の]み + すぎて = 飲[の]みすぎて).",
-    "quickAnswer": "V-ます + すぎます menempel pada akar V-ます → 飲みます → 飲みすぎて.",
+    "quickAnswer": "V-ます + すぎます menempel pada akar V-ます → 飲[の]みます → 飲[の]みすぎて.",
     "optionExplains": [
       "Salah: 飲[の]むすぎて salah memakai bentuk kamus 飲[の]む di depan すぎます.",
       "Salah: 飲[の]んですぎて salah memakai bentuk-て sebelum すぎます.",
@@ -1471,7 +1471,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "食[た]べます (akar 食[た]べ) + すぎた (Golongan II bentuk-た) → 食[た]べすぎた.",
-    "quickAnswer": "Terlalu banyak makan: 食べます (buang ます) + すぎた → 食べすぎた.",
+    "quickAnswer": "Terlalu banyak makan: 食[た]べます (buang ます) + すぎた → 食[た]べすぎた.",
     "optionExplains": [
       "Benar: Akar V-ます (食[た]べ) + すぎた = 食[た]べすぎた ('terlalu banyak makan').",
       "Salah: 食[た]べるすぎた salah memakai bentuk kamus.",
@@ -1511,7 +1511,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "働[はたら]きます (akar 働[はたら]き) + すぎて います → 働[はたら]きすぎて います.",
-    "quickAnswer": "Terlalu banyak bekerja: 働きます (akar 働き) + すぎて います.",
+    "quickAnswer": "Terlalu banyak bekerja: 働[はたら]きます (akar 働[はたら]き) + すぎて います.",
     "optionExplains": [
       "Salah: 働[はたら]くすぎて salah memakai bentuk kamus.",
       "Benar: 働[はたら]きます membuang ます menjadi 働[はたら]きすぎて います ('bekerja terlalu berlebihan').",
@@ -1551,7 +1551,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "買[か]います (akar 買[か]い) + すぎて しまいました → 買[か]いすぎて しまいました.",
-    "quickAnswer": "Terlalu banyak membeli: 買います (akar 買い) + すぎて しまいました.",
+    "quickAnswer": "Terlalu banyak membeli: 買[か]います (akar 買[か]い) + すぎて しまいました.",
     "optionExplains": [
       "Salah: 買[か]うすぎて salah memakai bentuk kamus.",
       "Salah: 買[か]ってすぎて salah memakai bentuk-て.",
@@ -1591,7 +1591,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "すぎます termasuk kata kerja Golongan II, sehingga bentuk-ないで nya adalah すぎないで (遊[あそ]びすぎないで ください).",
-    "quickAnswer": "すぎます adalah Golongan II → bentuk larangan: 遊びすぎないで ください.",
+    "quickAnswer": "すぎます adalah Golongan II → bentuk larangan: 遊[あそ]びすぎないで ください.",
     "optionExplains": [
       "Salah: 遊[あそ]びすぎなくて tidak dipakai untuk larangan ください (harus ないで).",
       "Salah: 遊[あそ]ぶすぎないで salah memakai bentuk kamus 遊[あそ]ぶ sebelum すぎないで.",
@@ -1631,7 +1631,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "見[み]ます (akar 見[み]) + すぎると → 見[み]すぎると (kalau terlalu banyak melihat).",
-    "quickAnswer": "Kalimat syarat 'kalau terlalu lama menonton': 見ます → 見すぎると.",
+    "quickAnswer": "Kalimat syarat 'kalau terlalu lama menonton': 見[み]ます → 見[み]すぎると.",
     "optionExplains": [
       "Benar: 見[み]ます membuang ます menjadi 見[み] + すぎると = 見[み]すぎると.",
       "Salah: 見[み]るすぎると salah memakai bentuk kamus.",
@@ -1671,7 +1671,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "使[つか]います (akar 使[つか]い) + すぎた → 使[つか]いすぎた.",
-    "quickAnswer": "Terlalu banyak menghabiskan uang: 使います (akar 使い) + すぎた.",
+    "quickAnswer": "Terlalu banyak menghabiskan uang: 使[つか]います (akar 使[つか]い) + すぎた.",
     "optionExplains": [
       "Salah: 使[つか]うすぎた salah memakai bentuk kamus.",
       "Benar: 使[つか]います membuang ます menjadi 使[つか]いすぎた ('terlalu banyak memakai uang').",
@@ -1711,7 +1711,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "話[はな]します (akar 話[はな]し) + すぎました → 話[はな]しすぎました.",
-    "quickAnswer": "Terlalu banyak bicara: 話します (akar 話し) + すぎました.",
+    "quickAnswer": "Terlalu banyak bicara: 話[はな]します (akar 話[はな]し) + すぎました.",
     "optionExplains": [
       "Salah: 話[はな]すすぎました salah memakai bentuk kamus.",
       "Salah: 話[はな]してすぎました salah memakai bentuk-て.",
@@ -1751,7 +1751,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "KS-い membuang huruf 「い」 sebelum 「すぎます」: 高[たか]い → 高[たか]すぎて (bukan 高[たか]いすぎて atau 高[たか]くすぎて).",
-    "quickAnswer": "KS-い + すぎます wajib buang い terakhir → 高い → 高すぎて.",
+    "quickAnswer": "KS-い + すぎます wajib buang い terakhir → 高[たか]い → 高[たか]すぎて.",
     "optionExplains": [
       "Salah: 高[たか]いすぎて salah mempertahankan huruf い.",
       "Salah: 高[たか]くすぎて salah mengubah い menjadi く sebelum すぎて.",
@@ -1791,7 +1791,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "Kata sifat 難[むずか]しい dibuang 「い」 terakhirnya menjadi 難[むずか]し + すぎ (atau 難[むずか]しすぎます).",
-    "quickAnswer": "KS-い 難しい + すぎます (buang い) → 難しすぎ です.",
+    "quickAnswer": "KS-い 難[むずか]しい + すぎます (buang い) → 難[むずか]しすぎ です.",
     "optionExplains": [
       "Benar: 難[むずか]しい membuang い menjadi 難[むずか]しすぎ ('terlalu sulit').",
       "Salah: 難[むずか]しいすぎ salah mempertahankan い.",
@@ -1831,7 +1831,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "狭[せま]い dibuang 「い」 menjadi 狭[せま]すぎます (terlalu sempit).",
-    "quickAnswer": "KS-い 狭い + すぎます (buang い) → 狭すぎます.",
+    "quickAnswer": "KS-い 狭[せば]い + すぎます (buang い) → 狭[せば]すぎます.",
     "optionExplains": [
       "Salah: 狭[せま]いすぎます salah mempertahankan い.",
       "Benar: 狭[せま]い membuang い menjadi 狭[せま]すぎます ('terlalu sempit').",
@@ -1911,7 +1911,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "KS-な membuang 「な」 sebelum 「すぎます」: 静[しず]か［な］ → 静[しず]かすぎて.",
-    "quickAnswer": "KS-な + すぎます wajib buang な → 静かな → 静かすぎて.",
+    "quickAnswer": "KS-な + すぎます wajib buang な → 静[しず]かな → 静[しず]かすぎて.",
     "optionExplains": [
       "Salah: 静[しず]かなすぎて salah mempertahankan な.",
       "Salah: 静[しず]かだすぎて salah memakai だ.",
@@ -1951,7 +1951,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "KS-な membuang 「な」 sebelum 「すぎます」: 複雑[ふくざつ]すぎて (terlalu rumit).",
-    "quickAnswer": "KS-な 複雑な + すぎて (buang な) → 複雑すぎて.",
+    "quickAnswer": "KS-な 複雑[ふくざつ]な + すぎて (buang な) → 複雑[ふくざつ]すぎて.",
     "optionExplains": [
       "Benar: 複雑[ふくざつ]［な］ membuang な menjadi 複雑[ふくざつ]すぎて ('terlalu rumit').",
       "Salah: 複雑[ふくざつ]なすぎて salah mempertahankan な.",
@@ -1991,7 +1991,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "暇[ひま]［な］ membuang 「な」 menjadi 暇[ひま]すぎて (terlalu senggang).",
-    "quickAnswer": "KS-な 暇な + すぎて (buang な) → 暇すぎて.",
+    "quickAnswer": "KS-な 暇[ひま]な + すぎて (buang な) → 暇[ひま]すぎて.",
     "optionExplains": [
       "Salah: 暇[ひま]なすぎて salah mempertahankan な.",
       "Benar: 暇[ひま]［な］ membuang な menjadi 暇[ひま]すぎて ('terlalu senggang').",
@@ -2031,7 +2031,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "「～やすい」 menempel pada akar V-ます: 書[か]きます → 書[か]きやすい (mudah ditulis / enak dipakai menulis).",
-    "quickAnswer": "V-ます + やすい ('mudah di-V') → 書きます → 書きやすい.",
+    "quickAnswer": "V-ます + やすい ('mudah di-V') → 書[か]きます → 書[か]きやすい.",
     "optionExplains": [
       "Salah: 書[か]くやすい salah memakai bentuk kamus sebelum やすい.",
       "Salah: 書[か]いてやすい salah memakai bentuk-て.",
@@ -2071,7 +2071,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "分[わ]かります (akar 分[わ]かり) + やすい = 分[わ]かりやすい (mudah dimengerti).",
-    "quickAnswer": "Mudah dipahami: 分かります (akar 分かり) + やすい → 分かりやすい.",
+    "quickAnswer": "Mudah dipahami: 分[わ]かります (akar 分[わ]かり) + やすい → 分[わ]かりやすい.",
     "optionExplains": [
       "Salah: 分[わ]かるやすい salah memakai bentuk kamus.",
       "Salah: 分[わ]かってやすい salah memakai bentuk-て.",
@@ -2111,7 +2111,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "住[す]みます (akar 住[す]み) + やすい = 住[す]みやすい (nyaman/mudah ditinggali).",
-    "quickAnswer": "Nyaman/mudah ditinggali: 住みます (akar 住み) + やすい → 住みやすい.",
+    "quickAnswer": "Nyaman/mudah ditinggali: 住[す]みます (akar 住[す]み) + やすい → 住[す]みやすい.",
     "optionExplains": [
       "Benar: 住[す]み + やすい = 住[す]みやすい ('nyaman ditinggali'), sesuai dengan kota hijau dan transportasi praktis.",
       "Salah: 住[す]むやすい salah memakai bentuk kamus.",
@@ -2151,7 +2151,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "使[つか]います (akar 使[つか]い) + やすい = 使[つか]いやすい (mudah digunakan).",
-    "quickAnswer": "Mudah digunakan: 使います (akar 使い) + やすい → 使いやすい.",
+    "quickAnswer": "Mudah digunakan: 使[つか]います (akar 使[つか]い) + やすい → 使[つか]いやすい.",
     "optionExplains": [
       "Salah: 使[つか]うやすい salah memakai bentuk kamus.",
       "Benar: 使[つか]い + やすい = 使[つか]いやすい ('mudah/nyaman digunakan').",
@@ -2191,7 +2191,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "歩[ある]きます (akar 歩[ある]き) + にくい = 歩[ある]きにくい (sulit/tidak nyaman dipakai jalan).",
-    "quickAnswer": "Sulit dipakai berjalan: 歩きます (akar 歩き) + にくい → 歩きにくい.",
+    "quickAnswer": "Sulit dipakai berjalan: 歩[ある]きます (akar 歩[ある]き) + にくい → 歩[ある]きにくい.",
     "optionExplains": [
       "Salah: 歩[ある]くにくい salah memakai bentuk kamus.",
       "Salah: 歩[ある]きやすい berarti 'mudah/nyaman dipakai jalan', bertentangan dengan hak sepatu terlalu tinggi.",
@@ -2231,7 +2231,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "読[よ]みます (akar 読[よ]み) + にくい = 読[よ]みにくい (sulit dibaca).",
-    "quickAnswer": "Tulisan tipis sehingga sulit dibaca: 読みます (akar 読み) + にくい → 読みにくい.",
+    "quickAnswer": "Tulisan tipis sehingga sulit dibaca: 読[よ]みます (akar 読[よ]み) + にくい → 読[よ]みにくい.",
     "optionExplains": [
       "Salah: 読[よ]むにくい salah memakai bentuk kamus.",
       "Salah: 読[よ]みやすい berarti 'mudah dibaca', berlawanan dengan tulisan tipis.",
@@ -2271,7 +2271,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "割[わ]れます (Golongan II, akar 割[わ]れ) + にくい = 割[わ]れにくい (tahan pecah / sulit pecah).",
-    "quickAnswer": "Gelas plastik sulit pecah meski jatuh: 割れます (akar 割れ) + にくい → 割れにくい.",
+    "quickAnswer": "Gelas plastik sulit pecah meski jatuh: 割[わ]れます (akar 割[わ]れ) + にくい → 割[わ]れにくい.",
     "optionExplains": [
       "Benar: 割[わ]れます (Golongan II, akar 割[わ]れ) + にくい = 割[わ]れにくい ('tidak mudah pecah').",
       "Salah: 割[わ]れるにくい salah memakai bentuk kamus.",
@@ -2311,7 +2311,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "乾[かわ]きます (akar 乾[かわ]き) + にくい = 乾[かわ]きにくい (susah/lama kering).",
-    "quickAnswer": "Celana tebal susah kering di musim dingin: 乾きます → 乾きにくい.",
+    "quickAnswer": "Celana tebal susah kering di musim dingin: 乾[かわ]きます → 乾[かわ]きにくい.",
     "optionExplains": [
       "Salah: 乾[かわ]くにくい salah memakai bentuk kamus.",
       "Benar: 乾[かわ]き + にくい = 乾[かわ]きにくい ('lama/sulit kering').",
@@ -2431,7 +2431,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "KS-い + します membuang 「い」 lalu menambah 「く」: 大[おお]きい → 大[おお]きく して ください.",
-    "quickAnswer": "KS-い + します wajib buang い + く → 大きい → 大きく して ください.",
+    "quickAnswer": "KS-い + します wajib buang い + く → 大[おお]きい → 大[おお]きく して ください.",
     "optionExplains": [
       "Benar: Kata sifat-い (大[おお]きい) berubah menjadi 大[おお]きく sebelum して ください ('tolong besarkan suara').",
       "Salah: 大[おお]きいに salah memakai bentuk dasar い + に.",
@@ -2471,7 +2471,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "短[みじか]い + します → 短[みじか]く します (membuat jadi lebih pendek).",
-    "quickAnswer": "KS-い 短い + しました → 短く しました ('memendekkan').",
+    "quickAnswer": "KS-い 短[みじか]い + しました → 短[みじか]く しました ('memendekkan').",
     "optionExplains": [
       "Salah: 短[みじか]に salah memakai に milik KS-な.",
       "Benar: KS-い 短[みじか]い menjadi 短[みじか]く sebelum しました ('memendekkan panjang celana').",
@@ -2511,7 +2511,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "薄[うす]い → 薄[うす]く して ください (tolong encerkan / buat rasanya lebih ringan).",
-    "quickAnswer": "KS-い 薄い + して ください → 薄く して ください ('buat lebih encer').",
+    "quickAnswer": "KS-い 薄[うす]い + して ください → 薄[うす]く して ください ('buat lebih encer').",
     "optionExplains": [
       "Salah: 薄[うす]に salah memakai に milik KS-な.",
       "Salah: 薄[うす]いに salah mempertahankan い + に.",
@@ -2551,7 +2551,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "安[やす]い → 安[やす]く します (menurunkan/membuat harga jadi murah).",
-    "quickAnswer": "KS-い 安い + して くれました → 安く して くれました ('membuat jadi murah').",
+    "quickAnswer": "KS-い 安[やす]い + して くれました → 安[やす]く して くれました ('membuat jadi murah').",
     "optionExplains": [
       "Salah: 安[やす]に salah memakai に milik KS-な.",
       "Salah: 安[やす]いに salah mempertahankan い + に.",
@@ -2671,7 +2671,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "静[しず]か［な］ + して ください → 静[しず]かに して ください (harap tenang).",
-    "quickAnswer": "KS-な 静か［な］ + して ください → 静かに して ください ('harap tenang').",
+    "quickAnswer": "KS-な 静[しず]か［な］ + して ください → 静[しず]かに して ください ('harap tenang').",
     "optionExplains": [
       "Salah: 静[しず]かく salah memakai akhiran く milik KS-い.",
       "Salah: 静[しず]かな hanya dipakai sebelum kata benda.",
@@ -2711,7 +2711,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "KS-な + に + します: 安全[あんぜん]に しました (membuat tangga stasiun menjadi lebih aman).",
-    "quickAnswer": "KS-な 安全［な］ + しました → 安全に しました ('membuat jadi lebih aman').",
+    "quickAnswer": "KS-な 安全[あんぜん]［な］ + しました → 安全[あんぜん]に しました ('membuat jadi lebih aman').",
     "optionExplains": [
       "Salah: 安全[あんぜん]く salah memakai akhiran く milik KS-い.",
       "Salah: 安全[あんぜん]な hanya dipakai untuk menerangkan kata benda.",
@@ -2751,7 +2751,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "簡単[かんたん]［な］ adalah KS-な, sehingga sebelum しました memakai に → 簡単[かんたん]に しました.",
-    "quickAnswer": "KS-な 簡単［な］ + しました → 簡単に しました ('membuat jadi mudah/sederhana').",
+    "quickAnswer": "KS-な 簡単[かんたん]［な］ + しました → 簡単[かんたん]に しました ('membuat jadi mudah/sederhana').",
     "optionExplains": [
       "Benar: KS-な 簡単[かんたん]［な］ memakai に di depan しました → 簡単[かんたん]に しました.",
       "Salah: 簡単[かんたん]く salah memakai akhiran く milik KS-い.",
@@ -2791,7 +2791,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "便利[べんり]［な］ + に + しました → 便利[べんり]に しました (membuat perjalanan kerja jadi praktis).",
-    "quickAnswer": "KS-な 便利［な］ + しました → 便利に しました ('membuat jadi praktis').",
+    "quickAnswer": "KS-な 便利[べんり]［な］ + しました → 便利[べんり]に しました ('membuat jadi praktis').",
     "optionExplains": [
       "Salah: 便利[べんり]く salah memakai akhiran く milik KS-い.",
       "Benar: KS-な 便利[べんり]［な］ memakai に → 便利[べんり]に しました.",
@@ -2831,7 +2831,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "Kata Benda + に + します menyatakan menjadikan ukuran/pilihan menjadi N: 半分[はんぶん]に して ください.",
-    "quickAnswer": "Kata Benda (半分) + して ください memakai に → 半分に して ください.",
+    "quickAnswer": "Kata Benda (半分[はんぶん]) + して ください memakai に → 半分[はんぶん]に して ください.",
     "optionExplains": [
       "Salah: 半分[はんぶん]く salah memakai akhiran く milik KS-い.",
       "Salah: 半分[はんぶん]な tidak dipakai untuk kata benda sebelum します.",
@@ -2871,7 +2871,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "Kata Benda 二倍[にばい] memakai partikel に di depan しました → 二倍[にばい]に しました (menggandakan jumlah jadi 2 kali lipat).",
-    "quickAnswer": "Kata Benda (二倍) + しました memakai に → 二倍に しました ('menggandakan 2x').",
+    "quickAnswer": "Kata Benda (二倍[にばい]) + しました memakai に → 二倍[にばい]に しました ('menggandakan 2x').",
     "optionExplains": [
       "Salah: 二倍[にばい]く salah memakai akhiran く milik KS-い.",
       "Salah: 二倍[にばい]の dipakai di depan kata benda, bukan di depan しました.",
@@ -2951,7 +2951,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "和食[わしょく]に しましょう berarti 'mari kita pilih/putuskan makan masakan Jepang'.",
-    "quickAnswer": "Memilih menu makan malam masakan Jepang memakai N + に します → 和食に.",
+    "quickAnswer": "Memilih menu makan malam masakan Jepang memakai N + に します → 和食[わしょく]に.",
     "optionExplains": [
       "Salah: 和食[わしょく]く salah memakai akhiran く milik KS-い.",
       "Benar: Pola pilihan makanan memakai N + に しましょう → 和食[わしょく]に しましょう.",
@@ -2991,7 +2991,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "Di depan kata kerja (描[か]いて ください / して ください), dipakai N + みたいに (tanpa の).",
-    "quickAnswer": "Menerangkan kata kerja ('seperti N') memakai N + みたいに → 絵 みたいに.",
+    "quickAnswer": "Menerangkan kata kerja ('seperti N') memakai N + みたいに → 絵[え] みたいに.",
     "optionExplains": [
       "Salah: みたいな dipakai di depan kata benda, bukan kata kerja 描[か]いて ください.",
       "Salah: みたいで tidak dipakai untuk menerangkan cara melakukan aksi.",
@@ -3031,7 +3031,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "「みたいに」 langsung menempel pada Kata Benda tanpa partikel の: 子[こ]ども みたいに 泣[な]いて います.",
-    "quickAnswer": "N + みたいに menempel langsung tanpa の sebelum kata kerja → 子ども みたいに.",
+    "quickAnswer": "N + みたいに menempel langsung tanpa の sebelum kata kerja → 子[こ]ども みたいに.",
     "optionExplains": [
       "Salah: 子[こ]どもの みたいに salah menyisipkan partikel の sebelum みたいに.",
       "Salah: 子[こ]ども みたいな dipakai sebelum kata benda, bukan kata kerja 泣[な]いて います.",
@@ -3111,7 +3111,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "Perubahan musim/cuaca terjadi secara alami tanpa pelaku yang menyengaja, sehingga wajib memakai ～く なりました (暖[あたた]かく なりました).",
-    "quickAnswer": "Perubahan alami musim tanpa pelaku (menjadi hangat) → 暖かく なりました.",
+    "quickAnswer": "Perubahan alami musim tanpa pelaku (menjadi hangat) → 暖[あたた]かく なりました.",
     "optionExplains": [
       "Salah: 暖[あたた]かく しました berarti ada pelaku yang sengaja menghangatkan, tidak cocok untuk perubahan musim April.",
       "Benar: Perubahan keadaan alami tanpa pelaku wajib memakai ～く なりました (暖[あたた]かく なりました).",
@@ -3151,7 +3151,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "Ada pelaku (兄[あに]が) dan objek (音[おと]を) yang sengaja diubah, sehingga wajib memakai ～く しました (大[おお]きく しました).",
-    "quickAnswer": "Ada pelaku (兄が) dan objek (音を) → perubahan disengaja = 大きく しました.",
+    "quickAnswer": "Ada pelaku (兄[あに]が) dan objek (音[おと]を) → perubahan disengaja = 大[おお]きく しました.",
     "optionExplains": [
       "Salah: 大[おお]きく なりました adalah perubahan intransitif (suara membesar sendiri dengan が), tidak cocok dengan pelaku 兄[あに]が dan objek 音[おと]を.",
       "Salah: 大[おお]きに なりました salah memakai に untuk KS-い 大[おお]きい.",
@@ -3191,7 +3191,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "Objek yang ditandai partikel 「を」 (空気[くうき]を) berpasangan dengan 「～に しました」 (membuat udara kamar jadi bersih/segar).",
-    "quickAnswer": "Ada objek 空気を (partikel を) → perubahan disengaja = きれいに しました.",
+    "quickAnswer": "Ada objek 空気[くうき]を (partikel を) → perubahan disengaja = きれいに しました.",
     "optionExplains": [
       "Salah: きれいに なりました adalah intransitif (berpasangan dengan が, bukan 空気[くうき]を).",
       "Salah: きれいく なりました salah mengkonjugasikan KS-な きれい menjadi く dan memakai なりました.",
@@ -3206,7 +3206,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "美容師[びようし]：「いらっしゃいませ。今日[きょう]は ＿＿＿＿ か。」",
     "promptRomaji": "Biyoushi: \"Irasshaimase. Kyou wa ____ ka.\"",
     "sub": "Lengkapi sapaan pembuka penata rambut kepada Karina di Kaiwa Bab 44.",
@@ -3230,7 +3230,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "Dalam Kaiwa Bab 44, penata rambut menyapa pelanggan dengan ungkapan sopan: 「いらっしゃいませ。今日[きょう]は どう なさいますか。」",
-    "quickAnswer": "Sapaan sopan penata rambut di Kaiwa Bab 44: 「今日は どう なさいますか」.",
+    "quickAnswer": "Sapaan sopan penata rambut di Kaiwa Bab 44: 「今日[きょう]は どう なさいますか」.",
     "optionExplains": [
       "Benar: Penata rambut menyapa pelanggan dengan ungkapan hormat 「今日[きょう]は どう なさいますか」 ('hari ini mau ditata bagaimana?').",
       "Salah: どれに しますか berarti 'mau pilih yang mana?', tidak dipakai sebagai sapaan pembuka penata rambut di Kaiwa.",
@@ -3245,7 +3245,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "カリナ：「すみません、この ＿＿＿＿ して ください。」",
     "promptRomaji": "Karina: \"Sumimasen, kono ____ shite kudasai.\"",
     "sub": "Lengkapi permintaan Karina sambil menunjukkan contoh model rambut.",
@@ -3269,7 +3269,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "Judul dan kalimat inti Kaiwa Bab 44: 「この 写真[しゃしん]みたいに して ください。」",
-    "quickAnswer": "Judul Kaiwa Bab 44: Karina meminta 「この 写真みたいに して ください」.",
+    "quickAnswer": "Judul Kaiwa Bab 44: Karina meminta 「この 写真[しゃしん]みたいに して ください」.",
     "optionExplains": [
       "Salah: 写真[しゃしん]みたいな harus diikuti kata benda, bukan kata kerja して ください.",
       "Benar: 「この 写真[しゃしん]みたいに して ください」 (tolong potong/tata seperti foto ini) adalah kalimat inti Kaiwa Bab 44.",
@@ -3284,7 +3284,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "カリナ：「今[いま]の 髪[かみ]は 長[なが]すぎて、洗[あら]ったあと ＿＿＿＿ んです。」",
     "promptRomaji": "Karina: \"Ima no kami wa nagasugite, aratta ato ____ n desu.\"",
     "sub": "Apa keluhan Karina tentang rambutnya saat ini di Kaiwa Bab 44?",
@@ -3308,7 +3308,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "Karina menjelaskan: 「今[いま]の 髪[かみ]は 長[なが]すぎて、洗[あら]ったあと 乾[かわ]きにくいんです。」 (terlalu panjang sehingga susah kering setelah dicuci).",
-    "quickAnswer": "Keluhan Karina di Kaiwa Bab 44: rambut terlalu panjang sehingga susah kering (乾きにくい).",
+    "quickAnswer": "Keluhan Karina di Kaiwa Bab 44: rambut terlalu panjang sehingga susah kering (乾[かわ]きにくい).",
     "optionExplains": [
       "Salah: 乾[かわ]きやすい berarti 'mudah kering', bertentangan dengan keluhan rambut terlalu panjang.",
       "Salah: 滑[すべ]りにくい berarti 'tidak licin/susah terpeleset', tidak nyambung dengan mencuci rambut.",
@@ -3323,7 +3323,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "美容師[びようし]：「なるほど。横[よこ]と 後[うし]ろを もう 少[すこ]し ＿＿＿＿ しましょうか。」",
     "promptRomaji": "Biyoushi: \"Naruhodo. Yoko to ushiro o mou sukoshi ____ shimashou ka.\"",
     "sub": "Lengkapi saran penata rambut untuk bagian samping dan belakang rambut Karina.",
@@ -3347,7 +3347,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "Penata rambut menawarkan: 「横[よこ]と 後[うし]ろを もう 少[すこ]し 短[みじか]く しましょうか。」 (短[みじか]い → 短[みじか]く).",
-    "quickAnswer": "Saran penata rambut di Kaiwa Bab 44: samping dan belakang dipendekkan → 短く.",
+    "quickAnswer": "Saran penata rambut di Kaiwa Bab 44: samping dan belakang dipendekkan → 短[みじか]く.",
     "optionExplains": [
       "Salah: 短[みじか]いに salah mempertahankan い dan menambahkan に.",
       "Salah: 長[なが]く berarti 'memanjangkan', bertentangan dengan keluhan rambut Karina yang kepanjangan.",
@@ -3362,7 +3362,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "カリナ：「ええ。でも、短[みじか]すぎると ＿＿＿＿ なりますから。」",
     "promptRomaji": "Karina: \"Ee. Demo, mijikasugiru to ____ narimasu kara.\"",
     "sub": "Mengapa Karina tidak mau rambutnya dipotong terlalu pendek?",
@@ -3386,7 +3386,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "Karina berkata: 「短[みじか]すぎると 結[むす]びにくく なりますから」 (kalau terlalu pendek nanti susah diikat).",
-    "quickAnswer": "Jika terlalu pendek akan sulit diikat → 結びにくく なりますから.",
+    "quickAnswer": "Jika terlalu pendek akan sulit diikat → 結[むす]びにくく なりますから.",
     "optionExplains": [
       "Benar: Karina menolak terlalu pendek karena nanti susah diikat → 「結[むす]びにくく なりますから」.",
       "Salah: 結[むす]びやすく berarti 'jadi mudah diikat', bertentangan dengan kekhawatiran rambut kependekan.",
@@ -3401,7 +3401,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "カリナ：「肩[かた]ぐらいの ＿＿＿＿ して ください。」",
     "promptRomaji": "Karina: \"Kata gurai no ____ shite kudasai.\"",
     "sub": "Lengkapi permintaan panjang rambut Karina ('panjang kira-kira sebahu').",
@@ -3425,7 +3425,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "長[なが]さ adalah kata benda ('panjangnya'), sehingga disambung dengan に: 「肩[かた]ぐらいの 長[なが]さに して ください。」",
-    "quickAnswer": "Kata benda 長さ ('panjangnya') + して ください memakai に → 長さに.",
+    "quickAnswer": "Kata benda 長[なが]さ ('panjangnya') + して ください memakai に → 長[なが]さに.",
     "optionExplains": [
       "Salah: 長[なが]さく mencampur kata benda 長[なが]さ dengan akhiran く milik kata sifat-い.",
       "Benar: Kata benda 長[なが]さ disambung dengan に sebelum して ください → 「肩[かた]ぐらいの 長[なが]さに して ください」.",
@@ -3440,7 +3440,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "美容師[びようし]：「かしこまりました。前髪[まえがみ]も ＿＿＿＿ 軽[かる]い 感[かん]じに しますね。」",
     "promptRomaji": "Biyoushi: \"Kashikomarimashita. Maegami mo ____ karui kanji ni shimasu ne.\"",
     "sub": "Lengkapi penjelasan penata rambut tentang penataan poni (前髪[まえがみ]).",
@@ -3464,7 +3464,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "Penata rambut mengatakan: 「前髪[まえがみ]も 整[ととの]えやすくて 軽[かる]い 感[かん]じに しますね。」 (mudah dirapikan dan terasa ringan).",
-    "quickAnswer": "Poni mudah dirapikan (整えます + やすい) → 整えやすくて.",
+    "quickAnswer": "Poni mudah dirapikan (整[ととの]えます + やすい) → 整[ととの]えやすくて.",
     "optionExplains": [
       "Salah: 整[ととの]えにくくて berarti 'susah dirapikan', bertentangan dengan layanan menata poni agar bagus.",
       "Salah: 整[ととの]えるやすくて salah memakai bentuk kamus 整[ととの]える sebelum やすくて.",
@@ -3479,7 +3479,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "美容師[びようし]：「お 湯[ゆ]は ＿＿＿＿ か。」",
     "promptRomaji": "Biyoushi: \"O-yu wa ____ ka.\"",
     "sub": "Pilih pertanyaan penata rambut saat mencuci rambut Karina.",
@@ -3503,7 +3503,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "Penata rambut memastikan suhu air hangat dengan bertanya sopan: 「お 湯[ゆ]は 熱[あつ]すぎませんか。」 (tidak terlalu panas?).",
-    "quickAnswer": "Penata rambut memastikan suhu air tidak terlalu panas → 熱すぎませんか.",
+    "quickAnswer": "Penata rambut memastikan suhu air tidak terlalu panas → 熱[あつ]すぎませんか.",
     "optionExplains": [
       "Salah: 熱[あつ]すぎますか ('apakah terlalu panas?') kurang halus dibanding pertanyaan negatif konfirmasi 熱[あつ]すぎませんか.",
       "Salah: 熱[あつ]くありませんか berarti 'apakah tidak panas?' (justru menanyakan kalau airnya dingin).",
@@ -3518,7 +3518,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "カリナ：「ちょうど いいです。とても ＿＿＿＿ ですね。」",
     "promptRomaji": "Karina: \"Choudo ii desu. Totemo ____ desu ne.\"",
     "sub": "Pilih kata sifat Bab 44 yang diucapkan Karina untuk memuji layanan penata rambut.",
@@ -3542,7 +3542,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 0,
     "explain": "Karina memuji pelayanan penata rambut: 「ちょうど いいです。とても 丁寧[ていねい]ですね。」",
-    "quickAnswer": "Pujian Karina di Kaiwa Bab 44 atas layanan salon: 「とても 丁寧ですね」.",
+    "quickAnswer": "Pujian Karina di Kaiwa Bab 44 atas layanan salon: 「とても 丁寧[ていねい]ですね」.",
     "optionExplains": [
       "Benar: Karina memuji layanan teliti/sopan penata rambut dengan 「とても 丁寧[ていねい]ですね」.",
       "Salah: 安全[あんぜん] berarti aman, bukan pujian untuk keramas/pelayanan salon.",
@@ -3557,7 +3557,7 @@ window.MNN_N4_BANK[44] = [
     "ed": [
       2
     ],
-    "badge": "Bab 44 · Kaiwa この写真みたいに",
+    "badge": "Bab 44 · Kaiwa この写真[しゃしん]みたいに",
     "prompt": "美容師[びようし]：「ありがとうございます。それでは、＿＿＿＿ ね。」",
     "promptRomaji": "Biyoushi: \"Arigatou gozaimasu. Soredewa, ____ ne.\"",
     "sub": "Pilih kalimat penata rambut saat akan mulai memotong rambut.",
@@ -3581,7 +3581,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 1,
     "explain": "Di akhir dialog Kaiwa Bab 44, penata rambut berkata: 「それでは、切[き]り 始[はじ]めますね。」 (Kalau begitu, saya mulai potong sekarang ya).",
-    "quickAnswer": "Kalimat penutup Kaiwa Bab 44 sebelum mulai menggunting: 「切り 始めますね」.",
+    "quickAnswer": "Kalimat penutup Kaiwa Bab 44 sebelum mulai menggunting: 「切[き]り 始[はじ]めますね」.",
     "optionExplains": [
       "Salah: 切[き]り 終[お]わります berarti selesai memotong, padahal dialog baru akan mulai memotong setelah keramas.",
       "Benar: Penata rambut berkata 「それでは、切[き]り 始[はじ]めますね」 ('kalau begitu, saya mulai potong ya').",
@@ -3597,10 +3597,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 泣",
+    "badge": "Bab 44 · Kanji 泣[な]",
     "prompt": "「泣きます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"泣きます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih cara baca hiragana yang tepat untuk kanji 「泣」 ('menangis').",
+    "sub": "Pilih cara baca hiragana yang tepat untuk kanji 「泣[な]」 ('menangis').",
     "options": [
       {
         "jp": "わらいます",
@@ -3620,8 +3620,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 2,
-    "explain": "「泣きます」 dibaca なきます (泣 = な, artinya menangis).",
-    "quickAnswer": "「泣きます」 dibaca なきます (kun'yomi dari 泣 = な).",
+    "explain": "「泣[な]きます」 dibaca なきます (泣[な] = な, artinya menangis).",
+    "quickAnswer": "「泣[な]きます」 dibaca なきます (kun'yomi dari 泣[な] = な).",
     "optionExplains": [
       "Salah: わらいます adalah bacaan untuk 笑[わら]います (tertawa).",
       "Salah: かわきます adalah bacaan untuk 乾[かわ]きます (kering).",
@@ -3637,10 +3637,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 笑",
+    "badge": "Bab 44 · Kanji 笑[わら]",
     "prompt": "「笑います」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"笑います\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih cara baca yang tepat untuk kanji 「笑」 ('tertawa').",
+    "sub": "Pilih cara baca yang tepat untuk kanji 「笑[わら]」 ('tertawa').",
     "options": [
       {
         "jp": "なきます",
@@ -3660,8 +3660,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 3,
-    "explain": "「笑います」 dibaca わらいます (笑 = わら, artinya tertawa/tersenyum).",
-    "quickAnswer": "「笑います」 dibaca わらいます (kun'yomi dari 笑 = わら).",
+    "explain": "「笑[わら]います」 dibaca わらいます (笑[わら] = わら, artinya tertawa/tersenyum).",
+    "quickAnswer": "「笑[わら]います」 dibaca わらいます (kun'yomi dari 笑[わら] = わら).",
     "optionExplains": [
       "Salah: なきます adalah bacaan untuk 泣[な]きます (menangis).",
       "Salah: すべります adalah bacaan untuk 滑[すべ]ります (terpeleset).",
@@ -3677,10 +3677,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 乾",
+    "badge": "Bab 44 · Kanji 乾[かわ]",
     "prompt": "「乾きます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"乾きます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih cara baca yang tepat untuk kanji 「乾」 ('menjadi kering').",
+    "sub": "Pilih cara baca yang tepat untuk kanji 「乾[かわ]」 ('menjadi kering').",
     "options": [
       {
         "jp": "かわきます",
@@ -3700,8 +3700,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 0,
-    "explain": "「乾きます」 dibaca かわきます (乾 = かわ, artinya menjadi kering).",
-    "quickAnswer": "「乾きます」 dibaca かわきます (kun'yomi dari 乾 = かわ).",
+    "explain": "「乾[かわ]きます」 dibaca かわきます (乾[かわ] = かわ, artinya menjadi kering).",
+    "quickAnswer": "「乾[かわ]きます」 dibaca かわきます (kun'yomi dari 乾[かわ] = かわ).",
     "optionExplains": [
       "Benar: 「乾[かわ]きます」 dibaca かわきます (menjadi kering).",
       "Salah: ぬれます adalah bacaan untuk 濡[ぬ]れます (basah).",
@@ -3717,10 +3717,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 濡",
+    "badge": "Bab 44 · Kanji 濡[ぬ]",
     "prompt": "「濡れます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"濡れます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih cara baca yang tepat untuk kanji 「濡」 ('menjadi basah').",
+    "sub": "Pilih cara baca yang tepat untuk kanji 「濡[ぬ]」 ('menjadi basah').",
     "options": [
       {
         "jp": "かわきます",
@@ -3740,8 +3740,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 1,
-    "explain": "「濡れます」 dibaca ぬれます (濡 = ぬ, artinya menjadi basah).",
-    "quickAnswer": "「濡れます」 dibaca ぬれます (kun'yomi dari 濡 = ぬ).",
+    "explain": "「濡[ぬ]れます」 dibaca ぬれます (濡[ぬ] = ぬ, artinya menjadi basah).",
+    "quickAnswer": "「濡[ぬ]れます」 dibaca ぬれます (kun'yomi dari 濡[ぬ] = ぬ).",
     "optionExplains": [
       "Salah: かわきます adalah bacaan untuk 乾[かわ]きます (kering).",
       "Benar: 「濡[ぬ]れます」 dibaca ぬれます (menjadi basah).",
@@ -3757,10 +3757,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 滑",
+    "badge": "Bab 44 · Kanji 滑[すべ]",
     "prompt": "「滑ります」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"滑ります\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih cara baca yang tepat untuk kanji 「滑」 ('terpeleset / licin').",
+    "sub": "Pilih cara baca yang tepat untuk kanji 「滑[すべ]」 ('terpeleset / licin').",
     "options": [
       {
         "jp": "はしります",
@@ -3780,8 +3780,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 2,
-    "explain": "「滑ります」 dibaca すべります (滑 = すべ, artinya terpeleset/licin).",
-    "quickAnswer": "「滑ります」 dibaca すべります (kun'yomi dari 滑 = すべ).",
+    "explain": "「滑[すべ]ります」 dibaca すべります (滑[すべ] = すべ, artinya terpeleset/licin).",
+    "quickAnswer": "「滑[すべ]ります」 dibaca すべります (kun'yomi dari 滑[すべ] = すべ).",
     "optionExplains": [
       "Salah: はしります adalah bacaan untuk 走[はし]ります (berlari).",
       "Salah: おります adalah bacaan untuk 降[お]ります (turun).",
@@ -3797,10 +3797,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 細",
+    "badge": "Bab 44 · Kanji 細[ほそ]",
     "prompt": "「細かい」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"細かい\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Hati-hati jebakan bacaan 「ほそい」 (細[ほそ]い) vs 「細かい」!",
+    "sub": "Hati-hati jebakan bacaan 「ほそい」 (細[ほそ]い) vs 「細[ほそ]かい」!",
     "options": [
       {
         "jp": "ほそかい",
@@ -3820,8 +3820,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 3,
-    "explain": "Jika berakhiran 「かい」, 「細かい」 dibaca こまかい (kecil/rinci/uang receh), sedangkan 「細い」 dibaca ほそい (ramping/tipis).",
-    "quickAnswer": "Dengan okurigana かい, 「細かい」 dibaca こまかい (beda dengan 細い = ほそい).",
+    "explain": "Jika berakhiran 「かい」, 「細[ほそ]かい」 dibaca こまかい (kecil/rinci/uang receh), sedangkan 「細[ほそ]い」 dibaca ほそい (ramping/tipis).",
+    "quickAnswer": "Dengan okurigana かい, 「細[ほそ]かい」 dibaca こまかい (beda dengan 細[ほそ]い = ほそい).",
     "optionExplains": [
       "Salah: ほそかい tidak ada; bacaan ほそ hanya untuk 細[ほそ]い ('ramping/tipis').",
       "Salah: ほそい adalah bacaan untuk kanji tanpa か (細[ほそ]い), bukan 細[こま]かい.",
@@ -3837,10 +3837,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 濃",
+    "badge": "Bab 44 · Kanji 濃[こ]",
     "prompt": "「濃い」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"濃い\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「濃」 ('pekat/kental').",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「濃[こ]」 ('pekat/kental').",
     "options": [
       {
         "jp": "こい",
@@ -3860,8 +3860,8 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 0,
-    "explain": "「濃い」 dibaca こい (濃 = こ). On'yomi 「ノウ」 dipakai pada kata majemuk, bukan bersama okurigana 「い」.",
-    "quickAnswer": "「濃い」 dibaca こい (kun'yomi dari 濃 = こ).",
+    "explain": "「濃[こ]い」 dibaca こい (濃[こ] = こ). On'yomi 「ノウ」 dipakai pada kata majemuk, bukan bersama okurigana 「い」.",
+    "quickAnswer": "「濃[こ]い」 dibaca こい (kun'yomi dari 濃[こ] = こ).",
     "optionExplains": [
       "Benar: 「濃[こ]い」 dibaca こい ('pekat/kental/kuat').",
       "Salah: のうい keliru menempelkan on'yomi ノウ dengan okurigana い.",
@@ -3877,10 +3877,10 @@ window.MNN_N4_BANK[44] = [
       1,
       2
     ],
-    "badge": "Bab 44 · Kanji 涙・量・二倍",
+    "badge": "Bab 44 · Kanji 涙[なみだ]・量[はか]・二倍[にばい]",
     "prompt": "「涙」「量」「二倍」の 正[ただ]しい 読[よ]み 方[かた]の 組[く]み 合[あ]わせは どれですか。",
     "promptRomaji": "\"涙\", \"量\", \"二倍\" no tadashii yomikata no kumiawase wa dore desu ka.",
-    "sub": "Cocokkan bacaan kanji 「涙」(air mata), 「量」(porsi), dan 「二倍」(dua kali lipat).",
+    "sub": "Cocokkan bacaan kanji 「涙[なみだ]」(air mata), 「量[はか]」(porsi), dan 「二倍[にばい]」(dua kali lipat).",
     "options": [
       {
         "jp": "るい・りょう・にばい",
@@ -3900,13 +3900,13 @@ window.MNN_N4_BANK[44] = [
       }
     ],
     "answer": 1,
-    "explain": "「涙」 dibaca なみだ, 「量」 dibaca りょう (dengan vokal panjang), dan 「二倍」 dibaca にばい (tanpa vokal panjang pada に).",
-    "quickAnswer": "「涙」= なみだ, 「量」= りょう (panjang), 「二倍」= にばい (pendek).",
+    "explain": "「涙[なみだ]」 dibaca なみだ, 「量[はか]」 dibaca りょう (dengan vokal panjang), dan 「二倍[にばい]」 dibaca にばい (tanpa vokal panjang pada に).",
+    "quickAnswer": "「涙[なみだ]」= なみだ, 「量[はか]」= りょう (panjang), 「二倍[にばい]」= にばい (pendek).",
     "optionExplains": [
-      "Salah: るい adalah on'yomi 涙 dalam kata majemuk, bukan saat berdiri sendiri (なみだ).",
+      "Salah: るい adalah on'yomi 涙[なみだ] dalam kata majemuk, bukan saat berdiri sendiri (なみだ).",
       "Benar: 「涙[なみだ]」 dibaca なみだ, 「量[りょう]」 dibaca りょう, dan 「二倍[にばい]」 dibaca にばい.",
       "Salah: よう kurang konsonan r (りょう), dan にいばい salah memanjangkan に.",
-      "Salah: なみた lupa tenten pada だ, dan ふたばい salah membaca 二 dengan kun'yomi."
+      "Salah: なみた lupa tenten pada だ, dan ふたばい salah membaca 二[ふた] dengan kun'yomi."
     ]
   },
   {
@@ -3941,7 +3941,7 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 2,
     "explain": "「天気[てんき]が よすぎて」 benar karena 「いい」 berubah menjadi 「よ」 sebelum 「すぎます」. Opsi A salah memakai bentuk kamus (飲[の]むすぎ); Opsi B salah mempertahankan 「な」 (静[しず]かなすぎ); Opsi D salah menulis 「いよく」 (seharusnya 「よく」).",
-    "quickAnswer": "いい → よすぎて benar (bukan 飲むすぎ / 静かなすぎ / いよく).",
+    "quickAnswer": "いい → よすぎて benar (bukan 飲[の]むすぎ / 静[しず]かなすぎ / いよく).",
     "optionExplains": [
       "Salah: 飲[の]むすぎて salah memakai bentuk kamus alih-alih akar V-ます (飲[の]みすぎて).",
       "Salah: 静[しず]かなすぎて salah mempertahankan な milik KS-な (harus 静[しず]かすぎて).",
@@ -3981,12 +3981,12 @@ window.MNN_N4_BANK[44] = [
     ],
     "answer": 3,
     "explain": "「テレビの 音[おと]が 小[ちい]さく しました」 SALAH karena verba transitif 「します」 menuntut partikel objek 「を」 (音[おと]を 小[ちい]さく しました), sedangkan partikel 「が」 berpasangan dengan intransitif 「なります」 (音[おと]が 小[ちい]さく なりました).",
-    "quickAnswer": "Transitif します menuntut partikel を (音を 小さく しました), bukan が.",
+    "quickAnswer": "Transitif します menuntut partikel を (音[おと]を 小[ちい]さく しました), bukan が.",
     "optionExplains": [
       "Salah (kalimat benar): 部屋[へや]を 暖[あたた]かく しました tepat memakai を dengan しました.",
       "Salah (kalimat benar): 空気[くうき]が 暖[あたた]かく なりました tepat memakai が dengan なりました.",
       "Salah (kalimat benar): 量[りょう]を 半分[はんぶん]に して tepat memakai を dengan して.",
-      "Benar (kalimat salah): 「音が 小さく しました」 SALAH karena しました adalah transitif yang wajib memakai partikel を (音[おと]を), bukan が."
+      "Benar (kalimat salah): 「音[おと]が 小[ちい]さく しました」 SALAH karena しました adalah transitif yang wajib memakai partikel を (音[おと]を), bukan が."
     ]
   }
 ];

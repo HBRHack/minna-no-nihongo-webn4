@@ -4,8 +4,8 @@
  */
 window.MNN_N4_MENSETSU = {
   meta: {
-    title: "Simulasi Mensetsu Lanjutan JLPT N4 — 20 Pertanyaan Keigo, 報連相 & Kontrak",
-    subtitle: "Latihan wawancara kerja tingkat N4 memakai Keigo (Bab 49–50), pelaporan masalah kerja (報連相), permohonan izin sopan (～ていただけませんか), serta diskusi kontrak dan lembur.",
+    title: "Simulasi Mensetsu Lanjutan JLPT N4 — 20 Pertanyaan Keigo, 報連相[ほうれんそう] & Kontrak",
+    subtitle: "Latihan wawancara kerja tingkat N4 memakai Keigo (Bab 49–50), pelaporan masalah kerja (報連相[ほうれんそう]), permohonan izin sopan (～ていただけませんか), serta diskusi kontrak dan lembur.",
     total: 20,
     criticalWarnings: [
       {
@@ -28,7 +28,7 @@ window.MNN_N4_MENSETSU = {
   categories: [
     { id: "all", label: "Semua (20)" },
     { id: "keigo", label: "🙇 Keigo & Profil" },
-    { id: "hourenso", label: "📢 報連相 & Masalah" },
+    { id: "hourenso", label: "📢 報連相[ほうれんそう] & Masalah" },
     { id: "izin", label: "🙏 Izin Sopan" },
     { id: "kontrak", label: "📄 Kontrak & Lembur" }
   ],
@@ -141,7 +141,7 @@ window.MNN_N4_MENSETSU = {
       idText: "Saat kereta terlambat dan kelihatannya Anda tidak akan sempat tiba sebelum jam kerja dimulai, apa yang Anda lakukan?",
       templateJp: "わかり 次第[しだい]、始業[しぎょう]前[まえ]に 会社[かいしゃ]へ 電話[でんわ]で 連絡[れんらく]し、駅[えき]で 遅延証明書[ちえんしょうめいしょ]を もらって 参[まい]ります。",
       templateRomaji: "Wakari shidai, shigyou mae ni kaisha e denwa de renraku shi, eki de chi'en shoumeisho o moratte mairimasu.",
-      templateId: "Begitu mengetahuinya, sebelum jam kerja dimulai saya langsung menelepon kantor, lalu meminta surat keterangan keterlambatan (遅延証明書) di stasiun dan membawanya.",
+      templateId: "Begitu mengetahuinya, sebelum jam kerja dimulai saya langsung menelepon kantor, lalu meminta surat keterangan keterlambatan (遅延証明書[ちえんしょうめいしょ]) di stasiun dan membawanya.",
       tips: "Kunci wajib kerja di Jepang: telepon SEBELUM jam mulai (始業[しぎょう]前[まえ]に 電話[でんわ]で 連絡[れんらく]) dan sebutkan istilah 遅延証明書[ちえんしょうめいしょ] (surat resmi keterlambatan kereta).",
       redFlagWarning: "⚠️ RED FLAG: Datang terlambat tanpa telepon terlebih dahulu, baru berkabar setelah jam masuk lewat, atau tidak meminta 遅延証明書[ちえんしょうめいしょ] di loket stasiun."
     },
@@ -222,7 +222,7 @@ window.MNN_N4_MENSETSU = {
       isRedFlag: false,
       jp: "有給休暇[ゆうきゅうきゅうか]を 取[と]って 一時帰国[いちじきこく]などを したい とき、どんな 点[てん]に 気[き]を つけますか。",
       romaji: "Yuukyuu kyuuka o totte ichiji kikoku nado o shitai toki, donna ten ni ki o tsukemasu ka.",
-      idText: "Saat ingin mengambil cuti tahunan berbayar (有給休暇) untuk pulang sementara atau keperluan lain, hal apa yang Anda perhatikan?",
+      idText: "Saat ingin mengambil cuti tahunan berbayar (有給休暇[ゆうきゅうきゅうか]) untuk pulang sementara atau keperluan lain, hal apa yang Anda perhatikan?",
       templateJp: "忙[いそが]しい 時期[じき]を 避[さ]けて、1か月[かげつ]くらい 前[まえ]までに 申請[しんせい]いたします。また、休[やす]む 前[まえ]に 仕事[しごと]の 引[ひ]き継[つ]ぎを きちんと して おきます。",
       templateRomaji: "Isogashii jiki o sakete, ikkagetsu kurai mae made ni shinsei itashimasu. Mata, yasumu mae ni shigoto no hikitsugi o kichinto shite okimasu.",
       templateId: "Saya menghindari musim sibuk dan mengajukan permohonan paling lambat sekitar 1 bulan sebelumnya. Selain itu, sebelum cuti saya menyiapkan serah terima pekerjaan dengan rapi.",
@@ -250,7 +250,7 @@ window.MNN_N4_MENSETSU = {
       isRedFlag: true,
       jp: "日本[にほん]の 給料[きゅうりょう]は 税金[ぜいきん]や 保険料[ほけんりょう]が 引[ひ]かれて 「手取[てど]り」に なる ことを ご存[ぞん]じですか。",
       romaji: "Nihon no kyuuryou wa zeikin ya hokenryou ga hikarete \"tedori\" ni naru koto o gozonji desu ka.",
-      idText: "Apakah Anda mengetahui bahwa gaji di Jepang dipotong pajak dan biaya asuransi sebelum menjadi gaji bersih (手取り)?",
+      idText: "Apakah Anda mengetahui bahwa gaji di Jepang dipotong pajak dan biaya asuransi sebelum menjadi gaji bersih (手取[てど]り)?",
       templateJp: "はい、存[ぞん]じて おります。総支給[そうしきゅう]から 健康保険[けんこうほけん]・厚生年金[こうせいねんきん]・税金[ぜいきん]などの 控除[こうじょ]が 引[ひ]かれる ことや、2年目[ねんめ]から 住民税[じゅうみんぜい]が かかる ことも 理解[りかい]して おります。",
       templateRomaji: "Hai, zonjite orimasu. Soushikyuu kara kenkou hoken, kousei nenkin, zeikin nado no koujo ga hikareru koto ya, ninen-me kara juuminzei ga kakaru koto mo rikai shite orimasu.",
       templateId: "Ya, saya mengetahuinya. Saya juga memahami bahwa dari gaji kotor akan dipotong asuransi kesehatan, pensiun karyawan, pajak, dan mulai tahun ke-2 ada potongan pajak penduduk.",
@@ -278,7 +278,7 @@ window.MNN_N4_MENSETSU = {
       isRedFlag: false,
       jp: "シフト制[せい]や 夜勤[やきん]（深夜[しんや]シフト）が ありますが、体調管理[たいちょうかんり]は 問題[もんだい] ありませんか。",
       romaji: "Shifuto-sei ya yakin (shin'ya shifuto) ga arimasu ga, taichou kanri wa mondai arimasen ka.",
-      idText: "Ada sistem kerja shift dan shift malam (夜勤). Apakah Anda tidak bermasalah dalam menjaga kondisi fisik?",
+      idText: "Ada sistem kerja shift dan shift malam (夜勤[やきん]). Apakah Anda tidak bermasalah dalam menjaga kondisi fisik?",
       templateJp: "はい、問題[もんだい] ございません。昼[ひる]の 睡眠時間[すいみんじかん]を しっかり 確保[かくほ]し、栄養[えいよう]の バランスに 気[き]を つけて 体調[たいちょう]を 管理[かんり]いたします。",
       templateRomaji: "Hai, mondai gozaimasen. Hiru no suimin jikan o shikkari kakuho shi, eiyou no baransu ni ki o tsukete taichou o kanri itashimasu.",
       templateId: "Ya, tidak ada masalah. Saya akan memastikan waktu tidur yang cukup di siang hari serta menjaga keseimbangan gizi untuk mengelola kondisi tubuh.",

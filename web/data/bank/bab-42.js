@@ -9,7 +9,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 包みます",
+    "badge": "Bab 42 · Kosakata 包[つつ]みます",
     "prompt": "きれいな 紙[かみ]で 友[とも]だちへの プレゼントを ＿＿＿＿。",
     "promptRomaji": "Kirei na kami de tomodachi e no purezento o ____.",
     "sub": "Pilih kata kerja Bab 42 yang berarti 'membungkus'.",
@@ -33,7 +33,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "包[つつ]みます (Golongan I) berarti 'membungkus' barang atau hadiah dengan kertas maupun kain.",
-    "quickAnswer": "Membungkus hadiah dengan kertas (紙で プレゼントを) memakai kata kerja 包みます.",
+    "quickAnswer": "Membungkus hadiah dengan kertas (紙[かみ]で プレゼントを) memakai kata kerja 包[つつ]みます.",
     "optionExplains": [
       "Benar: 包[つつ]みます (Golongan I) berarti membungkus hadiah atau barang dengan kertas maupun kain.",
       "Salah: 沸[わ]かします berarti merebus/mendidihkan air, tidak cocok untuk hadiah dan kertas.",
@@ -49,7 +49,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 包みます",
+    "badge": "Bab 42 · Kosakata 包[つつ]みます",
     "prompt": "お 弁当[べんとう]の 箱[はこ]を 風呂敷[ふろしき]で ＿＿＿＿ 会社[かいしゃ]へ 持[も]って 行[い]きます。",
     "promptRomaji": "Obentou no hako o furoshiki de ____ kaisha e motte ikimasu.",
     "sub": "Ubah kata kerja 'membungkus' ke bentuk-て yang tepat.",
@@ -73,10 +73,10 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "包[つつ]みます berakhiran -み (Golongan I), sehingga bentuk-て menjadi 包[つつ]んで.",
-    "quickAnswer": "包みます berakhiran -み (Golongan I) → bentuk-て menjadi 包んで.",
+    "quickAnswer": "包[つつ]みます berakhiran -み (Golongan I) → bentuk-て menjadi 包[つつ]んで.",
     "optionExplains": [
       "Salah: 混[ま]ぜて berasal dari 混[ま]ぜます (mencampur), bukan membungkus kotak bekal.",
-      "Benar: 包[つつ]みます (akar 包む) berubah menjadi bentuk-て 包[つつ]んで untuk membungkus dengan kain furoshiki.",
+      "Benar: 包[つつ]みます (akar 包[つつ]む) berubah menjadi bentuk-て 包[つつ]んで untuk membungkus dengan kain furoshiki.",
       "Salah: 並[なら]んで berasal dari 並[なら]びます (mengantre/berbaris), tidak cocok dengan partikel を dan furoshiki.",
       "Salah: 沸[わ]かして berarti merebus air, bukan membungkus kotak makan."
     ]
@@ -89,7 +89,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 沸かします",
+    "badge": "Bab 42 · Kosakata 沸[わ]かします",
     "prompt": "お 茶[ちゃ]を 入[い]れるために、まず お 湯[ゆ]を ＿＿＿＿。",
     "promptRomaji": "Ocha o ireru tame ni, mazu oyu o ____.",
     "sub": "Pilih kata kerja Bab 42 yang berarti 'merebus / mendidihkan (air)'.",
@@ -113,7 +113,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "沸[わ]かします (Golongan I, transitif) digunakan untuk menyatakan tindakan mendidihkan atau merebus air (お 湯[ゆ]を 沸[わ]かします).",
-    "quickAnswer": "Mendidihkan air panas (お湯を) memakai kata kerja transitif 沸かします.",
+    "quickAnswer": "Mendidihkan air panas (お湯[ゆ]を) memakai kata kerja transitif 沸[わ]かします.",
     "optionExplains": [
       "Salah: 包[つつ]みます berarti membungkus barang, tidak berpasangan dengan お湯[ゆ]を.",
       "Salah: 混[ま]ぜます berarti mencampur, padahal kalimat ini langkah awal mendidihkan air untuk menyeduh teh.",
@@ -129,7 +129,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 沸かします",
+    "badge": "Bab 42 · Kosakata 沸[わ]かします",
     "prompt": "やかんに 水[みず]を 入[い]れて、今[いま] ガスで お 湯[ゆ]を ＿＿＿＿ います。",
     "promptRomaji": "Yakan ni mizu o irete, ima gasu de oyu o ____ imasu.",
     "sub": "Pilih bentuk-て dari kata kerja 'mendidihkan air'.",
@@ -153,7 +153,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "沸[わ]かします → bentuk-て adalah 沸[わ]かして, sehingga 沸[わ]かして います berarti 'sedang merebus air'.",
-    "quickAnswer": "Sedang merebus air di kompor memakai bentuk-て 沸かして います.",
+    "quickAnswer": "Sedang merebus air di kompor memakai bentuk-て 沸[わ]かして います.",
     "optionExplains": [
       "Salah: 並[なら]んで berarti mengantre/berbaris.",
       "Salah: 包[つつ]んで berarti membungkus.",
@@ -169,7 +169,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 混ぜます",
+    "badge": "Bab 42 · Kosakata 混[ま]ぜます",
     "prompt": "コーヒーに 砂糖[さとう]と ミルクを 入[い]れて、スプーンで よく ＿＿＿＿。",
     "promptRomaji": "Koohii ni satou to miruku o irete, supuun de yoku ____.",
     "sub": "Pilih kata kerja Bab 42 yang berarti 'mengaduk / mencampur'.",
@@ -193,7 +193,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "混[ま]ぜます (Golongan II) berarti 'mencampur' atau 'mengaduk' beberapa bahan menjadi satu.",
-    "quickAnswer": "Mengaduk gula dan susu dalam kopi memakai kata kerja 混ぜます.",
+    "quickAnswer": "Mengaduk gula dan susu dalam kopi memakai kata kerja 混[ま]ぜます.",
     "optionExplains": [
       "Salah: 沸[わ]かします berarti mendidihkan air, bukan mengaduk kopi dengan sendok.",
       "Benar: 混[ま]ぜます (Golongan II) berarti mencampur atau mengaduk bahan dengan sendok.",
@@ -209,7 +209,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 混ぜます",
+    "badge": "Bab 42 · Kosakata 混[ま]ぜます",
     "prompt": "ボールの 中[なか]で 野菜[やさい]と ソースを ＿＿＿＿、おいしい サラダを 作[つく]りました。",
     "promptRomaji": "Booru no naka de yasai to soosu o ____, oishii sarada o tsukurimashita.",
     "sub": "Lengkapi kalimat memasak berikut dengan bentuk-て dari 'mencampur'.",
@@ -233,7 +233,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "混[ま]ぜます termasuk Golongan II, sehingga bentuk-て adalah 混[ま]ぜて ('mengaduk/mencampur').",
-    "quickAnswer": "混ぜます (Golongan II) dalam bentuk-て menjadi 混ぜて ('mencampur').",
+    "quickAnswer": "混[ま]ぜます (Golongan II) dalam bentuk-て menjadi 混[ま]ぜて ('mencampur').",
     "optionExplains": [
       "Salah: 並[なら]べて berarti menata/menjajarkan, kurang tepat untuk membuat salad dalam mangkuk dengan saus.",
       "Salah: 沸[わ]かして berarti mendidihkan air, bukan mencampur sayur dan saus salad.",
@@ -249,7 +249,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 計算します",
+    "badge": "Bab 42 · Kosakata 計算[けいさん]します",
     "prompt": "今月[こんげつ] 買[か]った ものの 値段[ねだん]を 全部[ぜんぶ] ＿＿＿＿ みました。",
     "promptRomaji": "Kongetsu katta mono no nedan o zenbu ____ mimashita.",
     "sub": "Pilih kata kerja Bab 42 yang berarti 'menghitung (angka/biaya)'.",
@@ -273,7 +273,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "計算[けいさん]します (Golongan III) berarti menghitung biaya, angka, atau penjumlahan (berbeda dari 数[かぞ]えます di Bab 40 yang menghitung jumlah benda satu per satu).",
-    "quickAnswer": "Menghitung total harga belanja bulan ini memakai 計算して みました.",
+    "quickAnswer": "Menghitung total harga belanja bulan ini memakai 計算[けいさん]して みました.",
     "optionExplains": [
       "Salah: 包[つつ]んで berarti membungkus, tidak cocok dengan objek harga barang (値段[ねだん]).",
       "Salah: 並[なら]んで berarti mengantre.",
@@ -289,7 +289,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 計算します",
+    "badge": "Bab 42 · Kosakata 計算[けいさん]します",
     "prompt": "そろばんや 電卓[でんたく]を 使[つか]って、旅行[りょこう]に かかる お 金[かね]を ＿＿＿＿。",
     "promptRomaji": "Soroban ya dentaku o tsukatte, ryokou ni kakaru okane o ____.",
     "sub": "Pilih kata kerja yang tepat untuk 'menghitung' biaya perjalanan.",
@@ -313,7 +313,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Menghitung total biaya dengan sempoa (そろばん) atau kalkulator (電卓[でんたく]) memakai 計算[けいさん]します.",
-    "quickAnswer": "Menghitung biaya dengan sempoa/kalkulator memakai 計算します.",
+    "quickAnswer": "Menghitung biaya dengan sempoa/kalkulator memakai 計算[けいさん]します.",
     "optionExplains": [
       "Benar: 計算[けいさん]します berarti menghitung biaya/angka menggunakan alat hitung seperti そろばん atau 電卓[でんたく].",
       "Salah: 混[ま]ぜます berarti mencampur bahan.",
@@ -329,7 +329,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 並びます",
+    "badge": "Bab 42 · Kosakata 並[なら]びます",
     "prompt": "あの 人気[にんき]の ラーメン店[てん]の 前[まえ]には、いつも たくさん 人[ひと]が ＿＿＿＿ います。",
     "promptRomaji": "Ano ninki no raamenten no mae ni wa, itsumo takusan hito ga ____ imasu.",
     "sub": "Pilih kata kerja Bab 42 yang berarti 'mengantre / berbaris'.",
@@ -353,7 +353,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "並[なら]びます (Golongan I) berarti berbaris atau mengantre; bentuk-て adalah 並[なら]んで.",
-    "quickAnswer": "Mengantre di depan toko ramen (人が ～ います) memakai 並んで います.",
+    "quickAnswer": "Mengantre di depan toko ramen (人[ひと]が ～ います) memakai 並[なら]んで います.",
     "optionExplains": [
       "Salah: 混[ま]ぜて berarti mencampur (transitif), tidak cocok dengan subjek 人[ひと]が di depan toko.",
       "Salah: 包[つつ]んで berarti membungkus.",
@@ -369,7 +369,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 並びます",
+    "badge": "Bab 42 · Kosakata 並[なら]びます",
     "prompt": "スーパーが とても 混[こ]んで いたので、レジの 前[まえ]で 15分[ふん]ぐらい ＿＿＿＿。",
     "promptRomaji": "Suupaa ga totemo konde ita node, reji no mae de juugofun gurai ____.",
     "sub": "Pilih bentuk lampau kata kerja 'mengantre'.",
@@ -393,7 +393,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "Mengantre di depan kasir (レジの前[まえ]) dalam bentuk lampau sopan adalah 並[なら]びました.",
-    "quickAnswer": "Mengantre 15 menit di depan kasir (レジの前で) → bentuk lampau 並びました.",
+    "quickAnswer": "Mengantre 15 menit di depan kasir (レジの前[まえ]で) → bentuk lampau 並[なら]びました.",
     "optionExplains": [
       "Salah: 包[つつ]みました berarti membungkus, tidak cocok dengan durasi berdiri di depan kasir.",
       "Salah: 沸[わ]かしました berarti mendidihkan air.",
@@ -409,7 +409,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata ボーナスが出ます",
+    "badge": "Bab 42 · Kosakata ボーナスが出[で]ます",
     "prompt": "来週[らいしゅう]の 金曜日[きんようび]に やっと 冬[ふゆ]の ボーナスが ＿＿＿＿。",
     "promptRomaji": "Raishuu no kinyoubi ni yatto fuyu no boonasu ga ____.",
     "sub": "Pilih kata kerja Bab 42 yang berpasangan dengan 'ボーナスが～' ('cair / keluar').",
@@ -433,7 +433,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Dalam bahasa Jepang, uang bonus yang cair atau diberikan kantor dinyatakan dengan frasa ボーナスが 出[で]ます.",
-    "quickAnswer": "Pencairan bonus kantor memakai ungkapan baku 「ボーナスが 出ます」.",
+    "quickAnswer": "Pencairan bonus kantor memakai ungkapan baku 「ボーナスが 出[で]ます」.",
     "optionExplains": [
       "Benar: Frasa baku untuk bonus yang keluar/cair dalam bahasa Jepang adalah ボーナスが 出[で]ます.",
       "Salah: 並[なら]びます berarti berbaris/mengantre, tidak dipakai untuk bonus.",
@@ -449,7 +449,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 厚い",
+    "badge": "Bab 42 · Kosakata 厚[あつ]い",
     "prompt": "この 法律[ほうりつ]の 本[ほん]は 800ページも あって、とても ＿＿＿＿ です。",
     "promptRomaji": "Kono houritsu no hon wa happyakupeeji mo atte, totemo ____ desu.",
     "sub": "Pilih kata sifat-い Bab 42 yang berarti 'tebal'.",
@@ -473,7 +473,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "厚[あつ]い berarti 'tebal' (untuk buku, kertas, dinding, pakaian). Lawan katanya adalah 薄[うす]い (tipis).",
-    "quickAnswer": "Buku setebal 800 halaman memakai kata sifat-い 厚い ('tebal').",
+    "quickAnswer": "Buku setebal 800 halaman memakai kata sifat-い 厚[あつ]い ('tebal').",
     "optionExplains": [
       "Salah: 薄[うす]い berarti tipis, bertentangan dengan jumlah 800 halaman.",
       "Benar: 厚[あつ]い berarti tebal (dipakai untuk buku, kertas, dinding, atau pakaian).",
@@ -489,7 +489,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 薄い",
+    "badge": "Bab 42 · Kosakata 薄[うす]い",
     "prompt": "この ノートは ページが 少[すく]なくて ＿＿＿＿ から、かばんに 入[い]れて 持[も]ち歩[ある]きやすいです。",
     "promptRomaji": "Kono nooto wa peeji ga sukunakute ____ kara, kaban ni irete mochiarukiyasui desu.",
     "sub": "Pilih kata sifat-い Bab 42 yang berarti 'tipis'.",
@@ -513,7 +513,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "薄[うす]い berarti 'tipis' (untuk benda seperti buku/kertas) atau 'encer/hambar' (untuk rasa minuman).",
-    "quickAnswer": "Buku catatan berhalaman sedikit memakai kata sifat-い 薄い ('tipis').",
+    "quickAnswer": "Buku catatan berhalaman sedikit memakai kata sifat-い 薄[うす]い ('tipis').",
     "optionExplains": [
       "Salah: 厚[あつ]い berarti tebal, berlawanan dengan ページが 少[すく]なくて dan mudah dibawa di tas.",
       "Salah: 丈夫[じょうぶ] berarti kuat/awet (KS-な), bukan antonim halaman sedikit.",
@@ -529,7 +529,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 弁護士",
+    "badge": "Bab 42 · Kosakata 弁護士[べんごし]",
     "prompt": "大学[だいがく]で 法律[ほうりつ]を 勉強[べんきょう]して、将来[しょうらい]は 困[こま]って いる 人[ひと]を 助[たす]ける ＿＿＿＿ に なりたいです。",
     "promptRomaji": "Daigaku de houritsu o benkyou shite, shourai wa komatte iru hito o tasukeru ____ ni naritai desu.",
     "sub": "Pilih kosakata profesi Bab 42 yang berarti 'pengacara'.",
@@ -553,7 +553,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "弁護士[べんごし] berarti 'pengacara' atau ahli pembela hukum.",
-    "quickAnswer": "Belajar hukum untuk menolong orang → profesi 弁護士 (pengacara).",
+    "quickAnswer": "Belajar hukum untuk menolong orang → profesi 弁護士[べんごし] (pengacara).",
     "optionExplains": [
       "Benar: 弁護士[べんごし] berarti pengacara/ahli hukum, sesuai dengan belajar 法律[ほうりつ] (hukum).",
       "Salah: 音楽家[おんがくか] berarti musisi, tidak relevan dengan belajar ilmu hukum.",
@@ -569,7 +569,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 音楽家",
+    "badge": "Bab 42 · Kosakata 音楽家[おんがくか]",
     "prompt": "姉[あね]は バイオリンが とても 上手[じょうず]で、世界[せかい]の いろいろな 国[くに]で コンサートを 開[ひら]く ＿＿＿＿ に なりました。",
     "promptRomaji": "Ane wa baiorin ga totemo jouzu de, sekai no iroiro na kuni de konsaato o hiraku ____ ni narimashita.",
     "sub": "Pilih kosakata profesi Bab 42 yang berarti 'musisi'.",
@@ -593,7 +593,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "音楽家[おんがくか] berarti 'musisi' (gabungan 音楽[おんがく] + akhiran profesi 家[か]).",
-    "quickAnswer": "Mahir biola dan menggelar konser dunia → profesi 音楽家 (musisi).",
+    "quickAnswer": "Mahir biola dan menggelar konser dunia → profesi 音楽家[おんがくか] (musisi).",
     "optionExplains": [
       "Benar: 音楽家[おんがくか] berarti musisi, tepat dengan konteks bermain biola dan konser keliling dunia.",
       "Salah: 弁護士[べんごし] berarti pengacara (profesi bidang hukum).",
@@ -609,7 +609,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 道具",
+    "badge": "Bab 42 · Kosakata 道具[どうぐ]",
     "prompt": "木[き]の テーブルを 修理[しゅうり]するのに、いろいろな ＿＿＿＿ が 必要[ひつよう]です。",
     "promptRomaji": "Ki no teeburu o shuuri suru noni, iroiro na ____ ga hitsuyou desu.",
     "sub": "Pilih kosakata Bab 42 yang berarti 'alat / perkakas'.",
@@ -633,7 +633,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "道具[どうぐ] berarti alat, perkakas, atau perlengkapan untuk melakukan suatu pekerjaan atau kegiatan.",
-    "quickAnswer": "Memperbaiki meja kayu membutuhkan berbagai alat/perkakas (道具).",
+    "quickAnswer": "Memperbaiki meja kayu membutuhkan berbagai alat/perkakas (道具[どうぐ]).",
     "optionExplains": [
       "Salah: 法律[ほうりつ] berarti hukum/undang-undang, tidak dipakai memperbaiki meja kayu.",
       "Salah: 目的[もくてき] berarti tujuan, bukan benda perkakas yang dibutuhkan.",
@@ -649,7 +649,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 目的",
+    "badge": "Bab 42 · Kosakata 目的[もくてき]",
     "prompt": "「あなたが 日本[にほん]へ 来[き]た ＿＿＿＿ は 何[なん]ですか。」「大学[だいがく]で 経済[けいざい]を 勉強[べんきょう]する ことです。」",
     "promptRomaji": "\"Anata ga Nihon e kita ____ wa nan desu ka.\" \"Daigaku de keizai o benkyou suru koto desu.\"",
     "sub": "Pilih kosakata Bab 42 yang berarti 'tujuan'.",
@@ -673,7 +673,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "目的[もくてき] berarti 'tujuan' atau sasaran yang ingin dicapai.",
-    "quickAnswer": "Menanyakan alasan/sasaran datang ke Jepang memakai kata 目的 (tujuan).",
+    "quickAnswer": "Menanyakan alasan/sasaran datang ke Jepang memakai kata 目的[もくてき] (tujuan).",
     "optionExplains": [
       "Benar: 目的[もくてき] berarti tujuan; 日本[にほん]へ 来[き]た 目的[もくてき] menanyakan tujuan datang ke Jepang.",
       "Salah: 道具[どうぐ] berarti alat/perkakas, tidak nyambung dengan jawaban belajar ekonomi.",
@@ -689,7 +689,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 法律",
+    "badge": "Bab 42 · Kosakata 法律[ほうりつ]",
     "prompt": "車[くるま]を 運転[うんてん]する ときは、国[くに]の 交通[こうつう]の ＿＿＿＿ を きちんと 守[まも]らなければ なりません。",
     "promptRomaji": "Kuruma o unten suru toki wa, kuni no koutsuu no ____ o kichinto mamoranakereba narimasen.",
     "sub": "Pilih kata benda Bab 42 yang berarti 'hukum / undang-undang'.",
@@ -713,7 +713,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "法律[ほうりつ] berarti 'hukum' atau 'undang-undang'. Ungkapan 法律[ほうりつ]を 守[まも]ります berarti 'mematuhi hukum'.",
-    "quickAnswer": "Saat mengemudi harus mematuhi peraturan/hukum lalu lintas (法律).",
+    "quickAnswer": "Saat mengemudi harus mematuhi peraturan/hukum lalu lintas (法律[ほうりつ]).",
     "optionExplains": [
       "Salah: 道具[どうぐ] berarti perkakas, tidak berpasangan dengan 守[まも]ります (mematuhi).",
       "Salah: そろばん berarti sempoa.",
@@ -729,7 +729,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 平和",
+    "badge": "Bab 42 · Kosakata 平和[へいわ]",
     "prompt": "世界中[せかいじゅう]に 戦争[せんそう]が なくなって、みんなが ＿＿＿＿ に 暮[く]らせる 日[ひ]を 願[ねが]って います。",
     "promptRomaji": "Sekaijuu ni sensou ga nakunatte, minna ga ____ ni kuraseru hi o negatte imasu.",
     "sub": "Pilih kata benda/KS-な Bab 42 yang berarti 'perdamaian / damai'.",
@@ -753,7 +753,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "平和[へいわ] berarti 'perdamaian' atau 'damai'. Dapat dipakai sebagai kata benda (平和[へいわ]のために) maupun kata sifat-な (平和[へいわ]な 社会[しゃかい]).",
-    "quickAnswer": "Berharap perang hilang dan semua hidup damai → kata 平和 (perdamaian).",
+    "quickAnswer": "Berharap perang hilang dan semua hidup damai → kata 平和[へいわ] (perdamaian).",
     "optionExplains": [
       "Salah: 丈夫[じょうぶ] berarti kuat/kokoh (benda/tubuh), tidak cocok dengan hilangnya perang.",
       "Benar: 平和[へいわ] berarti damai/perdamaian; 平和[へいわ]に 暮[く]らせる berarti dapat hidup dengan damai.",
@@ -769,7 +769,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 風呂敷",
+    "badge": "Bab 42 · Kosakata 風呂敷[ふろしき]",
     "prompt": "日本[にほん]では 昔[むかし]から、お 菓子[かし]の 箱[はこ]や 本[ほん]を 包[つつ]むのに 四角[しかく]い 布[ぬの]の ＿＿＿＿ を 使[つか]います。",
     "promptRomaji": "Nihon de wa mukashi kara, okashi no hako ya hon o tsutsumu noni shikakui nuno no ____ o tsukaimasu.",
     "sub": "Pilih benda tradisional Jepang untuk membungkus barang.",
@@ -793,7 +793,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "風呂敷[ふろしき] adalah kain persegi tradisional Jepang yang dipakai untuk membungkus dan membawa barang.",
-    "quickAnswer": "Kain persegi tradisional Jepang untuk membungkus kotak/buku adalah 風呂敷.",
+    "quickAnswer": "Kain persegi tradisional Jepang untuk membungkus kotak/buku adalah 風呂敷[ふろしき].",
     "optionExplains": [
       "Salah: そろばん adalah sempoa (alat hitung kayu).",
       "Salah: 体温計[たいおんけい] adalah termometer pengukur suhu badan.",
@@ -889,7 +889,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 丈夫",
+    "badge": "Bab 42 · Kosakata 丈夫[じょうぶ]",
     "prompt": "この 革[かわ]の バッグは とても ＿＿＿＿ ですから、重[おも]い パソコンを 入[い]れても 破[やぶ]れません。",
     "promptRomaji": "Kono kawa no baggu wa totemo ____ desu kara, omoi pasokon o irete mo yaburemasen.",
     "sub": "Pilih kata sifat-な Bab 42 yang berarti 'kuat, kokoh, tahan lama'.",
@@ -913,7 +913,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "丈夫[じょうぶ]［な］ berarti 'kuat, kokoh, awet' (untuk benda seperti tas/sepatu maupun kesehatan tubuh).",
-    "quickAnswer": "Tas kulit yang tidak sobek walau diisi laptop berat memakai 丈夫 ('kuat/kokoh').",
+    "quickAnswer": "Tas kulit yang tidak sobek walau diisi laptop berat memakai 丈夫[じょうぶ] ('kuat/kokoh').",
     "optionExplains": [
       "Salah: 薄[うす]い berarti tipis, bertentangan dengan kuat menahan laptop berat.",
       "Salah: 厚[あつ]い berarti tebal (KS-い), tetapi di sini menekankan kekuatan bahan agar tidak sobek (破[やぶ]れません).",
@@ -929,7 +929,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 体温計",
+    "badge": "Bab 42 · Kosakata 体温計[たいおんけい]",
     "prompt": "頭[あたま]が 痛[いた]くて 体[からだ]が 熱[あつ]いので、＿＿＿＿ で 熱[ねつ]を 測[はか]って みます。",
     "promptRomaji": "Atama ga itakute karada ga atsui node, ____ de netsu o hakatte mimasu.",
     "sub": "Pilih kosakata Bab 42 yang berarti 'termometer badan'.",
@@ -953,11 +953,11 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "体温計[たいおんけい] terdiri dari 体温[たいおん] (suhu badan) + 計[けい] (alat ukur) = termometer badan.",
-    "quickAnswer": "Alat untuk mengukur demam (熱を 測ります) adalah 体温計 (termometer badan).",
+    "quickAnswer": "Alat untuk mengukur demam (熱[あつ]を 測[はか]ります) adalah 体温計[たいおんけい] (termometer badan).",
     "optionExplains": [
       "Salah: そろばん adalah sempoa untuk berhitung.",
       "Salah: 風呂敷[ふろしき] adalah kain pembungkus.",
-      "Benar: 体温計[たいおんけい] berarti termometer badan (体温=suhu badan + 計=alat ukur).",
+      "Benar: 体温計[たいおんけい] berarti termometer badan (体温[たいおん]=suhu badan + 計[はか]=alat ukur).",
       "Salah: 時計[とけい] adalah jam penunjuk waktu, bukan pengukur suhu tubuh."
     ]
   },
@@ -969,7 +969,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata 結婚式",
+    "badge": "Bab 42 · Kosakata 結婚式[けっこんしき]",
     "prompt": "来月[らいげつ] 兄[あに]の ＿＿＿＿ が あるので、家族[かぞく]で ホテルへ 出席[しゅっせき]します。",
     "promptRomaji": "Raigetsu ani no ____ ga aru node, kazoku de hoteru e shusseki shimasu.",
     "sub": "Pilih kosakata Bab 42 yang berarti 'upacara pernikahan'.",
@@ -993,7 +993,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "結婚式[けっこんしき] berarti 'upacara pernikahan' (結婚[けっこん] = menikah + 式[しき] = upacara).",
-    "quickAnswer": "Upacara pernikahan kakak di hotel memakai kata benda 結婚式.",
+    "quickAnswer": "Upacara pernikahan kakak di hotel memakai kata benda 結婚式[けっこんしき].",
     "optionExplains": [
       "Benar: 結婚式[けっこんしき] berarti upacara pernikahan (sesuai kata 兄[あに] dan hotel).",
       "Salah: 入学式[にゅうがくしき] berarti upacara penerimaan siswa/mahasiswa baru.",
@@ -1009,7 +1009,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata ～料",
+    "badge": "Bab 42 · Kosakata ～料[りょう]",
     "prompt": "荷物[にもつ]を 送[おく]るときの 「送料[そうりょう]」や 空港[くうこう]の 「使用[しよう] ＿＿＿＿」のように、「biaya ～」を 表[あらわ]す 漢字[かんじ]は どれですか。",
     "promptRomaji": "Nimotsu o okuru toki no \"souryou\" ya kuukou no \"shiyou ____\" no you ni, \"biaya ~\" o arawasu kanji wa dore desu ka.",
     "sub": "Pilih akhiran Bab 42 yang menyatakan tarif atau biaya.",
@@ -1033,7 +1033,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "～料[りょう] ditempelkan di belakang kata benda untuk menyatakan tarif atau biaya, seperti 送料[そうりょう] (ongkos kirim), 入場料[にゅうじょうりょう] (tiket masuk), atau 使用料[しようりょう] (biaya pemakaian).",
-    "quickAnswer": "Akhiran yang menyatakan tarif atau biaya ('ongkos/biaya ~') adalah ～料.",
+    "quickAnswer": "Akhiran yang menyatakan tarif atau biaya ('ongkos/biaya ~') adalah ～料[りょう].",
     "optionExplains": [
       "Salah: ～用[よう] menyatakan peruntukan ('khusus untuk ~'), bukan biaya.",
       "Salah: ～式[しき] berarti upacara atau gaya/model.",
@@ -1049,7 +1049,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata ～用",
+    "badge": "Bab 42 · Kosakata ～用[よう]",
     "prompt": "この 自転車[じてんしゃ]は サドルが 低[ひく]くて 小[ちい]さいので、大人[おとな]ではなく ＿＿＿＿ です。",
     "promptRomaji": "Kono jitensha wa sadoru ga hikukute chiisai node, otona de wa naku ____ desu.",
     "sub": "Pilih bentuk memakai akhiran Bab 42 「～用[よう]」 ('khusus untuk anak-anak').",
@@ -1073,7 +1073,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "～用[よう] berarti 'khusus digunakan untuk ～', sehingga 子供用[こどもよう] berarti 'khusus untuk anak-anak'.",
-    "quickAnswer": "Sepeda kecil khusus untuk anak-anak memakai akhiran ～用 → 子供用.",
+    "quickAnswer": "Sepeda kecil khusus untuk anak-anak memakai akhiran ～用[よう] → 子供用[こどもよう].",
     "optionExplains": [
       "Salah: 子供料[こどもりょう] salah karena ～料[りょう] berarti tarif/biaya, bukan peruntukan benda.",
       "Salah: 子供式[こどもしき] tidak lazim untuk menyebut sepeda khusus anak.",
@@ -1089,7 +1089,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kosakata ～料 vs ～用",
+    "badge": "Bab 42 · Kosakata ～料[りょう] vs ～用[よう]",
     "prompt": "この 美術館[びじゅつかん]は 学生証[がくせいしょう]を 見[み]せると、＿＿＿＿ が 半額[はんがく]に なります。",
     "promptRomaji": "Kono bijutsukan wa gakuseishou o miseru to, ____ ga hangaku ni narimasu.",
     "sub": "Pilih kata yang tepat untuk 'biaya masuk' museum.",
@@ -1113,7 +1113,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "入場料[にゅうじょうりょう] berarti 'biaya masuk' (memakai ～料[りょう]), sedangkan ～用[よう] berarti 'khusus untuk ～'.",
-    "quickAnswer": "Biaya masuk museum (～が 半額に なります) memakai 入場料 (pakai ～料).",
+    "quickAnswer": "Biaya masuk museum (～が 半額[はんがく]に なります) memakai 入場料[にゅうじょうりょう] (pakai ～料[りょう]).",
     "optionExplains": [
       "Salah: 入場用[にゅうじょうよう] memakai ～用[よう] ('khusus untuk masuk'), bukan tarif tiket yang bisa didiskon setengah harga.",
       "Benar: 入場料[にゅうじょうりょう] berarti biaya/tiket masuk yang menjadi setengah harga dengan kartu mahasiswa.",
@@ -1193,7 +1193,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "どのくらい (atau どのぐらい) menanyakan perkiraan lama waktu, jumlah, atau biaya ('kira-kira seberapa lama/banyak').",
-    "quickAnswer": "Menanyakan perkiraan durasi waktu (時間が ～ かかりますか) memakai どのくらい.",
+    "quickAnswer": "Menanyakan perkiraan durasi waktu (時間[じかん]が ～ かかりますか) memakai どのくらい.",
     "optionExplains": [
       "Salah: どうやって menanyakan cara/metode, bukan lama waktu perjalanan.",
       "Salah: なぜ menanyakan alasan ('mengapa').",
@@ -1407,7 +1407,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "日本[にほん]の 会社[かいしゃ]で 働[はたら]く ＿＿＿＿、毎日[まいにち] 日本語[にほんご]を 勉強[べんきょう]して います。",
     "promptRomaji": "Nihon no kaisha de hataraku ____, mainichi Nihongo o benkyou shite imasu.",
     "sub": "Pilih penghubung tujuan Bab 42 yang mengikuti kata kerja kemauan 「働[はたら]く」.",
@@ -1430,10 +1430,10 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 3,
-    "explain": "Untuk menyatakan tujuan dari tindakan kemauan (働[はたら]く), pola yang tepat adalah V-辞書形 + ために ('demi/untuk bekerja di perusahaan Jepang').",
-    "quickAnswer": "Tujuan dari aksi kemauan (働く) dengan aksi persiapan (勉強) memakai V-辞書形 + ために.",
+    "explain": "Untuk menyatakan tujuan dari tindakan kemauan (働[はたら]く), pola yang tepat adalah V-辞書形[じしょけい] + ために ('demi/untuk bekerja di perusahaan Jepang').",
+    "quickAnswer": "Tujuan dari aksi kemauan (働[はたら]く) dengan aksi persiapan (勉強[べんきょう]) memakai V-辞書形[じしょけい] + ために.",
     "optionExplains": [
-      "Salah: のに dipakai sebelum predikat kegunaan/evaluasi/biaya (使[つか]います・便利です・かかります), bukan aksi belajar.",
+      "Salah: のに dipakai sebelum predikat kegunaan/evaluasi/biaya (使[つか]います・便利[べんり]です・かかります), bukan aksi belajar.",
       "Salah: ように dipakai untuk verba non-kemauan/potensial/negatif, sedangkan 働[はたら]く adalah aksi kemauan.",
       "Salah: ことに dipakai dalam pola ことにします/なります, bukan menyatakan tujuan 'demi bekerja'.",
       "Benar: Kata kerja kemauan dalam bentuk kamus (働[はたら]く) memakai ために untuk menyatakan tujuan."
@@ -1447,7 +1447,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "将来[しょうらい] 自分[じぶん]の レストランを ＿＿＿＿ ために、今[いま] 貯金[ちょきん]を して います。",
     "promptRomaji": "Shourai jibun no resutoran o ____ tame ni, ima chokin o shite imasu.",
     "sub": "Pilih konjugasi kata kerja yang wajib dipakai sebelum 「ために」.",
@@ -1470,10 +1470,10 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Sebelum ために, kata kerja selalu berbentuk Kamus (辞書形), bukan bentuk-ます, bentuk-た, ataupun bentuk-て: 開[ひら]く ために.",
-    "quickAnswer": "Sebelum ために, kata kerja selalu berbentuk kamus (辞書形) → 開く ために.",
+    "explain": "Sebelum ために, kata kerja selalu berbentuk Kamus (辞書形[じしょけい]), bukan bentuk-ます, bentuk-た, ataupun bentuk-て: 開[ひら]く ために.",
+    "quickAnswer": "Sebelum ために, kata kerja selalu berbentuk kamus (辞書形[じしょけい]) → 開[ひら]く ために.",
     "optionExplains": [
-      "Salah: 開[ひら]いた adalah bentuk lampau (た形); 「V-た ために」 bermakna 'gara-gara sudah terjadi', bukan tujuan.",
+      "Salah: 開[ひら]いた adalah bentuk lampau (た形[けい]); 「V-た ために」 bermakna 'gara-gara sudah terjadi', bukan tujuan.",
       "Benar: Pola tujuan Bab 42 mewajibkan kata kerja bentuk kamus: 開[ひら]く ために ('untuk membuka restoran').",
       "Salah: Bentuk sopan ます (開[ひら]きます) tidak bisa langsung menyambung ke ために.",
       "Salah: Bentuk-て (開[ひら]いて) tidak boleh dipakai di depan ために."
@@ -1487,7 +1487,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "東京[とうきょう]の 大学[だいがく]に ＿＿＿＿ ために、毎晩[まいばん] 遅[おそ]くまで テストの 準備[じゅんび]を しています。",
     "promptRomaji": "Toukyou no daigaku ni ____ tame ni, maiban osoku made tesuto no junbi o shite imasu.",
     "sub": "Isi dengan bentuk kamus dari kata kerja 'masuk (universitas)'.",
@@ -1511,7 +1511,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "Pola tujuan Bab 42 menuntut kata kerja bentuk kamus: 入[はい]る ために ('untuk masuk ke universitas').",
-    "quickAnswer": "Pola tujuan Bab 42 menuntut bentuk kamus sebelum ために → 入る ために.",
+    "quickAnswer": "Pola tujuan Bab 42 menuntut bentuk kamus sebelum ために → 入[はい]る ために.",
     "optionExplains": [
       "Salah: Bentuk-て 入[はい]って tidak bisa disambungkan dengan ために.",
       "Salah: Bentuk-た 入[はい]った memberi arti sebab lampau, bukan tujuan masuk universitas.",
@@ -1527,7 +1527,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "体[からだ]の 健康[けんこう]を ＿＿＿＿ ために、毎朝[まいあさ] 公園[こうえん]を 30分[ぷん] 走[はし]って います。",
     "promptRomaji": "Karada no kenkou o ____ tame ni, maiasa kouen o sanjuppun hashitte imasu.",
     "sub": "Pilih bentuk kamus yang tepat sebelum 「ために」 ('menjaga kesehatan').",
@@ -1551,7 +1551,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Kata kerja langsung menempel ke ために dalam bentuk kamus tanpa partikel の: 守[まも]る ために (の hanya dipakai sesudah kata benda!).",
-    "quickAnswer": "Kata kerja bentuk kamus menempel langsung ke ために tanpa の → 守る ために.",
+    "quickAnswer": "Kata kerja bentuk kamus menempel langsung ke ために tanpa の → 守[まも]る ために.",
     "optionExplains": [
       "Benar: Bentuk kamus 守[まも]る langsung disambung ke ために tanpa partikel の.",
       "Salah: Akar kata kerja 守[まも]り tidak bisa menempel ke ために.",
@@ -1567,7 +1567,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "きれいな 富士山[ふじさん]の 写真[しゃしん]を ＿＿＿＿ ために、新[あたら]しい カメラを 買[か]いました。",
     "promptRomaji": "Kirei na Fujisan no shashin o ____ tame ni, atarashii kamera o kaimashita.",
     "sub": "Pilih bentuk yang tepat untuk menyambung dengan 「ために」 ('untuk memotret').",
@@ -1591,7 +1591,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "Karena 撮[と]ります adalah kata kerja aksi kemauan, bentuk sambung ke ために adalah bentuk kamus 撮[と]る.",
-    "quickAnswer": "Untuk memotret (bentuk kamus 撮る) + ために → 撮る ために.",
+    "quickAnswer": "Untuk memotret (bentuk kamus 撮[と]る) + ために → 撮[と]る ために.",
     "optionExplains": [
       "Salah: Akar 撮[と]り tidak bisa langsung diikuti ために.",
       "Salah: Bentuk-て 撮[と]って tidak gramatikal sebelum ために.",
@@ -1607,7 +1607,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "有名[ゆうめい]な 弁護士[べんごし]に ＿＿＿＿ ために、一生懸命[いっしょうけんめい] 法律[ほうりつ]の 本[ほん]を 読[よ]んで います。",
     "promptRomaji": "Yuumei na bengoshi ni ____ tame ni, isshoukenmei houritsu no hon o yonde imasu.",
     "sub": "Pilih konjugasi yang benar untuk 'untuk menjadi pengacara terkenal'.",
@@ -1647,7 +1647,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "来週[らいしゅう]の 引[ひ]っ越[こ]しの 準備[じゅんび]を ＿＿＿＿ ために、大[おお]きい 箱[はこ]を たくさん 集[あつ]めました。",
     "promptRomaji": "Raishuu no hikkoshi no junbi o ____ tame ni, ookii hako o takusan atsumemashita.",
     "sub": "Pilih bentuk yang tepat untuk menyambung ke 「ために」 ('untuk melakukan persiapan').",
@@ -1671,7 +1671,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "Kata kerja Golongan III します dalam bentuk kamus adalah する → 準備[じゅんび]を する ために.",
-    "quickAnswer": "Golongan III します dalam bentuk kamus adalah する → 準備を する ために.",
+    "quickAnswer": "Golongan III します dalam bentuk kamus adalah する → 準備[じゅんび]を する ために.",
     "optionExplains": [
       "Salah: Bentuk-て して tidak bisa menempel pada ために.",
       "Salah: Bentuk lampau した menyatakan alasan kejadian lalu, bukan tujuan.",
@@ -1687,7 +1687,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "人気[にんき] コンサートの チケットを ＿＿＿＿ ために、朝[あさ] 6時[じ]から 店[みせ]の 前[まえ]に 並[なら]びました。",
     "promptRomaji": "Ninki konsaato no chiketto o ____ tame ni, asa rokuji kara mise no mae ni narabimashita.",
     "sub": "Isi dengan bentuk kata kerja yang tepat sebelum 「ために」.",
@@ -1711,7 +1711,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Kata kerja bentuk kamus 買[か]う langsung disambung ke ために tanpa partikel の atau akhiran lain.",
-    "quickAnswer": "Kata kerja kemauan langsung bentuk kamus 買う + ために (tanpa の).",
+    "quickAnswer": "Kata kerja kemauan langsung bentuk kamus 買[か]う + ために (tanpa の).",
     "optionExplains": [
       "Benar: Bentuk kamus 買[か]う langsung menyambung ke ために untuk menyatakan tujuan membeli tiket.",
       "Salah: Bentuk-て 買[か]って tidak gramatikal sebelum ために.",
@@ -1727,7 +1727,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために (Terjemahan)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために (Terjemahan)",
     "prompt": "「Saya menabung uang untuk membeli rumah baru.」 dalam bahasa Jepang dengan pola Bab 42 adalah…",
     "promptRomaji": "\"Saya menabung uang untuk membeli rumah baru.\" dalam bahasa Jepang.",
     "sub": "Perhatikan aturan penyambungan kata kerja ke 「ために」.",
@@ -1750,8 +1750,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "V-辞書形 (買[か]う) langsung bertemu ために tanpa の. Bentuk 「買[か]った ために」 bermakna 'gara-gara sudah membeli', bukan tujuan!",
-    "quickAnswer": "Kalimat tujuan benar: 新しい 家を 買う ために、お金を 貯めています.",
+    "explain": "V-辞書形[じしょけい] (買[か]う) langsung bertemu ために tanpa の. Bentuk 「買[か]った ために」 bermakna 'gara-gara sudah membeli', bukan tujuan!",
+    "quickAnswer": "Kalimat tujuan benar: 新[あたら]しい 家[いえ]を 買[か]う ために、お金[かね]を 貯[た]めています.",
     "optionExplains": [
       "Salah: Menyisipkan の setelah kata kerja (買[か]うの ために) salah tata bahasa; の hanya untuk kata benda.",
       "Benar: Bentuk kamus 買[か]う langsung bertemu ために tanpa partikel tambahan.",
@@ -1767,7 +1767,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + ために",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + ために",
     "prompt": "親友[しんゆう]の 結婚式[けっこんしき]に ＿＿＿＿ ために、デパートで きれいな スーツを 買[か]いました。",
     "promptRomaji": "Shinyuu no kekkonshiki ni ____ tame ni, depaato de kirei na suutsu o kaimashita.",
     "sub": "Pilih bentuk kamus yang tepat untuk 'untuk menghadiri upacara pernikahan'.",
@@ -1791,7 +1791,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "出席[しゅっせき]する (Golongan III, bentuk kamus) langsung menyambung ke ために ('demi menghadiri').",
-    "quickAnswer": "Golongan III 出席します → bentuk kamus 出席する + ために.",
+    "quickAnswer": "Golongan III 出席[しゅっせき]します → bentuk kamus 出席[しゅっせき]する + ために.",
     "optionExplains": [
       "Salah: 出席[しゅっせき]した (lampau) berarti sebab sudah menghadiri, bukan tujuan membeli jas.",
       "Salah: Bentuk-て 出席[しゅっせき]して tidak bisa diikuti ために.",
@@ -1831,7 +1831,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Jika di depan ために adalah Kata Benda (家族[かぞく]), wajib menyisipkan partikel の: 家族[かぞく]のために ('demi keluarga').",
-    "quickAnswer": "Kata Benda + ために wajib disisipkan partikel の → 家族のために.",
+    "quickAnswer": "Kata Benda + ために wajib disisipkan partikel の → 家族[かぞく]のために.",
     "optionExplains": [
       "Benar: Di depan ために, kata benda (家族[かぞく]) wajib memakai partikel の → 家族[かぞく]のために.",
       "Salah: Menempelkan ために langsung ke kata benda tanpa の salah tata bahasa.",
@@ -1871,7 +1871,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "平和[へいわ] berfungsi sebagai Kata Benda ('perdamaian'), sehingga wajib memakai partikel の sebelum ために → 平和[へいわ]のために.",
-    "quickAnswer": "Kata benda 平和 + ために wajib memakai partikel の → 平和のために.",
+    "quickAnswer": "Kata benda 平和[へいわ] + ために wajib memakai partikel の → 平和[へいわ]のために.",
     "optionExplains": [
       "Salah: Meski 平和[へいわ] bisa menjadi KS-な, di pola 'demi perdamaian' ia berfungsi sebagai Kata Benda sehingga bukan なために.",
       "Benar: Kata Benda + のために → 世界[せかい]の 平和[へいわ]のために ('demi perdamaian dunia').",
@@ -1911,7 +1911,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "将来[しょうらい] (masa depan) adalah Kata Benda, maka sambungannya adalah 将来[しょうらい]のために ('demi masa depan').",
-    "quickAnswer": "Kata benda 将来 (masa depan) + ために wajib memakai の → 将来のために.",
+    "quickAnswer": "Kata benda 将来[しょうらい] (masa depan) + ために wajib memakai の → 将来[しょうらい]のために.",
     "optionExplains": [
       "Salah: ように dipakai sesudah kata kerja (non-kemauan), bukan setelah kata benda 将来[しょうらい].",
       "Salah: Kata benda 将来[しょうらい] tidak boleh langsung ditempeli ために tanpa の.",
@@ -1951,7 +1951,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Ungkapan baku untuk 'demi kesehatan' adalah 健康[けんこう]のために (N + の + ために).",
-    "quickAnswer": "Kata benda 健康 (kesehatan) + ために wajib memakai の → 健康のために.",
+    "quickAnswer": "Kata benda 健康[けんこう] (kesehatan) + ために wajib memakai の → 健康[けんこう]のために.",
     "optionExplains": [
       "Benar: Ungkapan baku 'demi kesehatan' adalah kata benda 健康[けんこう] + のために.",
       "Salah: Tanpa の, 健康[けんこう] tidak dapat langsung bergabung dengan ために.",
@@ -1991,7 +1991,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "旅行[りょこう] adalah kata benda, sehingga harus memakai のために: 夏休[なつやす]みの 旅行[りょこう]のために.",
-    "quickAnswer": "Kata benda 旅行 (perjalanan) + ために wajib pakai の → 旅行のために.",
+    "quickAnswer": "Kata benda 旅行[りょこう] (perjalanan) + ために wajib pakai の → 旅行[りょこう]のために.",
     "optionExplains": [
       "Salah: Tanpa partikel の, kata benda 旅行[りょこう] tidak bisa langsung diikuti ために.",
       "Benar: 夏休[なつやす]みの 旅行[りょこう]のために memakai N + のために ('demi liburan musim panas').",
@@ -2031,7 +2031,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "試験[しけん] (ujian) adalah kata benda sehingga wajib mendapat partikel の sebelum ために → 試験[しけん]のために.",
-    "quickAnswer": "Kata benda 試験 (ujian) + ために wajib memakai の → 試験のために.",
+    "quickAnswer": "Kata benda 試験[しけん] (ujian) + ために wajib memakai の → 試験[しけん]のために.",
     "optionExplains": [
       "Salah: Kata benda 試験[しけん] memerlukan partikel の sebelum ために.",
       "Salah: のに tidak cocok dengan klausa belakang 復習[ふくしゅう]しています (aksi kemauan).",
@@ -2071,7 +2071,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "Kata benda 社会[しゃかい] wajib disambung dengan のために ('demi masyarakat').",
-    "quickAnswer": "Kata benda 社会 ('masyarakat') + のために → 社会の ために.",
+    "quickAnswer": "Kata benda 社会[しゃかい] ('masyarakat') + のために → 社会[しゃかい]の ために.",
     "optionExplains": [
       "Salah: 社会[しゃかい]ために salah karena menghilangkan partikel wajib の.",
       "Salah: 社会[しゃかい]ののに salah karena のに hanya untuk kata kerja dan predikat evaluasi/biaya.",
@@ -2087,7 +2087,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (使います)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (使[つか]います)",
     "prompt": "この 大きい はさみは、庭[にわ]の 木[き]の 枝[えだ]を ＿＿＿＿ のに 使[つか]います。",
     "promptRomaji": "Kono ookii hasami wa, niwa no ki no eda o ____ noni tsukaimasu.",
     "sub": "Pilih bentuk kata kerja yang tepat sebelum 「のに 使[つか]います」.",
@@ -2110,8 +2110,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Pola kegunaan alat Bab 42 memakai bentuk kamus: V-辞書形 + のに 使[つか]います (切[き]る のに 使[つか]います = dipakai untuk memotong).",
-    "quickAnswer": "Pola kegunaan alat Bab 42: V-辞書形 + のに 使います → 切る のに 使います.",
+    "explain": "Pola kegunaan alat Bab 42 memakai bentuk kamus: V-辞書形[じしょけい] + のに 使[つか]います (切[き]る のに 使[つか]います = dipakai untuk memotong).",
+    "quickAnswer": "Pola kegunaan alat Bab 42: V-辞書形[じしょけい] + のに 使[つか]います → 切[き]る のに 使[つか]います.",
     "optionExplains": [
       "Salah: Bentuk-て 切[き]って tidak bisa dipakai sebelum のに.",
       "Benar: Sebelum 「のに 使[つか]います」, kata kerja wajib berbentuk kamus (切[き]る のに 使[つか]います).",
@@ -2127,7 +2127,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (使います)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (使[つか]います)",
     "prompt": "この 丈夫[じょうぶ]な 風呂敷[ふろしき]は、大[おお]きい 荷物[にもつ]を 包[つつ]む ＿＿＿＿ 使[つか]います。",
     "promptRomaji": "Kono joubu na furoshiki wa, ookii nimotsu o tsutsumu ____ tsukaimasu.",
     "sub": "Pilih partikel/penghubung kegunaan sebelum predikat 「使[つか]います」.",
@@ -2150,12 +2150,12 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "Jika predikat belakang menyatakan kegunaan alat seperti 使[つか]います, wajib memakai V-辞書形 + のに (bukan ために).",
-    "quickAnswer": "Predikat kegunaan benda (使います) wajib memakai V-辞書形 + のに.",
+    "explain": "Jika predikat belakang menyatakan kegunaan alat seperti 使[つか]います, wajib memakai V-辞書形[じしょけい] + のに (bukan ために).",
+    "quickAnswer": "Predikat kegunaan benda (使[つか]います) wajib memakai V-辞書形[じしょけい] + のに.",
     "optionExplains": [
       "Salah: ために berpasangan dengan aksi kemauan orang, bukan menjelaskan kegunaan benda (使[つか]います).",
       "Salah: ように tidak dipakai untuk fungsi/kegunaan benda dengan 使[つか]います.",
-      "Benar: Dengan predikat kegunaan 使[つか]います, dipakai pola V-辞書形 + のに (包[つつ]む のに 使[つか]います).",
+      "Benar: Dengan predikat kegunaan 使[つか]います, dipakai pola V-辞書形[じしょけい] + のに (包[つつ]む のに 使[つか]います).",
       "Salah: ことに tidak menyatakan fungsi alat."
     ]
   },
@@ -2167,7 +2167,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (便利です)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (便利[べんり]です)",
     "prompt": "この スマホの アプリは、わからない 漢字[かんじ]を 調[しら]べる ＿＿＿＿ とても 便利[べんり]です。",
     "promptRomaji": "Kono sumaho no apuri wa, wakaranai kanji o shiraberu ____ totemo benri desu.",
     "sub": "Pilih penghubung yang cocok dengan penilaian fungsi 「便利[べんり]です」.",
@@ -2190,13 +2190,13 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 3,
-    "explain": "Predikat penilaian kelayakan seperti 便利[べんり]です berpasangan dengan V-辞書形 + のに ('praktis untuk mencari kanji').",
-    "quickAnswer": "Predikat penilaian fungsi (便利です) berpasangan dengan V-辞書形 + のに.",
+    "explain": "Predikat penilaian kelayakan seperti 便利[べんり]です berpasangan dengan V-辞書形[じしょけい] + のに ('praktis untuk mencari kanji').",
+    "quickAnswer": "Predikat penilaian fungsi (便利[べんり]です) berpasangan dengan V-辞書形[じしょけい] + のに.",
     "optionExplains": [
       "Salah: ために tidak dipakai di depan kata sifat penilaian seperti 便利[べんり]です.",
       "Salah: ように tidak menyatakan kelayakan/kemudahan fungsi untuk suatu tujuan.",
       "Salah: のが menjadi subjek ('mencari kanji itu praktis'), sedangkan subjek kalimat ini sudah この アプリは.",
-      "Benar: Penilaian fungsi 便利[べんり]です wajib memakai V-辞書形 + のに ('praktis untuk mencari kanji')."
+      "Benar: Penilaian fungsi 便利[べんり]です wajib memakai V-辞書形[じしょけい] + のに ('praktis untuk mencari kanji')."
     ]
   },
   {
@@ -2207,7 +2207,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (便利です)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (便利[べんり]です)",
     "prompt": "駅[えき]の すぐ 前[まえ]に ある ホテルは、出張[しゅっちょう]で ＿＿＿＿ のに とても 便利[べんり]です。",
     "promptRomaji": "Eki no sugu mae ni aru hoteru wa, shucchou de ____ noni totemo benri desu.",
     "sub": "Isi dengan bentuk kamus kata kerja 'menginap' sebelum 「のに 便利[べんり]です」.",
@@ -2230,10 +2230,10 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 0,
-    "explain": "Sebelum のに, kata kerja wajib berbentuk kamus (辞書形): 泊[と]まる のに 便利[べんり]です ('praktis untuk menginap').",
-    "quickAnswer": "Sebelum のに 便利です, kata kerja berbentuk kamus → 泊まる のに 便利です.",
+    "explain": "Sebelum のに, kata kerja wajib berbentuk kamus (辞書形[じしょけい]): 泊[と]まる のに 便利[べんり]です ('praktis untuk menginap').",
+    "quickAnswer": "Sebelum のに 便利[べんり]です, kata kerja berbentuk kamus → 泊[と]まる のに 便利[べんり]です.",
     "optionExplains": [
-      "Benar: Pola kegunaan 「V-辞書形 + のに 便利[べんり]です」 memakai bentuk kamus 泊[と]まる.",
+      "Benar: Pola kegunaan 「V-辞書形[じしょけい] + のに 便利[べんり]です」 memakai bentuk kamus 泊[と]まる.",
       "Salah: Bentuk-て 泊[と]まって tidak bisa diletakkan sebelum のに.",
       "Salah: Bentuk lampau 泊[と]まった tidak dipakai dalam pola fungsi umum のに 便利[べんり]です.",
       "Salah: Akar 泊[と]まり tidak dapat menempel pada のに."
@@ -2247,7 +2247,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (役に立ちます)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (役[やく]に立[た]ちます)",
     "prompt": "この 料理[りょうり]の 本[ほん]は、おいしくて 簡単[かんたん]な ごちそうを 作[つく]る ＿＿＿＿ 役[やく]に 立[た]ちます。",
     "promptRomaji": "Kono ryouri no hon wa, oishikute kantan na gochisou o tsukuru ____ yaku ni tachimasu.",
     "sub": "Pilih sambungan yang tepat sebelum predikat 「役[やく]に 立[た]ちます」.",
@@ -2270,12 +2270,12 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "Predikat 役[やく]に 立[た]ちます ('berguna / bermanfaat') termasuk kelompok penilaian fungsi yang memakai V-辞書形 + のに.",
-    "quickAnswer": "Predikat manfaat 役に 立ちます berpasangan dengan V-辞書形 + のに.",
+    "explain": "Predikat 役[やく]に 立[た]ちます ('berguna / bermanfaat') termasuk kelompok penilaian fungsi yang memakai V-辞書形[じしょけい] + のに.",
+    "quickAnswer": "Predikat manfaat 役[やく]に 立[た]ちます berpasangan dengan V-辞書形[じしょけい] + のに.",
     "optionExplains": [
       "Salah: ために tidak berpasangan dengan predikat evaluasi manfaat 役[やく]に 立[た]ちます.",
       "Salah: ように tidak menyatakan kegunaan suatu benda/buku.",
-      "Benar: Evaluasi manfaat 「役[やく]に 立[た]ちます」 wajib memakai V-辞書形 + のに.",
+      "Benar: Evaluasi manfaat 「役[やく]に 立[た]ちます」 wajib memakai V-辞書形[じしょけい] + のに.",
       "Salah: ことで berarti 'dengan cara ~', bukan pola penilaian fungsi standar Bab 42."
     ]
   },
@@ -2287,7 +2287,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (役に立ちます)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (役[やく]に立[た]ちます)",
     "prompt": "この インターネットの サイトは、安[やす]い 飛行機[ひこうき]の チケットを 探[さが]すのに ＿＿＿＿。",
     "promptRomaji": "Kono intaanetto no saito wa, yasui hikouki no chiketto o sagasu noni ____.",
     "sub": "Pilih predikat yang cocok dengan pola 「～のに」 untuk menilai manfaat situs web.",
@@ -2311,9 +2311,9 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Hanya 役[やく]に 立[た]ちます ('berguna') yang merupakan predikat evaluasi fungsi yang cocok dengan ～のに. Tiga kata kerja aksi lainnya berpasangan dengan ～ために.",
-    "quickAnswer": "Klausa depan memakai ～のに → pilih predikat evaluasi manfaat 役に 立ちます.",
+    "quickAnswer": "Klausa depan memakai ～のに → pilih predikat evaluasi manfaat 役[やく]に 立[た]ちます.",
     "optionExplains": [
-      "Benar: 役[やく]に 立[た]ちます ('berguna') adalah predikat penilaian fungsi yang berpasangan dengan V-辞書形 + のに.",
+      "Benar: 役[やく]に 立[た]ちます ('berguna') adalah predikat penilaian fungsi yang berpasangan dengan V-辞書形[じしょけい] + のに.",
       "Salah: 貯金[ちょきん]します adalah kata kerja aksi kemauan, yang menuntut ために (bukan のに).",
       "Salah: 勉強[べんきょう]します adalah aksi kemauan sehingga harus memakai ために.",
       "Salah: 約束[やくそく]します adalah aksi kemauan, tidak berpasangan dengan 探[さが]すのに."
@@ -2327,7 +2327,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (かかります)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (かかります)",
     "prompt": "わたしの 家[いえ]から 会社[かいしゃ]まで 電車[でんしゃ]で 通[かよ]うのに、毎日[まいにち] 1時間[じかん] ぐらい ＿＿＿＿。",
     "promptRomaji": "Watashi no ie kara kaisha made densha de kayou noni, mainichi ichijikan gurai ____.",
     "sub": "Pilih kata kerja kebutuhan waktu yang berpasangan dengan 「～のに」.",
@@ -2350,13 +2350,13 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 3,
-    "explain": "Menyatakan waktu atau biaya yang dibutuhkan untuk melakukan kegiatan memakai pola V-辞書形 + のに ～かかります.",
+    "explain": "Menyatakan waktu atau biaya yang dibutuhkan untuk melakukan kegiatan memakai pola V-辞書形[じしょけい] + のに ～かかります.",
     "quickAnswer": "Menyatakan durasi waktu yang dibutuhkan untuk ～のに → kata kerja かかります.",
     "optionExplains": [
       "Salah: 使[つか]います berpasangan dengan objek uang/alat berpartikel を, bukan durasi 'waktu dibutuhkan'.",
       "Salah: 働[はたら]きます berarti bekerja, tidak cocok dengan pola durasi 1時間[じかん] + ～のに.",
       "Salah: 払[はら]います berarti membayar uang, bukan menghabiskan waktu.",
-      "Benar: Pola 「V-辞書形 + のに [durasi] かかります」 berarti membutuhkan waktu 1 jam untuk pulang-pergi."
+      "Benar: Pola 「V-辞書形[じしょけい] + のに [durasi] かかります」 berarti membutuhkan waktu 1 jam untuk pulang-pergi."
     ]
   },
   {
@@ -2367,7 +2367,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (かかります)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (かかります)",
     "prompt": "あたらしい ノートパソコンを 買[か]う ＿＿＿＿、12万円[まんえん] ぐらい かかります。",
     "promptRomaji": "Atarashii nootopasokon o kau ____, juuniman-en gurai kakarimasu.",
     "sub": "Pilih sambungan yang tepat sebelum predikat biaya 「かかります」.",
@@ -2390,11 +2390,11 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Karena predikatnya adalah かかります (membutuhkan biaya), wajib menggunakan V-辞書形 + のに (買[か]う のに), bukan ために.",
-    "quickAnswer": "Predikat biaya (12万円ぐらい かかります) wajib memakai V-辞書形 + のに.",
+    "explain": "Karena predikatnya adalah かかります (membutuhkan biaya), wajib menggunakan V-辞書形[じしょけい] + のに (買[か]う のに), bukan ために.",
+    "quickAnswer": "Predikat biaya (12万円[まんえん]ぐらい かかります) wajib memakai V-辞書形[じしょけい] + のに.",
     "optionExplains": [
       "Salah: ために tidak dipakai sebelum predikat kebutuhan biaya/waktu かかります.",
-      "Benar: Jika predikatnya かかります (butuh uang/waktu), penghubungnya wajib V-辞書形 + のに.",
+      "Benar: Jika predikatnya かかります (butuh uang/waktu), penghubungnya wajib V-辞書形[じしょけい] + のに.",
       "Salah: ように tidak menyatakan biaya yang dibutuhkan.",
       "Salah: ことに tidak dipakai sebelum かかります."
     ]
@@ -2407,7 +2407,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (要ります)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (要[い]ります)",
     "prompt": "ビザを 申[もう]し込[こ]むのに、パスポートと 顔写真[かおじゃしん]が ＿＿＿＿。",
     "promptRomaji": "Biza o moushikomu noni, pasupooto to kaojashin ga ____.",
     "sub": "Pilih predikat Bab 42 yang berarti 'diperlukan / butuh' berpasangan dengan 「のに」.",
@@ -2430,13 +2430,13 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 3,
-    "explain": "要[い]ります ('diperlukan/butuh', partikel が) berpasangan dengan V-辞書形 + のに untuk menyatakan syarat barang/dokumen yang dibutuhkan.",
-    "quickAnswer": "Syarat dokumen yang diperlukan untuk ～のに memakai kata kerja 要ります.",
+    "explain": "要[い]ります ('diperlukan/butuh', partikel が) berpasangan dengan V-辞書形[じしょけい] + のに untuk menyatakan syarat barang/dokumen yang dibutuhkan.",
+    "quickAnswer": "Syarat dokumen yang diperlukan untuk ～のに memakai kata kerja 要[い]ります.",
     "optionExplains": [
       "Salah: 使[つか]います membutuhkan partikel を pada objek yang dipakai, sedangkan di sini memakai が.",
       "Salah: 便利[べんり]です berarti praktis, kurang tepat untuk syarat wajib paspor dan pasfoto.",
       "Salah: いいです berarti bagus/cocok, bukan berarti diperlukan.",
-      "Benar: 要[い]ります ('diperlukan', partikel が) berpasangan dengan V-辞書形 + のに untuk menyatakan syarat."
+      "Benar: 要[い]ります ('diperlukan', partikel が) berpasangan dengan V-辞書形[じしょけい] + のに untuk menyatakan syarat."
     ]
   },
   {
@@ -2447,7 +2447,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (要ります)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (要[い]ります)",
     "prompt": "この 銀行[ぎんこう]で 口座[こうざ]を ＿＿＿＿ のに、身分証明書[みぶんしょうめいしょ]が 要[い]ります。",
     "promptRomaji": "Kono ginkou de kouza o ____ noni, mibunshoumeisho ga irimasu.",
     "sub": "Pilih bentuk kamus kata kerja 'membuat' sebelum 「のに 要[い]ります」.",
@@ -2471,7 +2471,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "Di depan のに 要[い]ります, kata kerja memakai bentuk kamus: 作[つく]る のに 要[い]ります ('untuk membuat rekening, diperlukan kartu identitas').",
-    "quickAnswer": "Sebelum のに 要ります, kata kerja memakai bentuk kamus → 作る のに 要ります.",
+    "quickAnswer": "Sebelum のに 要[い]ります, kata kerja memakai bentuk kamus → 作[つく]る のに 要[い]ります.",
     "optionExplains": [
       "Salah: Bentuk-て 作[つく]って tidak bisa disambungkan dengan のに.",
       "Salah: Bentuk lampau 作[つく]った tidak dipakai untuk aturan umum di depan のに 要[い]ります.",
@@ -2487,7 +2487,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (いいです)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (いいです)",
     "prompt": "朝[あさ] 静[しず]かに 散歩[さんぽ]する ＿＿＿＿、川[かわ]の 近[ちか]くの 道[みち]は とても いいですよ。",
     "promptRomaji": "Asa shizuka ni sanpo suru ____, kawa no chikaku no michi wa totemo ii desu yo.",
     "sub": "Pilih penghubung yang tepat sebelum evaluasi 「いいです」.",
@@ -2510,11 +2510,11 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Predikat penilaian いいです ('bagus/cocok untuk...') berpasangan dengan V-辞書形 + のに.",
-    "quickAnswer": "Predikat penilaian kelayakan (いいです) berpasangan dengan V-辞書形 + のに.",
+    "explain": "Predikat penilaian いいです ('bagus/cocok untuk...') berpasangan dengan V-辞書形[じしょけい] + のに.",
+    "quickAnswer": "Predikat penilaian kelayakan (いいです) berpasangan dengan V-辞書形[じしょけい] + のに.",
     "optionExplains": [
       "Salah: ために tidak dipasangkan dengan kata sifat evaluasi いいです.",
-      "Benar: Kata sifat penilaian seperti いいです ('cocok/bagus untuk berjalan santai') memakai V-辞書形 + のに.",
+      "Benar: Kata sifat penilaian seperti いいです ('cocok/bagus untuk berjalan santai') memakai V-辞書形[じしょけい] + のに.",
       "Salah: ように tidak bermakna evaluasi kelayakan tempat untuk V.",
       "Salah: ことが menjadikan frasa subjek, tidak cocok setelah koma menerangkan jalan (道[みち]は)."
     ]
@@ -2527,7 +2527,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (時間がかかります)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (時間[じかん]がかかります)",
     "prompt": "お 湯[ゆ]を ＿＿＿＿ のに 5分[ふん] ぐらい かかります。",
     "promptRomaji": "Oyu o ____ noni gofun gurai kakarimasu.",
     "sub": "Pilih bentuk kamus dari 「沸[わ]かします」 sebelum 「のに かかります」.",
@@ -2551,7 +2551,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "沸[わ]かします adalah kata kerja Golongan I dengan bentuk kamus 沸[わ]かす → 沸[わ]かす のに 5分[ふん]ぐらい かかります.",
-    "quickAnswer": "Bentuk kamus Golongan I 沸かします adalah 沸かす → 沸かす のに かかります.",
+    "quickAnswer": "Bentuk kamus Golongan I 沸[わ]かします adalah 沸[わ]かす → 沸[わ]かす のに かかります.",
     "optionExplains": [
       "Benar: Bentuk kamus 沸[わ]かす wajib dipakai sebelum のに 5分[ふん]ぐらい かかります.",
       "Salah: Bentuk-て 沸[わ]かして tidak bisa bergabung dengan のに.",
@@ -2567,7 +2567,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou V-辞書形 + のに (かかります)",
+    "badge": "Bab 42 · Bunpou V-辞書形[じしょけい] + のに (かかります)",
     "prompt": "車[くるま]の 運転[うんてん]免許[めんきょ]を 取[と]る ＿＿＿＿、2か月[げつ] ぐらい 時間[じかん]が かかります。",
     "promptRomaji": "Kuruma no unten menkyo o toru ____, nikagetsu gurai jikan ga kakarimasu.",
     "sub": "Pilih penghubung yang tepat sebelum 「時間[じかん]が かかります」.",
@@ -2590,12 +2590,12 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "Untuk menyatakan durasi waktu yang dihabiskan (時間[じかん]が かかります), wajib memakai V-辞書形 + のに.",
-    "quickAnswer": "Sebelum 「時間が かかります」, penghubung setelah V-辞書形 adalah のに.",
+    "explain": "Untuk menyatakan durasi waktu yang dihabiskan (時間[じかん]が かかります), wajib memakai V-辞書形[じしょけい] + のに.",
+    "quickAnswer": "Sebelum 「時間[じかん]が かかります」, penghubung setelah V-辞書形[じしょけい] adalah のに.",
     "optionExplains": [
       "Salah: ために tidak berpasangan dengan predikat butuh waktu (時間[じかん]が かかります).",
       "Salah: ように menyatakan tujuan kondisi non-kemauan, bukan durasi waktu.",
-      "Benar: Pola durasi waktu yang dihabiskan wajib memakai V-辞書形 + のに (取[と]る のに 時間[じかん]が かかります).",
+      "Benar: Pola durasi waktu yang dihabiskan wajib memakai V-辞書形[じしょけい] + のに (取[と]る のに 時間[じかん]が かかります).",
       "Salah: のを menjadikan klausa objek, bukan keterangan kebutuhan waktu."
     ]
   },
@@ -2631,7 +2631,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "Jika di depan adalah Kata Benda (旅行[りょこう]), langsung pakai に (TANPA の): 旅行[りょこう]に 使[つか]います. Partikel の hanya dipakai sesudah kata kerja (行[い]くのに 使[つか]います).",
-    "quickAnswer": "Kata Benda (旅行) sebelum 使います langsung memakai に (tanpa の).",
+    "quickAnswer": "Kata Benda (旅行[りょこう]) sebelum 使[つか]います langsung memakai に (tanpa の).",
     "optionExplains": [
       "Salah: のに hanya dipakai setelah Kata Kerja; jika setelah Kata Benda menjadi 旅行[りょこう]のに yang salah.",
       "Benar: Setelah Kata Benda (旅行[りょこう]), langsung pakai に tanpa の → 旅行[りょこう]に 使[つか]う.",
@@ -2671,7 +2671,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Karena 料理[りょうり] adalah kata benda, langsung sambungkan dengan に (TANPA の): 料理[りょうり]に 使[つか]います.",
-    "quickAnswer": "Kata Benda (料理) + 使います cukup memakai partikel に tanpa の.",
+    "quickAnswer": "Kata Benda (料理[りょうり]) + 使[つか]います cukup memakai partikel に tanpa の.",
     "optionExplains": [
       "Benar: Kata benda 料理[りょうり] langsung disambung partikel に sebelum 使[つか]います (tanpa の).",
       "Salah: のに hanya dipakai setelah kata kerja (misal 作[つく]るのに), bukan setelah kata benda.",
@@ -2711,7 +2711,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "買[か]い物[もの] adalah kata benda, sehingga tidak memerlukan の: 買[か]い物[もの]に 便利[べんり]です ('praktis untuk berbelanja').",
-    "quickAnswer": "Kata Benda (買い物) + 便利です memakai partikel に saja (tanpa の).",
+    "quickAnswer": "Kata Benda (買[か]い物[もの]) + 便利[べんり]です memakai partikel に saja (tanpa の).",
     "optionExplains": [
       "Salah: のに tidak boleh mengikuti kata benda 買[か]い物[もの] (の hanya untuk memnominalkan kata kerja).",
       "Salah: のために tidak dipasangkan dengan kata sifat evaluasi 便利[べんり]です.",
@@ -2750,8 +2750,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Kata benda 準備[じゅんび] langsung diikuti に sebelum かかります → 準備[じゅんび]に お金[かね]が かかりました (jangan ditambah の menjadi 準備のに!).",
-    "quickAnswer": "Kata Benda (準備) + かかります memakai に tanpa の → 準備に かかりました.",
+    "explain": "Kata benda 準備[じゅんび] langsung diikuti に sebelum かかります → 準備[じゅんび]に お金[かね]が かかりました (jangan ditambah の menjadi 準備[じゅんび]のに!).",
+    "quickAnswer": "Kata Benda (準備[じゅんび]) + かかります memakai に tanpa の → 準備[じゅんび]に かかりました.",
     "optionExplains": [
       "Salah: 準備[じゅんび]のに salah karena kata benda tidak perlu disisipi の sebelum に.",
       "Benar: Kata benda 準備[じゅんび] langsung memakai に di depan お金[かね]が かかりました.",
@@ -2791,7 +2791,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "引[ひ]っ越[こ]し adalah kata benda, sehingga sebelum 要[い]ります cukup memakai partikel に tanpa の (引[ひ]っ越[こ]しに トラックが 要[い]る).",
-    "quickAnswer": "Kata Benda (引っ越し) + 要ります memakai partikel に tanpa の.",
+    "quickAnswer": "Kata Benda (引[ひ]っ越[こ]し) + 要[い]ります memakai partikel に tanpa の.",
     "optionExplains": [
       "Benar: Kata benda 引[ひ]っ越[こ]し langsung diikuti に sebelum トラックが 要[い]る.",
       "Salah: 引[ひ]っ越[こ]しのに salah karena partikel の tidak dipakai setelah kata benda di depan に.",
@@ -2807,7 +2807,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou 数量 + は vs も",
+    "badge": "Bab 42 · Bunpou 数量[すうりょう] + は vs も",
     "prompt": "日本[にほん]で 結婚式[けっこんしき]を するのに、少[すく]なくとも 200万円[まんえん] ＿＿＿＿ かかりますよ。",
     "promptRomaji": "Nihon de kekkonshiki o suru noni, sukunakutomo nihyakuman-en ____ kakarimasu yo.",
     "sub": "Pilih partikel Bab 42 yang menyatakan batas minimal ('paling tidak / setidaknya').",
@@ -2831,7 +2831,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "Jumlah + は (200万円[まんえん]は) menyatakan batas minimal yang dibutuhkan ('paling tidak / minimal butuh 2 juta yen').",
-    "quickAnswer": "Batas minimal biaya (少なくとも 200万円 ～ かかります) memakai partikel は.",
+    "quickAnswer": "Batas minimal biaya (少[すこ]なくとも 200万円[まんえん] ～ かかります) memakai partikel は.",
     "optionExplains": [
       "Salah: Partikel を tidak dipakai bersama kata kerja intransitif かかります.",
       "Salah: Partikel が tidak menyatakan penekanan batas minimal bersama 少[すく]なくとも.",
@@ -2847,7 +2847,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou 数量 + は vs も",
+    "badge": "Bab 42 · Bunpou 数量[すうりょう] + は vs も",
     "prompt": "家[いえ]から 駅[えき]まで 歩[ある]くのに、どんなに 急[いそ]いでも 15分[ふん] ＿＿＿＿ かかります。",
     "promptRomaji": "Ie kara eki made aruku noni, donna ni isoidemo juugofun ____ kakarimasu.",
     "sub": "Pilih partikel untuk menyatakan batas minimum waktu ('paling sedikit 15 menit').",
@@ -2871,7 +2871,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "Frasa どんなに 急[いそ]いでも ('seberapa pun buru-burunya') menandai batas minimum waktu, sehingga memakai 15分[ふん]は かかります ('paling tidak butuh 15 menit').",
-    "quickAnswer": "どんなに 急いでも (secepat apa pun) → batas minimal waktu 15分は かかります.",
+    "quickAnswer": "どんなに 急[いそ]いでも (secepat apa pun) → batas minimal waktu 15分[ふん]は かかります.",
     "optionExplains": [
       "Salah: に menandai tujuan keperluan, bukan penanda jumlah durasi minimal.",
       "Salah: しか wajib diikuti bentuk negatif (かかりません) untuk arti 'hanya'.",
@@ -2887,7 +2887,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou 数量 + は vs も",
+    "badge": "Bab 42 · Bunpou 数量[すうりょう] + は vs も",
     "prompt": "昨日[きのう]は 道[みち]が すごく 混[こ]んで いて、会社[かいしゃ]へ 行[い]くのに 3時間[じかん] ＿＿＿＿ かかって しまいました！",
     "promptRomaji": "Kinou wa michi ga sugoku konde ite, kaisha e iku noni sanjikan ____ kakatte shimaimashita!",
     "sub": "Pilih partikel Bab 42 yang menyatakan rasa kaget karena jumlahnya terasa 'sebanyak itu!'.",
@@ -2911,7 +2911,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Jumlah + も (3時間[じかん]も) menekankan bahwa pembicara merasa jumlah waktu/uang tersebut sangat banyak atau melebihi perkiraan ('sampai 3 jam lho!').",
-    "quickAnswer": "Kaget karena macet sampai makan waktu 3 jam → 3時間も (jumlah terasa banyak).",
+    "quickAnswer": "Kaget karena macet sampai makan waktu 3 jam → 3時間[じかん]も (jumlah terasa banyak).",
     "optionExplains": [
       "Benar: Jumlah + も (3時間[じかん]も) mengekspresikan rasa terkejut karena durasinya terasa sangat lama.",
       "Salah: Jumlah + は menyatakan batas minimal ('setidaknya'), kurang sesuai dengan nuansa kaget karena macet parah.",
@@ -2927,7 +2927,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou 数量 + は vs も",
+    "badge": "Bab 42 · Bunpou 数量[すうりょう] + は vs も",
     "prompt": "この 厚[あつ]い 辞書[じしょ]を 作[つく]るのに 10年[ねん] ＿＿＿＿ 長[なが]い 時間[じかん]が かかったそうです。すごいですね。",
     "promptRomaji": "Kono atsui jisho o tsukuru noni juunen ____ nagai jikan ga kakatta sou desu. Sugoi desu ne.",
     "sub": "Pilih partikel penekan skala yang menonjolkan betapa lamanya 10 tahun tersebut.",
@@ -2951,7 +2951,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "10年[ねん]も berarti 'selama/sampai 10 tahun' — menekankan kekaguman atas skala waktu yang sangat lama.",
-    "quickAnswer": "Penekanan skala waktu lama 10 tahun (すごいですね) memakai 10年も.",
+    "quickAnswer": "Penekanan skala waktu lama 10 tahun (すごいですね) memakai 10年[ねん]も.",
     "optionExplains": [
       "Salah: は menyatakan batas minimal, tidak menonjolkan rasa kagum atas betapa lamanya 10 tahun itu.",
       "Salah: を tidak dipakai bersama 長[なが]い 時間[じかん]が かかった.",
@@ -2967,7 +2967,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Bunpou 数量 + は vs も (Nuansa)",
+    "badge": "Bab 42 · Bunpou 数量[すうりょう] + は vs も (Nuansa)",
     "prompt": "「思[おも]ったより ずっと 高[たか]くて びっくりした！」という 気持[きも]ちを 表[あらわ]す 文[ぶん]は どれですか。",
     "promptRomaji": "\"Omotta yori zutto takakute bikkuri shita!\" to iu kimochi o arawasu bun wa dore desu ka.",
     "sub": "Pilih kalimat yang memakai partikel skala Bab 42 untuk menyatakan 'terkejut karena mahal'.",
@@ -2991,7 +2991,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "8万円[まんえん]も かかりました mengekspresikan keterkejutan pembicara karena biaya perbaikan mencapai 80 ribu yen (jauh lebih mahal dari perkiraan).",
-    "quickAnswer": "Terkejut biaya mahal di atas perkiraan memakai partikel も → 8万円も かかりました.",
+    "quickAnswer": "Terkejut biaya mahal di atas perkiraan memakai partikel も → 8万円[まんえん]も かかりました.",
     "optionExplains": [
       "Salah: 8万円[まんえん]は かかりません berarti 'tidak sampai 80 ribu yen' (justru murah).",
       "Salah: 8万円[まんえん]しか かかりませんでした berarti 'hanya habis 80 ribu yen' (terasa murah/sedikit).",
@@ -3031,7 +3031,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "話[はな]せる adalah kata kerja potensial (bukan aksi kemauan langsung), sehingga tidak boleh memakai ために melainkan wajib memakai ように (Bab 36).",
-    "quickAnswer": "Kata kerja potensial (話せる = bisa bicara) wajib memakai ように (bukan ために).",
+    "quickAnswer": "Kata kerja potensial (話[はな]せる = bisa bicara) wajib memakai ように (bukan ために).",
     "optionExplains": [
       "Salah: ために hanya boleh dipakai dengan kata kerja kemauan, bukan bentuk potensial 話[はな]せる.",
       "Benar: Bentuk potensial 話[はな]せる bersifat non-kemauan langsung, sehingga wajib memakai ように (Bab 36).",
@@ -3071,7 +3071,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "Bentuk negatif 「V-ない」 untuk tujuan agar suatu kondisi tidak terjadi (遅[おく]れない = agar tidak terlambat) memakai ように, bukan ために.",
-    "quickAnswer": "Bentuk negatif tujuan (遅れない = agar tidak terlambat) memakai ように.",
+    "quickAnswer": "Bentuk negatif tujuan (遅[おく]れない = agar tidak terlambat) memakai ように.",
     "optionExplains": [
       "Salah: ために tidak dipakai sesudah bentuk negatif V-ない untuk makna 'agar tidak ~'.",
       "Salah: のに dipakai untuk fungsi/biaya/evaluasi dengan bentuk kamus positif, bukan bentuk negatif.",
@@ -3110,11 +3110,11 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Predikat di belakang adalah ガソリン代[だい]が かかります (membutuhkan biaya), sehingga wajib memakai V-辞書形 + のに.",
-    "quickAnswer": "Predikat biaya (ガソリン代が かかります) wajib memakai V-辞書形 + のに.",
+    "explain": "Predikat di belakang adalah ガソリン代[だい]が かかります (membutuhkan biaya), sehingga wajib memakai V-辞書形[じしょけい] + のに.",
+    "quickAnswer": "Predikat biaya (ガソリン代[だい]が かかります) wajib memakai V-辞書形[じしょけい] + のに.",
     "optionExplains": [
       "Salah: ために tidak berpasangan dengan predikat かかります (memakan biaya).",
-      "Benar: Untuk menyatakan biaya yang dibutuhkan melakukan V, wajib memakai V-辞書形 + のに.",
+      "Benar: Untuk menyatakan biaya yang dibutuhkan melakukan V, wajib memakai V-辞書形[じしょけい] + のに.",
       "Salah: ように tidak dipakai di depan かかります.",
       "Salah: ので berarti 'karena', bukan menyatakan pos pengeluaran biaya."
     ]
@@ -3151,7 +3151,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 2,
     "explain": "体[からだ]が 丈夫[じょうぶ]に なる adalah proses perubahan keadaan (non-kemauan langsung dengan partikel が), sehingga wajib memakai ように, bukan ために.",
-    "quickAnswer": "Perubahan keadaan non-kemauan (体が 丈夫に なる) wajib memakai ように.",
+    "quickAnswer": "Perubahan keadaan non-kemauan (体[からだ]が 丈夫[じょうぶ]に なる) wajib memakai ように.",
     "optionExplains": [
       "Salah: ために terlarang untuk proses alami/perubahan keadaan yang bukan aksi kemauan langsung (～が 丈夫[じょうぶ]に なる).",
       "Salah: のに tidak dipakai untuk tujuan minum susu setiap pagi.",
@@ -3190,8 +3190,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 0,
-    "explain": "Opsi 1 benar karena 買[か]う adalah aksi kemauan untuk target menabung (貯金[ちょきん]して います). Tiga opsi lainnya salah: かかります dan 便利です wajib memakai のに, sedangkan わかる (non-kemauan) wajib memakai ように.",
-    "quickAnswer": "Aksi kemauan 買う + ために + 貯金しています adalah kalimat tujuan yang benar.",
+    "explain": "Opsi 1 benar karena 買[か]う adalah aksi kemauan untuk target menabung (貯金[ちょきん]して います). Tiga opsi lainnya salah: かかります dan 便利[べんり]です wajib memakai のに, sedangkan わかる (non-kemauan) wajib memakai ように.",
+    "quickAnswer": "Aksi kemauan 買[か]う + ために + 貯金[ちょきん]しています adalah kalimat tujuan yang benar.",
     "optionExplains": [
       "Benar: 買[か]う adalah kata kerja kemauan yang tepat berpasangan dengan ために dan aksi menabung (貯金[ちょきん]).",
       "Salah: Predikat butuh waktu かかります wajib memakai のに, bukan ために.",
@@ -3206,7 +3206,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "鈴木[すずき]：「もうすぐ ＿＿＿＿ が 出[で]ますね。ミラーさんは 何[なに]に 使[つか]いますか。」",
     "promptRomaji": "Suzuki: \"Mousugu ____ ga demasu ne. Miraa-san wa nani ni tsukaimasu ka.\"",
     "sub": "Lengkapi ucapan pembuka Pak Suzuki dalam Kaiwa Bab 42.",
@@ -3230,7 +3230,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 0,
     "explain": "Dalam Kaiwa Bab 42, Pak Suzuki membuka percakapan dengan menanyakan rencana pemakaian bonus: 「もうすぐ ボーナスが 出[で]ますね。」",
-    "quickAnswer": "Kaiwa Bab 42 dibuka Pak Suzuki dengan 「もうすぐ ボーナスが 出ますね」.",
+    "quickAnswer": "Kaiwa Bab 42 dibuka Pak Suzuki dengan 「もうすぐ ボーナスが 出[で]ますね」.",
     "optionExplains": [
       "Benar: Dalam Kaiwa Bab 42, Pak Suzuki menanyakan rencana pemakaian bonus (ボーナスが 出[で]ますね).",
       "Salah: ローン (cicilan) tidak berpasangan dengan 出[で]ます (cair/keluar dari kantor).",
@@ -3245,7 +3245,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "ミラー：「半分[はんぶん]は 車[くるま]の ＿＿＿＿ を 払[はら]うのに 使[つか]います。」",
     "promptRomaji": "Miraa: \"Hanbun wa kuruma no ____ o harau noni tsukaimasu.\"",
     "sub": "Ingat penggunaan setengah uang bonus Pak Miller di Kaiwa Bab 42.",
@@ -3284,7 +3284,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "ミラー：「残[のこ]りは 旅行[りょこう]の ＿＿＿＿ 貯金[ちょきん]しようと 思[おも]って います。」",
     "promptRomaji": "Miraa: \"Nokori wa ryokou no ____ chokin shiyou to omotte imasu.\"",
     "sub": "Lengkapi frasa tujuan Pak Miller untuk sisa uang bonusnya.",
@@ -3308,7 +3308,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "Setelah kata benda 旅行[りょこう] + の, kata yang tepat untuk menyambung dengan rencana menabung (貯金[ちょきん]しようと 思[おも]っています) adalah ために.",
-    "quickAnswer": "Sesudah kata benda 旅行の + rencana menabung memakai ために.",
+    "quickAnswer": "Sesudah kata benda 旅行[りょこう]の + rencana menabung memakai ために.",
     "optionExplains": [
       "Salah: のに tidak menerima partikel の di depannya (旅行[りょこう]ののに salah) dan tidak berpasangan dengan 貯金[ちょきん]しよう.",
       "Benar: Pola N + のために (旅行[りょこう]のために 貯金[ちょきん]しよう) tepat untuk tujuan menabung.",
@@ -3323,7 +3323,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "会話[かいわ]で、ミラーさんは 北海道[ほっかいどう]へ 何[なに]を しに 行[い]きたいと 言[い]いましたか。",
     "promptRomaji": "Kaiwa de, Miraa-san wa Hokkaidou e nani o shi ni ikitai to iimashita ka.",
     "sub": "Pahami tujuan liburan Pak Miller ke Hokkaido dalam Kaiwa Bab 42.",
@@ -3362,7 +3362,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "ミラー：「ホテルを 予約[よやく]する ＿＿＿＿ いくらぐらい かかりますか。」",
     "promptRomaji": "Miraa: \"Hoteru o yoyaku suru ____ ikura gurai kakarimasu ka.\"",
     "sub": "Lengkapi pertanyaan Pak Miller tentang perkiraan biaya hotel di Hokkaido.",
@@ -3385,12 +3385,12 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "Karena predikat pertanyaan di belakang adalah かかります (biaya), wajib memakai V-辞書形 + のに: 「ホテルを 予約[よやく]するのに いくらぐらい かかりますか。」",
+    "explain": "Karena predikat pertanyaan di belakang adalah かかります (biaya), wajib memakai V-辞書形[じしょけい] + のに: 「ホテルを 予約[よやく]するのに いくらぐらい かかりますか。」",
     "quickAnswer": "Sebelum predikat biaya かかります (いくらぐらい かかりますか) wajib memakai のに.",
     "optionExplains": [
       "Salah: ために tidak berpasangan dengan pertanyaan biaya かかりますか.",
       "Salah: ように tidak dipakai untuk menanyakan biaya pemesanan hotel.",
-      "Benar: Pola biaya 「V-辞書形 + のに いくらぐらい かかりますか」 wajib memakai のに.",
+      "Benar: Pola biaya 「V-辞書形[じしょけい] + のに いくらぐらい かかりますか」 wajib memakai のに.",
       "Salah: ことに tidak bermakna biaya yang dibutuhkan."
     ]
   },
@@ -3401,7 +3401,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "鈴木[すずき]：「シーズンですから、3泊[ぱく]で 5万円[まんえん] ＿＿＿＿ かかりますよ。」",
     "promptRomaji": "Suzuki: \"Shiizun desu kara, sanpaku de goman-en ____ kakarimasu yo.\"",
     "sub": "Lengkapi jawaban Pak Suzuki mengenai biaya minimal hotel 3 malam.",
@@ -3424,8 +3424,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 0,
-    "explain": "Pak Suzuki memakai penanda batas minimal (数量 + は): 「3泊[ぱく]で 5万円[まんえん]は かかりますよ」 ('paling tidak butuh 50 ribu yen lho').",
-    "quickAnswer": "Batas minimal biaya hotel 3 malam (5万円は かかりますよ) memakai partikel は.",
+    "explain": "Pak Suzuki memakai penanda batas minimal (数量[すうりょう] + は): 「3泊[ぱく]で 5万円[まんえん]は かかりますよ」 ('paling tidak butuh 50 ribu yen lho').",
+    "quickAnswer": "Batas minimal biaya hotel 3 malam (5万円[まんえん]は かかりますよ) memakai partikel は.",
     "optionExplains": [
       "Benar: Pak Suzuki memakai jumlah + は (5万円[まんえん]は) untuk batas minimal ('setidaknya butuh 50 ribu yen').",
       "Salah: を tidak dipakai dengan kata kerja intransitif かかります.",
@@ -3440,7 +3440,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "スキーの 道具[どうぐ]に ついて、ミラーさんは もう 買[か]いましたか。",
     "promptRomaji": "Sukii no dougu ni tsuite, Miraa-san wa mou kaimashita ka.",
     "sub": "Pilih jawaban yang sesuai dengan isi dialog Pak Miller dan Pak Suzuki.",
@@ -3479,7 +3479,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "ミラー：「この カタログは 安[やす]い 道具[どうぐ]を 探[さが]すのに とても ＿＿＿＿ よ。」",
     "promptRomaji": "Miraa: \"Kono katarogu wa yasui dougu o sagasu noni totemo ____ yo.\"",
     "sub": "Lengkapi komentar Pak Miller tentang manfaat katalog perlengkapan ski.",
@@ -3503,7 +3503,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "Pak Miller memuji katalognya menggunakan pola Bab 42: 「安[やす]い 道具[どうぐ]を 探[さが]すのに とても 役[やく]に 立[た]ちますよ。」",
-    "quickAnswer": "Manfaat katalog perlengkapan ski di Kaiwa Bab 42: 探すのに とても 役に 立ちますよ.",
+    "quickAnswer": "Manfaat katalog perlengkapan ski di Kaiwa Bab 42: 探[さが]すのに とても 役[やく]に 立[た]ちますよ.",
     "optionExplains": [
       "Salah: お金[かね]が かかります berarti membutuhkan biaya, tidak sesuai konteks memuji katalog.",
       "Benar: Pak Miller berkata katalog itu sangat berguna untuk mencari perlengkapan murah (役[やく]に 立[た]ちますよ).",
@@ -3518,7 +3518,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "鈴木[すずき]：「本当[ほんとう]だ。じゃあ、健康[けんこう]のために ＿＿＿＿ 気[き]をつけて 楽[たの]しんで くださいね。」",
     "promptRomaji": "Suzuki: \"Hontou da. Jaa, kenkou no tame ni ____ ki o tsukete tanoshinde kudasai ne.\"",
     "sub": "Lengkapi pesan penutup Pak Suzuki agar Pak Miller berhati-hati saat bermain ski.",
@@ -3557,7 +3557,7 @@ window.MNN_N4_BANK[42] = [
     "ed": [
       2
     ],
-    "badge": "Bab 42 · Kaiwa ボーナスは 何に 使いますか",
+    "badge": "Bab 42 · Kaiwa ボーナスは 何[なに]に 使[つか]いますか",
     "prompt": "会話[かいわ]の 内容[ないよう]に 合[あ]うのは どれですか。",
     "promptRomaji": "Kaiwa no naiyou ni au no wa dore desu ka.",
     "sub": "Pilih ringkasan yang benar tentang rencana pemakaian bonus Pak Miller.",
@@ -3597,10 +3597,10 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 包",
+    "badge": "Bab 42 · Kanji 包[つつ]",
     "prompt": "「包みます」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"包みます\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「包」 ('membungkus').",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk kanji 「包[つつ]」 ('membungkus').",
     "options": [
       {
         "jp": "まぜます",
@@ -3620,8 +3620,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "Kanji 「包」 pada kata kerja 包[つつ]みます dibaca つつ (kun'yomi), yang berarti 'membungkus'.",
-    "quickAnswer": "「包みます」 dibaca つつみます (kun'yomi dari 包 = つつ).",
+    "explain": "Kanji 「包[つつ]」 pada kata kerja 包[つつ]みます dibaca つつ (kun'yomi), yang berarti 'membungkus'.",
+    "quickAnswer": "「包[つつ]みます」 dibaca つつみます (kun'yomi dari 包[つつ] = つつ).",
     "optionExplains": [
       "Salah: まぜます adalah bacaan untuk 混[ま]ぜます (mencampur).",
       "Benar: 包[つつ]みます dibaca つつみます (membungkus).",
@@ -3637,10 +3637,10 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 沸",
+    "badge": "Bab 42 · Kanji 沸[わ]",
     "prompt": "「お 湯[ゆ]を 沸かします」の 「沸かします」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"Oyu o 沸かします\" no \"沸かします\" no tadashii yomikata wa dore desu ka.",
-    "sub": "Pilih bacaan yang tepat untuk kanji 「沸」 ('merebus / mendidihkan').",
+    "sub": "Pilih bacaan yang tepat untuk kanji 「沸[わ]」 ('merebus / mendidihkan').",
     "options": [
       {
         "jp": "ふかします",
@@ -3660,10 +3660,10 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "Kanji 「沸」 pada kata kerja 沸[わ]かします dibaca わ (kun'yomi), artinya merebus atau mendidihkan air.",
-    "quickAnswer": "「沸かします」 dibaca わかします (kun'yomi dari 沸 = わ).",
+    "explain": "Kanji 「沸[わ]」 pada kata kerja 沸[わ]かします dibaca わ (kun'yomi), artinya merebus atau mendidihkan air.",
+    "quickAnswer": "「沸[わ]かします」 dibaca わかします (kun'yomi dari 沸[わ] = わ).",
     "optionExplains": [
-      "Salah: ふかします (mengukus) bukan bacaan untuk kanji 沸.",
+      "Salah: ふかします (mengukus) bukan bacaan untuk kanji 沸[わ].",
       "Salah: つづきます adalah bacaan untuk 続[つづ]きます (berlanjut).",
       "Benar: 沸[わ]かします dibaca わかします (merebus/mendidihkan air).",
       "Salah: さがします adalah bacaan untuk 探[さが]します (mencari)."
@@ -3677,10 +3677,10 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 混・並",
+    "badge": "Bab 42 · Kanji 混[ま]・並[なら]",
     "prompt": "「混ぜます」と 「並びます」の 正[ただ]しい 読[よ]み 方[かた]の 組[く]み合[あ]わせは どれですか。",
     "promptRomaji": "\"混ぜます\" to \"並びます\" no tadashii yomikata no kumiawase wa dore desu ka.",
-    "sub": "Pilih pasangan bacaan yang benar untuk kanji 「混」 dan 「並」.",
+    "sub": "Pilih pasangan bacaan yang benar untuk kanji 「混[ま]」 dan 「並[なら]」.",
     "options": [
       {
         "jp": "こんぜます ／ へいびます",
@@ -3700,12 +3700,12 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 3,
-    "explain": "混ぜます dibaca まぜます (mencampur), sedangkan 並びます dibaca ならびます (mengantre/berbaris).",
-    "quickAnswer": "「混ぜます」 dibaca まぜます dan 「並びます」 dibaca ならびます.",
+    "explain": "混[ま]ぜます dibaca まぜます (mencampur), sedangkan 並[なら]びます dibaca ならびます (mengantre/berbaris).",
+    "quickAnswer": "「混[ま]ぜます」 dibaca まぜます dan 「並[なら]びます」 dibaca ならびます.",
     "optionExplains": [
       "Salah: こんぜます dan へいびます keliru mencampur on'yomi (コン/ヘイ) ke kata kerja ber-okurigana.",
-      "Salah: つつみます / わかします adalah bacaan untuk 包みます / 沸かします.",
-      "Salah: あつみます bukan bacaan kanji 並.",
+      "Salah: つつみます / わかします adalah bacaan untuk 包[つつ]みます / 沸[わ]かします.",
+      "Salah: あつみます bukan bacaan kanji 並[なら].",
       "Benar: 混[ま]ぜます dibaca まぜます dan 並[なら]びます dibaca ならびます."
     ]
   },
@@ -3717,10 +3717,10 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 厚・薄",
+    "badge": "Bab 42 · Kanji 厚[あつ]・薄[うす]",
     "prompt": "「厚い」と 「薄い」の 正[ただ]しい 読[よ]み 方[かた]の 組[く]み合[あ]わせは どれですか。",
     "promptRomaji": "\"厚い\" to \"薄い\" no tadashii yomikata no kumiawase wa dore desu ka.",
-    "sub": "Pilih bacaan kun'yomi yang tepat untuk pasangan kanji antonim 「厚」 dan 「薄」.",
+    "sub": "Pilih bacaan kun'yomi yang tepat untuk pasangan kanji antonim 「厚[あつ]」 dan 「薄[うす]」.",
     "options": [
       {
         "jp": "あつい ／ うすい",
@@ -3740,8 +3740,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 0,
-    "explain": "厚い dibaca あつい ('tebal') dan 薄[うす]い dibaca うすい ('tipis/encer').",
-    "quickAnswer": "「厚い」 dibaca あつい ('tebal') dan 「薄い」 dibaca うすい ('tipis').",
+    "explain": "厚[あつ]い dibaca あつい ('tebal') dan 薄[うす]い dibaca うすい ('tipis/encer').",
+    "quickAnswer": "「厚[あつ]い」 dibaca あつい ('tebal') dan 「薄[うす]い」 dibaca うすい ('tipis').",
     "optionExplains": [
       "Benar: 厚[あつ]い dibaca あつい dan 薄[うす]い dibaca うすい.",
       "Salah: こうい dan はくい keliru menempelkan on'yomi (コウ/ハク) dengan okurigana い.",
@@ -3757,7 +3757,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 的",
+    "badge": "Bab 42 · Kanji 的[てき]",
     "prompt": "「目的」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"目的\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk kosakata Bab 42 ('tujuan').",
@@ -3780,8 +3780,8 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "目的[もくてき] dibaca もくてき (目 = もく, 的 = てき tanpa tenten), yang berarti 'tujuan'.",
-    "quickAnswer": "「目的」 dibaca もくてき (on'yomi: 目=もく, 的=てき).",
+    "explain": "目的[もくてき] dibaca もくてき (目[め] = もく, 的[てき] = てき tanpa tenten), yang berarti 'tujuan'.",
+    "quickAnswer": "「目的[もくてき]」 dibaca もくてき (on'yomi: 目[め]=もく, 的[てき]=てき).",
     "optionExplains": [
       "Salah: めまと keliru menggunakan kun'yomi め/まと dalam kata majemuk on'yomi.",
       "Salah: もくでき salah memberi tenten pada てき menjadi でき.",
@@ -3797,10 +3797,10 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 律・和",
+    "badge": "Bab 42 · Kanji 律[りつ]・和[わ]",
     "prompt": "「法律」と 「平和」の 正[ただ]しい 読[よ]み 方[かた]の 組[く]み合[あ]わせは どれですか。",
     "promptRomaji": "\"法律\" to \"平和\" no tadashii yomikata no kumiawase wa dore desu ka.",
-    "sub": "Pilih pasangan bacaan on'yomi yang benar untuk kanji 「律」 dan 「和」.",
+    "sub": "Pilih pasangan bacaan on'yomi yang benar untuk kanji 「律[りつ]」 dan 「和[わ]」.",
     "options": [
       {
         "jp": "ほうりゅう ／ へいか",
@@ -3820,13 +3820,13 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 1,
-    "explain": "法律[ほうりつ] dibaca ほうりつ ('hukum', memakai vokal panjang ほう dan 律 = りつ), dan 平和[へいわ] dibaca へいわ ('perdamaian', 和 = わ).",
-    "quickAnswer": "「法律」 dibaca ほうりつ dan 「平和」 dibaca へいわ.",
+    "explain": "法律[ほうりつ] dibaca ほうりつ ('hukum', memakai vokal panjang ほう dan 律[りつ] = りつ), dan 平和[へいわ] dibaca へいわ ('perdamaian', 和[わ] = わ).",
+    "quickAnswer": "「法律[ほうりつ]」 dibaca ほうりつ dan 「平和[へいわ]」 dibaca へいわ.",
     "optionExplains": [
-      "Salah: ほうりゅう salah membaca kanji 律 sebagai りゅう (seharusnya りつ); へいか salah membaca 和.",
+      "Salah: ほうりゅう salah membaca kanji 律[りつ] sebagai りゅう (seharusnya りつ); へいか salah membaca 和[わ].",
       "Benar: 法律[ほうりつ] dibaca ほうりつ (hukum) dan 平和[へいわ] dibaca へいわ (perdamaian).",
       "Salah: ほりつ kehilangan vokal panjang う pada ほう, dan ひらわ salah memakai kun'yomi ひら.",
-      "Salah: へいか salah membaca kanji 和 sebagai か (seharusnya わ)."
+      "Salah: へいか salah membaca kanji 和[わ] sebagai か (seharusnya わ)."
     ]
   },
   {
@@ -3837,7 +3837,7 @@ window.MNN_N4_BANK[42] = [
       1,
       2
     ],
-    "badge": "Bab 42 · Kanji 具",
+    "badge": "Bab 42 · Kanji 具[ぐ]",
     "prompt": "「道具」の 正[ただ]しい 読[よ]み 方[かた]は どれですか。",
     "promptRomaji": "\"道具\" no tadashii yomikata wa dore desu ka.",
     "sub": "Pilih bacaan on'yomi yang tepat untuk kosakata Bab 42 ('alat / perkakas').",
@@ -3860,10 +3860,10 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 2,
-    "explain": "道具[どうぐ] dibaca どうぐ (道 = どう, 具 = ぐ dengan tenten), yang berarti 'alat' atau 'perkakas'.",
-    "quickAnswer": "「道具」 dibaca どうぐ (on'yomi: 道=どう, 具=ぐ dengan tenten).",
+    "explain": "道具[どうぐ] dibaca どうぐ (道[みち] = どう, 具[ぐ] = ぐ dengan tenten), yang berarti 'alat' atau 'perkakas'.",
+    "quickAnswer": "「道具[どうぐ]」 dibaca どうぐ (on'yomi: 道[みち]=どう, 具[ぐ]=ぐ dengan tenten).",
     "optionExplains": [
-      "Salah: みちぐ keliru memakai kun'yomi みち untuk 道 dalam kata majemuk.",
+      "Salah: みちぐ keliru memakai kun'yomi みち untuk 道[みち] dalam kata majemuk.",
       "Salah: どうく lupa memberi tenten pada ぐ.",
       "Benar: 道具[どうぐ] dibaca どうぐ ('alat/perkakas').",
       "Salah: とうぐ lupa tenten pada kata awal どう."
@@ -3901,7 +3901,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 3,
     "explain": "「買[か]う」 adalah kata kerja kemauan murni sehingga benar memakai 「ために」. Sebaliknya 「忘[わす]れない」 (negatif), 「話[はな]せる」 (potensial), dan 「治[なお]る」 (non-kemauan) semuanya wajib memakai 「ように」, bukan 「ために」.",
-    "quickAnswer": "ために hanya untuk kata kerja kemauan (買う ために), bukan negatif/potensial/non-kemauan.",
+    "quickAnswer": "ために hanya untuk kata kerja kemauan (買[か]う ために), bukan negatif/potensial/non-kemauan.",
     "optionExplains": [
       "Salah: 忘[わす]れない adalah bentuk negatif, sehingga wajib memakai ように (bukan ために).",
       "Salah: 話[はな]せる adalah bentuk potensial ('bisa bicara'), wajib memakai ように.",
@@ -3941,7 +3941,7 @@ window.MNN_N4_BANK[42] = [
     ],
     "answer": 1,
     "explain": "「勉強[べんきょう]に 役[やく]に 立[た]ちます」 benar karena Kata Benda + に (tanpa の). Tiga opsi lain salah: 「引[ひ]っ越[こ]し」 (N) tidak boleh pakai のに; 「家族[かぞく]」 (N) wajib memakai のために; dan 「沸[わ]かす」 (V) wajib memakai のに.",
-    "quickAnswer": "Kata Benda + に tanpa の (勉強に 役に立ちます) adalah satu-satunya kalimat yang benar.",
+    "quickAnswer": "Kata Benda + に tanpa の (勉強[べんきょう]に 役[やく]に立[た]ちます) adalah satu-satunya kalimat yang benar.",
     "optionExplains": [
       "Salah: 引[ひ]っ越[こ]し adalah Kata Benda sehingga tidak boleh disisipi の menjadi 引[ひ]っ越[こ]しのに.",
       "Benar: Kata Benda 勉強[べんきょう] langsung diikuti に (tanpa の) sebelum 役[やく]に 立[た]ちます.",
@@ -3980,10 +3980,10 @@ window.MNN_N4_BANK[42] = [
       }
     ],
     "answer": 0,
-    "explain": "Predikat 「使[つか]います」, 「かかります」, dan 「便利[べんり]です」 wajib memakai 「V-辞書形 + のに」, sedangkan aksi kemauan seperti 「切符[きっぷ]を 買[か]いました」 wajib memakai 「V-辞書形 + ために」.",
-    "quickAnswer": "Predikat alat/fungsi 使います wajib memakai V-辞書形 + のに (混ぜるのに 使います).",
+    "explain": "Predikat 「使[つか]います」, 「かかります」, dan 「便利[べんり]です」 wajib memakai 「V-辞書形[じしょけい] + のに」, sedangkan aksi kemauan seperti 「切符[きっぷ]を 買[か]いました」 wajib memakai 「V-辞書形[じしょけい] + ために」.",
+    "quickAnswer": "Predikat alat/fungsi 使[つか]います wajib memakai V-辞書形[じしょけい] + のに (混[ま]ぜるのに 使[つか]います).",
     "optionExplains": [
-      "Benar: Predikat kegunaan alat 使[つか]います tepat berpasangan dengan V-辞書形 + のに (混[ま]ぜるのに).",
+      "Benar: Predikat kegunaan alat 使[つか]います tepat berpasangan dengan V-辞書形[じしょけい] + のに (混[ま]ぜるのに).",
       "Salah: Predikat durasi かかります wajib memakai のに, bukan ために.",
       "Salah: Predikat evaluasi fungsi 便利[べんり]です wajib memakai のに, bukan ために.",
       "Salah: Aksi kemauan membeli tiket (切符[きっぷ]を 買[か]いました) untuk tujuan pergi wajib memakai ために, bukan のに."

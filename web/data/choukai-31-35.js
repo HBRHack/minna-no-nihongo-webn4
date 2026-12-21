@@ -4,13 +4,13 @@
 
   window.MNN_N4_CHOUKAI["31"] = {
     bab: 31,
-    title: "聴解 Bab 31 — Niat (意向形・つもり), Jadwal (予定), & Belum (まだ～ていません)",
-    grammarFocus: "意向形 (～よう) / ～ようと思っています / ～つもりです / ～予定です / まだ～ていません",
+    title: "聴解[ちょうかい] Bab 31 — Niat (意向形[いこうけい]・つもり), Jadwal (予定[よてい]), & Belum (まだ～ていません)",
+    grammarFocus: "意向形[いこうけい] (～よう) / ～ようと思[おも]っています / ～つもりです / ～予定[よてい]です / まだ～ていません",
     questions: [
       {
         id: "ch31_1",
         mondaiType: "quick_response",
-        mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+        mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
         situation: "Seorang teman akrab mengajak makan ramen bersama setelah kelas selesai.",
         audioLines: [
           {
@@ -42,19 +42,19 @@
           "Maaf, belum dimulai."
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Ajakan kasual bentuk volisional 「行こうよ」 ditanggapi alami dengan persetujuan 「うん、いいね！ ぜひ行こう。」",
-        explain: "Pola Bentuk Volisional (意向形) 「行こうよ」 dipakai untuk mengajak teman akrab secara santai. Respons yang tepat untuk menerima ajakan adalah 「うん、いいね！ ぜひ行こう。」",
+        quickAnswer: "Jawaban C: Ajakan kasual bentuk volisional 「行[い]こうよ」 ditanggapi alami dengan persetujuan 「うん、いいね！ ぜひ行[い]こう。」",
+        explain: "Pola Bentuk Volisional (意向形[いこうけい]) 「行[い]こうよ」 dipakai untuk mengajak teman akrab secara santai. Respons yang tepat untuk menerima ajakan adalah 「うん、いいね！ ぜひ行[い]こう。」",
         optionExplains: [
           "A salah: Menyatakan sudah makan tidak cocok untuk ajakan yang direncanakan setelah kelas selesai nanti.",
-          "B salah: 「行ったことがあります」 (pernah pergi) tidak menjawab ajakan makan bersama.",
+          "B salah: 「行[い]ったことがあります」 (pernah pergi) tidak menjawab ajakan makan bersama.",
           "C benar: Menyetujui ajakan bentuk volisional secara natural dengan gaya santai yang setara.",
-          "D salah: 「まだ始まっていません」 (belum dimulai) tidak nyambung dengan ajakan pergi makan."
+          "D salah: 「まだ始[はじ]まっていません」 (belum dimulai) tidak nyambung dengan ajakan pergi makan."
         ]
       },
       {
         id: "ch31_2",
         mondaiType: "task",
-        mondaiLabel: "Pemahaman Tugas (課題理解)",
+        mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
         situation: "Dua rekan kantor membicarakan persiapan perjalanan dinas untuk minggu depan.",
         audioLines: [
           {
@@ -107,19 +107,19 @@
           "Menentukan jadwal minggu depan."
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Siang ini ia berencana ke stasiun membeli tiket shinkansen yang belum dibeli (まだ買っていません → 今日の午後…買おうと思っています).",
-        explain: "Perhatikan urutan waktu dan tata bahasa Bab 31: hotel sudah dipesan, tiket belum dibeli (まだ買っていません) dan direncanakan dibeli siang ini (買おうと思っています), sedangkan mencetak dokumen dijadwalkan besok (明日印刷する予定です).",
+        quickAnswer: "Jawaban A: Siang ini ia berencana ke stasiun membeli tiket shinkansen yang belum dibeli (まだ買[か]っていません → 今日[きょう]の午後[ごご]…買[か]おうと思[おも]っています).",
+        explain: "Perhatikan urutan waktu dan tata bahasa Bab 31: hotel sudah dipesan, tiket belum dibeli (まだ買[か]っていません) dan direncanakan dibeli siang ini (買[か]おうと思[おも]っています), sedangkan mencetak dokumen dijadwalkan besok (明日[あした]印刷[いんさつ]する予定[よてい]です).",
         optionExplains: [
           "A benar: Di kalimat terakhir ia jelas mengatakan akan pergi ke stasiun siang ini untuk membeli tiket shinkansen.",
-          "B salah: Hotel sudah dipesan sebelumnya (ホテルは予約しました).",
-          "C salah: Mencetak dokumen dijadwalkan besok (明日印刷する予定です), bukan siang ini.",
+          "B salah: Hotel sudah dipesan sebelumnya (ホテルは予約[よやく]しました).",
+          "C salah: Mencetak dokumen dijadwalkan besok (明日[あした]印刷[いんさつ]する予定[よてい]です), bukan siang ini.",
           "D salah: Menentukan jadwal minggu depan tidak disebutkan dalam percakapan."
         ]
       },
       {
         id: "ch31_3",
         mondaiType: "point",
-        mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+        mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
         situation: "Dua mahasiswa bercakap-cakap tentang rencana saat liburan musim panas.",
         audioLines: [
           {
@@ -172,19 +172,19 @@
           "Pergi berwisata ke Hokkaido bersama teman."
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: Pada bulan Agustus ia dijadwalkan pergi berwisata ke Hokkaido bersama teman (8月に友達と北海道へ旅行に行く予定です).",
-        explain: "Pola 「V-ない + つもりです」 (帰らないつもりです) menyatakan tekad tidak pulang, lalu 「V-辞書形 + 予定です」 (行く予定です) menyebutkan jadwal resmi bulan Agustus yaitu wisata ke Hokkaido.",
+        quickAnswer: "Jawaban D: Pada bulan Agustus ia dijadwalkan pergi berwisata ke Hokkaido bersama teman (8月[つき]に友達[ともだち]と北海道[ほっかいどう]へ旅行[りょこう]に行[い]く予定[よてい]です).",
+        explain: "Pola 「V-ない + つもりです」 (帰[かえ]らないつもりです) menyatakan tekad tidak pulang, lalu 「V-辞書形[じしょけい] + 予定[よてい]です」 (行[い]く予定[よてい]です) menyebutkan jadwal resmi bulan Agustus yaitu wisata ke Hokkaido.",
         optionExplains: [
-          "A salah: Ia menegaskan tidak berniat pulang ke negara asal tahun ini (帰らないつもりです).",
+          "A salah: Ia menegaskan tidak berniat pulang ke negara asal tahun ini (帰[かえ]らないつもりです).",
           "B salah: Ia menyangkal dugaan kerja paruh waktu dengan menjawab 「いいえ」.",
           "C salah: Ia berniat belajar untuk ujian setelah wisata, bukan mengikuti ujian di bulan Agustus.",
-          "D benar: Disebutkan eksplisit pada 「8月に友達と北海道へ旅行に行く予定なんです」."
+          "D benar: Disebutkan eksplisit pada 「8月[つき]に友達[ともだち]と北海道[ほっかいどう]へ旅行[りょこう]に行[い]く予定[よてい]なんです」."
         ]
       },
       {
         id: "ch31_4",
         mondaiType: "nuance",
-        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
         situation: "Seorang rekan kerja menanyakan perkembangan rencana pindah apartemen kepada Tanaka.",
         audioLines: [
           {
@@ -230,11 +230,11 @@
           "Minggu depan dijadwalkan pindah ke apartemen baru."
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Tanaka masih punya niat pindah (引っ越そうと思っています), tetapi kamarnya belum ditentukan (まだ決まっていません).",
-        explain: "Kombinasi 「まだ～ていません」 (belum terwujud sampai sekarang) dan 「V-意向形 + と思っています」 (masih mempertimbangkan/berencana) menunjukkan bahwa niat pindah tetap ada meski terkendala harga sewa.",
+        quickAnswer: "Jawaban B: Tanaka masih punya niat pindah (引[ひ]っ越[こ]そうと思[おも]っています), tetapi kamarnya belum ditentukan (まだ決[き]まっていません).",
+        explain: "Kombinasi 「まだ～ていません」 (belum terwujud sampai sekarang) dan 「V-意向形[いこうけい] + と思[おも]っています」 (masih mempertimbangkan/berencana) menunjukkan bahwa niat pindah tetap ada meski terkendala harga sewa.",
         optionExplains: [
           "A salah: Ia belum pindah karena apartemen barunya saja belum ditentukan.",
-          "B benar: Merangkum tepat dua informasi inti: 「まだ決まっていません」 dan 「引っ越そうと思っています」.",
+          "B benar: Merangkum tepat dua informasi inti: 「まだ決[き]まっていません」 dan 「引[ひ]っ越[こ]そうと思[おも]っています」.",
           "C salah: Ia tidak membatalkan rencana pindah; ia hanya mengeluhkan sewa di dekat stasiun yang mahal.",
           "D salah: Tidak ada jadwal pindah minggu depan karena kamarnya belum ditemukan."
         ]
@@ -245,12 +245,12 @@
         session: 2,
         label: "Situasi Sehari-hari / Kerja",
         title: "Bab 31 (Sesi 2): Rencana Liburan, Lembur & Pendaftaran Kursus",
-        grammarFocus: "意向形 (～よう) / ～ようと思っています / ～つもりです / ～予定です / まだ～ていません",
+        grammarFocus: "意向形[いこうけい] (～よう) / ～ようと思[おも]っています / ～つもりです / ～予定[よてい]です / まだ～ていません",
         questions: [
           {
             id: "ch31_s2_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Di kantor saat menjelang istirahat siang, rekan kerja menanyakan rencana makan siang.",
             audioLines: [
               {
@@ -282,11 +282,11 @@
               "Ya, rapat dimulai pukul 12."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Pertanyaan niat makan siang (～つもりですか) dijawab tepat dengan niat bentuk volisional 「行こうと思っています」.",
-            explain: "Untuk menjawab pertanyaan rencana 「どこで食べるつもりですか」, pola 「V-意向形 + と思っています」 (berencana pergi ke...) sangat alami dipakai.",
+            quickAnswer: "Jawaban B: Pertanyaan niat makan siang (～つもりですか) dijawab tepat dengan niat bentuk volisional 「行[い]こうと思[おも]っています」.",
+            explain: "Untuk menjawab pertanyaan rencana 「どこで食[た]べるつもりですか」, pola 「V-意向形[いこうけい] + と思[おも]っています」 (berencana pergi ke...) sangat alami dipakai.",
             optionExplains: [
               "A salah: Menjawab dengan 「いいえ」 dan bentuk lampau tidak sesuai untuk pertanyaan kata tanya 「どこで」.",
-              "B benar: Menyatakan tujuan makan siang secara tepat dengan 「行こうと思っています」.",
+              "B benar: Menyatakan tujuan makan siang secara tepat dengan 「行[い]こうと思[おも]っています」.",
               "C salah: Membicarakan makanan kemarin, bukan rencana hari ini.",
               "D salah: Menjawab jadwal rapat alih-alih tempat makan siang."
             ]
@@ -294,7 +294,7 @@
           {
             id: "ch31_s2_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Dua rekan kantor membahas perkembangan persiapan pameran produk untuk bulan depan.",
             audioLines: [
               {
@@ -347,7 +347,7 @@
               "Membuat daftar produk."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Pamflet sudah selesai (もう印刷しました), email dikirim besok pagi, sedangkan hari ini ia akan lembur membuat daftar produk (商品のリストはまだ作っていません → 今日残業して作ろうと思っています).",
+            quickAnswer: "Jawaban D: Pamflet sudah selesai (もう印刷[いんさつ]しました), email dikirim besok pagi, sedangkan hari ini ia akan lembur membuat daftar produk (商品[しょうひん]のリストはまだ作[つく]っていません → 今日[きょう]残業[ざんぎょう]して作[つく]ろうと思[おも]っています).",
             explain: "Perhatikan pemisahan waktu: sudah (pamflet), hari ini (membuat daftar produk sambil lembur), dan besok pagi (mengirim email ke kantor pusat).",
             optionExplains: [
               "A salah: Pamflet sudah selesai dicetak sebelumnya.",
@@ -359,7 +359,7 @@
           {
             id: "ch31_s2_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Seorang teman menanyakan rencana mahasiswa asing setelah lulus dari sekolah bahasa Jepang.",
             audioLines: [
               {
@@ -412,8 +412,8 @@
               "Berniat tidak mengikuti ujian pascasarjana."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Ali membantah langsung pulang (まだ帰らないつもりです) dan berencana melanjutkan ke pascasarjana di Jepang (日本の大学院に入ろうと思っています).",
-            explain: "Poin utama berada pada jawaban kedua: 「まだ帰らないつもりです」 diikuti rencana lanjut studi 「日本の大学院に入ろうと思っています」.",
+            quickAnswer: "Jawaban A: Ali membantah langsung pulang (まだ帰[かえ]らないつもりです) dan berencana melanjutkan ke pascasarjana di Jepang (日本[にほん]の大学院[だいがくいん]に入[はい]ろうと思[おも]っています).",
+            explain: "Poin utama berada pada jawaban kedua: 「まだ帰[かえ]らないつもりです」 diikuti rencana lanjut studi 「日本[にほん]の大学院[だいがくいん]に入[はい]ろうと思[おも]っています」.",
             optionExplains: [
               "A benar: Sesuai dengan niat yang dinyatakan langsung oleh Ali.",
               "B salah: Ia justru berniat tidak langsung pulang ke negara asalnya.",
@@ -424,8 +424,8 @@
           {
             id: "ch31_s2_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
-            situation: "Dua karyawan mengobrol tentang rencana liburan panjang (連休) minggu depan.",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
+            situation: "Dua karyawan mengobrol tentang rencana liburan panjang (連休[れんきゅう]) minggu depan.",
             audioLines: [
               {
                 speaker: "女[おんな]の 人[ひと]",
@@ -463,12 +463,12 @@
               "Karena keluarga sibuk, diputuskan beristirahat di rumah."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Bentuk lampau 「予定だったんですが」 + 「まだ休暇を取っていない」 menunjukkan rencana onsen terancam batal karena kesibukan kerja.",
-            explain: "Nuansa 「V辞書形 + 予定だったんですが」 mengisyaratkan rencana awal kini tidak pasti terwujud akibat kendala baru (belum ambil cuti karena sibuk).",
+            quickAnswer: "Jawaban C: Bentuk lampau 「予定[よてい]だったんですが」 + 「まだ休暇[きゅうか]を取[と]っていない」 menunjukkan rencana onsen terancam batal karena kesibukan kerja.",
+            explain: "Nuansa 「V辞書形[じしょけい] + 予定[よてい]だったんですが」 mengisyaratkan rencana awal kini tidak pasti terwujud akibat kendala baru (belum ambil cuti karena sibuk).",
             optionExplains: [
-              "A salah: Ia jelas mengatakan belum mengambil cuti (まだ休暇を取っていません).",
+              "A salah: Ia jelas mengatakan belum mengambil cuti (まだ休暇[きゅうか]を取[と]っていません).",
               "B salah: Tidak ada pembicaraan soal pulang ke negara asal.",
-              "C benar: Menangkap tepat kontras rencana awal 「行く予定だった」 dan ketidakpastian akibat pekerjaan.",
+              "C benar: Menangkap tepat kontras rencana awal 「行[い]く予定[よてい]だった」 dan ketidakpastian akibat pekerjaan.",
               "D salah: Yang sibuk adalah pekerjaannya sendiri, bukan keluarganya."
             ]
           }
@@ -478,12 +478,12 @@
         session: 3,
         label: "Tantangan Gaya Ujian",
         title: "Bab 31 (Sesi 3): Tantangan Niat vs Jadwal & Jebakan Waktu",
-        grammarFocus: "意向形 / ～つもりです / ～予定です / まだ～ていません",
+        grammarFocus: "意向形[いこうけい] / ～つもりです / ～予定[よてい]です / まだ～ていません",
         questions: [
           {
             id: "ch31_s3_1",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Panitia pesta membicarakan apa yang sudah selesai dan kapan sisa tugas akan dikerjakan untuk pernikahan teman.",
             audioLines: [
               {
@@ -536,11 +536,11 @@
               "Menelepon Kimura."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Hadiah sudah dibeli, malam ini makan bersama kakak, sehingga besok pagi ia berencana menulis naskah pidato (明日の朝…書こうと思っています).",
-            explain: "Soal gaya ujian menguji pengecoh waktu: masa lampau (買いました), malam ini (食事に行く), dan target pertanyaan yaitu besok pagi (作文を書こうと思っています).",
+            quickAnswer: "Jawaban C: Hadiah sudah dibeli, malam ini makan bersama kakak, sehingga besok pagi ia berencana menulis naskah pidato (明日[あした]の朝[あさ]…書[か]こうと思[おも]っています).",
+            explain: "Soal gaya ujian menguji pengecoh waktu: masa lampau (買[か]いました), malam ini (食事[しょくじ]に行[い]く), dan target pertanyaan yaitu besok pagi (作文[さくぶん]を書[か]こうと思[おも]っています).",
             optionExplains: [
               "A salah: Hadiah pernikahan sudah dibeli sebelumnya.",
-              "B salah: Makan dengan kakak adalah agenda malam ini (今晩), bukan besok pagi.",
+              "B salah: Makan dengan kakak adalah agenda malam ini (今晩[こんばん]), bukan besok pagi.",
               "C benar: Tepat menyatakan rencana besok pagi untuk menulis naskah pidato.",
               "D salah: Menelepon Kimura tidak disebut dalam dialog."
             ]
@@ -548,7 +548,7 @@
           {
             id: "ch31_s3_2",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Seorang teman melihat brosur kursus dan mengajak ikut mendaftar kelas tenis bulan depan secara santai.",
             audioLines: [
               {
@@ -580,19 +580,19 @@
               "Maaf, lapangan tenis ada di seberang stasiun."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Ajakan santai 「申し込もうと思っているんだけど、一緒にどう？」 dijawab serasi dengan antusiasme dan niat serupa 「始めようと思っていたんだ」.",
-            explain: "Dalam bentuk kasual, ajakan 「～ようと思っているんだけど、一緒にどう？」 menuntut jawaban persetujuan/penolakan rencana, bukan cerita masa lalu atau petunjuk arah.",
+            quickAnswer: "Jawaban A: Ajakan santai 「申[もう]し込[こ]もうと思[おも]っているんだけど、一緒[いっしょ]にどう？」 dijawab serasi dengan antusiasme dan niat serupa 「始[はじ]めようと思[おも]っていたんだ」.",
+            explain: "Dalam bentuk kasual, ajakan 「～ようと思[おも]っているんだけど、一緒[いっしょ]にどう？」 menuntut jawaban persetujuan/penolakan rencana, bukan cerita masa lalu atau petunjuk arah.",
             optionExplains: [
-              "A benar: Menyetujui ajakan sekaligus menjelaskan niat pribadi dengan 「始めようと思っていた」.",
+              "A benar: Menyetujui ajakan sekaligus menjelaskan niat pribadi dengan 「始[はじ]めようと思[おも]っていた」.",
               "B salah: Membahas pertandingan kemarin, tidak menanggapi ajakan mendaftar kelas.",
-              "C salah: Menyatakan lama tidak berlatih saja tidak menjawab ajakan 「一緒にどう？」.",
+              "C salah: Menyatakan lama tidak berlatih saja tidak menjawab ajakan 「一緒[いっしょ]にどう？」.",
               "D salah: Memberi tahu letak lapangan tenis tidak nyambung."
             ]
           },
           {
             id: "ch31_s3_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Di kantor cabang, manajer dan staf membicarakan perubahan jadwal kedatangan presiden direktur dari kantor pusat.",
             audioLines: [
               {
@@ -645,8 +645,8 @@
               "Datang Kamis pagi, jadi memesan ulang ruang rapat."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Jadwal berubah dari Rabu sore ke Kamis pagi (木曜日の午前), dan karena belum diubah, ia berniat memesan ulang ruang rapat (予約し直すつもりです).",
-            explain: "Soal ini menggabungkan koreksi jadwal (水曜午後 → 木曜午前) dan aksi yang belum dilakukan (まだ変更していません → 予約し直すつもりです).",
+            quickAnswer: "Jawaban D: Jadwal berubah dari Rabu sore ke Kamis pagi (木曜日[もくようび]の午前[ごぜん]), dan karena belum diubah, ia berniat memesan ulang ruang rapat (予約[よやく]し直[なお]すつもりです).",
+            explain: "Soal ini menggabungkan koreksi jadwal (水曜[すいよう]午後[ごご] → 木曜[もくよう]午前[ごぜん]) dan aksi yang belum dilakukan (まだ変更[へんこう]していません → 予約[よやく]し直[なお]すつもりです).",
             optionExplains: [
               "A salah: Rabu sore adalah jadwal lama sebelum berubah, dan bukan mencetak dokumen.",
               "B salah: Waktunya Kamis pagi, bukan sore, dan tindakannya memesan ulang ruang rapat.",
@@ -657,7 +657,7 @@
           {
             id: "ch31_s3_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Dua mahasiswa membahas rencana Mori berhenti kerja paruh waktu demi fokus pada skripsi.",
             audioLines: [
               {
@@ -710,12 +710,12 @@
               "Dijadwalkan libur kerja mulai hari ini untuk menulis skripsi."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Mori berniat berhenti akhir bulan ini (今月いっぱいで辞めるつもり) namun belum berbicara kepada kepala toko (まだ話していません).",
-            explain: "Pertanyaan ini menguji ketepatan menangkap dua status berbeda: niat yang sudah mantap (辞めるつもり) versus tindakan pelaporan yang belum dilakukan (まだ話していません).",
+            quickAnswer: "Jawaban B: Mori berniat berhenti akhir bulan ini (今月[こんげつ]いっぱいで辞[や]めるつもり) namun belum berbicara kepada kepala toko (まだ話[はな]していません).",
+            explain: "Pertanyaan ini menguji ketepatan menangkap dua status berbeda: niat yang sudah mantap (辞[や]めるつもり) versus tindakan pelaporan yang belum dilakukan (まだ話[はな]していません).",
             optionExplains: [
-              "A salah: Ia jelas menjawab 「まだ話していません」.",
+              "A salah: Ia jelas menjawab 「まだ話[はな]していません」.",
               "B benar: Menggabungkan tepat niat berhenti bulan ini dan fakta belum melapor ke kepala toko.",
-              "C salah: Bulan depan ia justru ingin fokus pada skripsi (集中しようと思っています).",
+              "C salah: Bulan depan ia justru ingin fokus pada skripsi (集中[しゅうちゅう]しようと思[おも]っています).",
               "D salah: Hari ini ia masih bekerja karena akan berkonsultasi setelah pekerjaan selesai."
             ]
           }
@@ -726,13 +726,13 @@
 
   window.MNN_N4_CHOUKAI["32"] = {
     bab: 32,
-    title: "聴解 Bab 32 — Saran (～ほうがいいです) & Dugaan (～でしょう・～かもしれません)",
+    title: "聴解[ちょうかい] Bab 32 — Saran (～ほうがいいです) & Dugaan (～でしょう・～かもしれません)",
     grammarFocus: "V-た / V-ない + ほうがいいです / ～でしょう / ～かもしれません",
     questions: [
       {
         id: "ch32_1",
         mondaiType: "quick_response",
-        mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+        mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
         situation: "Seorang rekan kerja terlihat pucat dan mengeluh sakit kepala serta mungkin demam.",
         audioLines: [
           {
@@ -764,11 +764,11 @@
           "Menurut saya sebaiknya jangan minum obat lho."
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Saat rekan mengeluh mungkin demam (あるかもしれません), saran yang tepat dan alami adalah 「早く帰って休んだほうがいいですよ」.",
-        explain: "Pola saran positif Bab 32 menggunakan 「V-た形 + ほうがいいです」 (休んだほうがいいですよ) untuk memberi anjuran terbaik bagi lawan bicara yang sedang kurang sehat.",
+        quickAnswer: "Jawaban B: Saat rekan mengeluh mungkin demam (あるかもしれません), saran yang tepat dan alami adalah 「早[はや]く帰[かえ]って休[やす]んだほうがいいですよ」.",
+        explain: "Pola saran positif Bab 32 menggunakan 「V-た形[けい] + ほうがいいです」 (休[やす]んだほうがいいですよ) untuk memberi anjuran terbaik bagi lawan bicara yang sedang kurang sehat.",
         optionExplains: [
           "A salah: Mengucapkan syukur dan mengajak bekerja lebih banyak sama sekali tidak pantas saat rekan sedang sakit.",
-          "B benar: Menunjukkan kepedulian lalu memberi saran yang tepat memakai 「休んだほうがいいですよ」.",
+          "B benar: Menunjukkan kepedulian lalu memberi saran yang tepat memakai 「休[やす]んだほうがいいですよ」.",
           "C salah: Bentuk 「ありませんでしょう」 tidak alami/salah sambung, dan menyangkal keluhan orang lain tanpa alasan.",
           "D salah: Melarang minum obat tanpa dasar medis bukan saran yang wajar pada situasi ini."
         ]
@@ -776,7 +776,7 @@
       {
         id: "ch32_2",
         mondaiType: "task",
-        mondaiLabel: "Pemahaman Tugas (課題理解)",
+        mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
         situation: "Seorang dokter memberi nasihat kepada pasien perempuan yang sedang flu berat.",
         audioLines: [
           {
@@ -829,8 +829,8 @@
           "Hari ini tidak mandi berendam, besok libur dari kantor."
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: Dokter menyarankan hari ini jangan berendam (入らないほうがいい) dan besok libur kantor (会社を休んだほうがいい).",
-        explain: "Tangkap dua jenis saran Bab 32 sekaligus: saran negatif 「V-ない + ほうがいい」 (お風呂に入らないほうがいい) untuk hari ini, dan saran positif 「V-た + ほうがいい」 (会社を休んだほうがいい) untuk besok dengan alasan 「熱が下がらないかもしれません」.",
+        quickAnswer: "Jawaban D: Dokter menyarankan hari ini jangan berendam (入[はい]らないほうがいい) dan besok libur kantor (会社[かいしゃ]を休[やす]んだほうがいい).",
+        explain: "Tangkap dua jenis saran Bab 32 sekaligus: saran negatif 「V-ない + ほうがいい」 (お風呂[ふろ]に入[はい]らないほうがいい) untuk hari ini, dan saran positif 「V-た + ほうがいい」 (会社[かいしゃ]を休[やす]んだほうがいい) untuk besok dengan alasan 「熱[あつ]が下[さ]がらないかもしれません」.",
         optionExplains: [
           "A salah: Keduanya berkebalikan dengan anjuran dokter.",
           "B salah: Dokter justru meminta minum air yang banyak, bukan tidak minum air.",
@@ -841,7 +841,7 @@
       {
         id: "ch32_3",
         mondaiType: "point",
-        mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+        mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
         situation: "Sepasang suami istri membahas prakiraan cuaca sebelum pergi bertamasya besok.",
         audioLines: [
           {
@@ -894,19 +894,19 @@
           "Sampai sore sepertinya sangat hangat."
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Berita memperkirakan pagi cerah (午前中は晴れでしょう), tetapi sore mungkin hujan (夕方から雨が降るかもしれません).",
-        explain: "Perhatikan perbedaan derajat keyakinan Bab 32: 「晴れでしょう」 (dugaan kuat berdasarkan berita prakiraan cuaca) untuk pagi, dan 「雨が降るかもしれません」 (kemungkinan) mulai sore.",
+        quickAnswer: "Jawaban A: Berita memperkirakan pagi cerah (午前中[ごぜんちゅう]は晴[は]れでしょう), tetapi sore mungkin hujan (夕方[ゆうがた]から雨[あめ]が降[ふ]るかもしれません).",
+        explain: "Perhatikan perbedaan derajat keyakinan Bab 32: 「晴[は]れでしょう」 (dugaan kuat berdasarkan berita prakiraan cuaca) untuk pagi, dan 「雨[あめ]が降[ふ]るかもしれません」 (kemungkinan) mulai sore.",
         optionExplains: [
           "A benar: Tepat sesuai ringkasan berita cuaca yang disampaikan suami.",
           "B salah: Bukan hujan deras sepanjang hari, karena pagi diperkirakan cerah.",
           "C salah: Urutan cuacanya terbalik (seharusnya pagi cerah, sore mungkin hujan).",
-          "D salah: Justru disebutkan anginnya sepertinya dingin (風も冷たいでしょう) sehingga perlu membawa jaket."
+          "D salah: Justru disebutkan anginnya sepertinya dingin (風[かぜ]も冷[ひ]たいでしょう) sehingga perlu membawa jaket."
         ]
       },
       {
         id: "ch32_4",
         mondaiType: "nuance",
-        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
         situation: "Dua teman sedang menunggu Sato di depan stasiun sebelum menonton film bersama.",
         audioLines: [
           {
@@ -952,12 +952,12 @@
           "Karena kereta berhenti, mereka pulang naik taksi."
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Karena masih sempat untuk film (まだ間に合うでしょう), mereka memutuskan menunggu Sato sedikit lagi (もう少し待ったほうがいい).",
-        explain: "Pola 「遅れているかもしれません」 memberi alasan kemungkinan keterlambatan, lalu 「待ったほうがいいです」 dan 「まだ間に合うでしょう」 (dugaan yakin masih sempat) menegaskan keputusan mereka untuk menunggu.",
+        quickAnswer: "Jawaban C: Karena masih sempat untuk film (まだ間[ま]に合[あ]うでしょう), mereka memutuskan menunggu Sato sedikit lagi (もう少[すこ]し待[ま]ったほうがいい).",
+        explain: "Pola 「遅[おく]れているかもしれません」 memberi alasan kemungkinan keterlambatan, lalu 「待[ま]ったほうがいいです」 dan 「まだ間[ま]に合[あ]うでしょう」 (dugaan yakin masih sempat) menegaskan keputusan mereka untuk menunggu.",
         optionExplains: [
-          "A salah: Laki-laki itu justru menduga filmnya masih sempat (まだ間に合うでしょう).",
+          "A salah: Laki-laki itu justru menduga filmnya masih sempat (まだ間[ま]に合[あ]うでしょう).",
           "B salah: Tidak ada rencana membatalkan pertemuan hari ini.",
-          "C benar: Mereka sepakat menunggu sedikit lagi di tempat tunggu (もう少し待ったほうがいいですね).",
+          "C benar: Mereka sepakat menunggu sedikit lagi di tempat tunggu (もう少[すこ]し待[ま]ったほうがいいですね).",
           "D salah: Tidak disebutkan naik taksi atau pulang ke rumah."
         ]
       }
@@ -972,7 +972,7 @@
           {
             id: "ch32_s2_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Seorang rekan kerja sering lembur hingga larut malam dan terlihat sangat mengantuk.",
             audioLines: [
               {
@@ -1004,8 +1004,8 @@
               "Sebaiknya jangan terlalu memaksakan diri. Cepatlah pulang dan beristirahat."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Keluhan kelelahan dan kurang tidur ditanggapi dengan saran empatik 「あまり無理をしないほうがいいですよ」.",
-            explain: "Pola 「V-ない + ほうがいいです」 dipakai untuk memberi saran agar tidak melakukan sesuatu yang membahayakan kesehatan, seperti 「無理をしないほうがいい」.",
+            quickAnswer: "Jawaban D: Keluhan kelelahan dan kurang tidur ditanggapi dengan saran empatik 「あまり無理[むり]をしないほうがいいですよ」.",
+            explain: "Pola 「V-ない + ほうがいいです」 dipakai untuk memberi saran agar tidak melakukan sesuatu yang membahayakan kesehatan, seperti 「無理[むり]をしないほうがいい」.",
             optionExplains: [
               "A salah: Saran berhenti minum kopi tidak menyelesaikan kelelahan kerja lembur.",
               "B salah: Berbicara soal cuaca cerah dan jalan-jalan tidak relevan dengan keluhan kurang tidur.",
@@ -1016,7 +1016,7 @@
           {
             id: "ch32_s2_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Dua rekan kerja memeriksa cuaca sebelum berangkat menemui klien di luar kantor.",
             audioLines: [
               {
@@ -1069,7 +1069,7 @@
               "Tidak membeli payung dan pergi ke stasiun naik taksi."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Mereka sepakat membawa payung karena mungkin hujan (雨が降るかもしれません) dan keluar kantor lebih awal karena kereta mungkin penuh (電車が混むかもしれません).",
+            quickAnswer: "Jawaban A: Mereka sepakat membawa payung karena mungkin hujan (雨[あめ]が降[ふ]るかもしれません) dan keluar kantor lebih awal karena kereta mungkin penuh (電車[でんしゃ]が混[ま]むかもしれません).",
             explain: "Dua kemungkinan 「～かもしれません」 menghasilkan dua tindakan pencegahan dengan 「～たほうがいい」: membawa payung dan berangkat 15 menit lebih cepat.",
             optionExplains: [
               "A benar: Menggabungkan kedua keputusan mereka dalam percakapan.",
@@ -1081,7 +1081,7 @@
           {
             id: "ch32_s2_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Di ruang kesehatan perusahaan, perawat menasihati karyawan yang baru sembuh dari influenza.",
             audioLines: [
               {
@@ -1134,19 +1134,19 @@
               "Karena demamnya masih setinggi 39 derajat."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Perawat menyarankan tidak masuk kerja minggu ini karena mungkin menular ke orang lain (他の人にうつるかもしれません).",
-            explain: "Alasan saran 「来ないほうがいいですよ」 langsung dijelaskan oleh kalimat berikutnya dengan pola dugaan 「うつるかもしれません」.",
+            quickAnswer: "Jawaban C: Perawat menyarankan tidak masuk kerja minggu ini karena mungkin menular ke orang lain (他[ほか]の人[ひと]にうつるかもしれません).",
+            explain: "Alasan saran 「来[こ]ないほうがいいですよ」 langsung dijelaskan oleh kalimat berikutnya dengan pola dugaan 「うつるかもしれません」.",
             optionExplains: [
               "A salah: Presentasi tetap ada; belum dibatalkan.",
               "B salah: Efek mengantuk dari obat tidak dibahas.",
-              "C benar: 「他の人にうつるかもしれません」 bermakna ada kemungkinan menular ke orang lain.",
+              "C benar: 「他[ほか]の人[ひと]にうつるかもしれません」 bermakna ada kemungkinan menular ke orang lain.",
               "D salah: Laki-laki itu sudah menjawab bahwa demamnya sudah turun."
             ]
           },
           {
             id: "ch32_s2_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Dua teman memprediksi pertandingan sepak bola tim mereka melawan tim kuat besok.",
             audioLines: [
               {
@@ -1185,10 +1185,10 @@
               "Mengira pertandingan batal karena besok hujan lebat."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Perempuan itu memakai 「難しいかもしれません」 (mungkin sulit menang) dan 「いい試合になるでしょう」 (pasti jadi pertandingan bagus).",
+            quickAnswer: "Jawaban B: Perempuan itu memakai 「難[むずか]しいかもしれません」 (mungkin sulit menang) dan 「いい試合[しあい]になるでしょう」 (pasti jadi pertandingan bagus).",
             explain: "Perhatikan perbedaan tingkat keyakinan: ketidakpastian hasil menang memakai 「かもしれません」, sementara keyakinan atas usaha latihan tim memakai 「でしょう」.",
             optionExplains: [
-              "A salah: Ia justru menyebut tim lawan kuat (相手のチームは強い).",
+              "A salah: Ia justru menyebut tim lawan kuat (相手[あいて]のチームは強[つよ]い).",
               "B benar: Merangkum tepat dua nuansa 「かもしれません」 dan 「でしょう」.",
               "C salah: Tim justru sudah berlatih setiap hari.",
               "D salah: Cuaca tidak dibicarakan sama sekali."
@@ -1205,7 +1205,7 @@
           {
             id: "ch32_s3_1",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Penumpang bertanya kepada petugas stasiun mengenai keberangkatan kereta ekspres saat angin kencang.",
             audioLines: [
               {
@@ -1258,19 +1258,19 @@
               "Ada kemungkinan terlambat sedikit, tetapi diperkirakan tidak akan berhenti."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Petugas memprediksi kemungkinan telat 10 menit (遅れるかもしれません) tetapi meyakini tidak akan berhenti karena angin mereda sore nanti (止まることはないと思います).",
-            explain: "Bandingkan dua prediksi petugas: keterlambatan ringan bersifat kemungkinan (～かもしれません), sedangkan berhentinya operasi kereta ditepis karena angin akan melemah (弱くなるでしょう).",
+            quickAnswer: "Jawaban D: Petugas memprediksi kemungkinan telat 10 menit (遅[おく]れるかもしれません) tetapi meyakini tidak akan berhenti karena angin mereda sore nanti (止[と]まることはないと思[おも]います).",
+            explain: "Bandingkan dua prediksi petugas: keterlambatan ringan bersifat kemungkinan (～かもしれません), sedangkan berhentinya operasi kereta ditepis karena angin akan melemah (弱[よわ]くなるでしょう).",
             optionExplains: [
-              "A salah: Petugas menyatakan kereta tidak sampai berhenti (止まることはない).",
+              "A salah: Petugas menyatakan kereta tidak sampai berhenti (止[と]まることはない).",
               "B salah: Ada kemungkinan telat sekitar 10 menit.",
-              "C salah: Menjelang sore angin justru diperkirakan melemah (弱くなるでしょう).",
+              "C salah: Menjelang sore angin justru diperkirakan melemah (弱[よわ]くなるでしょう).",
               "D benar: Merangkum tepat dua poin dugaan petugas stasiun."
             ]
           },
           {
             id: "ch32_s3_2",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Seorang pengendara mendengar bunyi aneh dari mesin mobilnya dan ragu apakah aman mengemudi.",
             audioLines: [
               {
@@ -1302,10 +1302,10 @@
               "Karena mesinnya baru, sebaiknya melaju lebih cepat."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Keluhan suara mesin aneh dijawab dengan peringatan kemungkinan bahaya 「危ないかもしれませんから」 dan saran 「運転しないほうがいいですよ」.",
-            explain: "Menggabungkan alasan dugaan 「危ないかもしれません」 dan saran larangan halus 「運転しないほうがいいです」 sangat tepat untuk situasi keselamatan.",
+            quickAnswer: "Jawaban C: Keluhan suara mesin aneh dijawab dengan peringatan kemungkinan bahaya 「危[あぶ]ないかもしれませんから」 dan saran 「運転[うんてん]しないほうがいいですよ」.",
+            explain: "Menggabungkan alasan dugaan 「危[あぶ]ないかもしれません」 dan saran larangan halus 「運転[うんてん]しないほうがいいです」 sangat tepat untuk situasi keselamatan.",
             optionExplains: [
-              "A salah: Bertentangan dengan keluhan suara mesin yang aneh (おかしな音).",
+              "A salah: Bertentangan dengan keluhan suara mesin yang aneh (おかしな音[おと]).",
               "B salah: Masalahnya bukan membeli mobil, melainkan menyetir mobil yang bermasalah.",
               "C benar: Alasan dan saran keselamatan tepat sasaran.",
               "D salah: Memacu kendaraan saat mesin berbunyi aneh sangat tidak masuk akal."
@@ -1314,7 +1314,7 @@
           {
             id: "ch32_s3_3",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Dua mahasiswa membahas strategi belajar malam ini menjelang ujian tiga hari lagi.",
             audioLines: [
               {
@@ -1368,18 +1368,18 @@
             ],
             answer: 0,
             quickAnswer: "Jawaban A: Laki-laki itu melarang begadang karena bisa gagal akibat mengantuk, lalu menyarankan mengulang Kanji yang sulit saja dan cepat tidur.",
-            explain: "Perhatikan perubahan arah saran: perempuan bertanya apakah harus begadang (徹夜して覚えたほうがいいでしょうか), lalu ditolak tegas dengan 「徹夜はしないほうがいいですよ」 dan diganti saran konkret.",
+            explain: "Perhatikan perubahan arah saran: perempuan bertanya apakah harus begadang (徹夜[てつや]して覚[さ]えたほうがいいでしょうか), lalu ditolak tegas dengan 「徹夜[てつや]はしないほうがいいですよ」 dan diganti saran konkret.",
             optionExplains: [
-              "A benar: Sesuai saran akhir 「苦手な漢字だけ復習して、早く寝ましょう」.",
-              "B salah: Begadang (徹夜) justru dilarang karena berisiko mengantuk saat ujian.",
+              "A benar: Sesuai saran akhir 「苦手[にがて]な漢字[かんじ]だけ復習[ふくしゅう]して、早[はや]く寝[ね]ましょう」.",
+              "B salah: Begadang (徹夜[てつや]) justru dilarang karena berisiko mengantuk saat ujian.",
               "C salah: Tetap disarankan mengulang Kanji yang lemah, bukan tidak belajar sama sekali.",
-              "D salah: Laki-laki itu justru yakin temannya akan lulus (きっと合格できるでしょう)."
+              "D salah: Laki-laki itu justru yakin temannya akan lulus (きっと合格[ごうかく]できるでしょう)."
             ]
           },
           {
             id: "ch32_s3_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Seorang anak bertanya tentang cuaca dan suhu di gunung kepada ibunya sebelum berangkat.",
             audioLines: [
               {
@@ -1418,8 +1418,8 @@
               "Karena malam hari cuaca di gunung cerah, tidak perlu khawatir."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Ibu mengontraskan kota yang hangat dengan gunung yang cukup dingin saat malam (かなり冷えるでしょう), lalu menyarankan membawa sweter tebal.",
-            explain: "Pernyataan 「冷えるでしょう」 menandakan dugaan kuat, dan 「風邪をひくかもしれませんから、厚いセーターも持って行ったほうがいい」 menegaskan perlunya persiapan pakaian hangat.",
+            quickAnswer: "Jawaban B: Ibu mengontraskan kota yang hangat dengan gunung yang cukup dingin saat malam (かなり冷[ひ]えるでしょう), lalu menyarankan membawa sweter tebal.",
+            explain: "Pernyataan 「冷[ひ]えるでしょう」 menandakan dugaan kuat, dan 「風邪[かぜ]をひくかもしれませんから、厚[あつ]いセーターも持[も]って行[い]ったほうがいい」 menegaskan perlunya persiapan pakaian hangat.",
             optionExplains: [
               "A salah: Hanya di kota yang hangat; di gunung saat malam akan dingin.",
               "B benar: Merangkum tepat dugaan suhu dingin di gunung dan saran membawa pakaian hangat.",
@@ -1434,13 +1434,13 @@
 
   window.MNN_N4_CHOUKAI["33"] = {
     bab: 33,
-    title: "聴解 Bab 33 — Perintah/Larangan (命令・禁止), Arti Rambu, & Titip Pesan",
-    grammarFocus: "命令形 / 禁止形 / ～と書いてあります・読みます / ～という意味です / ～と言っていました / ～と伝えていただけませんか",
+    title: "聴解[ちょうかい] Bab 33 — Perintah/Larangan (命令[めいれい]・禁止[きんし]), Arti Rambu, & Titip Pesan",
+    grammarFocus: "命令形[めいれいけい] / 禁止形[きんしけい] / ～と書[か]いてあります・読[よ]みます / ～という意味[いみ]です / ～と言[い]っていました / ～と伝[つた]えていただけませんか",
     questions: [
       {
         id: "ch33_1",
         mondaiType: "quick_response",
-        mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+        mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
         situation: "Seseorang menelepon kantor untuk menitipkan pesan kepada Pak Yamada yang sedang tidak di tempat.",
         audioLines: [
           {
@@ -1479,19 +1479,19 @@
           "Maaf, tertulis Yamada."
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Permintaan titip pesan 「～と伝えていただけませんか」 dijawab sopan dengan 「かしこまりました。戻りましたら、すぐ伝えます。」",
-        explain: "Pola Bab 33 「[Bentuk Biasa] + と伝えていただけませんか」 dipakai untuk menitipkan pesan secara sopan kepada pihak ketiga. Jawaban bisnis yang tepat adalah menyanggupi untuk segera menyampaikannya.",
+        quickAnswer: "Jawaban A: Permintaan titip pesan 「～と伝[つた]えていただけませんか」 dijawab sopan dengan 「かしこまりました。戻[もど]りましたら、すぐ伝[つた]えます。」",
+        explain: "Pola Bab 33 「[Bentuk Biasa] + と伝[つた]えていただけませんか」 dipakai untuk menitipkan pesan secara sopan kepada pihak ketiga. Jawaban bisnis yang tepat adalah menyanggupi untuk segera menyampaikannya.",
         optionExplains: [
           "A benar: Jawaban sopan dan tepat untuk menerima titipan pesan lewat telepon.",
           "B salah: Pesannya mengenai rapat besok, bukan rapat yang sudah selesai.",
-          "C salah: 「読みます」 (membaca) tidak sesuai dengan konteks menitipkan pesan.",
-          "D salah: 「書いてあります」 (tertulis) tidak menjawab permintaan penyampaian pesan."
+          "C salah: 「読[よ]みます」 (membaca) tidak sesuai dengan konteks menitipkan pesan.",
+          "D salah: 「書[か]いてあります」 (tertulis) tidak menjawab permintaan penyampaian pesan."
         ]
       },
       {
         id: "ch33_2",
         mondaiType: "task",
-        mondaiLabel: "Pemahaman Tugas (課題理解)",
+        mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
         situation: "Seorang mahasiswa asing bertanya kepada temannya tentang arti papan peringatan di dekat area proyek.",
         audioLines: [
           {
@@ -1544,19 +1544,19 @@
           "Jangan berlari di sini."
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Papan 「立入禁止」 dijelaskan berarti 「ここに入るな」 (dilarang masuk ke sini).",
-        explain: "Bab 33 memadukan pola 「～と書いてあります」 (tertulis...), 「～と読みます」 (dibaca...), 「～という意味です」 (artinya...), serta Bentuk Larangan 「V-辞書形 + な」 (入るな = jangan masuk).",
+        quickAnswer: "Jawaban C: Papan 「立入禁止[たちいりきんし]」 dijelaskan berarti 「ここに入[はい]るな」 (dilarang masuk ke sini).",
+        explain: "Bab 33 memadukan pola 「～と書[か]いてあります」 (tertulis...), 「～と読[よ]みます」 (dibaca...), 「～という意味[いみ]です」 (artinya...), serta Bentuk Larangan 「V-辞書形[じしょけい] + な」 (入[はい]るな = jangan masuk).",
         optionExplains: [
-          "A salah: 「写真を撮るな」 adalah arti dari 撮影禁止 (dilarang memotret), bukan 立入禁止.",
-          "B salah: 「車を止めるな」 adalah arti dari 駐車禁止 (dilarang parkir), bukan 立入禁止.",
-          "C benar: Dijelaskan langsung oleh perempuan itu: 「『ここに入るな』という意味です」.",
+          "A salah: 「写真[しゃしん]を撮[と]るな」 adalah arti dari 撮影禁止[さつえいきんし] (dilarang memotret), bukan 立入禁止[たちいりきんし].",
+          "B salah: 「車[くるま]を止[と]めるな」 adalah arti dari 駐車禁止[ちゅうしゃきんし] (dilarang parkir), bukan 立入禁止[たちいりきんし].",
+          "C benar: Dijelaskan langsung oleh perempuan itu: 「『ここに入[はい]るな』という意味[いみ]です」.",
           "D salah: Tidak ada larangan berlari dalam penjelasan papan tersebut."
         ]
       },
       {
         id: "ch33_3",
         mondaiType: "point",
-        mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+        mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
         situation: "Dua rekan kantor berbicara mengenai telepon yang baru masuk dari Kepala Bagian (Buchou).",
         audioLines: [
           {
@@ -1609,11 +1609,11 @@
           "Segera menelepon Kepala Bagian."
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Kepala Bagian berpesan agar semua orang memulai rapat lebih dulu (先に会議を始めていてほしいと言っていました).",
-        explain: "Pola 「[Bentuk Biasa] + と言っていました」 menyampaikan kutipan pesan dari pihak ketiga. Waspadai pengecoh angka '30 menit' yang hanya menjelaskan keterlambatan Kepala Bagian, bukan permintaan menunggu.",
+        quickAnswer: "Jawaban B: Kepala Bagian berpesan agar semua orang memulai rapat lebih dulu (先[さき]に会議[かいぎ]を始[はじ]めていてほしいと言[い]っていました).",
+        explain: "Pola 「[Bentuk Biasa] + と言[い]っていました」 menyampaikan kutipan pesan dari pihak ketiga. Waspadai pengecoh angka '30 menit' yang hanya menjelaskan keterlambatan Kepala Bagian, bukan permintaan menunggu.",
         optionExplains: [
           "A salah: 30 menit adalah perkiraan keterlambatan beliau, bukan permintaan agar semua orang menunggu.",
-          "B benar: Sesuai pesan kedua beliau: 「先に会議を始めていてほしいと言っていました」.",
+          "B benar: Sesuai pesan kedua beliau: 「先[さき]に会議[かいぎ]を始[はじ]めていてほしいと言[い]っていました」.",
           "C salah: Tidak ada instruksi memindahkan rapat ke besok.",
           "D salah: Kepala Bagian tidak meminta ditelepon balik."
         ]
@@ -1621,7 +1621,7 @@
       {
         id: "ch33_4",
         mondaiType: "nuance",
-        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
         situation: "Instruktur memberi aba-aba tegas saat latihan evakuasi gempa bumi di sekolah.",
         audioLines: [
           {
@@ -1667,13 +1667,13 @@
           "Tidak mendorong ataupun berlari, lalu berjalan dengan tenang ke lapangan olahraga."
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: Setelah guncangan reda, instruktur melarang mendorong/berlari (押すな・走るな) dan memerintahkan berjalan tenang (落ち着いて歩け) ke lapangan.",
-        explain: "Dalam kondisi darurat dipakai Bentuk Perintah (命令形: 隠れろ・歩け) dan Bentuk Larangan (禁止形: 出るな・押すな・走るな). Perhatikan batas waktunya: berlindung di bawah meja dilakukan SAAT gempa, sedangkan setelah reda harus berjalan tenang ke lapangan.",
+        quickAnswer: "Jawaban D: Setelah guncangan reda, instruktur melarang mendorong/berlari (押[お]すな・走[はし]るな) dan memerintahkan berjalan tenang (落[お]ち着[つ]いて歩[ある]け) ke lapangan.",
+        explain: "Dalam kondisi darurat dipakai Bentuk Perintah (命令形[めいれいけい]: 隠[かく]れろ・歩[ある]け) dan Bentuk Larangan (禁止形[きんしけい]: 出[で]るな・押[お]すな・走[はし]るな). Perhatikan batas waktunya: berlindung di bawah meja dilakukan SAAT gempa, sedangkan setelah reda harus berjalan tenang ke lapangan.",
         optionExplains: [
           "A salah: Bersembunyi di bawah meja adalah perintah saat gempa masih mengguncang, bukan setelah reda.",
-          "B salah: Instruktur tegas melarang berlari dengan 「走るな！」.",
-          "C salah: Instruktur tegas melarang mendorong dengan 「押すな！」.",
-          "D benar: Mencakup larangan mendorong/berlari dan perintah 「落ち着いて歩け！」 menuju 「運動場」."
+          "B salah: Instruktur tegas melarang berlari dengan 「走[はし]るな！」.",
+          "C salah: Instruktur tegas melarang mendorong dengan 「押[お]すな！」.",
+          "D benar: Mencakup larangan mendorong/berlari dan perintah 「落[お]ち着[つ]いて歩[ある]け！」 menuju 「運動場[うんどうじょう]」."
         ]
       }
     ],
@@ -1682,12 +1682,12 @@
         session: 2,
         label: "Situasi Sehari-hari / Kerja",
         title: "Bab 33 (Sesi 2): Aturan Kantor, Rambu & Titip Pesan Telepon",
-        grammarFocus: "命令形 / 禁止形 / ～という意味です / ～と言っていました / ～と伝えていただけませんか",
+        grammarFocus: "命令形[めいれいけい] / 禁止形[きんしけい] / ～という意味[いみ]です / ～と言[い]っていました / ～と伝[つた]えていただけませんか",
         questions: [
           {
             id: "ch33_s2_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Karyawan baru melihat papan tanda bertuliskan Kanji di pintu ruang server dan bertanya artinya kepada senior.",
             audioLines: [
               {
@@ -1719,11 +1719,11 @@
               "Artinya 'Biarkan pintu tetap terbuka'."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: 「立入禁止」 berarti dilarang masuk, sehingga dijelaskan dengan bentuk larangan 「中に入るなという意味ですよ」.",
-            explain: "Dalam Bab 33, arti rambu atau papan peringatan sering dijelaskan menggunakan bentuk perintah (命令形) atau larangan (禁止形: V-辞書形 + な) + 「という意味です」.",
+            quickAnswer: "Jawaban A: 「立入禁止[たちいりきんし]」 berarti dilarang masuk, sehingga dijelaskan dengan bentuk larangan 「中[なか]に入[はい]るなという意味[いみ]ですよ」.",
+            explain: "Dalam Bab 33, arti rambu atau papan peringatan sering dijelaskan menggunakan bentuk perintah (命令形[めいれいけい]) atau larangan (禁止形[きんしけい]: V-辞書形[じしょけい] + な) + 「という意味[いみ]です」.",
             optionExplains: [
-              "A benar: Tepat menjelaskan makna 「立入禁止」 (Dilarang Masuk).",
-              "B salah: 「車を止めるな」 adalah larangan parkir, bukan 「立入禁止」.",
+              "A benar: Tepat menjelaskan makna 「立入禁止[たちいりきんし]」 (Dilarang Masuk).",
+              "B salah: 「車[くるま]を止[と]めるな」 adalah larangan parkir, bukan 「立入禁止[たちいりきんし]」.",
               "C salah: Kebalikan dari arti sebenarnya; ini bukan area bebas masuk gratis.",
               "D salah: Tidak ada hubungannya dengan membiarkan pintu terbuka."
             ]
@@ -1731,7 +1731,7 @@
           {
             id: "ch33_s2_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Seorang staf menerima telepon dari Pak Tanaka yang menitipkan pesan untuk Ibu Sato karena ia sedang rapat.",
             audioLines: [
               {
@@ -1791,8 +1791,8 @@
               "Menyampaikan 'Tidak usah membuat dokumen lagi'."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Pesan yang dititipkan oleh Pak Tanaka memakai 「～と伝えていただけませんか」 adalah tenggat dokumen menjadi Jumat pukul 5 sore.",
-            explain: "Perhatikan isi kutipan langsung sebelum 「と伝えていただけませんか」: 「資料の締め切りは金曜日の夕方5時になった」.",
+            quickAnswer: "Jawaban C: Pesan yang dititipkan oleh Pak Tanaka memakai 「～と伝[つた]えていただけませんか」 adalah tenggat dokumen menjadi Jumat pukul 5 sore.",
+            explain: "Perhatikan isi kutipan langsung sebelum 「と伝[つた]えていただけませんか」: 「資料[しりょう]の締[し]め切[き]りは金曜日[きんようび]の夕方[ゆうがた]5時[じ]になった」.",
             optionExplains: [
               "A salah: Bukan perintah mendatangi kantor Tanaka.",
               "B salah: Yang sedang rapat adalah Sato, dan Tanaka tidak terlambat rapat.",
@@ -1803,7 +1803,7 @@
           {
             id: "ch33_s2_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Pelatih lari memberikan instruksi tegas kepada para anggota tim sebelum latihan di hari yang panas.",
             audioLines: [
               {
@@ -1835,8 +1835,8 @@
               "Langsung pulang ke rumah setelah berlari 30 menit."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Pelatih melarang lari cepat memaksa (走るな) dan memerintahkan menjaga ritme (守れ) serta minum air tiap 30 menit (飲め).",
-            explain: "Instruksi memakai bentuk larangan 「走るな」 dan bentuk perintah 「守れ」「飲め」 agar atlet terhindar dari bahaya cuaca panas.",
+            quickAnswer: "Jawaban B: Pelatih melarang lari cepat memaksa (走[はし]るな) dan memerintahkan menjaga ritme (守[まも]れ) serta minum air tiap 30 menit (飲[の]め).",
+            explain: "Instruksi memakai bentuk larangan 「走[はし]るな」 dan bentuk perintah 「守[まも]れ」「飲[の]め」 agar atlet terhindar dari bahaya cuaca panas.",
             optionExplains: [
               "A salah: Pelatih tegas melarang lari cepat memaksakan diri.",
               "B benar: Merangkum tepat ketiga arahan pelatih.",
@@ -1847,7 +1847,7 @@
           {
             id: "ch33_s2_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Di kantor, seorang karyawan menyampaikan pesan dari Kepala Bagian Suzuki yang pesawatnya terlambat.",
             audioLines: [
               {
@@ -1886,8 +1886,8 @@
               "Karena pesawat terlambat, ingin pertemuan hari ini diubah ke besok pagi."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Kutipan 「～と言っていました」 menyampaikan alasan (pesawat terlambat) serta permintaan mengubah jadwal pertemuan ke besok pagi.",
-            explain: "Pola 「[kalimat biasa] + と言っていました」 melaporkan keinginan pihak ketiga secara akurat tanpa mengubah waktu tujuan (明日の朝).",
+            quickAnswer: "Jawaban D: Kutipan 「～と言[い]っていました」 menyampaikan alasan (pesawat terlambat) serta permintaan mengubah jadwal pertemuan ke besok pagi.",
+            explain: "Pola 「[kalimat biasa] + と言[い]っていました」 melaporkan keinginan pihak ketiga secara akurat tanpa mengubah waktu tujuan (明日[あした]の朝[あさ]).",
             optionExplains: [
               "A salah: Jadwal dipindah ke besok pagi, bukan minggu depan.",
               "B salah: Pertemuan tidak dilaksanakan hari ini tanpanya.",
@@ -1901,12 +1901,12 @@
         session: 3,
         label: "Tantangan Gaya Ujian",
         title: "Bab 33 (Sesi 3): Tantangan Kutipan Pesan, Perintah & Arti Tanda",
-        grammarFocus: "命令形 / 禁止形 / ～という意味です / ～と言っていました",
+        grammarFocus: "命令形[めいれいけい] / 禁止形[きんしけい] / ～という意味[いみ]です / ～と言[い]っていました",
         questions: [
           {
             id: "ch33_s3_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Seorang teman asing melihat papan di depan kedai ramen dan menanyakan artinya.",
             audioLines: [
               {
@@ -1938,19 +1938,19 @@
               "Artinya 'Sekarang tokonya sedang buka'."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: 「本日休業」 berarti hari ini libur/tutup, dijelaskan dengan 「今日は店が休みだという意味ですよ」.",
-            explain: "Istilah papan tanda toko Bab 33: 「本日休業」 (libur hari ini) vs 「営業中」 (sedang buka) vs 「募集中」 (sedang merekrut) vs 「割引」 (diskon).",
+            quickAnswer: "Jawaban C: 「本日休業[ほんじつきゅうぎょう]」 berarti hari ini libur/tutup, dijelaskan dengan 「今日[きょう]は店[みせ]が休[やす]みだという意味[いみ]ですよ」.",
+            explain: "Istilah papan tanda toko Bab 33: 「本日休業[ほんじつきゅうぎょう]」 (libur hari ini) vs 「営業中[えいぎょうちゅう]」 (sedang buka) vs 「募集中[ぼしゅうちゅう]」 (sedang merekrut) vs 「割引[わりびき]」 (diskon).",
             optionExplains: [
-              "A salah: Itu arti dari 「半額」 atau 「～割引」, bukan 「本日休業」.",
-              "B salah: Itu arti dari 「アルバイト募集中」.",
-              "C benar: Tepat menjelaskan kosakata tanda 「本日休業」.",
-              "D salah: Itu arti dari 「営業中」."
+              "A salah: Itu arti dari 「半額[はんがく]」 atau 「～割引[わりびき]」, bukan 「本日休業[ほんじつきゅうぎょう]」.",
+              "B salah: Itu arti dari 「アルバイト募集中[ぼしゅうちゅう]」.",
+              "C benar: Tepat menjelaskan kosakata tanda 「本日休業[ほんじつきゅうぎょう]」.",
+              "D salah: Itu arti dari 「営業中[えいぎょうちゅう]」."
             ]
           },
           {
             id: "ch33_s3_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Pengawas pabrik memberikan instruksi keselamatan kerja sebelum mesin dioperasikan.",
             audioLines: [
               {
@@ -1989,11 +1989,11 @@
               "Menekan tombol biru untuk mempercepat mesin."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Saat bahaya, instruktur memberi bentuk perintah 「すぐあの赤いボタンを押せ！」 (segera tekan tombol merah itu).",
-            explain: "Perhatikan perbedaan larangan 「手を入れるな」 (jangan masukkan tangan) dan perintah darurat 「赤いボタンを押せ」 (tekan tombol merah).",
+            quickAnswer: "Jawaban B: Saat bahaya, instruktur memberi bentuk perintah 「すぐあの赤[あか]いボタンを押[お]せ！」 (segera tekan tombol merah itu).",
+            explain: "Perhatikan perbedaan larangan 「手[て]を入[い]れるな」 (jangan masukkan tangan) dan perintah darurat 「赤[あか]いボタンを押[お]せ」 (tekan tombol merah).",
             optionExplains: [
-              "A salah: Memasukkan tangan saat mesin bergerak justru dilarang keras (入れるな).",
-              "B benar: Sesuai persis dengan bentuk perintah 「押せ！」.",
+              "A salah: Memasukkan tangan saat mesin bergerak justru dilarang keras (入[い]れるな).",
+              "B benar: Sesuai persis dengan bentuk perintah 「押[お]せ！」.",
               "C salah: Tidak diperintahkan kabur tanpa menekan tombol darurat.",
               "D salah: Tombolnya berwarna merah, bukan biru."
             ]
@@ -2001,7 +2001,7 @@
           {
             id: "ch33_s3_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Dua mahasiswa mengecek aturan benda yang boleh dan dilarang dibawa saat ujian minggu depan.",
             audioLines: [
               {
@@ -2054,10 +2054,10 @@
               "Pulpen dan penghapus"
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Semua jenis kamus dilarang (辞書を使うな / 使用禁止), sedangkan pulpen dan penghapus tidak boleh dilupakan (忘れるな).",
-            explain: "Perhatikan dua bentuk larangan 「～な」 yang maknanya berlawanan secara praktis: 「辞書を使うな」 (larangan memakai kamus) dan 「ペンと消しゴムは忘れるな」 (perintah agar membawa pulpen dan penghapus).",
+            quickAnswer: "Jawaban D: Semua jenis kamus dilarang (辞書[じしょ]を使[つか]うな / 使用禁止[しようきんし]), sedangkan pulpen dan penghapus tidak boleh dilupakan (忘[わす]れるな).",
+            explain: "Perhatikan dua bentuk larangan 「～な」 yang maknanya berlawanan secara praktis: 「辞書[じしょ]を使[つか]うな」 (larangan memakai kamus) dan 「ペンと消[け]しゴムは忘[わす]れるな」 (perintah agar membawa pulpen dan penghapus).",
             optionExplains: [
-              "A salah: Semua kamus dilarang keras (すべての辞書は使用禁止だ).",
+              "A salah: Semua kamus dilarang keras (すべての辞書[じしょ]は使用禁止[しようきんし]だ).",
               "B salah: Kamus elektronik juga termasuk yang dilarang.",
               "C salah: Buku pelajaran tidak disebut diperbolehkan.",
               "D benar: Hanya pulpen dan penghapus yang diminta untuk dibawa dan digunakan."
@@ -2066,7 +2066,7 @@
           {
             id: "ch33_s3_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Di kantor, seorang karyawan menyampaikan pesan telepon berantai mengenai perubahan ruang rapat.",
             audioLines: [
               {
@@ -2105,8 +2105,8 @@
               "Ingin Takahashi sendirian membersihkan ruangan di lantai 3."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Pesan Hayashi via kutipan 「～と言っていました」 meminta agar perubahan lokasi ke Ruang Rapat 2 lantai 3 diinformasikan ke seluruh tim.",
-            explain: "Dalam kutipan bertingkat (「～になったと伝えてほしい」と言っていました), tangkap inti perubahan faktualnya (3階の第2会議室になった) dan siapa sasarannya (みんな).",
+            quickAnswer: "Jawaban A: Pesan Hayashi via kutipan 「～と言[い]っていました」 meminta agar perubahan lokasi ke Ruang Rapat 2 lantai 3 diinformasikan ke seluruh tim.",
+            explain: "Dalam kutipan bertingkat (「～になったと伝[つた]えてほしい」と言[い]っていました), tangkap inti perubahan faktualnya (3階[かい]の第[だい]2会議室[かいぎしつ]になった) dan siapa sasarannya (みんな).",
             optionExplains: [
               "A benar: Mengutip persis isi permintaan pesan Hayashi.",
               "B salah: Lantai 4 adalah ruangan lama yang tidak digunakan.",
@@ -2121,13 +2121,13 @@
 
   window.MNN_N4_CHOUKAI["34"] = {
     bab: 34,
-    title: "聴解 Bab 34 — Mengikuti Panduan (～とおりに), Setelah (～あとで), & Tanpa (～ないで)",
+    title: "聴解[ちょうかい] Bab 34 — Mengikuti Panduan (～とおりに), Setelah (～あとで), & Tanpa (～ないで)",
     grammarFocus: "V-た / N の + とおりに / V-た / N の + あとで / V-て / V-ないで",
     questions: [
       {
         id: "ch34_1",
         mondaiType: "quick_response",
-        mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+        mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
         situation: "Tuan rumah menawarkan gula dan susu untuk kopi yang akan diminum tamunya.",
         audioLines: [
           {
@@ -2159,19 +2159,19 @@
           "Tidak, saya minum tanpa memasukkan apa pun."
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: Untuk menyatakan cara minum kopi hitam tanpa campuran, gunakan pola Bab 34 「V-ないで」 → 「何も入れないで飲みます」.",
-        explain: "Pola 「V1-ないで V2」 menyatakan melakukan V2 tanpa melakukan V1 sebagai keadaan yang menyertai (cara melakukan). 「何も入れないで飲みます」 berarti minum tanpa menambahkan apa pun.",
+        quickAnswer: "Jawaban D: Untuk menyatakan cara minum kopi hitam tanpa campuran, gunakan pola Bab 34 「V-ないで」 → 「何[なに]も入[い]れないで飲[の]みます」.",
+        explain: "Pola 「V1-ないで V2」 menyatakan melakukan V2 tanpa melakukan V1 sebagai keadaan yang menyertai (cara melakukan). 「何[なに]も入[い]れないで飲[の]みます」 berarti minum tanpa menambahkan apa pun.",
         optionExplains: [
           "A salah: Meminta banyak gula dan susu bertentangan dengan kesukaan kopi hitam.",
           "B salah: Memasukkan gula berarti bukan kopi hitam murni.",
           "C salah: Meminta membuat kopi sesuai buku petunjuk tidak alami dalam konteks penawaran gula dan susu.",
-          "D benar: Tepat menyatakan cara minum kopi hitam memakai pola 「入れないで飲みます」."
+          "D benar: Tepat menyatakan cara minum kopi hitam memakai pola 「入[い]れないで飲[の]みます」."
         ]
       },
       {
         id: "ch34_2",
         mondaiType: "task",
-        mondaiLabel: "Pemahaman Tugas (課題理解)",
+        mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
         situation: "Seorang guru kelas origami menjelaskan urutan melipat kertas kepada seorang peserta.",
         audioLines: [
           {
@@ -2224,19 +2224,19 @@
           "Langsung memotong tanpa melipat kertas."
         ],
         answer: 1,
-        quickAnswer: "Jawaban B: Karena ia sudah melipat dua (折りました), langkah tepat berikutnya adalah melipat sudut ke arah tengah (半分に折ったあとで、角を真ん中に向かって折ります).",
-        explain: "Perhatikan urutan langkah dengan 「V-た形 + あとで」: (1) lipat dua sesuai garis merah (線のとおりに) — sudah selesai, (2) lipat sudut ke tengah — langkah SEKARANG, (3) potong bagian atas — setelah langkah kedua (そのあとで).",
+        quickAnswer: "Jawaban B: Karena ia sudah melipat dua (折[お]りました), langkah tepat berikutnya adalah melipat sudut ke arah tengah (半分[はんぶん]に折[お]ったあとで、角[かど]を真[ま]ん中[なか]に向[む]かって折[お]ります).",
+        explain: "Perhatikan urutan langkah dengan 「V-た形[けい] + あとで」: (1) lipat dua sesuai garis merah (線[せん]のとおりに) — sudah selesai, (2) lipat sudut ke tengah — langkah SEKARANG, (3) potong bagian atas — setelah langkah kedua (そのあとで).",
         optionExplains: [
-          "A salah: Melipat dua mengikuti garis merah sudah selesai dilakukan (先生、折りました).",
+          "A salah: Melipat dua mengikuti garis merah sudah selesai dilakukan (先生[せんせい]、折[お]りました).",
           "B benar: Merupakan langkah tepat setelah melipat dua sebelum menggunting.",
           "C salah: Memotong bagian atas baru dilakukan setelah melipat sudut (そのあとで).",
-          "D salah: Guru jelas melarang memotong sebelum selesai melipat (まだ切らないでください)."
+          "D salah: Guru jelas melarang memotong sebelum selesai melipat (まだ切[き]らないでください)."
         ]
       },
       {
         id: "ch34_3",
         mondaiType: "point",
-        mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+        mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
         situation: "Dua rekan kantor saling menanyakan rencana untuk hari Minggu nanti.",
         audioLines: [
           {
@@ -2289,19 +2289,19 @@
           "Pergi keluar setelah pekerjaan selesai."
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Perempuan itu memilih beristirahat di rumah alih-alih pergi keluar (どこへも行かないで家でゆっくり休みます).",
-        explain: "Pola Bab 34 「V1-ないで V2」 di sini bermakna memilih melakukan V2 alih-alih V1. Jangan tertukar pembicara: membersihkan kamar lalu menonton film (掃除したあとで) adalah rencana si laki-laki.",
+        quickAnswer: "Jawaban C: Perempuan itu memilih beristirahat di rumah alih-alih pergi keluar (どこへも行[い]かないで家[いえ]でゆっくり休[やす]みます).",
+        explain: "Pola Bab 34 「V1-ないで V2」 di sini bermakna memilih melakukan V2 alih-alih V1. Jangan tertukar pembicara: membersihkan kamar lalu menonton film (掃除[そうじ]したあとで) adalah rencana si laki-laki.",
         optionExplains: [
           "A salah: Membersihkan kamar lalu menonton film adalah rencana pembicara laki-laki, bukan perempuan.",
           "B salah: Berbelanja bersama teman tidak disebutkan di dalam dialog.",
-          "C benar: Sesuai ucapan perempuan tersebut: 「どこへも行かないで家でゆっくり休みます」.",
+          "C benar: Sesuai ucapan perempuan tersebut: 「どこへも行[い]かないで家[いえ]でゆっくり休[やす]みます」.",
           "D salah: Hari Minggu adalah hari libur; tidak disebutkan bekerja lalu pergi keluar."
         ]
       },
       {
         id: "ch34_4",
         mondaiType: "nuance",
-        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
         situation: "Seorang suami kebingungan saat merakit rak buku baru dan berbicara dengan istrinya.",
         audioLines: [
           {
@@ -2347,8 +2347,8 @@
           "Karena perempuan itu memasang papannya terbalik."
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Sekrup bersisa karena suami merakit rak buku tanpa melihat buku petunjuk (説明書を見ないで組み立てたら) sehingga papannya terbalik.",
-        explain: "Dialog ini mengontraskan dua pola Bab 34: melakukan sesuatu tanpa panduan (説明書を見ないで組み立てる) versus mengikuti panduan persis (図のとおりに / 説明書のとおりに).",
+        quickAnswer: "Jawaban A: Sekrup bersisa karena suami merakit rak buku tanpa melihat buku petunjuk (説明書[せつめいしょ]を見[み]ないで組[く]み立[た]てたら) sehingga papannya terbalik.",
+        explain: "Dialog ini mengontraskan dua pola Bab 34: melakukan sesuatu tanpa panduan (説明書[せつめいしょ]を見[み]ないで組[く]み立[た]てる) versus mengikuti panduan persis (図[ず]のとおりに / 説明書[せつめいしょ]のとおりに).",
         optionExplains: [
           "A benar: Diungkapkan jelas pada kalimat pertama bahwa ia merakit tanpa melihat buku petunjuk.",
           "B salah: Bukan kelebihan dari toko; papannya terpasang terbalik sehingga sekrup tersisa.",
@@ -2367,7 +2367,7 @@
           {
             id: "ch34_s2_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Di ruang fotokopi kantor, staf baru bertanya cara memasukkan kertas ke mesin fotokopi.",
             audioLines: [
               {
@@ -2399,19 +2399,19 @@
               "Lakukan sesuai yang kemarin tidak saya ajarkan."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Mengarahkan agar mengikuti diagram panduan dengan pola 「N の + とおりに」 (図のとおりに入れればいいですよ).",
-            explain: "Pola 「[Kata Benda] の + とおりに」 (sesuai/persis seperti...) sangat sering dipakai di tempat kerja untuk merujuk buku petunjuk atau diagram (説明書のとおりに / 図のとおりに).",
+            quickAnswer: "Jawaban B: Mengarahkan agar mengikuti diagram panduan dengan pola 「N の + とおりに」 (図[ず]のとおりに入[い]れればいいですよ).",
+            explain: "Pola 「[Kata Benda] の + とおりに」 (sesuai/persis seperti...) sangat sering dipakai di tempat kerja untuk merujuk buku petunjuk atau diagram (説明書[せつめいしょ]のとおりに / 図[ず]のとおりに).",
             optionExplains: [
               "A salah: Mesin tidak bisa memfotokopi jika kertasnya tidak dimasukkan.",
               "B benar: Mengarahkan cara memasukkan kertas dengan merujuk diagram di mesin.",
               "C salah: Tidak menjawab pertanyaan cara memasukkan kertas.",
-              "D salah: 「教えなかったとおりに」 secara logika dan tata bahasa janggal."
+              "D salah: 「教[おし]えなかったとおりに」 secara logika dan tata bahasa janggal."
             ]
           },
           {
             id: "ch34_s2_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Senior menjelaskan urutan tugas penutup hari kepada staf baru sebelum pulang kantor.",
             audioLines: [
               {
@@ -2471,19 +2471,19 @@
               "Mencetak laporan bersama Kepala Bagian."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Urutan lengkapnya: perbaiki Kanji → serahkan laporan → matikan komputer (出したあとで、パソコンの電源を消して) → kunci meja → pulang.",
-            explain: "Perhatikan penanda urutan 「～前に」「～あとで」「～てから」. Titik tanya adalah tepat setelah menyerahkan laporan (出したあとで、まず), yaitu mematikan daya komputer.",
+            quickAnswer: "Jawaban C: Urutan lengkapnya: perbaiki Kanji → serahkan laporan → matikan komputer (出[だ]したあとで、パソコンの電源[でんげん]を消[け]して) → kunci meja → pulang.",
+            explain: "Perhatikan penanda urutan 「～前[まえ]に」「～あとで」「～てから」. Titik tanya adalah tepat setelah menyerahkan laporan (出[だ]したあとで、まず), yaitu mematikan daya komputer.",
             optionExplains: [
               "A salah: Memperbaiki Kanji dilakukan SEBELUM laporan diserahkan.",
               "B salah: Mengunci meja dilakukan SETELAH mematikan komputer.",
-              "C benar: Tepat sesuai instruksi 「部長に出したあとで、パソコンの電源を消して」.",
+              "C benar: Tepat sesuai instruksi 「部長[ぶちょう]に出[だ]したあとで、パソコンの電源[でんげん]を消[け]して」.",
               "D salah: Mencetak bersama Kepala Bagian tidak disebutkan."
             ]
           },
           {
             id: "ch34_s2_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Seorang koki mengajari pegawai magang cara memasak oyakodon di dapur restoran.",
             audioLines: [
               {
@@ -2529,7 +2529,7 @@
               "Tanpa memakai bumbu, rebus bawang bombai saja."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Merangkum tepat instruksi koki: tanpa air (水を入れないで), api sedang (中火), dan telur dimasukkan setelah matang (よく煮えたあとで、卵を2個).",
+            quickAnswer: "Jawaban A: Merangkum tepat instruksi koki: tanpa air (水[みず]を入[い]れないで), api sedang (中火[ちゅうび]), dan telur dimasukkan setelah matang (よく煮[に]えたあとで、卵[たまご]を2個[ごこ]).",
             explain: "Soal ini menguji pemahaman gabungan pola 「V-ないで」 (tanpa menambah air) dan 「V-た + あとで」 (setelah matang baru masukkan telur).",
             optionExplains: [
               "A benar: Semua detail (tanpa air, api sedang, urutan telur) sesuai instruksi koki.",
@@ -2541,7 +2541,7 @@
           {
             id: "ch34_s2_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Dua teman membicarakan perubahan kebiasaan minum sebelum tidur agar bisa tidur nyenyak.",
             audioLines: [
               {
@@ -2580,13 +2580,13 @@
               "Karena tidur setelah minum susu hangat tanpa minum kopi."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Ia mengganti kebiasaan kopi dengan susu hangat memakai kontras 「コーヒーを飲まないで、温かいミルクを飲んで寝た」.",
+            quickAnswer: "Jawaban D: Ia mengganti kebiasaan kopi dengan susu hangat memakai kontras 「コーヒーを飲[の]まないで、温[あたた]かいミルクを飲[の]んで寝[ね]た」.",
             explain: "Perhatikan fungsi 「V1-ないで、V2」 (alih-alih V1, melakukan V2) yang mengontraskan kebiasaan lama dengan tindakan kemarin malam.",
             optionExplains: [
               "A salah: Kemarin malam ia justru tidak minum kopi.",
               "B salah: Ia minum susu hangat sebelum tidur.",
               "C salah: Ia hanya minum susu hangat, tidak minum kopi.",
-              "D benar: Merangkum tepat pola 「飲まないで」 (tanpa minum kopi) dan 「飲んで寝た」 (minum susu lalu tidur)."
+              "D benar: Merangkum tepat pola 「飲[の]まないで」 (tanpa minum kopi) dan 「飲[の]んで寝[ね]た」 (minum susu lalu tidur)."
             ]
           }
         ]
@@ -2600,7 +2600,7 @@
           {
             id: "ch34_s3_1",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Petugas loket menjelaskan prosedur pengisian formulir pendaftaran dan penempelan foto.",
             audioLines: [
               {
@@ -2646,8 +2646,8 @@
               "Menulis dengan pulpen hitam, lalu membawanya tanpa menempelkan foto."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Ia harus menulis sesuai contoh dengan pulpen hitam (見本のとおりに黒いペンで書いて), tetapi membawa tanpa menempel foto sendiri (貼らないで).",
-            explain: "Waspadai pengecoh pertanyaan kedua: meski laki-laki itu bertanya apakah foto ditempel setelah menulis, petugas menolak dan berkata 「貼らないで、そのまま持って来てください」.",
+            quickAnswer: "Jawaban D: Ia harus menulis sesuai contoh dengan pulpen hitam (見本[みほん]のとおりに黒[くろ]いペンで書[か]いて), tetapi membawa tanpa menempel foto sendiri (貼[は]らないで).",
+            explain: "Waspadai pengecoh pertanyaan kedua: meski laki-laki itu bertanya apakah foto ditempel setelah menulis, petugas menolak dan berkata 「貼[は]らないで、そのまま持[も]って来[き]てください」.",
             optionExplains: [
               "A salah: Pulpen merah dilarang dan foto tidak boleh ditempel sendiri.",
               "B salah: Petugas menegaskan pihak loket yang akan menempelkan foto.",
@@ -2658,7 +2658,7 @@
           {
             id: "ch34_s3_2",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Di restoran Jepang, seorang tamu bertanya apakah ikan bakar di depannya dimakan langsung atau diberi kecap asin.",
             audioLines: [
               {
@@ -2690,19 +2690,19 @@
               "Ya, pangganglah tanpa menggunakan sumpit."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Memakai pasangan kontras Bab 34 「そのまま食べないで、少ししょうゆを付けて食べてください」.",
+            quickAnswer: "Jawaban A: Memakai pasangan kontras Bab 34 「そのまま食[た]べないで、少[すこ]ししょうゆを付[つ]けて食[た]べてください」.",
             explain: "Ketika menyarankan cara makan yang tepat menggantikan cara langsung, pola 「V1-ないで、V2-て ください」 sangat tepat dan natural.",
             optionExplains: [
               "A benar: Menjawab pertanyaan tentang kecap asin dengan jelas dan santun.",
               "B salah: Membicarakan membeli setelah memberi kecap tidak masuk akal.",
-              "C salah: 「魚のとおりに」 tidak bermakna logis.",
+              "C salah: 「魚[さかな]のとおりに」 tidak bermakna logis.",
               "D salah: Ikan sudah dibakar dan tidak nyambung dengan pertanyaan."
             ]
           },
           {
             id: "ch34_s3_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Guru kerajinan mengajari murid cara melipat kertas origami tanpa gunting.",
             audioLines: [
               {
@@ -2748,19 +2748,19 @@
               "Melipat menjadi segitiga setelah mengangkat sudutnya."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Guru melarang memakai gunting (はさみは使わないで), menyuruh melipat sesuai garis (線のとおりに折ったあとで), lalu mengangkat sudutnya ke atas.",
+            quickAnswer: "Jawaban B: Guru melarang memakai gunting (はさみは使[つか]わないで), menyuruh melipat sesuai garis (線[せん]のとおりに折[お]ったあとで), lalu mengangkat sudutnya ke atas.",
             explain: "Ketiga struktur Bab 34 muncul berurutan: 「～ないで」 (tanpa gunting), 「～とおりに」 (sesuai garis), dan 「～あとで」 (lalu mengangkat sudut).",
             optionExplains: [
               "A salah: Guru melarang memotong dengan gunting.",
               "B benar: Merangkum tepat larangan gunting, lipatan sesuai garis, dan urutan mengangkat sudut.",
-              "C salah: Bentuknya segitiga (三角) bukan persegi, dan sudutnya diangkat bukan diturunkan.",
+              "C salah: Bentuknya segitiga (三角[さんかく]) bukan persegi, dan sudutnya diangkat bukan diturunkan.",
               "D salah: Urutan terbalik; melipat segitiga dilakukan lebih awal."
             ]
           },
           {
             id: "ch34_s3_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Dua rekan kerja mengobrol tentang mengapa pria itu kehujanan tadi pagi.",
             audioLines: [
               {
@@ -2806,13 +2806,13 @@
               "Karena naik kereta tanpa berganti pakaian."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Pria itu mengakui keluar terburu-buru tanpa mengecek prakiraan cuaca (見ないで家を出た) sehingga lupa membawa payung.",
-            explain: "Dialog ini mengontraskan penyebab kegagalan pagi ini (見ないで飛び出した) dengan perbaikan kebiasaan mulai besok (見て、傘を持って出ます).",
+            quickAnswer: "Jawaban C: Pria itu mengakui keluar terburu-buru tanpa mengecek prakiraan cuaca (見[み]ないで家[いえ]を出[で]た) sehingga lupa membawa payung.",
+            explain: "Dialog ini mengontraskan penyebab kegagalan pagi ini (見[み]ないで飛[と]び出[だ]した) dengan perbaikan kebiasaan mulai besok (見[み]て、傘[かさ]を持[も]って出[で]ます).",
             optionExplains: [
               "A salah: Ia lupa membawa payung, jadi tidak membuka payung.",
               "B salah: Ia sama sekali belum melihat prakiraan cuaca pagi tadi.",
-              "C benar: Tepat menangkap sebab utama sesuai 「見ないで…飛び出した」.",
-              "D salah: Ia sudah berganti pakaian setelah bangun (起きたあとですぐ着替えて)."
+              "C benar: Tepat menangkap sebab utama sesuai 「見[み]ないで…飛[と]び出[だ]した」.",
+              "D salah: Ia sudah berganti pakaian setelah bangun (起[お]きたあとですぐ着替[きが]えて)."
             ]
           }
         ]
@@ -2822,13 +2822,13 @@
 
   window.MNN_N4_CHOUKAI["35"] = {
     bab: 35,
-    title: "聴解 Bab 35 — Kondisi (～ば), Rekomendasi Topik (～なら), & Semakin (～ば～ほど)",
+    title: "聴解[ちょうかい] Bab 35 — Kondisi (～ば), Rekomendasi Topik (～なら), & Semakin (～ば～ほど)",
     grammarFocus: "V-ば / KS-いければ / N なら / ～ば～ほど / Kata Tanya + V-ばいいですか",
     questions: [
       {
         id: "ch35_1",
         mondaiType: "quick_response",
-        mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+        mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
         situation: "Seorang teman menanyakan rekomendasi toko untuk membeli kamera murah.",
         audioLines: [
           {
@@ -2865,14 +2865,14 @@
         optionExplains: [
           "A salah: Secara logika bertentangan (membeli kamera malah tidak bisa memotret).",
           "B benar: Menggunakan 「カメラなら」 secara tepat untuk merekomendasikan toko elektronik yang murah.",
-          "C salah: Kalimat 「高ければ高いほど安い」 (semakin mahal semakin murah) tidak masuk akal.",
+          "C salah: Kalimat 「高[たか]ければ高[たか]いほど安[やす]い」 (semakin mahal semakin murah) tidak masuk akal.",
           "D salah: Tidak menjawab pertanyaan rekomendasi toko sama sekali."
         ]
       },
       {
         id: "ch35_2",
         mondaiType: "task",
-        mondaiLabel: "Pemahaman Tugas (課題理解)",
+        mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
         situation: "Seorang pengunjung perpustakaan bertanya kepada petugas cara meminjam buku untuk pertama kalinya.",
         audioLines: [
           {
@@ -2925,19 +2925,19 @@
           "Pulang ke rumah lalu menulis nama dan alamat."
         ],
         answer: 0,
-        quickAnswer: "Jawaban A: Petugas mengarahkan agar ia membawa formulir ke resepsionis lantai 2 (2階の受付へ持って行けば) dan menunjukkan kartu identitas (身分証明書).",
-        explain: "Pola Bab 35 「Kata Tanya + V-ばいいですか」 (どうすればいいですか / どこへ出せばいいですか) dipakai untuk meminta petunjuk praktis, lalu dijawab dengan kondisi kausal 「持って行けば…作ってもらえます」.",
+        quickAnswer: "Jawaban A: Petugas mengarahkan agar ia membawa formulir ke resepsionis lantai 2 (2階[かい]の受付[うけつけ]へ持[も]って行[い]けば) dan menunjukkan kartu identitas (身分証明書[みぶんしょうめいしょ]).",
+        explain: "Pola Bab 35 「Kata Tanya + V-ばいいですか」 (どうすればいいですか / どこへ出[だ]せばいいですか) dipakai untuk meminta petunjuk praktis, lalu dijawab dengan kondisi kausal 「持[も]って行[い]けば…作[つく]ってもらえます」.",
         optionExplains: [
-          "A benar: Menggabungkan lokasi 「2階の受付」 dan dua benda yang harus dibawa/ditunjukkan yaitu formulir dan kartu identitas.",
+          "A benar: Menggabungkan lokasi 「2階[かい]の受付[うけつけ]」 dan dua benda yang harus dibawa/ditunjukkan yaitu formulir dan kartu identitas.",
           "B salah: Bukan ke pintu masuk lantai 1, melainkan ke resepsionis lantai 2.",
           "C salah: Ia baru akan membuat kartu perpustakaan, bukan mengembalikannya.",
-          "D salah: Formulir nama dan alamat sudah selesai ia tulis di tempat (はい、書きました)."
+          "D salah: Formulir nama dan alamat sudah selesai ia tulis di tempat (はい、書[か]きました)."
         ]
       },
       {
         id: "ch35_3",
         mondaiType: "point",
-        mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+        mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
         situation: "Dua rekan kantor membicarakan pencarian hotel untuk libur panjang akhir pekan.",
         audioLines: [
           {
@@ -2990,19 +2990,19 @@
           "Karena hotel populer cepat penuh, pemesanan semakin cepat semakin baik."
         ],
         answer: 3,
-        quickAnswer: "Jawaban D: Perempuan itu menyarankan pemesanan dilakukan secepat mungkin (予約は早ければ早いほどいい) karena hotel populer cepat penuh.",
-        explain: "Pola Bab 35 「～ば～ほど」 (早ければ早いほどいい = semakin cepat semakin baik) menjadi poin utama nasihat perempuan tersebut. Perhatikan juga bentuk khusus 「いい → よければ」 di kalimat terakhir.",
+        quickAnswer: "Jawaban D: Perempuan itu menyarankan pemesanan dilakukan secepat mungkin (予約[よやく]は早[はや]ければ早[はや]いほどいい) karena hotel populer cepat penuh.",
+        explain: "Pola Bab 35 「～ば～ほど」 (早[はや]ければ早[はや]いほどいい = semakin cepat semakin baik) menjadi poin utama nasihat perempuan tersebut. Perhatikan juga bentuk khusus 「いい → よければ」 di kalimat terakhir.",
         optionExplains: [
           "A salah: Ia tidak menyarankan menunggu prakiraan cuaca sebelum memesan.",
           "B salah: Hotel yang jauh dari stasiun tidak dibahas; justru laki-laki mencari yang dekat stasiun.",
           "C salah: Perbandingan harga dan luas kamar tidak disebutkan dalam percakapan.",
-          "D benar: Merangkum langsung pernyataan 「人気のホテルはすぐいっぱいになりますから、予約は早ければ早いほどいいですよ」."
+          "D benar: Merangkum langsung pernyataan 「人気[にんき]のホテルはすぐいっぱいになりますから、予約[よやく]は早[はや]ければ早[はや]いほどいいですよ」."
         ]
       },
       {
         id: "ch35_4",
         mondaiType: "nuance",
-        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+        mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
         situation: "Seorang siswa asing berkonsultasi dengan guru bahasa Jepang cara melatih kemampuan menyimak (Choukai).",
         audioLines: [
           {
@@ -3048,12 +3048,12 @@
           "Sebaiknya jangan mendengar di kereta, melainkan di kamar yang tenang."
         ],
         answer: 2,
-        quickAnswer: "Jawaban C: Guru menekankan tidak perlu durasi panjang; meski 15 menit sehari, semakin rutin didengar setiap hari telinga makin terbiasa (毎日聞けば聞くほど耳が慣れて来ます).",
-        explain: "Pola 「V-ば + V-辞書形 + ほど」 (聞けば聞くほど = semakin didengar, semakin...) menunjukkan efek berbanding lurus dari latihan rutin singkat setiap hari.",
+        quickAnswer: "Jawaban C: Guru menekankan tidak perlu durasi panjang; meski 15 menit sehari, semakin rutin didengar setiap hari telinga makin terbiasa (毎日[まいにち]聞[き]けば聞[き]くほど耳[みみ]が慣[な]れて来[き]ます).",
+        explain: "Pola 「V-ば + V-辞書形[じしょけい] + ほど」 (聞[き]けば聞[き]くほど = semakin didengar, semakin...) menunjukkan efek berbanding lurus dari latihan rutin singkat setiap hari.",
         optionExplains: [
           "A salah: Guru menyarankan latihan harian meski singkat (15 menit), bukan menumpuk 3 jam di akhir pekan.",
           "B salah: Guru tidak menyuruh memprioritaskan tata bahasa terlebih dahulu.",
-          "C benar: Tepat menangkap inti saran guru: 「長い時間じゃなくていい」「毎日聞けば聞くほど耳が慣れて来ます」.",
+          "C benar: Tepat menangkap inti saran guru: 「長[なが]い時間[じかん]じゃなくていい」「毎日[まいにち]聞[き]けば聞[き]くほど耳[みみ]が慣[な]れて来[き]ます」.",
           "D salah: Guru tidak melarang mendengar di kereta; justru siswa itu sendiri yang berinisiatif mendengarkan berita di kereta."
         ]
       }
@@ -3068,7 +3068,7 @@
           {
             id: "ch35_s2_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Seorang rekan kerja ingin mengirim paket ke luar negeri dan menanyakan prosedurnya.",
             audioLines: [
               {
@@ -3100,19 +3100,19 @@
               "Tidak, asal kantor posnya tidak tutup tidak apa-apa."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Pertanyaan prosedur 「どうすればいいですか」 dijawab tepat dengan syarat bentuk kondisional 「書けば送れますよ」.",
+            quickAnswer: "Jawaban C: Pertanyaan prosedur 「どうすればいいですか」 dijawab tepat dengan syarat bentuk kondisional 「書[か]けば送[おく]れますよ」.",
             explain: "Pola 「[Kata Tanya] + V-ばいいですか」 selalu meminta petunjuk langkah/syarat, sehingga paling tepat dijawab dengan 「V-ば + hasil/kemampuan」.",
             optionExplains: [
               "A salah: Hanya menceritakan pengalaman pribadi minggu lalu, bukan cara mengirim.",
               "B salah: Pernyataan yang tidak logis dan tidak menjawab prosedur.",
-              "C benar: Memberi langkah konkret memakai bentuk kondisional 「書けば送れます」.",
+              "C benar: Memberi langkah konkret memakai bentuk kondisional 「書[か]けば送[おく]れます」.",
               "D salah: Menjawab dengan 「いいえ」 tidak sesuai untuk pertanyaan 「どうすればいいですか」."
             ]
           },
           {
             id: "ch35_s2_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Resepsionis gedung menjelaskan syarat dan langkah peminjaman ruang rapat di lantai atas.",
             audioLines: [
               {
@@ -3165,19 +3165,19 @@
               "Menelepon Bagian Umum 1 minggu kemudian."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Untuk mendapat izin, syaratnya mengisi dan mengirim formulir di situs internal (入力して送れば大丈夫です); kunci baru dipinjam di hari H.",
-            explain: "Dialog ini membedakan syarat untuk izin (mengirim formulir online 1 minggu sebelumnya) dengan topik lanjutan memakai 「なら」 (当日の鍵なら = kalau soal kunci di hari H).",
+            quickAnswer: "Jawaban A: Untuk mendapat izin, syaratnya mengisi dan mengirim formulir di situs internal (入力[にゅうりょく]して送[おく]れば大丈夫[だいじょうぶ]です); kunci baru dipinjam di hari H.",
+            explain: "Dialog ini membedakan syarat untuk izin (mengirim formulir online 1 minggu sebelumnya) dengan topik lanjutan memakai 「なら」 (当日[とうじつ]の鍵[かぎ]なら = kalau soal kunci di hari H).",
             optionExplains: [
               "A benar: Menjelaskan tepat syarat memperoleh izin dari Bagian Umum.",
-              "B salah: Meminjam kunci dilakukan pada hari penggunaan (当日), bukan untuk mengurus izin awal.",
+              "B salah: Meminjam kunci dilakukan pada hari penggunaan (当日[とうじつ]), bukan untuk mengurus izin awal.",
               "C salah: Ruangan tidak bisa dibuka tanpa izin dan kunci dari resepsionis.",
-              "D salah: Batas waktunya 1 minggu SEBELUM (前までに), bukan 1 minggu sesudahnya lewat telepon."
+              "D salah: Batas waktunya 1 minggu SEBELUM (前[まえ]までに), bukan 1 minggu sesudahnya lewat telepon."
             ]
           },
           {
             id: "ch35_s2_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Dua teman membicarakan rekomendasi tujuan wisata mendaki santai untuk bulan depan.",
             audioLines: [
               {
@@ -3230,19 +3230,19 @@
               "Karena jika bulan Oktober dapat melihat pemandangan daun musim gugur yang indah dan aksesnya tidak buruk."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Ia merekomendasikan desa utara karena warna daun merah di bulan Oktober (10月に行けば、葉の色が変わってきれい) dan bus 30 menit yang lengang di pagi hari.",
-            explain: "Perhatikan tiga penggunaan bentuk syarat: 「自然が好きなら」 (topik), 「10月に行けば」 (pemandangan), dan 「朝早ければ」 (kondisi bus lengang).",
+            quickAnswer: "Jawaban D: Ia merekomendasikan desa utara karena warna daun merah di bulan Oktober (10月[つき]に行[い]けば、葉[は]の色[いろ]が変[か]わってきれい) dan bus 30 menit yang lengang di pagi hari.",
+            explain: "Perhatikan tiga penggunaan bentuk syarat: 「自然[しぜん]が好[す]きなら」 (topik), 「10月[つき]に行[い]けば」 (pemandangan), dan 「朝[あさ]早[はや]ければ」 (kondisi bus lengang).",
             optionExplains: [
               "A salah: Yang dibahas adalah keindahan daun gunung, bukan ikan langka.",
               "B salah: 30 menit ditempuh dengan naik bus, bukan berjalan kaki.",
-              "C salah: Bus yang lengang adalah bus pagi (朝早ければ), bukan sore.",
+              "C salah: Bus yang lengang adalah bus pagi (朝[あさ]早[はや]ければ), bukan sore.",
               "D benar: Merangkum tepat keindahan daun merah Oktober dan kemudahan akses bus."
             ]
           },
           {
             id: "ch35_s2_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Dua rekan kantor membicarakan penggunaan perangkat lunak baru yang mulai dipakai di kantor.",
             audioLines: [
               {
@@ -3281,12 +3281,12 @@
               "Perangkat lunak lama lebih bagus fasilitasnya dan lebih mudah."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Meski awalnya bingung (初めは困りましたが), ia menegaskan semakin sering dipakai pekerjaan semakin ringan (使えば使うほど仕事が楽になります).",
-            explain: "Pola 「使えば使うほど楽になる」 menunjukkan hubungan positif berbanding lurus antara frekuensi pemakaian dan kemudahan kerja.",
+            quickAnswer: "Jawaban B: Meski awalnya bingung (初[はじ]めは困[こま]りましたが), ia menegaskan semakin sering dipakai pekerjaan semakin ringan (使[つか]えば使[つか]うほど仕事[しごと]が楽[らく]になります).",
+            explain: "Pola 「使[つか]えば使[つか]うほど楽[らく]になる」 menunjukkan hubungan positif berbanding lurus antara frekuensi pemakaian dan kemudahan kerja.",
             optionExplains: [
-              "A salah: Bertolak belakang dengan makna 「仕事が楽になります」.",
+              "A salah: Bertolak belakang dengan makna 「仕事[しごと]が楽[らく]になります」.",
               "B benar: Menangkap tepat perubahan dari kesulitan awal menuju kemudahan melalui penggunaan rutin.",
-              "C salah: Ia mengakui awalnya mengalami kesulitan (初めは困りました).",
+              "C salah: Ia mengakui awalnya mengalami kesulitan (初[はじ]めは困[こま]りました).",
               "D salah: Perangkat lunak lama tidak dibahas dalam percakapan."
             ]
           }
@@ -3301,7 +3301,7 @@
           {
             id: "ch35_s3_1",
             mondaiType: "quick_response",
-            mondaiLabel: "Tanya-Jawab Singkat (即時応答)",
+            mondaiLabel: "Tanya-Jawab Singkat (即時応答[そくじおうとう])",
             situation: "Di kantor, seorang karyawan silau terkena sinar matahari dan bertanya cara menutup tirai jendela.",
             audioLines: [
               {
@@ -3333,7 +3333,7 @@
               "Ya, kalau ditarik tali sebelah kanan itu akan menutup kok."
             ],
             answer: 3,
-            quickAnswer: "Jawaban D: Menyetujui permintaan menutup tirai sekaligus memberi petunjuk cara pakainya dengan 「ひもを引けば閉まりますよ」.",
+            quickAnswer: "Jawaban D: Menyetujui permintaan menutup tirai sekaligus memberi petunjuk cara pakainya dengan 「ひもを引[ひ]けば閉[と]まりますよ」.",
             explain: "Dalam percakapan praktis, izin menutup tirai diikuti penjelasan kondisi mekanis (jika tali kanan ditarik, tirai menutup) menggunakan bentuk ～ば.",
             optionExplains: [
               "A salah: Membuka jendela tidak membuat ruangan lebih gelap.",
@@ -3345,7 +3345,7 @@
           {
             id: "ch35_s3_2",
             mondaiType: "task",
-            mondaiLabel: "Pemahaman Tugas (課題理解)",
+            mondaiLabel: "Pemahaman Tugas (課題理解[かだいりかい])",
             situation: "Seorang pekerja kantoran bertanya kepada petugas agen perjalanan cara termurah membeli tiket bus malam.",
             audioLines: [
               {
@@ -3398,10 +3398,10 @@
               "Menelepon agen perjalanan dan membayar biaya administrasi."
             ],
             answer: 1,
-            quickAnswer: "Jawaban B: Karena ia sudah bekerja (社会人), ia tidak mendapat diskon mahasiswa, jadi cara termurah adalah memesan 2 minggu sebelumnya (20% lebih murah) lewat internet (bebas biaya admin).",
-            explain: "Soal gaya ujian ini menguji penggabungan syarat sesuai profil penanya: profil bukan pelajar menyingkirkan diskon pelajar, lalu menggabungkan syarat waktu (2週間前までなら) dan kanal bebas biaya (インターネットで申し込めば).",
+            quickAnswer: "Jawaban B: Karena ia sudah bekerja (社会人[しゃかいじん]), ia tidak mendapat diskon mahasiswa, jadi cara termurah adalah memesan 2 minggu sebelumnya (20% lebih murah) lewat internet (bebas biaya admin).",
+            explain: "Soal gaya ujian ini menguji penggabungan syarat sesuai profil penanya: profil bukan pelajar menyingkirkan diskon pelajar, lalu menggabungkan syarat waktu (2週間前[しゅうかんまえ]までなら) dan kanal bebas biaya (インターネットで申[もう]し込[こ]めば).",
             optionExplains: [
-              "A salah: Penanya adalah pekerja kantoran (社会人), bukan mahasiswa.",
+              "A salah: Penanya adalah pekerja kantoran (社会人[しゃかいじん]), bukan mahasiswa.",
               "B benar: Menggabungkan kedua syarat diskon dan bebas biaya admin untuk umum.",
               "C salah: Membeli di hari H tidak memenuhi syarat pesan 2 minggu sebelumnya.",
               "D salah: Dengan mendaftar via internet ia justru terbebas dari biaya administrasi."
@@ -3410,7 +3410,7 @@
           {
             id: "ch35_s3_3",
             mondaiType: "point",
-            mondaiLabel: "Pemahaman Poin Utama (ポイント理解)",
+            mondaiLabel: "Pemahaman Poin Utama (ポイント理解[りかい])",
             situation: "Dua teman membandingkan kriteria sewa apartemen antara jarak ke stasiun, luas kamar, dan harga.",
             audioLines: [
               {
@@ -3463,11 +3463,11 @@
               "Kamar termahal di sebelah stasiun karena semakin luas semakin baik."
             ],
             answer: 0,
-            quickAnswer: "Jawaban A: Perempuan itu tertarik pada usul kamar 10 menit naik sepeda dari stasiun yang lebih murah dan luas (自転車で通えるなら、そのほうがいいかもしれません).",
-            explain: "Perhatikan perubahan keputusan melalui pola 「それなら」 dan 「通えるなら」: karena dekat stasiun + luas terlalu mahal, pilihan paling realistis adalah jarak 10 menit sepeda.",
+            quickAnswer: "Jawaban A: Perempuan itu tertarik pada usul kamar 10 menit naik sepeda dari stasiun yang lebih murah dan luas (自転車[じてんしゃ]で通[とお]えるなら、そのほうがいいかもしれません).",
+            explain: "Perhatikan perubahan keputusan melalui pola 「それなら」 dan 「通[とお]えるなら」: karena dekat stasiun + luas terlalu mahal, pilihan paling realistis adalah jarak 10 menit sepeda.",
             optionExplains: [
               "A benar: Sesuai usulan yang disetujui perempuan tersebut di kalimat terakhir.",
-              "B salah: Ia tidak mengabaikan harga sewa (家賃が高くなるのが悩み).",
+              "B salah: Ia tidak mengabaikan harga sewa (家賃[やちん]が高[たか]くなるのが悩[なや]み).",
               "C salah: Jarak sepedanya 10 menit, bukan 1 jam.",
               "D salah: Kamar di sebelah stasiun yang luas dan termahal berada di luar anggarannya."
             ]
@@ -3475,7 +3475,7 @@
           {
             id: "ch35_s3_4",
             mondaiType: "nuance",
-            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現)",
+            mondaiLabel: "Pemahaman Nuansa & Maksud (発話表現[はつわひょうげん])",
             situation: "Seorang guru menjelaskan cara memilih bahan bacaan bahasa Jepang yang efektif kepada siswanya.",
             audioLines: [
               {
@@ -3514,10 +3514,10 @@
               "Kalau buku pemahaman bacaan, membaca satu jilid saja sudah cukup."
             ],
             answer: 2,
-            quickAnswer: "Jawaban C: Guru menolak anggapan bahwa koran sulit makin baik, dan menekankan buku yang sesuai level serta minat (レベルに合っていて、興味がある本なら) agar terus maju.",
-            explain: "Guru mengoreksi pola 「難しすぎると続かない」 dan menggantinya dengan prinsip 「進めば進むほど、自然に語彙が増えて来る」 melalui bahan bacaan yang cocok.",
+            quickAnswer: "Jawaban C: Guru menolak anggapan bahwa koran sulit makin baik, dan menekankan buku yang sesuai level serta minat (レベルに合[あ]っていて、興味[きょうみ]がある本[ほん]なら) agar terus maju.",
+            explain: "Guru mengoreksi pola 「難[むずか]しすぎると続[つづ]かない」 dan menggantinya dengan prinsip 「進[すす]めば進[すす]むほど、自然[しぜん]に語彙[ごい]が増[ふ]えて来[く]る」 melalui bahan bacaan yang cocok.",
             optionExplains: [
-              "A salah: Guru tegas menolak dengan 「いや、難しすぎると続きませんよ」.",
+              "A salah: Guru tegas menolak dengan 「いや、難[むずか]しすぎると続[つづ]きませんよ」.",
               "B salah: Guru menekankan buku yang diminati dan menyenangkan, bukan dipaksakan.",
               "C benar: Merangkum tepat seluruh syarat (level + minat) dan manfaat membaca berkelanjutan.",
               "D salah: Tidak ada pernyataan bahwa membaca satu buku saja sudah cukup."

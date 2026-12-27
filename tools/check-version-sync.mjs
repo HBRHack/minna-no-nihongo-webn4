@@ -16,6 +16,7 @@ const desktopHtml = readFileSync(join(webDir, "index.html"), "utf8");
 const mobileHtml = readFileSync(join(webDir, "mobile", "index.html"), "utf8");
 const mobileFinalHtml = readFileSync(join(webDir, "mobile", "ujian-akhir", "index.html"), "utf8");
 const jftHtml = readFileSync(join(webDir, "jft", "index.html"), "utf8");
+const irodoriHtml = readFileSync(join(webDir, "irodori", "index.html"), "utf8");
 const notFoundHtml = readFileSync(join(webDir, "404.html"), "utf8");
 
 const problems = [];
@@ -70,6 +71,7 @@ const desktopRefs = checkHtmlVersions("web/index.html", desktopHtml);
 const mobileRefs = checkHtmlVersions("web/mobile/index.html", mobileHtml);
 const mobileFinalRefs = checkHtmlVersions("web/mobile/ujian-akhir/index.html", mobileFinalHtml);
 const jftRefs = checkHtmlVersions("web/jft/index.html", jftHtml);
+const irodoriRefs = checkHtmlVersions("web/irodori/index.html", irodoriHtml);
 const notFoundRefs = checkHtmlVersions("web/404.html", notFoundHtml);
 
 if (problems.length > 0) {
@@ -79,5 +81,5 @@ if (problems.length > 0) {
 }
 
 console.log(
-  `OK: versi sinkron (${ASSET_VERSION}) di config.js, sw.js (desktop ${desktopRefs} ref, mobile ${mobileRefs} ref, mobile-final ${mobileFinalRefs} ref, jft ${jftRefs} ref, 404 ${notFoundRefs} ref), bebas .json precache.`
+  `OK: versi sinkron (${ASSET_VERSION}) di config.js, sw.js (desktop ${desktopRefs} ref, mobile ${mobileRefs} ref, mobile-final ${mobileFinalRefs} ref, jft ${jftRefs} ref, irodori ${irodoriRefs} ref, 404 ${notFoundRefs} ref), bebas .json precache.`
 );

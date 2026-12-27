@@ -1547,6 +1547,10 @@ function renderSidebar() {
       <span class="soon-pill">Coming Soon</span>
     </button>
     ${state.n3n2Notice ? `<div class="trap-box" id="sidebarSoonNote" style="font-size:11.5px;padding:8px 10px;">🚧 Seri lanjutan <strong>JLPT N3 &amp; N2</strong> sedang dalam persiapan (Coming Soon)!</div>` : ""}
+    <a class="chapter-nav-item sidebar-level-link" id="linkOpenIrodori" href="./irodori/" title="Buka Jalur Irodori A2 (初級 1 &amp; 2) · Hidup &amp; Kerja di Jepang (36 Bab · 147 Can-do)">
+      <span>🎨 Irodori A2 · Hidup &amp; Kerja</span>
+      <span class="stat-lbl">147 Can-do →</span>
+    </a>
     <div class="nav-section-label">Menu Studio</div>
     ${globalItems.join("")}
     <div class="nav-section-label">Filter &amp; Urutan Bab</div>
@@ -1693,6 +1697,7 @@ function renderOverview() {
         <button type="button" class="pill-btn" data-open-view="kanji">✍️ Kanji &amp; Tulis (${totalKanji})</button>
         <button type="button" class="pill-btn" data-open-view="stats">📊 Statistik</button>
         <button type="button" class="pill-btn" data-open-cheat="${nextRec ? nextRec.num : 26}">⚡ Rumus Cepat</button>
+        <a class="pill-btn pill-btn-accent" id="linkOverviewIrodori" href="./irodori/">🎨 Irodori A2 (147 Can-do) →</a>
       </div>
     </section>
 
@@ -6046,7 +6051,7 @@ function bindEvents() {
   });
 
   $("sidebar")?.addEventListener("click", (e) => {
-    const extLink = e.target.closest("#linkGoN5, #linkOpenJft");
+    const extLink = e.target.closest("#linkGoN5, #linkOpenJft, #linkOpenIrodori, #linkOverviewIrodori");
     if (extLink) {
       if (isFinalExamInProgress()) {
         e.preventDefault();

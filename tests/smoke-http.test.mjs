@@ -260,6 +260,18 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
     assert.equal(/id="chapterList"|modul-|n5-jft-pack\.js/.test(jftHtml), false, "JFT harus terisolasi bebas sidebar/modul & n5-jft-pack wajib lazy-load");
     assert.equal(/<script(?![^>]*\bsrc=)[^>]*>/i.test(jftHtml), false, "jft/index.html tidak boleh punya inline <script>");
 
+    // Verifikasi shell mandiri /irodori/ (ADR-0004, ZERO inline script, ZERO Google Fonts CDN)
+    const irHtmlRes = await fetch(`${BASE_URL}/irodori/`, { headers: { connection: "close" } });
+    assert.equal(irHtmlRes.status, 200);
+    const irHtml = await irHtmlRes.text();
+    assert.match(irHtml, /id="irodoriRoot"/);
+    assert.equal(/<script(?![^>]*\bsrc=)[^>]*>/i.test(irHtml), false, "irodori/index.html tidak boleh punya inline <script>");
+    assert.equal(/fonts\.googleapis\.com/i.test(irHtml), false, "irodori/index.html harus bebas CDN Google Fonts wajib");
+    assert.match(mobHtml, /id="linkMobIrodori"[^>]*href="\.\.\/irodori\/"/);
+    assert.equal(/id="linkMobIrodori"[^>]*data-mtab=/.test(mobHtml), false, "Tautan Irodori Mobile (tab ke-8 visual ADR-0004) dilarang memakai data-mtab");
+    assert.match(swText, /isIrodoriPage/);
+    assert.match(swText, /irodori-meta\.js/);
+
     for (const cssPath of ["/mobile/ujian-akhir/ujian-akhir.css", "/jft/jft.css"]) {
       const cRes = await fetch(`${BASE_URL}${cssPath}`, { headers: { connection: "close" } });
       assert.equal(cRes.status, 200, `${cssPath} harus 200`);

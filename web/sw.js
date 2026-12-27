@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261222-n4-v29";
+const CACHE_VERSION = "20261227-n4-v38";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */
@@ -52,6 +52,31 @@ const PRECACHE_URLS = [
   `./jft/jft-sampler.js?v=${CACHE_VERSION}`,
   `./jft/jft-pdf.js?v=${CACHE_VERSION}`,
   `./jft/jft.js?v=${CACHE_VERSION}`,
+  "./irodori/",
+  "./irodori/index.html",
+  `./irodori/manifest.webmanifest?v=${CACHE_VERSION}`,
+  `./irodori/icon-irodori.svg?v=${CACHE_VERSION}`,
+  `./irodori/irodori.css?v=${CACHE_VERSION}`,
+  `./irodori/irodori-audio.js?v=${CACHE_VERSION}`,
+  `./irodori/irodori-tools.js?v=${CACHE_VERSION}`,
+  `./irodori/irodori.js?v=${CACHE_VERSION}`,
+  `./irodori/data/irodori-meta.js?v=${CACHE_VERSION}`,
+  `./irodori/data/irodori-pocket.js?v=${CACHE_VERSION}`,
+  `./irodori/data/irodori-emoji.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-vocab.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-bab-01-06.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-cando-tests-01-06.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-bab-07-12.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-cando-tests-07-12.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-bab-13-18.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s1-cando-tests-13-18.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-vocab.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-bab-01-06.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-cando-tests-01-06.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-bab-07-12.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-cando-tests-07-12.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-bab-13-18.js?v=${CACHE_VERSION}`,
+  `./irodori/data/s2-cando-tests-13-18.js?v=${CACHE_VERSION}`,
   `./manifest.webmanifest?v=${CACHE_VERSION}`,
   `./styles.css?v=${CACHE_VERSION}`,
   `./app.js?v=${CACHE_VERSION}`,
@@ -163,13 +188,17 @@ self.addEventListener("fetch", (event) => {
     url.pathname === "/jft" ||
     url.pathname === "/jft/" ||
     url.pathname.endsWith("/jft/index.html");
+  const isIrodoriPage =
+    url.pathname === "/irodori" ||
+    url.pathname === "/irodori/" ||
+    url.pathname.endsWith("/irodori/index.html");
   const isMobilePage =
     !isMobileFinalPage &&
     (url.pathname === "/mobile" ||
       url.pathname === "/mobile/" ||
       url.pathname.endsWith("/mobile/index.html"));
   const isRootPage = url.pathname === "/" || url.pathname.endsWith("/index.html");
-  const isNavigation = req.mode === "navigate" || isRootPage || isMobilePage || isMobileFinalPage || isJftPage;
+  const isNavigation = req.mode === "navigate" || isRootPage || isMobilePage || isMobileFinalPage || isJftPage || isIrodoriPage;
   /* Shell/app code: selalu utamakan jaringan supaya rilis baru langsung tampil
    * walau CACHE_VERSION lupa dinaikkan. Data materi tetap SWR agar hemat kuota. */
   const isShellAsset =
@@ -179,6 +208,7 @@ self.addEventListener("fetch", (event) => {
     url.pathname.endsWith("/mobile/mobile.css") ||
     url.pathname.includes("/mobile/ujian-akhir/") ||
     url.pathname.includes("/jft/") ||
+    (url.pathname.includes("/irodori/") && !url.pathname.includes("/irodori/data/")) ||
     url.pathname.includes("/core/");
   const isLocalDev =
     url.hostname === "localhost" ||
@@ -190,6 +220,8 @@ self.addEventListener("fetch", (event) => {
       ? "./mobile/ujian-akhir/index.html"
       : isJftPage
       ? "./jft/index.html"
+      : isIrodoriPage
+      ? "./irodori/index.html"
       : isMobilePage
       ? "./mobile/index.html"
       : "./index.html";
@@ -197,6 +229,8 @@ self.addEventListener("fetch", (event) => {
       ? "./mobile/ujian-akhir/"
       : isJftPage
       ? "./jft/"
+      : isIrodoriPage
+      ? "./irodori/"
       : isMobilePage
       ? "./mobile/"
       : "./";

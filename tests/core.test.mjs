@@ -1775,3 +1775,710 @@ test("5 Fitur Umum Esensial N5 -> N4: theme-color, status bar, Exit Modal, short
   assert.match(cssSrc, /calc\(100dvh - var\(--topbar-h\)\)/);
   assert.match(cssSrc, /padding:\s*16px 16px 88px/);
 });
+
+test("Irodori A2 Tiket 01: Meta 147 Can-do (69+78), 0 bare kanji, audio kana murni, 4 mode baca & storage terisolasi", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const sb = { window: {} };
+  vm.createContext(sb);
+  for (const rel of [
+    "../web/irodori/data/irodori-meta.js",
+    "../web/irodori/data/irodori-pocket.js",
+    "../web/irodori/data/irodori-emoji.js",
+    "../web/irodori/irodori-audio.js",
+    "../web/irodori/irodori-tools.js"
+  ]) {
+    vm.runInContext(readRel(rel), sb, { filename: rel });
+  }
+
+  const meta = sb.window.MNN_IRODORI_A2_META;
+  const pocket = sb.window.MNN_IRODORI_A2_POCKET;
+  const T = sb.window.MNN_IRODORI_TOOLS;
+  const A = sb.window.MNN_IRODORI_AUDIO;
+
+  assert.equal(meta.storageKey, "mnn_n4_irodori_a2_v1");
+  assert.equal(T.STORAGE_KEY, "mnn_n4_irodori_a2_v1");
+  assert.equal(meta.volumes.s1.topics.length, 9);
+  assert.equal(meta.volumes.s1.lessons.length, 18);
+  assert.equal(meta.volumes.s1.candos.length, 69);
+  assert.equal(meta.volumes.s2.topics.length, 9);
+  assert.equal(meta.volumes.s2.lessons.length, 18);
+  assert.equal(meta.volumes.s2.candos.length, 78);
+  assert.equal(meta.totalCandos, 147);
+
+  const checkJp = (lbl, s) => {
+    const rest = String(s || "").replace(/([0-9０-９,]*[\u4e00-\u9faf々ヶ]+)\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bare = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bare, `${lbl}: kanji tanpa furigana -> ${bare ? [...new Set(bare)].join(", ") : ""}`);
+  };
+  const checkAudio = (lbl, s) => {
+    const raw = String(s || "");
+    assert.equal(/[\u4e00-\u9faf々ヶ[\]]/.test(raw), false, `${lbl}: audio wajib 100% kana murni -> ${raw}`);
+  };
+
+  for (const vKey of ["s1", "s2"]) {
+    const vmData = meta.volumes[vKey];
+    vmData.topics.forEach((t) => checkJp(`${vKey}.topic.${t.id}`, t.titleJp));
+    vmData.lessons.forEach((l) => checkJp(`${vKey}.lesson.${l.num}`, l.titleJp));
+    vmData.candos.forEach((c) => {
+      checkJp(`${vKey}.cando.${c.no}.act`, c.activityTitleJp);
+      checkJp(`${vKey}.cando.${c.no}.title`, c.titleJp);
+      checkAudio(`${vKey}.cando.${c.no}.audio`, c.audio);
+    });
+  }
+  pocket.emergencyPhrases.forEach((p, i) => {
+    checkJp(`pocket.em[${i}]`, p.jp);
+    checkAudio(`pocket.em[${i}].audio`, p.audio);
+  });
+  pocket.numbersAndCounters.forEach((g) => g.items.forEach((it, i) => {
+    checkJp(`pocket.${g.id}[${i}]`, it.jp);
+    checkAudio(`pocket.${g.id}[${i}].audio`, it.audio);
+  }));
+  pocket.signboardGlossary.forEach((sg, i) => {
+    checkJp(`pocket.sign[${i}]`, sg.jp);
+    checkJp(`pocket.sign[${i}].note`, sg.note);
+    checkAudio(`pocket.sign[${i}].audio`, sg.audio);
+  });
+  pocket.miniTasks.forEach((tk, i) => {
+    checkJp(`pocket.task[${i}]`, tk.modelJp);
+    checkAudio(`pocket.task[${i}].audio`, tk.audio);
+  });
+
+  // 4 mode baca + XSS safety + cleanSpeechText
+  assert.equal(T.renderJpByAid("日本[にほん]<b>", "furigana"), "<ruby>日本<rt>にほん</rt></ruby>&lt;b&gt;");
+  assert.equal(T.renderJpByAid("日本[にほん]<b>", "kanji_only"), "日本&lt;b&gt;");
+  assert.equal(T.renderJpByAid("日本[にほん]<b>", "kana_only"), "にほん&lt;b&gt;");
+  assert.equal(T.renderJpByAid("日本[にほん]", "romaji"), "<ruby>日本<rt>にほん</rt></ruby>");
+  assert.equal(A.cleanSpeechText("日本[にほん]へ 行[い]きます。"), "にほんへ いきます。");
+
+  const st = T.normalizeStore(null);
+  T.setCandoLevel(st.volumes.s1, "01", 3);
+  T.setCandoVerified(st.volumes.s1, "01", "5/5");
+  const comb = T.summarizeCombinedA2Stats(st, meta);
+  assert.equal(comb.totalCandos, 147);
+  assert.equal(comb.totalMandiri, 1);
+  assert.equal(comb.totalVerified, 1);
+});
+
+test("Irodori A2 Tiket 02 & 06: Shokyuu 1 (19 Can-do) & Shokyuu 2 (27 Can-do) Bab 1–6 (72 dialog, >=360 vocab, 230 soal uji [5/Can-do], 0 bare kanji, audio kana murni)", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const sb = { window: {} };
+  vm.createContext(sb);
+  for (const rel of [
+    "../web/irodori/data/irodori-meta.js",
+    "../web/irodori/irodori-tools.js",
+    "../web/irodori/data/s1-bab-01-06.js",
+    "../web/irodori/data/s1-vocab.js",
+    "../web/irodori/data/s1-cando-tests-01-06.js",
+    "../web/irodori/data/s2-bab-01-06.js",
+    "../web/irodori/data/s2-vocab.js",
+    "../web/irodori/data/s2-cando-tests-01-06.js"
+  ]) {
+    vm.runInContext(readRel(rel), sb, { filename: rel });
+  }
+
+  const meta = sb.window.MNN_IRODORI_A2_META;
+  const T = sb.window.MNN_IRODORI_TOOLS;
+  const lessonsAll = sb.window.MNN_IRODORI_A2_LESSONS;
+  const vocabAll = sb.window.MNN_IRODORI_A2_VOCAB;
+  const testsAll = sb.window.MNN_IRODORI_A2_CANDO_TESTS;
+  const s2Scripts = sb.window.MNN_IRODORI_A2_S2_SCRIPTS || [];
+
+  assert.deepEqual(
+    Array.from(s2Scripts),
+    [
+      "./data/s2-vocab.js",
+      "./data/s2-bab-01-06.js",
+      "./data/s2-cando-tests-01-06.js",
+      "./data/s2-bab-07-12.js",
+      "./data/s2-cando-tests-07-12.js",
+      "./data/s2-bab-13-18.js",
+      "./data/s2-cando-tests-13-18.js"
+    ],
+    "MNN_IRODORI_A2_S2_SCRIPTS wajib memuat seluruh 7 berkas Shokyuu 2"
+  );
+
+  const checkJp = (lbl, s) => {
+    const rest = String(s || "").replace(/([0-9０-９,]*[\u4e00-\u9faf々ヶ]+)\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bare = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bare, `${lbl}: kanji tanpa furigana -> ${bare ? [...new Set(bare)].join(", ") : ""}`);
+  };
+  const checkAudio = (lbl, s) => {
+    const raw = String(s || "");
+    assert.ok(raw.length > 0, `${lbl}: audio tidak boleh kosong`);
+    assert.equal(/[\u4e00-\u9faf々ヶ[\]]/.test(raw), false, `${lbl}: audio wajib 100% kana murni -> ${raw}`);
+  };
+
+  for (const [vol, expectedCandoCount] of [["s1", 19], ["s2", 27]]) {
+    let totalDialogs = 0;
+    let totalVocab = 0;
+    for (let bab = 1; bab <= 6; bab++) {
+      const ld = lessonsAll[vol][String(bab)];
+      assert.ok(ld, `${vol} Bab ${bab} wajib terisi`);
+      assert.equal(ld.dialogs.length, 6, `${vol} Bab ${bab} wajib punya tepat 6 dialog`);
+      totalDialogs += ld.dialogs.length;
+      ld.dialogs.forEach((d, di) => {
+        checkJp(`${vol}.b${bab}.d${di}.title`, d.title);
+        checkJp(`${vol}.b${bab}.d${di}.context`, d.context);
+        if (d.note) checkJp(`${vol}.b${bab}.d${di}.note`, d.note);
+        assert.ok(Array.isArray(d.lines) && d.lines.length >= 4, `${vol}.b${bab}.d${di} minimal 4 baris`);
+        d.lines.forEach((ln, li) => {
+          assert.ok(ln.speaker && ln.jp && ln.romaji && ln.id, `${vol}.b${bab}.d${di}.l${li} field wajib lengkap`);
+          assert.ok(ln.gender === "male" || ln.gender === "female", `${vol}.b${bab}.d${di}.l${li} gender wajib male/female`);
+          checkJp(`${vol}.b${bab}.d${di}.l${li}.jp`, ln.jp);
+          checkAudio(`${vol}.b${bab}.d${di}.l${li}.audio`, ln.audio);
+        });
+      });
+
+      assert.ok(Array.isArray(ld.cards) && ld.cards.length >= 3, `${vol} Bab ${bab} minimal 3 cards`);
+      ld.cards.forEach((c, ci) => {
+        checkJp(`${vol}.b${bab}.c${ci}.title`, c.title);
+        checkJp(`${vol}.b${bab}.c${ci}.jp`, c.jp);
+        if (c.audio) checkAudio(`${vol}.b${bab}.c${ci}.audio`, c.audio);
+      });
+
+      assert.ok(Array.isArray(ld.grammar) && ld.grammar.length >= 3, `${vol} Bab ${bab} minimal 3 grammar`);
+      ld.grammar.forEach((g, gi) => {
+        checkJp(`${vol}.b${bab}.g${gi}.title`, g.title);
+        if (g.pattern) checkJp(`${vol}.b${bab}.g${gi}.pattern`, g.pattern);
+        checkJp(`${vol}.b${bab}.g${gi}.explain`, g.explain);
+        assert.ok(Array.isArray(g.examples) && g.examples.length >= 2, `${vol}.b${bab}.g${gi} minimal 2 contoh`);
+        g.examples.forEach((ex, ei) => checkJp(`${vol}.b${bab}.g${gi}.ex${ei}.jp`, ex.jp));
+      });
+
+      assert.ok(Array.isArray(ld.tips) && ld.tips.length >= 2, `${vol} Bab ${bab} minimal 2 tips`);
+      ld.tips.forEach((tp, ti) => {
+        checkJp(`${vol}.b${bab}.t${ti}.title`, tp.title);
+        checkJp(`${vol}.b${bab}.t${ti}.body`, tp.body);
+      });
+
+      assert.ok(Array.isArray(ld.quiz) && ld.quiz.length >= 6, `${vol} Bab ${bab} minimal 6 soal quiz`);
+      ld.quiz.forEach((q, qi) => {
+        checkJp(`${vol}.b${bab}.q${qi}.prompt`, q.prompt);
+        if (q.audio) checkAudio(`${vol}.b${bab}.q${qi}.audio`, q.audio);
+        assert.equal(q.options.length, 4, `${vol}.b${bab}.q${qi} wajib 4 opsi`);
+        assert.ok(q.answer >= 0 && q.answer <= 3, `${vol}.b${bab}.q${qi} answer harus 0..3`);
+        q.options.forEach((o, oi) => checkJp(`${vol}.b${bab}.q${qi}.o${oi}`, o));
+        checkJp(`${vol}.b${bab}.q${qi}.explain`, q.explain);
+      });
+
+      const vGroups = vocabAll[vol][String(bab)];
+      assert.ok(Array.isArray(vGroups) && vGroups.length >= 1, `${vol} Vocab Bab ${bab} wajib terisi`);
+      let babVocabCount = 0;
+      vGroups.forEach((g, gi) => {
+        checkJp(`${vol}.v${bab}.g${gi}.group`, g.group);
+        (g.items || []).forEach((it, ii) => {
+          babVocabCount++;
+          assert.ok(it.jp && it.romaji && it.id && it.emoji, `${vol}.v${bab}.g${gi}[${ii}] field wajib lengkap`);
+          assert.ok(it.kind === "word" || it.kind === "statement", `${vol}.v${bab}.g${gi}[${ii}] kind wajib word/statement`);
+          checkJp(`${vol}.v${bab}.g${gi}[${ii}].jp`, it.jp);
+          checkAudio(`${vol}.v${bab}.g${gi}[${ii}].audio`, it.audio);
+        });
+      });
+      assert.ok(babVocabCount >= 30, `${vol} Vocab Bab ${bab} minimal 30 item (ditemukan ${babVocabCount})`);
+      totalVocab += babVocabCount;
+    }
+    assert.equal(totalDialogs, 36, `${vol} total dialog Bab 1–6 wajib 36`);
+    assert.ok(totalVocab >= 180, `${vol} total vocab Bab 1–6 minimal 180`);
+
+    const targetCandos = meta.volumes[vol].candos.filter((c) => c.lesson >= 1 && c.lesson <= 6);
+    assert.equal(targetCandos.length, expectedCandoCount);
+    const seenTestIds = new Set();
+    let totalTestItems = 0;
+    targetCandos.forEach((c) => {
+      const bank = testsAll[vol][c.no];
+      assert.ok(bank && Array.isArray(bank.items) && bank.items.length === 5, `${vol} Uji Can-do ${c.no} wajib tepat 5 soal`);
+      assert.equal(bank.lesson, c.lesson, `${vol} Uji Can-do ${c.no} nomor bab harus cocok`);
+      assert.ok(bank.items.filter((it) => it.type === "type-answer").length >= 2, `${vol} Uji Can-do ${c.no} wajib >= 2 type-answer`);
+      assert.ok(bank.items.filter((it) => it.type === "audio-choice").length >= 2, `${vol} Uji Can-do ${c.no} wajib >= 2 audio-choice`);
+      bank.items.forEach((it) => {
+        assert.ok(it.id && !seenTestIds.has(it.id), `${vol} Uji Can-do ${c.no} id duplikat/kosong: ${it.id}`);
+        seenTestIds.add(it.id);
+        totalTestItems++;
+        checkJp(`${vol}.ct${c.no}.${it.id}.inst`, it.instruction);
+        checkJp(`${vol}.ct${c.no}.${it.id}.scen`, it.scenario);
+        checkJp(`${vol}.ct${c.no}.${it.id}.prompt`, it.prompt);
+        checkJp(`${vol}.ct${c.no}.${it.id}.explain`, it.explain);
+        if (it.type === "type-answer") {
+          checkJp(`${vol}.ct${c.no}.${it.id}.answer`, it.answer);
+          const pureKana = T.stripToPureKana(it.answer);
+          const pureKanji = T.stripToKanjiText(it.answer);
+          assert.equal(T.isCandoTypeAnswerCorrect(it, pureKana), true, `${vol}.ct${c.no}.${it.id} wajib terima kana murni: ${pureKana}`);
+          assert.equal(T.isCandoTypeAnswerCorrect(it, pureKanji), true, `${vol}.ct${c.no}.${it.id} wajib terima kanji biasa: ${pureKanji}`);
+        } else {
+          checkAudio(`${vol}.ct${c.no}.${it.id}.audio`, it.audio);
+          assert.equal(it.options.length, 4, `${vol}.ct${c.no}.${it.id} wajib 4 opsi`);
+          assert.ok(it.answer >= 0 && it.answer <= 3, `${vol}.ct${c.no}.${it.id} answer harus 0..3`);
+          it.options.forEach((o, oi) => checkJp(`${vol}.ct${c.no}.${it.id}.o${oi}`, o));
+        }
+      });
+    });
+    assert.equal(totalTestItems, expectedCandoCount * 5, `${vol} total soal uji Bab 1–6 wajib ${expectedCandoCount * 5}`);
+  }
+});
+
+test("Irodori A2 Tiket 03 & 07: Shokyuu 1 (23 Can-do) & Shokyuu 2 (27 Can-do) Bab 7–12 (72 dialog, >=360 vocab, 250 soal uji [5/Can-do], 0 bare kanji, audio kana murni)", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const sb = { window: {} };
+  vm.createContext(sb);
+  for (const rel of [
+    "../web/irodori/data/irodori-meta.js",
+    "../web/irodori/irodori-tools.js",
+    "../web/irodori/data/s1-bab-07-12.js",
+    "../web/irodori/data/s1-vocab.js",
+    "../web/irodori/data/s1-cando-tests-07-12.js",
+    "../web/irodori/data/s2-bab-07-12.js",
+    "../web/irodori/data/s2-vocab.js",
+    "../web/irodori/data/s2-cando-tests-07-12.js"
+  ]) {
+    vm.runInContext(readRel(rel), sb, { filename: rel });
+  }
+
+  const meta = sb.window.MNN_IRODORI_A2_META;
+  const T = sb.window.MNN_IRODORI_TOOLS;
+  const lessonsAll = sb.window.MNN_IRODORI_A2_LESSONS;
+  const vocabAll = sb.window.MNN_IRODORI_A2_VOCAB;
+  const testsAll = sb.window.MNN_IRODORI_A2_CANDO_TESTS;
+
+  const checkJp = (lbl, s) => {
+    const rest = String(s || "").replace(/([0-9０-９,]*[\u4e00-\u9faf々ヶ]+)\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bare = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bare, `${lbl}: kanji tanpa furigana -> ${bare ? [...new Set(bare)].join(", ") : ""}`);
+  };
+  const checkAudio = (lbl, s) => {
+    const raw = String(s || "");
+    assert.ok(raw.length > 0, `${lbl}: audio tidak boleh kosong`);
+    assert.equal(/[\u4e00-\u9faf々ヶ[\]A-Za-z0-9]/.test(raw), false, `${lbl}: audio wajib 100% kana murni -> ${raw}`);
+  };
+
+  for (const [vol, expectedCandoCount] of [["s1", 23], ["s2", 27]]) {
+    let totalDialogs = 0;
+    let totalVocab = 0;
+    for (let bab = 7; bab <= 12; bab++) {
+      const ld = lessonsAll[vol][String(bab)];
+      assert.ok(ld, `${vol} Bab ${bab} wajib terisi`);
+      assert.equal(ld.dialogs.length, 6, `${vol} Bab ${bab} wajib punya tepat 6 dialog`);
+      totalDialogs += ld.dialogs.length;
+      ld.dialogs.forEach((d, di) => {
+        checkJp(`${vol}.b${bab}.d${di}.title`, d.title);
+        checkJp(`${vol}.b${bab}.d${di}.context`, d.context);
+        if (d.note) checkJp(`${vol}.b${bab}.d${di}.note`, d.note);
+        assert.ok(Array.isArray(d.lines) && d.lines.length >= 4, `${vol}.b${bab}.d${di} minimal 4 baris`);
+        d.lines.forEach((ln, li) => {
+          assert.ok(ln.speaker && ln.jp && ln.romaji && ln.id, `${vol}.b${bab}.d${di}.l${li} field wajib lengkap`);
+          assert.ok(ln.gender === "male" || ln.gender === "female", `${vol}.b${bab}.d${di}.l${li} gender wajib male/female`);
+          checkJp(`${vol}.b${bab}.d${di}.l${li}.jp`, ln.jp);
+          checkAudio(`${vol}.b${bab}.d${di}.l${li}.audio`, ln.audio);
+        });
+      });
+
+      assert.ok(Array.isArray(ld.cards) && ld.cards.length >= 3, `${vol} Bab ${bab} minimal 3 cards`);
+      ld.cards.forEach((c, ci) => {
+        checkJp(`${vol}.b${bab}.c${ci}.title`, c.title);
+        checkJp(`${vol}.b${bab}.c${ci}.jp`, c.jp);
+        if (c.audio) checkAudio(`${vol}.b${bab}.c${ci}.audio`, c.audio);
+      });
+
+      assert.ok(Array.isArray(ld.grammar) && ld.grammar.length >= 3, `${vol} Bab ${bab} minimal 3 grammar`);
+      ld.grammar.forEach((g, gi) => {
+        checkJp(`${vol}.b${bab}.g${gi}.title`, g.title);
+        if (g.pattern) checkJp(`${vol}.b${bab}.g${gi}.pattern`, g.pattern);
+        checkJp(`${vol}.b${bab}.g${gi}.explain`, g.explain);
+        assert.ok(Array.isArray(g.examples) && g.examples.length >= 2, `${vol}.b${bab}.g${gi} minimal 2 contoh`);
+        g.examples.forEach((ex, ei) => checkJp(`${vol}.b${bab}.g${gi}.ex${ei}.jp`, ex.jp));
+      });
+
+      assert.ok(Array.isArray(ld.tips) && ld.tips.length >= 2, `${vol} Bab ${bab} minimal 2 tips`);
+      ld.tips.forEach((tp, ti) => {
+        checkJp(`${vol}.b${bab}.t${ti}.title`, tp.title);
+        checkJp(`${vol}.b${bab}.t${ti}.body`, tp.body);
+      });
+
+      assert.ok(Array.isArray(ld.quiz) && ld.quiz.length >= 6, `${vol} Bab ${bab} minimal 6 soal quiz`);
+      ld.quiz.forEach((q, qi) => {
+        checkJp(`${vol}.b${bab}.q${qi}.prompt`, q.prompt);
+        if (q.audio) checkAudio(`${vol}.b${bab}.q${qi}.audio`, q.audio);
+        assert.equal(q.options.length, 4, `${vol}.b${bab}.q${qi} wajib 4 opsi`);
+        assert.ok(q.answer >= 0 && q.answer <= 3, `${vol}.b${bab}.q${qi} answer harus 0..3`);
+        q.options.forEach((o, oi) => checkJp(`${vol}.b${bab}.q${qi}.o${oi}`, o));
+        checkJp(`${vol}.b${bab}.q${qi}.explain`, q.explain);
+      });
+
+      const vGroups = vocabAll[vol][String(bab)];
+      assert.ok(Array.isArray(vGroups) && vGroups.length >= 1, `${vol} Vocab Bab ${bab} wajib terisi`);
+      let babVocabCount = 0;
+      vGroups.forEach((g, gi) => {
+        checkJp(`${vol}.v${bab}.g${gi}.group`, g.group);
+        (g.items || []).forEach((it, ii) => {
+          babVocabCount++;
+          assert.ok(it.jp && it.romaji && it.id && it.emoji, `${vol}.v${bab}.g${gi}[${ii}] field wajib lengkap`);
+          assert.ok(it.kind === "word" || it.kind === "statement", `${vol}.v${bab}.g${gi}[${ii}] kind wajib word/statement`);
+          checkJp(`${vol}.v${bab}.g${gi}[${ii}].jp`, it.jp);
+          checkAudio(`${vol}.v${bab}.g${gi}[${ii}].audio`, it.audio);
+        });
+      });
+      assert.ok(babVocabCount >= 30, `${vol} Vocab Bab ${bab} minimal 30 item (ditemukan ${babVocabCount})`);
+      totalVocab += babVocabCount;
+    }
+    assert.equal(totalDialogs, 36, `${vol} total dialog Bab 7–12 wajib 36`);
+    assert.ok(totalVocab >= 180, `${vol} total vocab Bab 7–12 minimal 180`);
+
+    const targetCandos = meta.volumes[vol].candos.filter((c) => c.lesson >= 7 && c.lesson <= 12);
+    assert.equal(targetCandos.length, expectedCandoCount);
+    const seenTestIds = new Set();
+    let totalTestItems = 0;
+    targetCandos.forEach((c) => {
+      const bank = testsAll[vol][c.no];
+      assert.ok(bank && Array.isArray(bank.items) && bank.items.length === 5, `${vol} Uji Can-do ${c.no} wajib tepat 5 soal`);
+      assert.equal(bank.lesson, c.lesson, `${vol} Uji Can-do ${c.no} nomor bab harus cocok`);
+      assert.ok(bank.items.filter((it) => it.type === "type-answer").length >= 2, `${vol} Uji Can-do ${c.no} wajib >= 2 type-answer`);
+      assert.ok(bank.items.filter((it) => it.type === "audio-choice").length >= 2, `${vol} Uji Can-do ${c.no} wajib >= 2 audio-choice`);
+      bank.items.forEach((it) => {
+        assert.ok(it.id && !seenTestIds.has(it.id), `${vol} Uji Can-do ${c.no} id duplikat/kosong: ${it.id}`);
+        seenTestIds.add(it.id);
+        totalTestItems++;
+        checkJp(`${vol}.ct${c.no}.${it.id}.inst`, it.instruction);
+        checkJp(`${vol}.ct${c.no}.${it.id}.scen`, it.scenario);
+        checkJp(`${vol}.ct${c.no}.${it.id}.prompt`, it.prompt);
+        checkJp(`${vol}.ct${c.no}.${it.id}.explain`, it.explain);
+        if (it.type === "type-answer") {
+          checkJp(`${vol}.ct${c.no}.${it.id}.answer`, it.answer);
+          const pureKana = T.stripToPureKana(it.answer);
+          const pureKanji = T.stripToKanjiText(it.answer);
+          assert.equal(T.isCandoTypeAnswerCorrect(it, pureKana), true, `${vol}.ct${c.no}.${it.id} wajib terima kana murni: ${pureKana}`);
+          assert.equal(T.isCandoTypeAnswerCorrect(it, pureKanji), true, `${vol}.ct${c.no}.${it.id} wajib terima kanji biasa: ${pureKanji}`);
+        } else {
+          checkAudio(`${vol}.ct${c.no}.${it.id}.audio`, it.audio);
+          assert.equal(it.options.length, 4, `${vol}.ct${c.no}.${it.id} wajib 4 opsi`);
+          assert.ok(it.answer >= 0 && it.answer <= 3, `${vol}.ct${c.no}.${it.id} answer harus 0..3`);
+          it.options.forEach((o, oi) => checkJp(`${vol}.ct${c.no}.${it.id}.o${oi}`, o));
+        }
+      });
+    });
+    assert.equal(totalTestItems, expectedCandoCount * 5, `${vol} total soal uji Bab 7–12 wajib ${expectedCandoCount * 5}`);
+  }
+});
+
+test("Irodori A2 Tiket 04 & 08: Full 36/36 Bab, 216 Dialog, 0 Duplikat Emoji Vocab, & 147/147 Can-do (735 soal uji [5/Can-do])", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const sb = { window: {} };
+  vm.createContext(sb);
+  for (const rel of [
+    "../web/irodori/data/irodori-meta.js",
+    "../web/irodori/irodori-tools.js",
+    "../web/irodori/data/s1-bab-01-06.js",
+    "../web/irodori/data/s1-bab-07-12.js",
+    "../web/irodori/data/s1-bab-13-18.js",
+    "../web/irodori/data/s1-vocab.js",
+    "../web/irodori/data/s1-cando-tests-01-06.js",
+    "../web/irodori/data/s1-cando-tests-07-12.js",
+    "../web/irodori/data/s1-cando-tests-13-18.js",
+    "../web/irodori/data/s2-bab-01-06.js",
+    "../web/irodori/data/s2-bab-07-12.js",
+    "../web/irodori/data/s2-bab-13-18.js",
+    "../web/irodori/data/s2-vocab.js",
+    "../web/irodori/data/s2-cando-tests-01-06.js",
+    "../web/irodori/data/s2-cando-tests-07-12.js",
+    "../web/irodori/data/s2-cando-tests-13-18.js"
+  ]) {
+    vm.runInContext(readRel(rel), sb, { filename: rel });
+  }
+
+  const meta = sb.window.MNN_IRODORI_A2_META;
+  const T = sb.window.MNN_IRODORI_TOOLS;
+  const lessonsAll = sb.window.MNN_IRODORI_A2_LESSONS;
+  const vocabAll = sb.window.MNN_IRODORI_A2_VOCAB;
+  const testsAll = sb.window.MNN_IRODORI_A2_CANDO_TESTS;
+
+  const checkJp = (lbl, s) => {
+    const rest = String(s || "").replace(/([0-9０-９,]*[\u4e00-\u9faf々ヶ]+)\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
+    const bare = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
+    assert.ok(!bare, `${lbl}: kanji tanpa furigana -> ${bare ? [...new Set(bare)].join(", ") : ""}`);
+  };
+  const checkAudio = (lbl, s) => {
+    const raw = String(s || "");
+    assert.ok(raw.length > 0, `${lbl}: audio tidak boleh kosong`);
+    assert.equal(/[\u4e00-\u9faf々ヶ[\]A-Za-z0-9]/.test(raw), false, `${lbl}: audio wajib 100% kana murni -> ${raw}`);
+  };
+
+  let grandDialogs = 0;
+  let grandVocab = 0;
+  let grandTests = 0;
+
+  for (const [vol, expectedCandos] of [["s1", 69], ["s2", 78]]) {
+    for (let bab = 1; bab <= 18; bab++) {
+      const ld = lessonsAll[vol][String(bab)];
+      assert.ok(ld, `${vol} Bab ${bab} wajib terisi`);
+      assert.equal(ld.dialogs.length, 6, `${vol} Bab ${bab} wajib tepat 6 dialog`);
+      grandDialogs += ld.dialogs.length;
+      if (bab >= 13) {
+        ld.dialogs.forEach((d, di) => {
+          checkJp(`${vol}.b${bab}.d${di}.title`, d.title);
+          checkJp(`${vol}.b${bab}.d${di}.context`, d.context);
+          if (d.note) checkJp(`${vol}.b${bab}.d${di}.note`, d.note);
+          assert.ok(Array.isArray(d.lines) && d.lines.length >= 4, `${vol}.b${bab}.d${di} minimal 4 baris`);
+          d.lines.forEach((ln, li) => {
+            assert.ok(ln.speaker && ln.jp && ln.romaji && ln.id, `${vol}.b${bab}.d${di}.l${li} field wajib lengkap`);
+            assert.ok(ln.gender === "male" || ln.gender === "female", `${vol}.b${bab}.d${di}.l${li} gender wajib male/female`);
+            checkJp(`${vol}.b${bab}.d${di}.l${li}.jp`, ln.jp);
+            checkAudio(`${vol}.b${bab}.d${di}.l${li}.audio`, ln.audio);
+          });
+        });
+        assert.ok(Array.isArray(ld.cards) && ld.cards.length >= 3, `${vol} Bab ${bab} minimal 3 cards`);
+        ld.cards.forEach((c, ci) => {
+          checkJp(`${vol}.b${bab}.c${ci}.title`, c.title);
+          checkJp(`${vol}.b${bab}.c${ci}.jp`, c.jp);
+          if (c.audio) checkAudio(`${vol}.b${bab}.c${ci}.audio`, c.audio);
+        });
+        assert.ok(Array.isArray(ld.grammar) && ld.grammar.length >= 3, `${vol} Bab ${bab} minimal 3 grammar`);
+        ld.grammar.forEach((g, gi) => {
+          checkJp(`${vol}.b${bab}.g${gi}.title`, g.title);
+          if (g.pattern) checkJp(`${vol}.b${bab}.g${gi}.pattern`, g.pattern);
+          checkJp(`${vol}.b${bab}.g${gi}.explain`, g.explain);
+          assert.ok(Array.isArray(g.examples) && g.examples.length >= 2, `${vol}.b${bab}.g${gi} minimal 2 contoh`);
+          g.examples.forEach((ex, ei) => checkJp(`${vol}.b${bab}.g${gi}.ex${ei}.jp`, ex.jp));
+        });
+        assert.ok(Array.isArray(ld.tips) && ld.tips.length >= 2, `${vol} Bab ${bab} minimal 2 tips`);
+        ld.tips.forEach((tp, ti) => {
+          checkJp(`${vol}.b${bab}.t${ti}.title`, tp.title);
+          checkJp(`${vol}.b${bab}.t${ti}.body`, tp.body);
+        });
+        assert.ok(Array.isArray(ld.quiz) && ld.quiz.length >= 6, `${vol} Bab ${bab} minimal 6 soal quiz`);
+        ld.quiz.forEach((q, qi) => {
+          checkJp(`${vol}.b${bab}.q${qi}.prompt`, q.prompt);
+          if (q.audio) checkAudio(`${vol}.b${bab}.q${qi}.audio`, q.audio);
+          assert.equal(q.options.length, 4, `${vol}.b${bab}.q${qi} wajib 4 opsi`);
+          assert.ok(q.answer >= 0 && q.answer <= 3, `${vol}.b${bab}.q${qi} answer harus 0..3`);
+          q.options.forEach((o, oi) => checkJp(`${vol}.b${bab}.q${qi}.o${oi}`, o));
+          checkJp(`${vol}.b${bab}.q${qi}.explain`, q.explain);
+        });
+      }
+
+      const vGroups = vocabAll[vol][String(bab)];
+      assert.ok(Array.isArray(vGroups) && vGroups.length >= 1, `${vol} Vocab Bab ${bab} wajib terisi`);
+      const seenEmoji = new Set();
+      let babVocabCount = 0;
+      vGroups.forEach((g, gi) => {
+        checkJp(`${vol}.v${bab}.g${gi}.group`, g.group);
+        (g.items || []).forEach((it, ii) => {
+          babVocabCount++;
+          assert.ok(it.jp && it.romaji && it.id && it.emoji, `${vol}.v${bab}.g${gi}[${ii}] field wajib lengkap`);
+          assert.equal(seenEmoji.has(it.emoji), false, `${vol} Vocab Bab ${bab} duplikat emoji: ${it.emoji}`);
+          seenEmoji.add(it.emoji);
+          assert.ok(it.kind === "word" || it.kind === "statement", `${vol}.v${bab}.g${gi}[${ii}] kind wajib word/statement`);
+          checkJp(`${vol}.v${bab}.g${gi}[${ii}].jp`, it.jp);
+          checkAudio(`${vol}.v${bab}.g${gi}[${ii}].audio`, it.audio);
+        });
+      });
+      assert.ok(babVocabCount >= 30, `${vol} Vocab Bab ${bab} minimal 30 item (ditemukan ${babVocabCount})`);
+      grandVocab += babVocabCount;
+    }
+
+    const candos = meta.volumes[vol].candos;
+    assert.equal(candos.length, expectedCandos);
+    const seenIds = new Set();
+    let volTests = 0;
+    candos.forEach((c) => {
+      const bank = testsAll[vol][c.no];
+      assert.ok(bank && Array.isArray(bank.items) && bank.items.length === 5, `${vol} Uji Can-do ${c.no} wajib tepat 5 soal`);
+      assert.equal(bank.lesson, c.lesson, `${vol} Uji Can-do ${c.no} nomor bab harus cocok`);
+      assert.ok(bank.items.filter((it) => it.type === "type-answer").length >= 2, `${vol} Uji Can-do ${c.no} wajib >= 2 type-answer`);
+      assert.ok(bank.items.filter((it) => it.type === "audio-choice").length >= 2, `${vol} Uji Can-do ${c.no} wajib >= 2 audio-choice`);
+      bank.items.forEach((it) => {
+        assert.ok(it.id && !seenIds.has(it.id), `${vol} Uji Can-do ${c.no} id duplikat/kosong: ${it.id}`);
+        seenIds.add(it.id);
+        volTests++;
+        if (c.lesson >= 13) {
+          checkJp(`${vol}.ct${c.no}.${it.id}.inst`, it.instruction);
+          checkJp(`${vol}.ct${c.no}.${it.id}.scen`, it.scenario);
+          checkJp(`${vol}.ct${c.no}.${it.id}.prompt`, it.prompt);
+          checkJp(`${vol}.ct${c.no}.${it.id}.explain`, it.explain);
+          if (it.type === "type-answer") {
+            checkJp(`${vol}.ct${c.no}.${it.id}.answer`, it.answer);
+            const pureKana = T.stripToPureKana(it.answer);
+            const pureKanji = T.stripToKanjiText(it.answer);
+            assert.equal(T.isCandoTypeAnswerCorrect(it, pureKana), true, `${vol}.ct${c.no}.${it.id} wajib terima kana murni: ${pureKana}`);
+            assert.equal(T.isCandoTypeAnswerCorrect(it, pureKanji), true, `${vol}.ct${c.no}.${it.id} wajib terima kanji biasa: ${pureKanji}`);
+          } else {
+            checkAudio(`${vol}.ct${c.no}.${it.id}.audio`, it.audio);
+            assert.equal(it.options.length, 4, `${vol}.ct${c.no}.${it.id} wajib 4 opsi`);
+            assert.ok(it.answer >= 0 && it.answer <= 3, `${vol}.ct${c.no}.${it.id} answer harus 0..3`);
+            it.options.forEach((o, oi) => checkJp(`${vol}.ct${c.no}.${it.id}.o${oi}`, o));
+          }
+        }
+      });
+    });
+    assert.equal(volTests, expectedCandos * 5);
+    grandTests += volTests;
+  }
+
+  assert.equal(grandDialogs, 216, "Total gabungan Irodori A2 wajib 216 dialog (36 bab × 6)");
+  assert.ok(grandVocab >= 1200, `Total gabungan Irodori A2 vocab minimal 1200 (ditemukan ${grandVocab})`);
+  assert.equal(grandTests, 735, "Total gabungan Uji Can-do A2 wajib 735 soal (147 × 5)");
+});
+
+test("Irodori A2 Tiket 05 & 09: Paritas N5 v74 (Kotoba Studio, Kuis Hub, Latihan Ketik/Blok, 26 Achievement reachable, & validate-irodori-a2)", async () => {
+  const fs = await import("node:fs");
+  const vm = await import("node:vm");
+  const { execFileSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+  const rootDir = fileURLToPath(new URL("..", import.meta.url));
+
+  // 1. Permanent validator passes in both --milestone=1 and full mode
+  const m1Out = execFileSync(process.execPath, ["tools/validate-irodori-a2.mjs", "--milestone=1"], { cwd: rootDir, encoding: "utf8" });
+  assert.match(m1Out, /OK: Irodori A2 Milestone 1/);
+  const fullOut = execFileSync(process.execPath, ["tools/validate-irodori-a2.mjs"], { cwd: rootDir, encoding: "utf8" });
+  assert.match(fullOut, /OK: Irodori A2 PENUH/);
+  assert.match(fullOut, /147 Can-do × 5 = 735 soal uji tanpa hint/);
+
+  // 2. Engine parity checks & zero isolation leak
+  const irodoriJs = readRel("../web/irodori/irodori.js");
+  assert.equal(irodoriJs.includes("mnn_n4_profiles_v1"), false, "irodori.js tidak boleh menyentuh mnn_n4_profiles_v1");
+  for (const needle of [
+    'parts[0] === "quiz-hub"',
+    'parts[0] === "drill"',
+    'data-ir-vview',
+    'data-ir-vfilter',
+    'btnIrFlashFlip',
+    'btnIrBlockPop',
+    'data-ir-block-pick',
+    'btnIrToggleHint',
+    'btnIrToggleExplain',
+    'ir-hint-box',
+    'ir-explain-box'
+  ]) {
+    assert.ok(irodoriJs.includes(needle), `irodori.js wajib memuat fitur paritas: ${needle}`);
+  }
+
+  // 3. All 26 achievements are reachable
+  const sb = { window: {} };
+  vm.createContext(sb);
+  vm.runInContext(readRel("../web/irodori/data/irodori-meta.js"), sb);
+  vm.runInContext(readRel("../web/irodori/irodori-tools.js"), sb);
+  const meta = sb.window.MNN_IRODORI_A2_META;
+  const T = sb.window.MNN_IRODORI_TOOLS;
+  const st = T.normalizeStore(null);
+  for (const vol of ["s1", "s2"]) {
+    meta.volumes[vol].candos.forEach((c) => {
+      T.setCandoLevel(st.volumes[vol], c.no, 3);
+      T.setCandoVerified(st.volumes[vol], c.no, "5/5");
+    });
+    for (let b = 1; b <= 18; b++) {
+      st.volumes[vol].quizScores[String(b)] = { bestPct: 100, correct: 6, total: 6 };
+    }
+  }
+  st.volumes.s1.candoLog = [
+    { no: "01", pass: false, score: "4/5", at: 1 },
+    { no: "01", pass: true, score: "5/5", at: 2 },
+    { no: "01", pass: true, score: "5/5", at: 3 }
+  ];
+  st.volumes.s1.hubBest = { "wave-1": { bestPct: 90, correct: 9, total: 10 } };
+  st.volumes.s1.drillBest = { "wave-1": { bestPct: 90, correct: 9, total: 10 } };
+  st.volumes.s1.vocabMastered = Array.from({ length: 100 }, (_, i) => `v-${i}`);
+
+  const achRes = T.evaluateCandoAchievements(st, meta);
+  assert.equal(achRes.list.length, 26);
+  const locked = achRes.list.filter((a) => !a.unlocked).map((a) => a.id);
+  assert.equal(locked.length, 0, `Semua 26 achievement harus bisa terbuka, masih terkunci: ${locked.join(", ")}`);
+
+  // 4. Regresi temuan code-review (STD-01, STD-02, SPEC-01, SPEC-02, PROD-01, PROD-02, PROD-03)
+  // SPEC-02: achievement tetap dievaluasi lintas s1+s2 walau activeVolume = "s2"
+  const crossVol = T.normalizeStore({ activeVolume: "s2" });
+  crossVol.volumes.s1.candoLog = [
+    { no: "01", pass: false, score: "4/5", at: 1 },
+    { no: "01", pass: true, score: "5/5", at: 2 },
+    { no: "01", pass: true, score: "5/5", at: 3 }
+  ];
+  crossVol.volumes.s1.hubBest = { "wave-1": { bestPct: 90, correct: 9, total: 10 } };
+  crossVol.volumes.s1.drillBest = { "wave-1": { bestPct: 90, correct: 9, total: 10 } };
+  const crossAch = T.evaluateCandoAchievements(crossVol, meta).list;
+  for (const id of ["comeback", "uji-ulang", "gabungan-pertama", "gabungan-lulus", "drill-pertama", "drill-lulus"]) {
+    assert.equal(crossAch.find((a) => a.id === id)?.unlocked, true, `SPEC-02: ${id} harus terbuka dari s1 saat activeVolume=s2`);
+  }
+
+  // STD-01 & PROD-03: cleanSpeechText mendukung QR[きゅーあーる] & playDialog berhenti saat error fatal
+  const spokenLines = [];
+  let dialogFinish = null;
+  const audioSb = {
+    window: {
+      speechSynthesis: {
+        getVoices: () => [{ name: "Google 日本語", lang: "ja-JP" }],
+        speak(u) {
+          spokenLines.push(u.text);
+          if (typeof u.onerror === "function") u.onerror({ error: "synthesis-failed" });
+        },
+        cancel() {},
+        resume() {}
+      },
+      SpeechSynthesisUtterance: function (t) { this.text = t; }
+    },
+    setTimeout,
+    clearTimeout
+  };
+  vm.createContext(audioSb);
+  vm.runInContext(readRel("../web/irodori/irodori-audio.js"), audioSb);
+  const A = audioSb.window.MNN_IRODORI_AUDIO;
+  assert.equal(A.cleanSpeechText("QR[きゅーあーる]コードで 注文[ちゅうもん]"), "きゅーあーるコードで ちゅうもん");
+  A.playDialog(
+    [
+      { speaker: "A", gender: "male", audio: "いちばん" },
+      { speaker: "B", gender: "female", audio: "にばん" }
+    ],
+    { onFinish: (res) => { dialogFinish = res; } }
+  );
+  await new Promise((r) => setTimeout(r, 80));
+  assert.equal(spokenLines.length, 1, "PROD-03: playDialog tidak boleh lanjut ke baris 2 saat synthesis-failed");
+  assert.equal(dialogFinish?.ok, false);
+  assert.equal(dialogFinish?.reason, "synthesis-failed");
+
+  // STD-02: sw.js mengecualikan /irodori/data/ dari isShellAsset
+  const swSrc = readRel("../web/sw.js");
+  assert.match(swSrc, /!url\.pathname\.includes\("\/irodori\/data\/"\)/);
+
+  // SPEC-01, PROD-01, PROD-02, PROD-03 pada irodori.js
+  for (const needle of [
+    "s2LoadPromise",
+    "s2LoadError",
+    "btnIrRetryS2",
+    'register("../sw.js")',
+    "voiceschanged",
+    "jp(dlg.title",
+    "jp(dlg.context",
+    "jp(card.title",
+    "jp(tip.title",
+    "jp(item.scenario",
+    "jp(item.prompt"
+  ]) {
+    assert.ok(irodoriJs.includes(needle), `irodori.js wajib memuat fix review: ${needle}`);
+  }
+
+  // Furigana Irodori A2 wajib besar, tegas tajam (tanpa text-shadow agar ゛/゜ jelas), dan berjarak lega
+  const irodoriCss = readRel("../web/irodori/irodori.css");
+  for (const needle of [
+    "ruby-position: over",
+    "font-weight: 700",
+    "font-size: 0.88em",
+    "margin: 0 0.16em",
+    "line-height: 2.75",
+    'body[data-reading-aid="kanji_only"] rt { display: none; }'
+  ]) {
+    assert.ok(irodoriCss.includes(needle), `irodori.css wajib memuat aturan furigana: ${needle}`);
+  }
+  assert.equal(irodoriCss.includes("text-shadow:"), false, "irodori.css tidak boleh memakai text-shadow yang mengaburkan ゛/゜");
+});

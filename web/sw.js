@@ -1,7 +1,7 @@
 /* Service Worker — Minna no Nihongo II (Bab 26–50, Edisi 2) + Mode Mobile PWA
  * Dual-shell routing (/ & /mobile/), precache JS & shell saja tanpa duplikasi file data JSON.
  */
-const CACHE_VERSION = "20261227-n4-v38";
+const CACHE_VERSION = "20261228-n4-v39";
 const CACHE_NAME = `mnn-n4-${CACHE_VERSION}`;
 
 /* Daftar berkas bank JS Bab 26–45 yang dibangun dari sumber bank soal N4. */
@@ -80,6 +80,13 @@ const PRECACHE_URLS = [
   `./manifest.webmanifest?v=${CACHE_VERSION}`,
   `./styles.css?v=${CACHE_VERSION}`,
   `./app.js?v=${CACHE_VERSION}`,
+  `./views/overview.js?v=${CACHE_VERSION}`,
+  `./views/chapter.js?v=${CACHE_VERSION}`,
+  `./views/final-exam.js?v=${CACHE_VERSION}`,
+  `./views/kotoba.js?v=${CACHE_VERSION}`,
+  `./views/kanji.js?v=${CACHE_VERSION}`,
+  `./views/refs-stats.js?v=${CACHE_VERSION}`,
+  `./views/modals.js?v=${CACHE_VERSION}`,
   `./core/boot-watchdog.js?v=${CACHE_VERSION}`,
   `./icons/icon.svg?v=${CACHE_VERSION}`,
   `./icons/icon-192.png?v=${CACHE_VERSION}`,
@@ -209,7 +216,16 @@ self.addEventListener("fetch", (event) => {
     url.pathname.includes("/mobile/ujian-akhir/") ||
     url.pathname.includes("/jft/") ||
     (url.pathname.includes("/irodori/") && !url.pathname.includes("/irodori/data/")) ||
-    url.pathname.includes("/core/");
+    url.pathname.includes("/core/") ||
+    url.pathname.includes("/views/");
+  const matchShellCache = (request, pathname) =>
+    caches.match(request).then((hit) => {
+      if (hit) return hit;
+      if (pathname.includes("/core/") || pathname.includes("/views/")) {
+        return caches.match(request, { ignoreSearch: true });
+      }
+      return hit;
+    });
   const isLocalDev =
     url.hostname === "localhost" ||
     url.hostname === "127.0.0.1" ||
@@ -261,7 +277,7 @@ self.addEventListener("fetch", (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(req))
+        .catch(() => matchShellCache(req, url.pathname))
     );
     return;
   }
@@ -277,7 +293,7 @@ self.addEventListener("fetch", (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(req))
+        .catch(() => matchShellCache(req, url.pathname))
     );
     return;
   }

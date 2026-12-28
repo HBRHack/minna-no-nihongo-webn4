@@ -53,8 +53,13 @@
     waveFilter: "all",
     vocabView: "grid", // "grid" | "table" | "flash"
     vocabFilter: "all", // "all" | "unmastered" | "word" | "statement"
+    vocabSearchQuery: "",
+    vocabSearchDir: "all",
     vocabFlashIdx: 0,
     vocabFlashFlipped: false,
+    globalSearchQuery: "",
+    globalSearchDir: "all",
+    globalSearchShowAll: false,
     quizSession: null,
     quizHub: null,
     drillSession: null,
@@ -357,8 +362,101 @@
       '<a class="ir-btn ir-btn-ghost" href="#/stats">📊 Statistik &amp; Achievement</a>' +
       '</div>' +
       '</section>' +
+      '<section class="ir-card ir-gkb-panel" aria-label="Global Search Kotoba Irodori A2">' +
+      '<div class="ir-row-between" style="flex-wrap:wrap;gap:8px;">' +
+      '<div><strong>🔍 Global Search Kotoba &amp; Ungkapan Irodori A2</strong>' +
+      '<div class="ir-gkb-sub">Cari cepat di seluruh <strong>Shokyuu 1' + (state.s2Loaded ? " &amp; Shokyuu 2" : "") + '</strong> dengan filter arah pencarian.</div></div>' +
+      '<div class="ir-toolbar-group" role="group" aria-label="Arah pencarian kotoba">' +
+      (!state.s2Loaded ? '<button type="button" class="ir-lvl-btn ir-btn-s2-load" id="btnIrLoadS2ForSearch">📗 + Muat &amp; Cari Shokyuu 2</button>' : '') +
+      [["all", "Semua"], ["jp-id", "JP → ID"], ["id-jp", "ID → JP"]].map(function (d) {
+        return '<button type="button" class="ir-lvl-btn ' + (state.globalSearchDir === d[0] ? "is-active" : "") + '" data-ir-gkdir="' + d[0] + '">' + d[1] + '</button>';
+      }).join("") +
+      '</div></div>' +
+      '<div class="ir-gkb-input-wrap">' +
+      '<input type="search" class="ir-gkb-input" id="irGlobalKotobaInput" value="' + esc(state.globalSearchQuery) + '" placeholder="🔍 Cari kanji, kana, romaji, atau arti Indonesia…" aria-label="Cari global kotoba Irodori A2">' +
+      '<button type="button" class="ir-gkb-clear" id="btnIrGlobalKotobaClear" title="Hapus pencarian" ' + (state.globalSearchQuery ? "" : "hidden") + '>×</button>' +
+      '</div>' +
+      '<div id="irGlobalKotobaResults">' + renderGlobalKotobaResultsHtml() + '</div>' +
+      '</section>' +
       (state.s2Loading ? '<div class="ir-card"><p>Memuat data Shokyuu 2...</p></div>' : renderS2LoadErrorBanner() + topicsHtml)
     );
+  }
+
+  function getAllIrodoriA2GlobalPool() {
+    var all = window.MNN_IRODORI_A2_VOCAB || {};
+    var vols = state.s2Loaded ? ["s1", "s2"] : (all.s2 && Object.keys(all.s2).length ? ["s1", "s2"] : ["s1"]);
+    var out = [];
+    vols.forEach(function (v) {
+      var vObj = all[v];
+      if (!vObj) return;
+      for (var bab = 1; bab <= 18; bab++) {
+        var groups = Array.isArray(vObj[bab]) ? vObj[bab] : [];
+        groups.forEach(function (g, gi) {
+          (g.items || []).forEach(function (it, ii) {
+            if (!it || !it.jp) return;
+            out.push({
+              uid: "ir-a2-" + v + "-" + bab + "-" + gi + "-" + ii,
+              vol: v,
+              babNum: bab,
+              jp: String(it.jp),
+              romaji: String(it.romaji || ""),
+              id: String(it.id || ""),
+              audio: String(it.audio || it.jp),
+              emoji: String(it.emoji || ""),
+              kindLabel: it.kind === "statement" ? "Ungkapan" : "Kata",
+              group: String(g.group || "")
+            });
+          });
+        });
+      }
+    });
+    return out;
+  }
+
+  function renderGlobalKotobaResultsHtml() {
+    var q = String(state.globalSearchQuery || "").trim();
+    if (!q || !T || typeof T.searchIrodoriKotoba !== "function") return "";
+    var dir = T.sanitizeSearchDir(state.globalSearchDir);
+    var res = T.searchIrodoriKotoba(getAllIrodoriA2GlobalPool(), q, {
+      dir: dir,
+      limit: state.globalSearchShowAll ? 0 : 20
+    });
+    if (!res.total) {
+      var dLbl = dir === "jp-id" ? "JP → ID" : (dir === "id-jp" ? "ID → JP" : "Semua");
+      return '<div class="ir-gkb-empty">Tidak ditemukan hasil untuk "<strong>' + esc(q) + '</strong>" (' + esc(dLbl) + ').' +
+        (!state.s2Loaded ? ' Coba tekan <strong>+ Muat &amp; Cari Shokyuu 2</strong> di atas.' : '') + '</div>';
+    }
+    var cards = res.results.map(function (it) {
+      var volLbl = it.vol === "s2" ? "A2-2" : "A2-1";
+      var babPad = String(it.babNum).padStart(2, "0");
+      return (
+        '<article class="ir-gkb-card">' +
+        '<div class="ir-row-between" style="gap:6px;flex-wrap:wrap;">' +
+        '<span class="ir-pill ir-pill-a2">🎨 ' + volLbl + ' · Bab ' + babPad + '</span>' +
+        '<span class="ir-pill">' + esc(it.kindLabel) + '</span>' +
+        '<button type="button" class="ir-btn ir-btn-ghost" data-ir-speak="' + esc(it.audio || it.jp) + '" aria-label="Dengar audio" style="margin-left:auto;">🔊</button>' +
+        '</div>' +
+        '<div class="jp ir-gkb-jp">' + (it.emoji ? esc(it.emoji) + ' ' : '') + jp(it.jp) + '</div>' +
+        (it.romaji ? '<div class="ir-romaji">' + esc(it.romaji) + '</div>' : '') +
+        '<div class="ir-gkb-id">' + esc(it.id) + '</div>' +
+        '<div class="ir-gkb-actions">' +
+        '<a class="ir-btn ir-btn-ghost" href="#/bab/' + it.vol + '/' + it.babNum + '/vocab">Buka Bab ' + it.babNum + ' →</a>' +
+        '<a class="ir-btn ir-btn-accent" href="#/bab/' + it.vol + '/' + it.babNum + '/vocab/flash">🃏 Flashcard</a>' +
+        '</div></article>'
+      );
+    }).join("");
+    var moreHtml = res.hasMore && !state.globalSearchShowAll
+      ? '<div style="text-align:center;margin-top:8px;"><button type="button" class="ir-btn ir-btn-ghost" id="btnIrGkShowAll">Tampilkan semua (' + res.total + ' hasil)</button></div>'
+      : "";
+    return '<div class="ir-gkb-meta">Ditemukan <strong>' + res.total + '</strong> hasil' + (state.s2Loaded ? " (Shokyuu 1 &amp; 2)" : " (Shokyuu 1)") + '</div>' +
+      '<div class="ir-gkb-grid">' + cards + '</div>' + moreHtml;
+  }
+
+  function updateGlobalKotobaResultsDom() {
+    var box = $("irGlobalKotobaResults");
+    if (box) box.innerHTML = renderGlobalKotobaResultsHtml();
+    var clr = $("btnIrGlobalKotobaClear");
+    if (clr) clr.hidden = !state.globalSearchQuery;
   }
 
   function renderLessonPlaceholder(lesson, tabLabel) {
@@ -482,6 +580,10 @@
         if (state.vocabFilter === "statement") return x.item.kind === "statement";
         return true;
       });
+      var vsQ = String(state.vocabSearchQuery || "").trim();
+      if (vsQ && T && typeof T.searchIrodoriKotoba === "function") {
+        filtered = T.searchIrodoriKotoba(filtered, vsQ, { dir: state.vocabSearchDir, limit: 0 }).results;
+      }
       var toolbarHtml =
         '<div class="ir-toolbar">' +
         '<div class="ir-toolbar-group" role="group" aria-label="Tampilan Kotoba">' +
@@ -495,7 +597,14 @@
         }).join("") +
         '<span class="ir-pill ir-pill-ok">' + masteredCount + '/' + flatAll.length + ' Hafal</span>' +
         '</div>' +
-        '</div>';
+        '</div>' +
+        '<div class="ir-gkb-studio-row">' +
+        '<input type="search" class="ir-gkb-input" id="irVocabStudioSearch" value="' + esc(state.vocabSearchQuery) + '" placeholder="🔍 Cari kosakata bab ini (JP / romaji / arti)…" aria-label="Cari kosakata bab">' +
+        '<div class="ir-toolbar-group" role="group" aria-label="Arah pencarian kosakata bab">' +
+        [["all", "Semua"], ["jp-id", "JP → ID"], ["id-jp", "ID → JP"]].map(function (d) {
+          return '<button type="button" class="ir-lvl-btn ' + (state.vocabSearchDir === d[0] ? "is-active" : "") + '" data-ir-vsdir="' + d[0] + '">' + d[1] + '</button>';
+        }).join("") +
+        '</div></div>';
 
       if (!filtered.length) {
         return toolbarHtml + '<div class="ir-placeholder">Tidak ada item yang cocok dengan filter ini. Pilih <strong>Semua</strong> untuk melihat seluruh kosakata bab.</div>';
@@ -1147,7 +1256,13 @@
       state.store.activeVolume = parts[1];
       saveStore();
       state.lessonNum = Math.max(1, Math.min(18, Number(parts[2]) || 1));
-      state.lessonTab = "cando";
+      var validTab = parts[3] && TAB_META.some(function (tm) { return tm.id === parts[3]; }) ? parts[3] : "cando";
+      state.lessonTab = validTab;
+      if (validTab === "vocab" && (parts[4] === "grid" || parts[4] === "table" || parts[4] === "flash")) {
+        state.vocabView = parts[4];
+        state.vocabFlashIdx = 0;
+        state.vocabFlashFlipped = false;
+      }
       state.view = "lesson";
       if (parts[1] === "s2") ensureVolumeLoaded("s2");
     } else if (parts[0] === "cando" && (parts[1] === "s1" || parts[1] === "s2") && parts[2]) {
@@ -1226,6 +1341,25 @@
     var rootEl = $("irodoriRoot");
     if (rootEl) {
       rootEl.addEventListener("input", function (e) {
+        if (e.target.id === "irGlobalKotobaInput") {
+          state.globalSearchQuery = e.target.value;
+          state.globalSearchShowAll = false;
+          updateGlobalKotobaResultsDom();
+          return;
+        }
+        if (e.target.id === "irVocabStudioSearch") {
+          state.vocabSearchQuery = e.target.value;
+          state.vocabFlashIdx = 0;
+          state.vocabFlashFlipped = false;
+          var pos = e.target.selectionStart;
+          renderCurrentView();
+          var nx = $("irVocabStudioSearch");
+          if (nx) {
+            nx.focus();
+            try { nx.setSelectionRange(pos, pos); } catch (err) {}
+          }
+          return;
+        }
         if (e.target.id === "irCandoInput" && state.candoTest) {
           state.candoTest.draft = e.target.value;
         }
@@ -1269,8 +1403,39 @@
           return;
         }
 
-        if (e.target.closest("#btnIrRetryS2")) {
+        if (e.target.closest("#btnIrRetryS2") || e.target.closest("#btnIrLoadS2ForSearch")) {
           ensureVolumeLoaded("s2");
+          return;
+        }
+        if (e.target.closest("#btnIrGlobalKotobaClear")) {
+          state.globalSearchQuery = "";
+          state.globalSearchShowAll = false;
+          var gInp = $("irGlobalKotobaInput");
+          if (gInp) { gInp.value = ""; gInp.focus(); }
+          updateGlobalKotobaResultsDom();
+          return;
+        }
+        var gkDirBtn = e.target.closest("[data-ir-gkdir]");
+        if (gkDirBtn) {
+          state.globalSearchDir = T.sanitizeSearchDir(gkDirBtn.getAttribute("data-ir-gkdir"));
+          state.globalSearchShowAll = false;
+          rootEl.querySelectorAll("[data-ir-gkdir]").forEach(function (b) {
+            b.classList.toggle("is-active", b.getAttribute("data-ir-gkdir") === state.globalSearchDir);
+          });
+          updateGlobalKotobaResultsDom();
+          return;
+        }
+        if (e.target.closest("#btnIrGkShowAll")) {
+          state.globalSearchShowAll = true;
+          updateGlobalKotobaResultsDom();
+          return;
+        }
+        var vsDirBtn = e.target.closest("[data-ir-vsdir]");
+        if (vsDirBtn) {
+          state.vocabSearchDir = T.sanitizeSearchDir(vsDirBtn.getAttribute("data-ir-vsdir"));
+          state.vocabFlashIdx = 0;
+          state.vocabFlashFlipped = false;
+          renderCurrentView();
           return;
         }
 

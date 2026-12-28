@@ -94,7 +94,7 @@ const KANA_ROMAJI_MAP = {
 
 const FULL_NUMBER_READING_RE = /^(?:いち|に|さん|よん|よ|ご|ろく|ろっ|なな|しち|はち|はっ|きゅう|く|じゅう|じゅっ|ついたち|ふつか|みっか|よっか|いつか|むいか|なのか|ようか|ここのか|とおか|はつか|ひとり|ふたり)/;
 
-function katakanaToHiragana(str) {
+export function katakanaToHiragana(str) {
   return String(str || "").replace(/[\u30a1-\u30f6]/g, (ch) =>
     String.fromCharCode(ch.charCodeAt(0) - 0x60)
   );

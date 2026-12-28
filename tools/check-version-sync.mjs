@@ -4,7 +4,7 @@
  * setiap aset precache sw.js ada di disk, serta sw.js bebas precache .json.
  */
 
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ASSET_VERSION } from "../web/core/config.js";
@@ -53,6 +53,53 @@ if (precacheBlock) {
   }
 }
 
+function listDiskDesktopModules() {
+  const out = [];
+  for (const subdir of ["core", "views"]) {
+    const absDir = join(webDir, subdir);
+    if (!existsSync(absDir)) continue;
+    const items = readdirSync(absDir, { withFileTypes: true })
+      .filter((e) => e.isFile() && e.name.endsWith(".js"))
+      .map((e) => `./${subdir}/${e.name}`)
+      .sort((a, b) => a.localeCompare(b));
+    out.push(...items);
+  }
+  return out;
+}
+
+function validateDesktopModulePrecache(swSource, desktopHtmlSource, diskModuleRels) {
+  const errs = [];
+  if (!/<script\s+type="module"\s+src="\.\/app\.js(?:\?[^"]*)?"\s*><\/script>/.test(desktopHtmlSource)) {
+    errs.push('web/index.html: ./app.js harus dimuat sebagai <script type="module">');
+  }
+  const blockMatch = swSource.match(/const\s+PRECACHE_URLS\s*=\s*\[([\s\S]*?)\];/);
+  if (!blockMatch) {
+    errs.push("web/sw.js: PRECACHE_URLS tidak ditemukan");
+    return errs;
+  }
+  const precachedModules = [
+    ...new Set(
+      [...blockMatch[1].matchAll(/["'`](\.\/(?:core|views)\/[^"'`?]+\.js)(?:\?[^"'`]*)?["'`]/g)].map((m) => m[1])
+    )
+  ];
+  const precachedSet = new Set(precachedModules);
+  const diskSet = new Set(diskModuleRels);
+  for (const rel of diskModuleRels) {
+    if (!precachedSet.has(rel)) {
+      errs.push(`web/sw.js: modul '${rel}' belum terdaftar di PRECACHE_URLS`);
+    }
+  }
+  for (const rel of precachedModules) {
+    if (!diskSet.has(rel)) {
+      errs.push(`web/sw.js: entri yatim '${rel}' tidak ditemukan di disk`);
+    }
+  }
+  return errs;
+}
+
+const diskDesktopModules = listDiskDesktopModules();
+problems.push(...validateDesktopModulePrecache(swText, desktopHtml, diskDesktopModules));
+
 const checkHtmlVersions = (label, html) => {
   const versions = [...html.matchAll(/\?v=([A-Za-z0-9._-]+)/g)].map((m) => m[1]);
   if (versions.length === 0) {
@@ -80,6 +127,27 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
+if (process.argv.includes("--self-test")) {
+  const simMissing = validateDesktopModulePrecache(swText, desktopHtml, [
+    ...diskDesktopModules,
+    "./views/__dummy-missing__.js"
+  ]);
+  if (!simMissing.some((p) => p.includes("__dummy-missing__.js"))) {
+    console.error("GAGAL self-test: guard tidak menangkap modul yang belum terdaftar di PRECACHE_URLS");
+    process.exit(1);
+  }
+  const simOrphan = validateDesktopModulePrecache(
+    swText.replace("const PRECACHE_URLS = [", 'const PRECACHE_URLS = [\n  "./views/__dummy-orphan__.js",'),
+    desktopHtml,
+    diskDesktopModules
+  );
+  if (!simOrphan.some((p) => p.includes("__dummy-orphan__.js"))) {
+    console.error("GAGAL self-test: guard tidak menangkap entri yatim di PRECACHE_URLS");
+    process.exit(1);
+  }
+  console.log("  ok  self-test: guard menolak modul core/views belum di-precache & entri yatim");
+}
+
 console.log(
-  `OK: versi sinkron (${ASSET_VERSION}) di config.js, sw.js (desktop ${desktopRefs} ref, mobile ${mobileRefs} ref, mobile-final ${mobileFinalRefs} ref, jft ${jftRefs} ref, irodori ${irodoriRefs} ref, 404 ${notFoundRefs} ref), bebas .json precache.`
+  `OK: versi sinkron (${ASSET_VERSION}) di config.js, sw.js (desktop ${desktopRefs} ref, mobile ${mobileRefs} ref, mobile-final ${mobileFinalRefs} ref, jft ${jftRefs} ref, irodori ${irodoriRefs} ref, 404 ${notFoundRefs} ref), ${diskDesktopModules.length} modul core/views ter-precache, bebas .json precache.`
 );

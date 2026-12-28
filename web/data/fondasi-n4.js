@@ -3,13 +3,14 @@
  * Seluruh kanji pada field teks memakai format furigana ketat 漢字[かな]; field audio bersih untuk TTS.
  */
 window.MNN_N4_FONDASI = {
-  title: "Fondasi Lanjutan JLPT N4 — 9 Pilar Kelas Kata Plain, Konjugasi, Keigo, Pengandaian & Konektor",
-  subtitle: "Rangkuman visual terstruktur Bab 26–50: panduan sambungan Bentuk Biasa/Plain (Kata Kerja · Kata Benda + の/な/だ · Kata Sifat-い · Kata Sifat-な · Kata Keterangan), 6 konjugasi inti + matriks 4 waktu, 尊敬語[そんけいご] vs 謙譲語[けんじょうご], memberi-menerima 3 level, 自動詞[じどうし] vs 他動詞[たどうし], 4 pengandaian, aspek/dugaan, & adverbia/penghubung.",
+  title: "Fondasi Lanjutan JLPT N4 — 13 Pilar Kelas Kata Plain, Partikel, Konjugasi, Keigo, Pengandaian, Konektor & Trik MCQ",
+  subtitle: "Rangkuman visual terstruktur Bab 26–50: panduan sambungan Bentuk Biasa/Plain (Kata Kerja · Kata Benda + の/な/だ · Kata Sifat-い · Kata Sifat-な · Kata Keterangan), partikel lanjutan, 6 konjugasi inti + matriks 4 waktu, 尊敬語[そんけいご] vs 謙譲語[けんじょうご], memberi-menerima 3 level, 自動詞[じどうし] vs 他動詞[たどうし], 4 pengandaian, tujuan/perubahan (ために・ように), nominalisasi/tanya sisipan/kutipan, aspek/dugaan, adverbia/penghubung, & 5 trik cepat MCQ N4.",
   categories: [
-    { id: "konjugasi", label: "⚙️ Konjugasi & Waktu", desc: "6 konjugasi inti N4 & matriks 4 waktu (positif, negatif, lampau, negatif lampau)." },
+    { id: "konjugasi", label: "⚙️ Konjugasi, Waktu & Partikel", desc: "6 konjugasi inti N4, matriks 4 waktu, kelas kata plain, & peta partikel lanjutan N4." },
     { id: "pasangan_keigo", label: "🤝 自動詞[じどうし]・他動詞[たどうし] & Keigo", desc: "Pasangan otomatis vs sengaja, Keigo 4 lapis, dan memberi-menerima 3 level sosial." },
-    { id: "pola_kembar", label: "⚖️ Pola Kembar & Pengandaian", desc: "Pembeda aspek waktu, 4 dugaan, dan 4 bentuk pengandaian (と・ば・たら・なら)." },
-    { id: "konektor_n4", label: "🔗 Adverbia & Penghubung", desc: "Penghubung alasan/tujuan/kontras (のに・ために・ので・し・ながら) dan adverbia wajib Bab 26–50." }
+    { id: "pola_kembar", label: "⚖️ Pola Kembar & Pengandaian", desc: "Pembeda aspek waktu, 4 dugaan, 4 bentuk pengandaian (と・ば・たら・なら), serta tujuan & perubahan (ために・ように)." },
+    { id: "konektor_n4", label: "🔗 Adverbia, Penghubung & Kutipan", desc: "Penghubung alasan/kontras (のに・ために・ので・し・ながら), nominalisasi (のは・のが・のを), tanya sisipan, & kutipan instruksi." },
+    { id: "trik_n4", label: "⚡ Trik Cepat MCQ N4", desc: "5 jurus eliminasi & kunci jebakan khas ujian JLPT N4 (Pasif/Kausatif, Dugaan, Keigo, Pengandaian, & Sambungan)." }
   ],
   cards: [
     {
@@ -1241,6 +1242,528 @@ window.MNN_N4_FONDASI = {
           answer: 1,
           feedbackRight: "Benar! Kata Sifat-な menjadi Kata Keterangan cara dengan menambahkan に → 丁寧[ていねい]に.",
           feedbackWrong: "Akhiran く hanya untuk Kata Sifat-い, sedangkan な dipakai untuk menjelaskan Kata Benda."
+        }
+      ]
+    },
+    {
+      id: "partikel_lanjutan_n4",
+      category: "konjugasi",
+      badge: "Pilar 10 · Partikel Lanjutan N4",
+      title: "Peta Partikel Lanjutan N4 (Sambungan 8 Partikel Kunci N5)",
+      summary: "Di N4, partikel dasar N5 (が・を・に・で・の) berganti peran saat masuk ke kalimat Potensial, Pasif, Kausatif, kepemilikan berdiri sendiri, & anak kalimat alasan.",
+      why: "Banyak siswa sudah hafal fungsi dasar partikel di Bab 1–25, tetapi langsung kebingungan saat melihat 日本語[にほんご]が 話[はな]せる (kenapa pakai が?) atau 先生[せんせい]に 褒[ほ]められた (kenapa pelaku pakai に?). Memahami pergeseran peran partikel mencegah salah pilih opsi di hampir semua soal tata bahasa N4.",
+      analogy: "Bayangkan partikel sebagai label peran aktor di panggung. Saat bentuk kalimat berubah dari 'saya melakukan' menjadi 'saya bisa', 'saya dipuji', atau 'saya menyuruh', label aktornya ikut bertukar posisi—bukan maknanya yang acak, melainkan sudut pandang kameranya yang bergeser.",
+      formula: "Potensial / 自動詞[じどうし] → が ｜ Pasif (pelaku) / Kausatif (target) → に ｜ Sebab bencana → で ｜ Kepemilikan & Nominalisasi → の",
+      formulaRomaji: "Potensial / Jidoushi -> ga | Pasif (pelaku) / Kausatif (target) -> ni | Sebab bencana -> de | Kepemilikan & Nominalisasi -> no",
+      formulaId: "Kunci partikel N4: cek jenis kata kerja (Potensial, Pasif, Kausatif, Otomatis, atau Sengaja) sebelum menentukan が, を, に, atau で.",
+      subFormulas: [
+        {
+          label: "Pergeseran が vs を (Potensial & Otomatis)",
+          jp: "[Objek] ＋ が ＋ [Kata Kerja Potensial / 自動詞[じどうし]] ｜ [Objek] ＋ を ＋ [他動詞[たどうし]]",
+          romaji: "[Objek] + ga + [Potensial / Jidoushi] | [Objek] + o + [Tadoushi]",
+          id: "Objek kemampuan dan kata kerja otomatis memakai が; kata kerja sengaja tetap memakai を."
+        },
+        {
+          label: "Tiga Peran Baru Partikel に di N4",
+          jp: "[Pelaku] ＋ に ＋ [Pasif] ｜ [Orang Disuruh] ＋ に ＋ [Objek] ＋ を ＋ [Kausatif] ｜ [Pemberi Jasa] ＋ に ＋ ～ていただく",
+          romaji: "[Pelaku] + ni + [Pasif] | [Orang Disuruh] + ni + [Objek] + o + [Kausatif] | [Pemberi Jasa] + ni + -te itadaku",
+          id: "に selalu menunjuk sumber/target aksi pada kalimat pasif, kausatif transitif, dan menerima jasa."
+        }
+      ],
+      points: [
+        {
+          label: "1. Partikel が (Potensial & 自動詞[じどうし]) vs を (他動詞[たどうし])",
+          jp: "日本語[にほんご]が 話[はな]せる ・ ドアが 開[あ]いている ｜ ドアを 開[あ]ける",
+          romaji: "Nihongo ga hanaseru · Doa ga aite iru | Doa o akeru",
+          id: "Pada bentuk Potensial (bisa berbicara) dan 自動詞[じどうし] (keadaan pintu terbuka), benda target ditandai が. Pada 他動詞[たどうし] (sengaja membuka pintu), objek tetap memakai を.",
+          note: "Dalam percakapan modern, を kadang terdengar pada bentuk Potensial, tetapi dalam ujian JLPT N4 pilihan baku utamanya adalah が.",
+          audio: "にほんごが はなせる。ドアが あいている。ドアを あける。"
+        },
+        {
+          label: "2. Partikel に: Pelaku Pasif, Target Kausatif, & Sumber Jasa",
+          jp: "先生[せんせい]に 褒[ほ]められた ・ 子[こ]どもに 野菜[やさい]を 食[た]べさせる ・ 部長[ぶちょう]に 教[おし]えていただいた",
+          romaji: "Sensei ni homerareta · Kodomo ni yasai o tabesaseru · Buchou ni oshiete itadaita",
+          id: "Pelaku pada kalimat Pasif, orang yang disuruh/diizinkan pada Kausatif transitif, dan atasan pemberi jasa semuanya ditandai に.",
+          note: "Untuk Kausatif intransitif (tidak punya objek を), orang yang disuruh memakai を: 子[こ]どもを 公園[こうえん]へ 行[い]かせる.",
+          audio: "せんせいに ほめられた。こどもに やさいを たべさせる。ぶちょうに おしえていただいた。"
+        },
+        {
+          label: "3. Partikel で: Sebab Kejadian/Bencana, Bahan & Batas Waktu",
+          jp: "台風[たいふう]で 電車[でんしゃ]が 止[と]まった ・ 木[き]で 作[つく]る ・ 3日[みっか]で 終[お]わる",
+          romaji: "Taifuu de densha ga tomatta · Ki de tsukuru · Mikka de owaru",
+          id: "Selain 'tempat aksi' dan 'alat', di N4 partikel で menandai penyebab alami/kecelakaan (tanpa keinginan pribadi), bahan baku dasar, dan durasi penyelesaian.",
+          note: "Jika kalimat belakang berupa perintah/ajakan/keinginan pribadi, jangan pakai で sebagai alasan—gunakan から atau ので.",
+          audio: "たいふうで でんしゃが とまった。きで つくる。みっかで おわる。"
+        },
+        {
+          label: "4. Partikel の: Kepemilikan (my / mine) & Nominalisasi",
+          jp: "私[わたし]の 傘[かさ] (my umbrella) ・ 私[わたし]のです (mine) ・ 泳[およ]ぐのは 楽[たの]しい (berenang itu menyenangkan)",
+          romaji: "Watashi no kasa · Watashi no desu · Oyogu no wa tanoshii",
+          id: "Di depan Kata Benda berarti 'milik saya' (my); berdiri sendiri di belakang berarti 'milik saya' (mine); di belakang Kata Kerja bentuk biasa mengubah aksi menjadi kata benda.",
+          note: "Saat mengganti kata benda yang sudah disebut, の juga berarti 'yang': 赤[あか]いのが 欲[ほ]しいです (mau yang merah).",
+          audio: "わたしのかさ。わたしのです。およぐのは たのしい。"
+        },
+        {
+          label: "5. Penghubung Klausa Kunci: ので vs のに vs ても vs ～か／～かどうか",
+          jp: "雨[あめ]なので 行[い]かない ・ 雨[あめ]なのに 出[で]かける ・ 雨[あめ]でも 行[い]く ・ 来[く]るかどうか 知[し]らない",
+          romaji: "Ame na node ikanai · Ame na noni dekakeru · Ame demo iku · Kuru ka dou ka shiranai",
+          id: "ので = sebab objektif sopan; のに = padahal/kecewa (berlawanan dengan harapan); ても/でも = meskipun; ～か／～かどうか = pertanyaan yang disisipkan ke dalam kalimat.",
+          note: "Ingat Kata Benda & Kata Sifat-な wajib memakai な sebelum ので dan のに (雨[あめ]なので, bukan 雨[あめ]ので).",
+          audio: "あめなので いかない。あめなのに でかける。あめでも いく。くるかどうか しらない。"
+        }
+      ],
+      examples: [
+        {
+          jp: "地震[じしん]で エレベーターが 止[と]まって、階段[かいだん]で 降[お]りました。",
+          romaji: "Jishin de erebeetaa ga tomatte, kaidan de orimashita.",
+          id: "Karena gempa bumi lift berhenti, jadi saya turun lewat tangga.",
+          audio: "じしんで エレベーターが とまって、かいだんで おりました。"
+        },
+        {
+          jp: "その かばんは 私[わたし]のですから、ここへ 置[お]いて ください。",
+          romaji: "Sono kaban wa watashi no desu kara, koko e oite kudasai.",
+          id: "Tas itu milik saya, jadi tolong taruh di sini.",
+          audio: "その かばんは わたしのですから、ここへ おいて ください。"
+        },
+        {
+          jp: "部長[ぶちょう]に 資料[しりょう]を もう 一度[いちど] 確認[かくにん]して いただきました。",
+          romaji: "Buchou ni shiryou o mou ichido kakunin shite itadakimashita.",
+          id: "Saya meminta bantuan kepala bagian untuk memeriksa dokumennya sekali lagi.",
+          audio: "ぶちょうに しりょうを もう いちど かくにんして いただきました。"
+        }
+      ],
+      nonExamples: [
+        {
+          rightJp: "日本語[にほんご]が 話[はな]せるように なりました。",
+          rightRomaji: "Nihongo ga hanaseru you ni narimashita.",
+          rightId: "Saya sudah menjadi bisa berbahasa Jepang.",
+          wrongJp: "日本語[にほんご]を 話[はな]すことが ができます。",
+          wrongRomaji: "Nihongo o hanasu koto ga ga dekimasu.",
+          why: "Pada kalimat kemampuan/potensial N4, objek baku menggunakan が tunggal (日本語[にほんご]が 話[はな]せる atau 話[はな]すことが できる), jangan menumpuk partikel."
+        },
+        {
+          rightJp: "渋滞[じゅうたい]で 会議[かいぎ]に 遅[おく]れました。",
+          rightRomaji: "Juutai de kaigi ni okuremashita.",
+          rightId: "Karena macet, saya terlambat ke rapat.",
+          wrongJp: "渋滞[じゅうたい]で 急[いそ]ぎましょう。",
+          wrongRomaji: "Juutai de isogimashou.",
+          why: "Partikel で sebagai sebab tidak boleh diikuti kalimat ajakan/perintah/niat (～ましょう / ～てください). Gunakan から atau ので."
+        }
+      ],
+      miniCheck: [
+        {
+          id: "mc_f10_1",
+          prompt: "Pilih partikel yang tepat untuk pelaku pada kalimat Pasif berikut ('Saya dipuji oleh guru'):",
+          promptJp: "私[わたし]は 先生[せんせい]（　　　） 褒[ほ]められました。",
+          promptRomaji: "Watashi wa sensei (      ) homeraremashita.",
+          options: [
+            { jp: "を", romaji: "o" },
+            { jp: "に", romaji: "ni" },
+            { jp: "で", romaji: "de" }
+          ],
+          answer: 1,
+          feedbackRight: "Tepat! Pelaku aksi pada kalimat Pasif (受身形[うけみけい]) ditandai partikel に.",
+          feedbackWrong: "Untuk kalimat Pasif, pihak yang melakukan aksi kepada subjek selalu memakai に (bukan を atau で)."
+        },
+        {
+          id: "mc_f10_2",
+          prompt: "Pilih partikel sebab yang tepat untuk menyatakan kejadian tak disengaja akibat angin topan:",
+          promptJp: "台風[たいふう]（　　　） 木[き]が 倒[たお]れました。",
+          promptRomaji: "Taifuu (      ) ki ga taoremashita.",
+          options: [
+            { jp: "で", romaji: "de" },
+            { jp: "を", romaji: "o" },
+            { jp: "のに", romaji: "noni" }
+          ],
+          answer: 0,
+          feedbackRight: "Benar! Bencana atau penyebab objektif sebuah kejadian otomatis memakai で.",
+          feedbackWrong: "Bukan objek aksi (を) dan bukan makna 'padahal' (のに). Sebab alami memakai で."
+        }
+      ]
+    },
+    {
+      id: "tujuan_perubahan_n4",
+      category: "pola_kembar",
+      badge: "Pilar 11 · Tujuan & Perubahan",
+      title: "Kit Merakit Kalimat: Tujuan, Perubahan & Kebiasaan (ために vs ように · ようになる vs ようにする · Bab 36 & 42)",
+      summary: "Empat pola kembar paling sering menjebak di JLPT N4: bedakan tujuan yang bisa dikendalikan (ために) vs harapan/kemampuan (ように), serta perubahan kondisi vs usaha kebiasaan.",
+      why: "Dalam bahasa Indonesia keduanya sama-sama diterjemahkan 'supaya / agar / untuk'. Namun di bahasa Jepang, salah memasangkan kata kerja Potensial atau Negatif dengan ために langsung dianggap salah secara tata bahasa.",
+      analogy: "Anggap ために seperti 'anak panah niat' yang diarahkan langsung ke target tindakanmu sendiri (bisa dikendalikan 100%). Anggap ように seperti 'pagar harapan' agar sesuatu yang tidak sepenuhnya kamu kendalikan (kemampuan, tidak lupa, tidak kena hujan, atau doa) terwujud.",
+      formula: "Aksi terkontrol / [Kata Benda] ＋ の → ために ｜ Potensial / Negatif / Keadaan → ように ｜ Berubah jadi → ようになる ｜ Membiasakan → ようにする",
+      formulaRomaji: "Aksi terkontrol / [Kata Benda] + no -> tame ni | Potensial / Negatif / Keadaan -> you ni | Berubah jadi -> you ni naru | Membiasakan -> you ni suru",
+      formulaId: "Pilih ために saat subjek sama dan aksi bisa dikontrol penuh; pilih ように untuk bentuk Potensial, Negatif (ない), atau 自動詞[じどうし] yang terjadi di luar kontrol penuh.",
+      subFormulas: [
+        {
+          label: "Tujuan (ために vs ように)",
+          jp: "[Kata Kerja Kamus Intensional] ＋ ために ｜ [Kata Kerja Potensial / ない / 自動詞[じどうし]] ＋ ように",
+          romaji: "[Kamus Intensional] + tame ni | [Potensial / nai / Jidoushi] + you ni",
+          id: "Juga pakai [Kata Benda] ＋ の ＋ ために (例[れい]: 健康[けんこう]の ために)."
+        },
+        {
+          label: "Perubahan vs Usaha Kebiasaan",
+          jp: "[Kata Kerja Kamus / Potensial / ない] ＋ ようになる (berubah jadi...) vs ようにする (berusaha membiasakan...)",
+          romaji: "[Kamus / Potensial / nai] + you ni naru vs you ni suru",
+          id: "なる = hasil perubahan yang sudah/mulai terjadi; する = usaha aktif rutin yang sedang dijalani."
+        }
+      ],
+      points: [
+        {
+          label: "1. ～ために (Tujuan Terkontrol & Untuk Kata Benda · Bab 42)",
+          jp: "車[くるま]を 買[か]うために 貯金[ちょきん]して います ・ 健康[けんこう]の ために 走[はし]ります",
+          romaji: "Kuruma o kau tame ni chokin shite imasu · Kenkou no tame ni hashirimasu",
+          id: "Dipakai dengan kata kerja yang sepenuhnya berada di bawah kendali subjek (beli, pergi, lulus) dan [Kata Benda] ＋ の ＋ ために.",
+          note: "Jika klausa depan dan belakang punya subjek sama dan berupa aksi disengaja, pakai ために (jangan pakai ように dengan kata kerja kamus sengaja).",
+          audio: "くるまを かうために ちょきんしています。けんこうの ために はしります。"
+        },
+        {
+          label: "2. ～ように (Tujuan Tidak Terkontrol / Potensial / Negatif · Bab 36)",
+          jp: "日本語[にほんご]が 話[はな]せるように 勉強[べんきょう]します ・ 忘[わす]れないように メモを します",
+          romaji: "Nihongo ga hanaseru you ni benkyou shimasu · Wasurenai you ni memo o shimasu",
+          id: "Wajib dipilih bila klausa depan berupa bentuk Potensial (話[はな]せる), bentuk Negatif (忘[わす]れない), atau 自動詞[じどうし] (聞[き]こえる・治[なお]る・届[とど]く).",
+          note: "Sangat sering keluar di JLPT N4: 遅[おく]れないように (bukan 遅[おく]れないために)!",
+          audio: "にほんごが はなせるように べんきょうします。わすれないように メモを します。"
+        },
+        {
+          label: "3. ～ようになる (Perubahan Kemampuan atau Kebiasaan Baru · Bab 36)",
+          jp: "漢字[かんじ]が 読[よ]めるように なりました ・ 納豆[なっとう]が 食[た]べられるように なりました",
+          romaji: "Kanji ga yomeru you ni narimashita · Nattou ga taberareru you ni narimashita",
+          id: "Menunjukkan perubahan dari 'tadinya tidak bisa/tidak biasa' menjadi 'sekarang bisa/terbiasa' setelah waktu berlalu.",
+          note: "Bentuk negatifnya ～ないようになる (menjadi tidak... lagi, contoh: あまり 飲[の]まないように なった).",
+          audio: "かんじが よめるように なりました。なっとうが たべられるように なりました。"
+        },
+        {
+          label: "4. ～ようにする (Usaha Aktif Membiasakan Diri · Bab 36)",
+          jp: "毎日[まいにち] 野菜[やさい]を 食[た]べるように して います ・ 夜[よる] 遅[おそ]く 食[た]べないように して います",
+          romaji: "Mainichi yasai o taberu you ni shite imasu · Yoru osoku tabenai you ni shite imasu",
+          id: "Menyatakan usaha sadar dan konsisten untuk membangun kebiasaan baik atau menghindari kebiasaan buruk.",
+          note: "Biasanya memakai して います untuk kebiasaan rutin yang masih terus dijaga sampai sekarang.",
+          audio: "まいにち やさいを たべるように しています。よる おそく たべないように しています。"
+        }
+      ],
+      examples: [
+        {
+          jp: "日本[にほん]へ 留学[りゅうがく]するために お金[かね]を ためて います。",
+          romaji: "Nihon e ryuugaku suru tame ni okane o tamete imasu.",
+          id: "Saya sedang menabung untuk belajar ke luar negeri di Jepang.",
+          audio: "にほんへ りゅうがくするために おかねを ためています。"
+        },
+        {
+          jp: "後[うし]ろの 席[せき]の 人[ひと]にも 聞[き]こえるように 大[おお]きい 声[こえ]で 話[はな]して ください。",
+          romaji: "Ushiro no seki no hito ni mo kikoeru you ni ookii koe de hanashite kudasai.",
+          id: "Tolong bicara dengan suara keras agar terdengar juga oleh orang di kursi belakang.",
+          audio: "うしろの せきの ひとにも きこえるように おおきい こえで はなしてください。"
+        },
+        {
+          jp: "最近[さいきん]、毎日[まいにち] 7時間[しちじかん]は 寝[ね]るように して います。",
+          romaji: "Saikin, mainichi shichijikan wa neru you ni shite imasu.",
+          id: "Akhir-akhir ini saya berusaha selalu tidur minimal 7 jam setiap hari.",
+          audio: "さいきん、まいにち しちじかんは ねるように しています。"
+        }
+      ],
+      nonExamples: [
+        {
+          rightJp: "約束[やくそく]を 忘[わす]れないように カレンダーに 書[か]きました。",
+          rightRomaji: "Yakusoku o wasurenai you ni karendaa ni kakimashita.",
+          rightId: "Saya menulis di kalender agar tidak melupakan janji.",
+          wrongJp: "約束[やくそく]を 忘[わす]れないために カレンダーに 書[か]きました。",
+          wrongRomaji: "Yakusoku o wasurenai tame ni karendaa ni kakimashita.",
+          why: "Bentuk negatif ない (tidak lupa) di luar kendali penuh — wajib pakai ように, bukan ために."
+        },
+        {
+          rightJp: "会社[かいしゃ]を 作[つく]るために 貯金[ちょきん]して います。",
+          rightRomaji: "Kaisha o tsukuru tame ni chokin shite imasu.",
+          rightId: "Saya menabung untuk mendirikan perusahaan.",
+          wrongJp: "会社[かいしゃ]を 作[つく]るように 貯金[ちょきん]して います。",
+          wrongRomaji: "Kaisha o tsukuru you ni chokin shite imasu.",
+          why: "Mendirikan perusahaan adalah aksi sengaja yang sama subjeknya dengan menabung — wajib pakai ために."
+        }
+      ],
+      miniCheck: [
+        {
+          id: "mc_f11_1",
+          prompt: "Kalimat: 'Saya menulis dengan pelan agar tidak salah.' Sambungan mana yang tepat?",
+          promptJp: "間違[まちが]えない（　　　） ゆっくり 書[か]きます。",
+          promptRomaji: "Machigaenai (      ) yukkuri kakimasu.",
+          options: [
+            { jp: "ために", romaji: "tame ni" },
+            { jp: "ように", romaji: "you ni" },
+            { jp: "ので", romaji: "node" }
+          ],
+          answer: 1,
+          feedbackRight: "Tepat! Setelah bentuk negatif ない (間違[まちが]えない), wajib memakai ように.",
+          feedbackWrong: "ために tidak dipakai untuk bentuk negatif ない pada kalimat tujuan. Pilihan yang benar adalah ように."
+        },
+        {
+          id: "mc_f11_2",
+          prompt: "Kalimat: 'Berkat latihan, saya sekarang sudah menjadi bisa naik sepeda.' Pilih akhiran yang benar:",
+          promptJp: "自転車[じてんしゃ]に 乗[の]れる（　　　）。",
+          promptRomaji: "Jitensha ni noreru (      ).",
+          options: [
+            { jp: "ように なりました", romaji: "you ni narimashita" },
+            { jp: "ように しました", romaji: "you ni shimashita" },
+            { jp: "ために なりました", romaji: "tame ni narimashita" }
+          ],
+          answer: 0,
+          feedbackRight: "Benar! Perubahan kemampuan dari tidak bisa menjadi bisa memakai ように なりました.",
+          feedbackWrong: "ように します dipakai untuk usaha membiasakan diri, bukan hasil perubahan kemampuan. Gunakan ように なりました."
+        }
+      ]
+    },
+    {
+      id: "nominalisasi_kutipan_n4",
+      category: "konektor_n4",
+      badge: "Pilar 12 · Nominalisasi & Kutipan",
+      title: "Kit Merakit Kalimat: Nominalisasi (のは・のが・のを), Tanya Sisipan (～か・～かどうか) & Kutipan Instruksi (Bab 33, 38, 40, 45)",
+      summary: "Tiga alat baca wajib untuk memahami Dokkai & pengumuman kerja Jepang: membendakan kata kerja (の), menyelipkan pertanyaan (～か / ～かどうか), dan mengutip rambu/instruksi.",
+      why: "Kalimat N4 dan soal Dokkai tidak lagi pendek satu klausa. Kamu akan terus bertemu kalimat panjang yang memuat satu aksi sebagai subjek ('memasak itu...'), pertanyaan di tengah kalimat ('saya tidak tahu apakah...'), atau laporan rambu ('tertulis dilarang masuk').",
+      analogy: "Anggap の seperti 'kotak pembungkus' yang mengubah kalimat kerja menjadi 1 Kata Benda utuh. Setelah dibungkus kotak の, tinggal tempel partikel sesuai fungsinya di kalimat besar: は (topik), が (suka/mahir), atau を (lupa/menunggu).",
+      formula: "[Kata Kerja Bentuk Biasa] ＋ (のは / のが / を) ｜ [Kata Tanya] ＋ か / [Biasa] ＋ かどうか ｜ [Pesan] ＋ と 書[か]いてあります",
+      formulaRomaji: "[Kata Kerja Bentuk Biasa] + (no wa / no ga / no o) | [Kata Tanya] + ka / [Biasa] + ka dou ka | [Pesan] + to kaite arimasu",
+      formulaId: "Kunci Dokkai: pecah kalimat panjang dengan mencari bungkus の, ～か／～かどうか, dan tanda kutip と.",
+      subFormulas: [
+        {
+          label: "Bungkus Nominalisasi の (Bab 38)",
+          jp: "のは (menilai sifat) · のが (好[す]き/嫌[きら]い/上手[じょうず]/下手[へた]/早[はや]い/遅[おそ]い) · のを (忘[わす]れる/知[し]っている/待[ま]つ)",
+          romaji: "no wa (sifat) · no ga (suka/mahir/cepat) · no o (lupa/tahu/tunggu)",
+          id: "Pastikan bagian depan の selalu memakai Bentuk Biasa (Plain)."
+        },
+        {
+          label: "Tanya Sisipan (Bab 40)",
+          jp: "[Kata Tanya] ＋ [Bentuk Biasa] ＋ か ｜ [Bentuk Biasa tanpa だ] ＋ かどうか",
+          romaji: "[Kata Tanya] + [Plain] + ka | [Plain tanpa da] + ka dou ka",
+          id: "Untuk Kata Benda / Kata Sifat-な, BUANG だ sebelum か dan かどうか."
+        }
+      ],
+      points: [
+        {
+          label: "1. Nominalisasi のは・のが・のを (Bab 38)",
+          jp: "漢字[かんじ]を 書[か]くのは 難[むずか]しい ・ 料理[りょうり]を 作[つく]るのが 好[す]き ・ 電気[でんき]を 消[け]すのを 忘[わす]れた",
+          romaji: "Kanji o kaku no wa muzukashii · Ryouri o tsukuru no ga suki · Denki o kesu no o wasureta",
+          id: "のは saat aksi jadi topik untuk dinilai sifatnya; のが sebelum kata suka/mahir/cepat; のを sebelum lupa/ingat/menunggu/membantu.",
+          note: "Ingat: setelah の tetap memakai partikel normal (が untuk 好[す]き, を untuk 忘[わす]れる). Untuk pola 'bisa'/'pernah' tetap pakai こと (ことが できる).",
+          audio: "かんじを かくのは むずかしい。りょうりを つくるのが すき。でんきを けすのを わすれた。"
+        },
+        {
+          label: "2. Tanya Sisipan dengan Kata Tanya (～か · Bab 40)",
+          jp: "会議[かいぎ]が 何時[なんじ]に 終[お]わるか 分[わ]かりません ・ 誰[だれ]の 傘[かさ]か 知[し]って いますか",
+          romaji: "Kaigi ga nanji ni owaru ka wakarimasen · Dare no kasa ka shitte imasu ka",
+          id: "Menyelipkan pertanyaan 5W+1H (kapan, siapa, di mana, berapa) sebagai bagian objek dari kalimat utama.",
+          note: "Jebakan wajib: Kata Benda & Kata Sifat-な TIDAK memakai だ sebelum か (誰[だれ]の 傘[かさ]か, bukan 傘[かさ]だか).",
+          audio: "かいぎが なんじに おわるか わかりません。だれの かさか しっていますか。"
+        },
+        {
+          label: "3. Tanya Sisipan Ya/Tidak (～かどうか · Bab 40)",
+          jp: "明日[あした] 晴[は]れるかどうか まだ 分[わ]かりません ・ 安[やす]いかどうか 調[しら]べます",
+          romaji: "Ashita hareru ka dou ka mada wakarimasen · Yasui ka dou ka shirabemasu",
+          id: "Dipakai untuk pertanyaan 'apakah ... atau tidak' (tanpa kata tanya 5W+1H).",
+          note: "Sama seperti ～か: untuk Kata Benda/Kata Sifat-な, buang だ (安全[あんぜん]かどうか, bukan 安全[あんぜん]だかどうか).",
+          audio: "あした はれるかどうか まだ わかりません。やすいかどうか しらべます。"
+        },
+        {
+          label: "4. Kutipan Rambu, Bacaan & Instruksi (～と 書[か]いてあります · ～ように 言[い]う · Bab 33)",
+          jp: "ここに 「立入禁止[たちいりきんし]」と 書[か]いてあります ・ 部長[ぶちょう]に すぐ 来[く]るように 伝[つた]えてください",
+          romaji: "Koko ni 'Tachiiri kinshi' to kaite arimasu · Buchou ni sugu kuru you ni tsutaete kudasai",
+          id: "～と 書[か]いてあります mengutip tulisan/rambu apa adanya; ～ように 言[い]う／伝[つた]える menyampaikan pesan perintah/permintaan secara tidak langsung.",
+          note: "Untuk larangan tidak langsung pakai ～ないように 言[い]う (contoh: 忘[わす]れないように 伝[つた]えてください).",
+          audio: "ここに たちいりきんしと かいてあります。ぶちょうに すぐ くるように つたえてください。"
+        }
+      ],
+      examples: [
+        {
+          jp: "日本[にほん]の 電車[でんしゃ]に 乗[の]るのは 最初[さいしょ] 少[すこ]し 難[むずか]しかったです。",
+          romaji: "Nihon no densha ni noru no wa saisho sukoshi muzukashikatta desu.",
+          id: "Awalnya naik kereta di Jepang terasa sedikit sulit.",
+          audio: "にほんの でんしゃに のるのは さいしょ すこし むずかしかったです。"
+        },
+        {
+          jp: "この 機械[きかい]が 正常[せいじょう]かどうか 確認[かくにん]して ください。",
+          romaji: "Kono kikai ga seijou ka dou ka kakunin shite kudasai.",
+          id: "Tolong periksa apakah mesin ini normal atau tidak.",
+          audio: "この きかいが せいじょうかどうか かくにんしてください。"
+        },
+        {
+          jp: "医者[いしゃ]に 毎日[まいにち] 薬[くすり]を 飲[の]むように 言[い]われました。",
+          romaji: "Isha ni mainichi kusuri o nomu you ni iwaremashita.",
+          id: "Saya diminta oleh dokter untuk minum obat setiap hari.",
+          audio: "いしゃに まいにち くすりを のむように いわれました。"
+        }
+      ],
+      nonExamples: [
+        {
+          rightJp: "鍵[かぎ]を 閉[し]めるのを 忘[わす]れました。",
+          rightRomaji: "Kagi o shimeru no o wasuremashita.",
+          rightId: "Saya lupa mengunci pintu.",
+          wrongJp: "鍵[かぎ]を 閉[し]めるを 忘[わす]れました。",
+          wrongRomaji: "Kagi o shimeru o wasuremashita.",
+          why: "Kata kerja tidak boleh langsung diikuti を; wajib dibungkus の lebih dulu (閉[し]めるのを)."
+        },
+        {
+          rightJp: "あそこが 静[しず]かかどうか 見[み]に 行[い]きましょう。",
+          rightRomaji: "Asoko ga shizuka ka dou ka mi ni ikimashou.",
+          rightId: "Ayo pergi melihat apakah tempat itu tenang atau tidak.",
+          wrongJp: "あそこが 静[しず]かだかどうか 見[み]に 行[い]きましょう。",
+          wrongRomaji: "Asoko ga shizuka da ka dou ka mi ni ikimashou.",
+          why: "Kata Sifat-な dan Kata Benda wajib membuang だ sebelum か dan かどうか."
+        }
+      ],
+      miniCheck: [
+        {
+          id: "mc_f12_1",
+          prompt: "Pilih partikel yang tepat untuk melengkapi kalimat 'Saya suka mendengarkan musik':",
+          promptJp: "私[わたし]は 音楽[おんがく]を 聞[き]く（　　　） 好[す]きです。",
+          promptRomaji: "Watashi wa ongaku o kiku (      ) suki desu.",
+          options: [
+            { jp: "のは", romaji: "no wa" },
+            { jp: "のが", romaji: "no ga" },
+            { jp: "のを", romaji: "no o" }
+          ],
+          answer: 1,
+          feedbackRight: "Tepat! Sebelum kata sifat 好[す]き・嫌[きら]い・上手[じょうず]・下手[へた], bungkus nominalisasi memakai のが.",
+          feedbackWrong: "Untuk 好[す]き pakailah のが (bukan のは atau のを)."
+        },
+        {
+          id: "mc_f12_2",
+          prompt: "Kalimat: 'Saya tidak tahu apakah dia datang besok atau tidak.' Bentuk mana yang benar?",
+          promptJp: "明日[あした] 彼[かれ]が （　　　） 知[し]りません。",
+          promptRomaji: "Ashita kare ga (      ) shirimasen.",
+          options: [
+            { jp: "来[く]るかどうか", romaji: "kuru ka dou ka" },
+            { jp: "来[く]るだかどうか", romaji: "kuru da ka dou ka" },
+            { jp: "来[く]ますかどうか", romaji: "kumasu ka dou ka" }
+          ],
+          answer: 0,
+          feedbackRight: "Benar! Tanya sisipan ya/tidak memakai [Bentuk Biasa] ＋ かどうか → 来[く]るかどうか.",
+          feedbackWrong: "Bentuk sopan ます dan だ tidak dipakai sebelum かどうか. Gunakan Bentuk Biasa 来[く]る."
+        }
+      ]
+    },
+    {
+      id: "trik_cepat_mcq_n4",
+      category: "trik_n4",
+      badge: "Pilar 13 · 5 Jurus Eliminasi N4",
+      title: "5 Trik Cepat MCQ & Jurus Anti-Jebakan Ujian JLPT N4",
+      summary: "Strategi eliminasi cepat saat mengerjakan soal pilihan ganda (Bunpou & Dokkai) JLPT N4 — langsung kunci petunjuk di partikel, sumber bukti, arah sosial, dan ekor kalimat.",
+      why: "Di ujian JLPT N4, waktu per soal sangat singkat dan keempat opsi hampir selalu terlihat mirip (misalnya sama-sama bentuk Pasif/Kausatif atau sama-sama artinya 'kelihatannya'). Membaca membabi buta dari depan menghabiskan waktu; memindai 5 sinyal kunci membuatmu bisa membuang 2 opsi salah dalam 3 detik.",
+      analogy: "Seperti mekanik berpengalaman yang tidak membongkar seluruh mesin untuk mencari kerusakan—ia cukup mendengar bunyi tertentu, mengecek indikator warna, dan memeriksa kabel utama. Lima jurus ini adalah alat diagnosa cepatmu di ruang ujian.",
+      formula: "1. Cek に/が/を ｜ 2. Cek Sumber Bukti ｜ 3. Cek Arah Sosial ｜ 4. Cek Ekor Pengandaian ｜ 5. Cek Sambungan Plain",
+      formulaRomaji: "1. Cek ni/ga/o | 2. Cek Sumber Bukti | 3. Cek Arah Sosial | 4. Cek Ekor Pengandaian | 5. Cek Sambungan Plain",
+      formulaId: "Saat ragu di soal N4, jalankan 5 pemeriksaan ini secara berurutan untuk mengeliminasi pengecoh paling cepat.",
+      subFormulas: [
+        {
+          label: "Checklist 3 Detik Sebelum Klik Jawaban",
+          jp: "① Partikel (に/が/を) → ② Ekor Kalimat → ③ Kelas Kata (Kata Kerja / Kata Sifat / Kata Benda)",
+          romaji: "1. Partikel (ni/ga/o) -> 2. Ekor Kalimat -> 3. Kelas Kata",
+          id: "Tiga dari empat opsi pengecoh biasanya langsung gugur hanya dari salah satu titik ini."
+        }
+      ],
+      points: [
+        {
+          label: "Jurus 1 — Pindai Partikel に / が / を (Pasif · Kausatif · Kausatif-Pasif · Potensial)",
+          jp: "部長[ぶちょう]に [?] → Pasif / Kausatif-Pasif / いただく ｜ 日本語[にほんご]が [?] → Potensial / 自動詞[じどうし]",
+          romaji: "Buchou ni [?] -> Pasif / Kausatif-Pasif / itadaku | Nihongo ga [?] -> Potensial / Jidoushi",
+          id: "Kalau di depan kata kerja ada [Orang] ＋ に dan konteksnya 'kena aksi / disuruh / diberi jasa', coret opsi aktif biasa. Kalau di depannya ada [Objek] ＋ が tanpa pelaku lain, utamakan Potensial atau 自動詞[じどうし].",
+          note: "Bandingkan kata kerja ujung: ～られる (Pasif/Potensial), ～させる (Kausatif), ～させられる／～される (Kausatif-Pasif 'terpaksa').",
+          audio: "ぶちょうに ほめられた。ぶちょうに いかされた。にほんごが はなせる。"
+        },
+        {
+          label: "Jurus 2 — Cek Sumber Bukti untuk 4 Dugaan (そうだ · ようだ · らしい · はずだ)",
+          jp: "Lihat langsung → ～そうだ (Akar) ｜ Kabar berita → ～そうだ (Plain) ｜ Panca indra/analogi → ～ようだ ｜ Info luar/rumor → ～らしい ｜ Logika pasti → はずだ",
+          romaji: "Visual -> sou da (stem) | Berita -> sou da (plain) | Indra -> you da | Rumor -> rashii | Logika -> hazu da",
+          id: "Cari kata kunci di kalimat soal! Ada 天気予報[てんきよほう]によると / 聞[き]いた → ～そうだ (kabar) atau ～らしい. Ada においがする / 音[おと]がする → ～ようだ. Ada jadwal/bukti kuat → はずだ.",
+          note: "Pengecoh klasik: いい → よさそう (bukan いそう), な-sifat visual membuang な (簡単[かんたん]そう).",
+          audio: "あめが ふりそうです。あめが ふるそうです。あめが ふるようです。あめが ふるらしいです。"
+        },
+        {
+          label: "Jurus 3 — Cek Siapa yang Bergerak untuk Keigo & Memberi-Menerima",
+          jp: "Atasan beraksi → 尊敬語[そんけいご] (お〜になる / いらっしゃる) ｜ Saya beraksi → 謙譲語[けんじょうご] (お〜する / 伺[うかが]う) ｜ Saya terima → いただく / くださる",
+          romaji: "Atasan -> Sonkeigo | Saya -> Kenjougo | Saya terima -> itadaku / kudasaru",
+          id: "Jangan hanya menerjemahkan arti kamus! Tentukan dulu SIAPA subjek kalimatnya. Kalau subjeknya 'saya/kami', otomatis coret semua opsi 尊敬語[そんけいご]!",
+          note: "Kunci cepat: さしあげる (saya beri), くださる (beliau beri ke saya), いただく (saya menerima dari beliau).",
+          audio: "いらっしゃいます。うかがいます。さしあげます。くださいます。いただきます。"
+        },
+        {
+          label: "Jurus 4 — Cek Pantangan Ekor Kalimat pada 4 Pengandaian (と · ば · たら · なら)",
+          jp: "Ada ～てください / ～ましょう / ～たい di belakang? → Coret と! ｜ Menanggapi topik lawan bicara? → Pilih なら!",
+          romaji: "Ada -te kudasai / -mashou / -tai? -> Coret to! | Tanggapi topik lawan -> nara!",
+          id: "～と melarang keras kalimat keinginan, ajakan, atau perintah di klausa belakang. Kalau ada saran/rekomendasi berdasarkan ucapan orang lain ('kalau mau beli kamera...'), kunci なら.",
+          note: "Untuk urutan waktu satu kali di masa lalu ('ketika saya sampai, sudah tidak ada'), hanya ～たら yang tepat.",
+          audio: "おすと でます。いくなら いまです。きたら おしえてください。"
+        },
+        {
+          label: "Jurus 5 — Cek Sambungan Kelas Kata Plain Sebelum Mengartikan",
+          jp: "Kata Benda ＋ の → はず / よう / ため ｜ Kata Benda ＋ な → ので / のに / んです ｜ Kata Benda ＋ だ → そう (kabar) ｜ Kata Kerja ない → ように",
+          romaji: "Benda + no -> hazu / you / tame | Benda + na -> node / noni / ndesu | Benda + da -> sou | Kerja nai -> you ni",
+          id: "Banyak soal N4 bisa dijawab benar hanya dengan memeriksa satu huruf tepat sebelum titik-titik (の vs な vs だ vs kamus vs akar).",
+          note: "Kalau 2 opsi artinya sama persis, pemenangnya hampir pasti yang tata bahasa sambungannya sesuai kelas kata di depannya.",
+          audio: "やすみの はずです。やすみなので いきます。やすみだそうです。"
+        }
+      ],
+      examples: [
+        {
+          jp: "天気予報[てんきよほう]によると、明日[あした]は 寒[さむ]くなるそうです。",
+          romaji: "Tenki yohou ni yoru to, ashita wa samuku naru sou desu.",
+          id: "Menurut prakiraan cuaca, katanya besok akan menjadi dingin.",
+          audio: "てんきよほうに よると、あしたは さむくなるそうです。"
+        },
+        {
+          jp: "私[わたし]が 明日[あした] お宅[たく]へ 伺[うかが]います。",
+          romaji: "Watashi ga ashita otaku e ukagaimasu.",
+          id: "Besok saya yang akan berkunjung ke rumah Anda (subjek saya → 謙譲語[けんじょうご]).",
+          audio: "わたしが あした おたくへ うかがいます。"
+        },
+        {
+          jp: "安[やす]い パソコンを 買[か]うなら、秋葉原[あきはばら]が いいですよ。",
+          romaji: "Yasui pasokon o kau nara, Akihabara ga ii desu yo.",
+          id: "Kalau mau membeli komputer murah, Akihabara bagus lho (tanggapan saran → なら).",
+          audio: "やすい パソコンを かうなら、あきはばらが いいですよ。"
+        }
+      ],
+      nonExamples: [
+        {
+          rightJp: "駅[えき]に 着[つ]いたら、電話[でんわ]して ください。",
+          rightRomaji: "Eki ni tsuitara, denwa shite kudasai.",
+          rightId: "Kalau sudah sampai di stasiun, tolong telepon saya.",
+          wrongJp: "駅[えき]に 着[つ]くと、電話[でんわ]して ください。",
+          wrongRomaji: "Eki ni tsuku to, denwa shite kudasai.",
+          why: "Ekor kalimat berupa perintah/permintaan (～てください), maka opsi ～と wajib langsung dicoret."
+        },
+        {
+          rightJp: "私[わたし]が 資料[しりょう]を お持[も]ちします。",
+          rightRomaji: "Watashi ga shiryou o omochi shimasu.",
+          rightId: "Saya yang akan membawakan dokumennya.",
+          wrongJp: "私[わたし]が 資料[しりょう]を お持[も]ちに なります。",
+          wrongRomaji: "Watashi ga shiryou o omochi ni narimasu.",
+          why: "Subjek adalah 'saya' (私[わたし]) — pola お〜になる adalah 尊敬語[そんけいご] untuk atasan, jadi langsung gugur."
+        }
+      ],
+      miniCheck: [
+        {
+          id: "mc_f13_1",
+          prompt: "Ada kata kunci 「天気予報[てんきよほう]によると」 ('Menurut prakiraan cuaca'). Opsi mana yang langsung benar?",
+          promptJp: "天気予報[てんきよほう]によると、今日[きょう]は 雨[あめ]が （　　　）。",
+          promptRomaji: "Tenki yohou ni yoru to, kyou wa ame ga (      ).",
+          options: [
+            { jp: "降[ふ]りそうです", romaji: "furisou desu" },
+            { jp: "降[ふ]るそうです", romaji: "furu sou desu" },
+            { jp: "降[ふ]るはずです", romaji: "furu hazu desu" }
+          ],
+          answer: 1,
+          feedbackRight: "Tepat! Ada sumber berita eksternal (〜によると), jadi pilih ～そうだ kabar berita (Bentuk Biasa ＋ そうです → 降[ふ]るそうです).",
+          feedbackWrong: "降[ふ]りそうです hanya untuk pandangan mata langsung tanpa sumber berita, bukan 〜によると."
+        },
+        {
+          id: "mc_f13_2",
+          prompt: "Ekor kalimat berupa ajakan 「～ましょう」. Pengandaian mana yang WAJIB langsung dicoret?",
+          promptJp: "時間[じかん]が あ（　　　）、映画[えいが]を 見[み]ましょう。",
+          promptRomaji: "Jikan ga a(      ), eiga o mimashou.",
+          options: [
+            { jp: "ったら", romaji: "ttara" },
+            { jp: "るなら", romaji: "ru nara" },
+            { jp: "ると", romaji: "ru to" }
+          ],
+          answer: 2,
+          feedbackRight: "Benar! ～と DILARANG diikuti kalimat ajakan (～ましょう), perintah, atau permintaan — jadi ると wajib dicoret!",
+          feedbackWrong: "Yang wajib dicoret adalah ～ると karena melarang ekor ajakan/perintah."
         }
       ]
     }

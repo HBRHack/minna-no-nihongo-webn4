@@ -63,6 +63,98 @@
       .replace(/\{([^|}]+)\|[^}]+\}/g, "$1");
   }
 
+  function katakanaToHiragana(rawText) {
+    return String(rawText == null ? "" : rawText).replace(/[\u30a1-\u30f6]/g, function (ch) {
+      return String.fromCharCode(ch.charCodeAt(0) - 0x60);
+    });
+  }
+
+  function sanitizeSearchDir(dir) {
+    return dir === "jp-id" || dir === "id-jp" ? dir : "all";
+  }
+
+  function scoreIrodoriText(target, q, isCompact) {
+    if (!target || !q) return 0;
+    if (target === q) return 1;
+    if (target.indexOf(q) === 0) return 2;
+    if (!isCompact) {
+      var words = target.split(/[\s,;/()（）・「」『』、。.!！?？\-]+/);
+      for (var i = 0; i < words.length; i++) {
+        if (words[i] && words[i].indexOf(q) === 0) return 2;
+      }
+    }
+    if (target.indexOf(q) >= 0) return 3;
+    return 0;
+  }
+
+  function searchIrodoriKotoba(items, query, opts) {
+    var safeOpts = opts || {};
+    var dir = sanitizeSearchDir(safeOpts.dir);
+    var rawQ = String(query == null ? "" : query).trim();
+    if (!rawQ) {
+      return { query: "", dir: dir, total: 0, results: [], hasMore: false };
+    }
+    var list = Array.isArray(items) ? items : [];
+    var qLow = rawQ.toLowerCase();
+    var qCompact = qLow.replace(/[\s'-]+/g, "");
+    var qHira = katakanaToHiragana(rawQ).toLowerCase().replace(/\s+/g, "");
+    var matched = [];
+
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i];
+      if (!it || typeof it !== "object") continue;
+      var jpRaw = String(it.jp || (it.item && it.item.jp) || "");
+      var romRaw = String(it.romaji || (it.item && it.item.romaji) || "");
+      var idRaw = it.arti != null
+        ? String(it.arti)
+        : (it.item && it.item.id != null ? String(it.item.id) : (it.id != null ? String(it.id) : ""));
+
+      var jpKanji = stripToKanjiText(jpRaw).toLowerCase();
+      var jpKana = stripToPureKana(jpRaw).toLowerCase();
+      var jpKanaHira = katakanaToHiragana(jpKana).replace(/\s+/g, "");
+      var romLow = romRaw.toLowerCase().trim();
+      var romCompact = romLow.replace(/[\s'-]+/g, "");
+      var idLow = idRaw.toLowerCase();
+
+      var jpScore = 0;
+      if (dir === "all" || dir === "jp-id") {
+        var scores = [
+          scoreIrodoriText(jpKanji, qLow, false),
+          scoreIrodoriText(jpKana, qLow, false),
+          scoreIrodoriText(jpKanaHira, qHira, true),
+          scoreIrodoriText(romLow, qLow, false),
+          qCompact ? scoreIrodoriText(romCompact, qCompact, true) : 0
+        ];
+        for (var s = 0; s < scores.length; s++) {
+          if (scores[s] > 0 && (jpScore === 0 || scores[s] < jpScore)) jpScore = scores[s];
+        }
+      }
+
+      var idScore = (dir === "all" || dir === "id-jp") ? scoreIrodoriText(idLow, qLow, false) : 0;
+      var best = dir === "jp-id" ? jpScore : (dir === "id-jp" ? idScore : (jpScore && idScore ? Math.min(jpScore, idScore) : (jpScore || idScore)));
+      if (best > 0) {
+        matched.push({
+          item: it,
+          rank: best,
+          volRank: (it.vol === "s2" ? 2 : 1),
+          bab: Number(it.babNum || it.bab) || 0,
+          idx: i
+        });
+      }
+    }
+
+    matched.sort(function (a, b) {
+      return (a.rank - b.rank) || (a.volRank - b.volRank) || (a.bab - b.bab) || (a.idx - b.idx);
+    });
+    var total = matched.length;
+    var rawLimit = safeOpts.limit;
+    var limit = (rawLimit === 0 || rawLimit === "all")
+      ? total
+      : (Number.isFinite(Number(rawLimit)) && Number(rawLimit) > 0 ? Math.floor(Number(rawLimit)) : 20);
+    var sliced = matched.slice(0, limit).map(function (m) { return m.item; });
+    return { query: rawQ, dir: dir, total: total, results: sliced, hasMore: total > sliced.length };
+  }
+
   function renderJpByAid(rawText, readingAid) {
     var aid = READING_AIDS.indexOf(readingAid) >= 0 ? readingAid : "furigana";
     var escaped = escapeHtml(rawText == null ? "" : rawText);
@@ -479,6 +571,9 @@
     renderJpByAid: renderJpByAid,
     stripToPureKana: stripToPureKana,
     stripToKanjiText: stripToKanjiText,
+    katakanaToHiragana: katakanaToHiragana,
+    sanitizeSearchDir: sanitizeSearchDir,
+    searchIrodoriKotoba: searchIrodoriKotoba,
     normalizeStore: normalizeStore,
     normalizeVolumeStore: normalizeVolumeStore,
     getCandoLevel: getCandoLevel,

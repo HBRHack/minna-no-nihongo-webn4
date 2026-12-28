@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { listDesktopCoreFiles, listDesktopViewFiles, readDesktopSrc } from "./lib/read-desktop-src.mjs";
 import { BAB_RANGE, DESKTOP_ONLY_FEATURES, MOBILE_ALLOWED_TABS, N5_PREREQ_URL, STORAGE_KEYS } from "../web/core/config.js";
 import { acceptN5Prereq, hasAcceptedN5Prereq } from "../web/core/prereq-gate.js";
 import {
@@ -644,13 +645,13 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
   assert.equal(sanitizePrefs({ kaiwaWithIntro: false }).kaiwaWithIntro, false);
   assert.equal(sanitizePrefs({}).kaiwaWithIntro, true);
 
-  // 4. Referensi: 13 Modul Resmi Buku Minna II (incl. Tabel Sambung Kelas Kata) + 11 Survive + 3 Ekstra N4/SSW + Kuis Interaktif
+  // 4. Referensi: 18 Modul Resmi Buku Minna II (incl. Tabel Sambung, Imbuhan, Antonim, Sinonim & Adverbia Berpasangan) + 11 Survive + 5 Ekstra N4/SSW + Kuis Interaktif
   const refPath = fileURLToPath(new URL("../web/data/referensi-n4.js", import.meta.url));
   const refSandbox = { window: {} };
   vm.runInNewContext(fs.readFileSync(refPath, "utf8"), refSandbox);
   const refs = refSandbox.window.MNN_N4_REFERENCES;
-  assert.equal(refs.length, 27, `Expected 27 reference modules (13 Minna II + 11 survive + 3 ekstra), got ${refs.length}`);
-  assert.ok(Array.isArray(refSandbox.window.MNN_N4_REFERENSI) && refSandbox.window.MNN_N4_REFERENSI.length === 27);
+  assert.equal(refs.length, 34, `Expected 34 reference modules (18 Minna II + 11 survive + 5 ekstra), got ${refs.length}`);
+  assert.ok(Array.isArray(refSandbox.window.MNN_N4_REFERENSI) && refSandbox.window.MNN_N4_REFERENSI.length === 34);
   assert.ok(refs.some((r) => r.id === "mnn2_tabel_sambung_kelas_kata"), "Wajib ada tabel sambungan kelas kata plain N4");
   const keigoRef = refs.find((r) => r.id === "mnn2_keigo_dan_memberi_menerima");
   const keigoBlob = (keigoRef?.items || []).map((i) => `${i.jp} ${i.read} ${i.note}`).join(" ");
@@ -668,6 +669,11 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
     "mnn2_pasangan_jidoshi_tadoshi",
     "mnn2_keigo_dan_memberi_menerima",
     "mnn2_adverbia_dan_konjungsi",
+    "mnn2_pronomina_dan_kosoado",
+    "mnn2_imbuhan_awalan_akhiran",
+    "mnn2_antonim_n4",
+    "mnn2_sinonim_nuansa_n4",
+    "mnn2_adverbia_berpasangan_waktu",
     "rambu_publik_jepang",
     "baca_alamat_dan_pos_jepang",
     "baca_slip_gaji_pajak_bank",
@@ -681,7 +687,9 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
     "aisatsu_salam_dan_ucapan_wajib",
     "ekstra_onomatope_n4",
     "ekstra_telepon_email_kerja",
-    "ekstra_kasir_kafe_restoran"
+    "ekstra_kasir_kafe_restoran",
+    "ekstra_uchi_soto_panggilan_kerja",
+    "ekstra_singkatan_lisan_kasual"
   ]) {
     assert.ok(refs.some((r) => r.id === keyId), `Missing reference id: ${keyId}`);
   }
@@ -728,8 +736,36 @@ test("N5 Parity Updates: Quiz <=25 Cap, Final Exam Live Notes, Kaiwa Intro CD Pr
   assert.ok(bukuDeck.every((q) => bukuIds.has(q.refId)), "Deck buku wajib hanya dari modul buku_*");
   const onoDeck = buildN4RefQuizDeck(refs, { scope: "ekstra_onomatope_n4", count: 10, direction: "mix", rng: rngSeed() });
   assert.equal(onoDeck.length, 10);
+  const pronoRef = refs.find((r) => r.id === "mnn2_pronomina_dan_kosoado");
+  assert.ok(pronoRef && pronoRef.items.length >= 29, `mnn2_pronomina_dan_kosoado wajib >= 29 item (incl. kepemilikan), got ${pronoRef?.items?.length}`);
+  const pronoBlob = pronoRef.items.map((it) => `${it.jp} ${it.id}`).join(" ");
+  for (const must of ["私[わたし]のもの", "私[わたし]たち", "自分[じぶん]で", "彼[かれ]の", "彼女[かのじょ]の", "誰[だれ]の"]) {
+    assert.ok(pronoBlob.includes(must), `mnn2_pronomina_dan_kosoado kurang item kepemilikan/objek wajib: ${must}`);
+  }
+  const pronoDeck = buildN4RefQuizDeck(refs, { scope: "mnn2_pronomina_dan_kosoado", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(pronoDeck.length, 10);
+  const imbuhanDeck = buildN4RefQuizDeck(refs, { scope: "mnn2_imbuhan_awalan_akhiran", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(imbuhanDeck.length, 10);
+  const antonimDeck = buildN4RefQuizDeck(refs, { scope: "mnn2_antonim_n4", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(antonimDeck.length, 10);
+  const sinonimDeck = buildN4RefQuizDeck(refs, { scope: "mnn2_sinonim_nuansa_n4", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(sinonimDeck.length, 10);
+  const uchiSotoDeck = buildN4RefQuizDeck(refs, { scope: "ekstra_uchi_soto_panggilan_kerja", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(uchiSotoDeck.length, 10);
+  const advPairDeck = buildN4RefQuizDeck(refs, { scope: "mnn2_adverbia_berpasangan_waktu", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(advPairDeck.length, 10);
+  const casualShortDeck = buildN4RefQuizDeck(refs, { scope: "ekstra_singkatan_lisan_kasual", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(casualShortDeck.length, 10);
+  const advRef = refs.find((r) => r.id === "mnn2_adverbia_dan_konjungsi");
+  assert.ok(advRef && advRef.items.length >= 30, `mnn2_adverbia_dan_konjungsi wajib >= 30 item, got ${advRef?.items?.length}`);
+  const advBlob = advRef.items.map((it) => it.jp).join(" ");
+  for (const must of ["だって", "たって", "それでも", "つまり", "しかも", "なぜなら", "それとも", "ところで", "ので", "のに", "場合[ばあい]"]) {
+    assert.ok(advBlob.includes(must), `mnn2_adverbia_dan_konjungsi kurang item wajib: ${must}`);
+  }
+  const advDeck = buildN4RefQuizDeck(refs, { scope: "mnn2_adverbia_dan_konjungsi", count: 10, direction: "mix", rng: rngSeed() });
+  assert.equal(advDeck.length, 10);
   assert.ok(onoDeck.every((q) => q.refId === "ekstra_onomatope_n4" && q.options.length === 4));
-  const appSrc = fs.readFileSync(new URL("../web/app.js", import.meta.url), "utf8");
+  const appSrc = readDesktopSrc();
   const mobSrc = fs.readFileSync(new URL("../web/mobile/mobile.js", import.meta.url), "utf8");
   assert.match(appSrc, /data-ref-quiz-start=/);
   assert.match(mobSrc, /data-mref-quiz-start=/);
@@ -942,10 +978,14 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
     vm.runInNewContext(fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8"), sb);
   }
   const fd = sb.window.MNN_N4_FONDASI;
-  assert.equal(fd.categories.length, 4, "Fondasi N4 wajib memiliki 4 kategori tab");
+  assert.equal(fd.categories.length, 5, "Fondasi N4 wajib memiliki 5 kategori tab");
   const validFdCats = new Set(fd.categories.map((c) => c.id));
-  assert.equal(fd.cards.length, 9, "Fondasi N4 wajib memiliki 9 pilar (incl. Kelas Kata & Plain)");
-  assert.ok(fd.cards.some((c) => c.id === "kelas_kata_plain_n4"), "Wajib ada pilar kelas_kata_plain_n4");
+  assert.ok(validFdCats.has("trik_n4"), "Fondasi N4 wajib memiliki kategori trik_n4");
+  assert.equal(fd.cards.length, 13, "Fondasi N4 wajib memiliki 13 pilar (Angsuran 1: +partikel, +tujuan/perubahan, +nominalisasi/kutipan, +trik MCQ)");
+  for (const reqId of ["kelas_kata_plain_n4", "partikel_lanjutan_n4", "tujuan_perubahan_n4", "nominalisasi_kutipan_n4", "trik_cepat_mcq_n4"]) {
+    assert.ok(fd.cards.some((c) => c.id === reqId), `Wajib ada pilar ${reqId}`);
+  }
+  const newCardIds = new Set(["partikel_lanjutan_n4", "tujuan_perubahan_n4", "nominalisasi_kutipan_n4", "trik_cepat_mcq_n4"]);
   const checkFdBareKanji = (label, text) => {
     const rest = String(text || "").replace(/[\u4e00-\u9faf々ヶ]+\[[\u3040-\u309f\u30a0-\u30ffー・]+\]/g, "");
     const bad = rest.match(/[\u4e00-\u9faf々ヶ]+/g);
@@ -959,15 +999,42 @@ test("N4 Upgrade Data Modules: 663 Kanji Strokes (250 Dek + Kotoba), Fondasi N4,
     assert.ok(Array.isArray(card.miniCheck) && card.miniCheck.length >= 1, `Fondasi card ${card.id} wajib punya >= 1 miniCheck`);
     checkFdBareKanji(`fd.${card.id}.title`, card.title);
     checkFdBareKanji(`fd.${card.id}.summary`, card.summary);
-    for (const pt of card.points || []) checkFdBareKanji(`fd.${card.id}.pt.jp`, pt.jp);
-    for (const ex of card.examples || []) checkFdBareKanji(`fd.${card.id}.ex.jp`, ex.jp);
+    if (newCardIds.has(card.id)) {
+      checkFdBareKanji(`fd.${card.id}.why`, card.why);
+      checkFdBareKanji(`fd.${card.id}.analogy`, card.analogy);
+      checkFdBareKanji(`fd.${card.id}.formula`, card.formula);
+      checkFdBareKanji(`fd.${card.id}.formulaId`, card.formulaId);
+      for (const sf of card.subFormulas || []) {
+        checkFdBareKanji(`fd.${card.id}.sf.label`, sf.label);
+        checkFdBareKanji(`fd.${card.id}.sf.jp`, sf.jp);
+        checkFdBareKanji(`fd.${card.id}.sf.id`, sf.id);
+      }
+    }
+    for (const pt of card.points || []) {
+      checkFdBareKanji(`fd.${card.id}.pt.jp`, pt.jp);
+      if (newCardIds.has(card.id)) {
+        checkFdBareKanji(`fd.${card.id}.pt.label`, pt.label);
+        checkFdBareKanji(`fd.${card.id}.pt.id`, pt.id);
+        checkFdBareKanji(`fd.${card.id}.pt.note`, pt.note);
+      }
+    }
+    for (const ex of card.examples || []) {
+      checkFdBareKanji(`fd.${card.id}.ex.jp`, ex.jp);
+      if (newCardIds.has(card.id)) checkFdBareKanji(`fd.${card.id}.ex.id`, ex.id);
+    }
     for (const ne of card.nonExamples || []) {
       checkFdBareKanji(`fd.${card.id}.ne.rightJp`, ne.rightJp);
       checkFdBareKanji(`fd.${card.id}.ne.wrongJp`, ne.wrongJp);
+      if (newCardIds.has(card.id)) checkFdBareKanji(`fd.${card.id}.ne.why`, ne.why);
     }
     for (const mc of card.miniCheck || []) {
       checkFdBareKanji(`fd.${card.id}.mc.promptJp`, mc.promptJp);
       for (const opt of mc.options || []) checkFdBareKanji(`fd.${card.id}.mc.opt.jp`, opt.jp);
+      if (newCardIds.has(card.id)) {
+        checkFdBareKanji(`fd.${card.id}.mc.prompt`, mc.prompt);
+        checkFdBareKanji(`fd.${card.id}.mc.feedbackRight`, mc.feedbackRight);
+        checkFdBareKanji(`fd.${card.id}.mc.feedbackWrong`, mc.feedbackWrong);
+      }
     }
   }
   assert.equal(sb.window.MNN_N4_MENSETSU.questions.length, 20);
@@ -1731,7 +1798,7 @@ test("5 Fitur Umum Esensial N5 -> N4: theme-color, status bar, Exit Modal, short
     assert.match(readRel(rel), /meta\[name="theme-color"\]/, `${rel} wajib sinkronisasi meta[name="theme-color"]`);
   }
 
-  const appSrc = readRel("../web/app.js");
+  const appSrc = readDesktopSrc();
   assert.equal(appSrc.includes("window.confirm("), false, "app.js tidak boleh memakai window.confirm()");
   assert.match(appSrc, /openExitExamModal/);
   assert.match(appSrc, /e\.key === " "/);
@@ -1757,7 +1824,7 @@ test("5 Fitur Umum Esensial N5 -> N4: theme-color, status bar, Exit Modal, short
   const refSb = { window: {} };
   vm.runInNewContext(readRel("../web/data/referensi-n4.js"), refSb);
   const konjMod = (refSb.window.MNN_N4_REFERENCES || []).find((r) => r.id === "mnn2_adverbia_dan_konjungsi");
-  assert.ok(konjMod && konjMod.items.length === 14);
+  assert.ok(konjMod && konjMod.items.length === 35);
   konjMod.items.forEach((it, i) => {
     assert.match(it.note || "", /「.+」/, `mnn2_adverbia_dan_konjungsi item #${i} (${it.jp}) wajib memuat contoh kalimat 「...」`);
   });
@@ -2481,4 +2548,120 @@ test("Irodori A2 Tiket 05 & 09: Paritas N5 v74 (Kotoba Studio, Kuis Hub, Latihan
     assert.ok(irodoriCss.includes(needle), `irodori.css wajib memuat aturan furigana: ${needle}`);
   }
   assert.equal(irodoriCss.includes("text-shadow:"), false, "irodori.css tidak boleh memakai text-shadow yang mengaburkan ゛/゜");
+});
+
+test("Modularisasi Fondasi N4 (Issue 01): kontrak ctx, readDesktopSrc deterministik, & SW guard views/core", async () => {
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const rawAppSrc = readRel("../web/app.js");
+  assert.match(rawAppSrc, /const ctx = \{[\s\S]*\bstate,[\s\S]*\bdata:\s*\{[\s\S]*\bstorage:\s*\{[\s\S]*\baudio:\s*\{[\s\S]*\bnav:\s*\{[\s\S]*\bui:\s*\{/);
+
+  const desktopSrc = readDesktopSrc();
+  assert.ok(desktopSrc.length > 0, "readDesktopSrc() harus mengembalikan sumber desktop tidak kosong");
+  assert.ok(desktopSrc.includes("window.__N4_BOOTED__ = true"), "readDesktopSrc() harus memuat entry app.js");
+  assert.equal(listDesktopCoreFiles().length, 20, "listDesktopCoreFiles() harus mendeteksi 20 modul core existing");
+  assert.equal(Array.isArray(listDesktopViewFiles()), true, "listDesktopViewFiles() harus mengembalikan array");
+
+  const swSrc = readRel("../web/sw.js");
+  assert.ok(swSrc.includes('url.pathname.includes("/views/")'), "sw.js wajib menyertakan /views/ pada isShellAsset");
+  assert.ok(swSrc.includes("ignoreSearch: true"), "sw.js wajib mendukung fallback ignoreSearch: true untuk modul ESM");
+});
+
+test("Modularisasi N4 Issue 02 & 03: bindEvents terpecah per domain, views/kotoba.js & views/kanji.js 0 circular import", async () => {
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const viewFiles = listDesktopViewFiles();
+  assert.ok(viewFiles.includes("./views/kanji.js"), "views/kanji.js harus ada");
+  assert.ok(viewFiles.includes("./views/kotoba.js"), "views/kotoba.js harus ada");
+
+  const kotobaSrc = readRel("../web/views/kotoba.js");
+  const kanjiSrc = readRel("../web/views/kanji.js");
+  assert.match(kotobaSrc, /export function createKotobaView\(ctx\)/);
+  assert.match(kanjiSrc, /export function createKanjiView\(ctx\)/);
+  assert.equal(/from\s+["']\.\.\/app\.js["']/.test(kotobaSrc), false, "views/kotoba.js tidak boleh import app.js (0 circular import)");
+  assert.equal(/from\s+["']\.\.\/app\.js["']/.test(kanjiSrc), false, "views/kanji.js tidak boleh import app.js (0 circular import)");
+  assert.ok(
+    kotobaSrc.includes('if (kcardFlip && !e.target.closest("button, a, input, select"))'),
+    "views/kotoba.js wajib menjaga tombol internal di dalam kartu flip agar tidak membalik kartu"
+  );
+
+  const appSrc = readRel("../web/app.js");
+  assert.match(appSrc, /function bindShellEvents\(/, "app.js wajib mendefinisikan bindShellEvents");
+  assert.ok(appSrc.includes("let eventsBound = false;"), "app.js wajib menjaga anti double-binding lewat eventsBound");
+
+  const bindMatch = appSrc.match(/function bindEvents\(\)\s*\{[\s\S]*?\n\}/);
+  assert.ok(bindMatch, "function bindEvents() harus tetap ada sebagai orchestrator");
+  assert.ok(
+    bindMatch[0].split("\n").length < 40,
+    `bindEvents() harus ramping (< 40 baris), dapat ${bindMatch[0].split("\n").length} baris`
+  );
+});
+
+test("Modularisasi N4 Issue 04: views/chapter.js & views/final-exam.js 0 circular/cross-view import & bersih buildQuizHandlers", async () => {
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const viewFiles = listDesktopViewFiles();
+  assert.ok(viewFiles.includes("./views/chapter.js"), "views/chapter.js harus ada");
+  assert.ok(viewFiles.includes("./views/final-exam.js"), "views/final-exam.js harus ada");
+
+  const chapterSrc = readRel("../web/views/chapter.js");
+  const finalExamSrc = readRel("../web/views/final-exam.js");
+  assert.match(chapterSrc, /export function createChapterView\(ctx\)/);
+  assert.match(finalExamSrc, /export function createFinalExamView\(ctx\)/);
+
+  for (const [name, src] of [["views/chapter.js", chapterSrc], ["views/final-exam.js", finalExamSrc]]) {
+    assert.equal(/from\s+["']\.\.\/app\.js["']/.test(src), false, `${name} tidak boleh import app.js (0 circular import)`);
+    assert.equal(/from\s+["']\.\/[^"']+["']/.test(src), false, `${name} tidak boleh import view saudara (0 cross-view import)`);
+  }
+
+  const appSrc = readRel("../web/app.js");
+  assert.equal(appSrc.includes("buildQuizHandlers"), false, "app.js tidak boleh menyimpan referensi usang buildQuizHandlers");
+  assert.ok(appSrc.includes("chapterView.bindEvents();"), "app.js wajib memanggil chapterView.bindEvents()");
+  assert.ok(appSrc.includes("finalExamView.bindEvents();"), "app.js wajib memanggil finalExamView.bindEvents()");
+});
+
+test("Modularisasi N4 Issue 05: 7 modul views lengkap, 0 circular/cross-view import, & app.js shell ramping", async () => {
+  const fs = await import("node:fs");
+  const { fileURLToPath } = await import("node:url");
+  const readRel = (rel) => fs.readFileSync(fileURLToPath(new URL(rel, import.meta.url)), "utf8");
+
+  const expectedViews = [
+    "./views/chapter.js",
+    "./views/final-exam.js",
+    "./views/kanji.js",
+    "./views/kotoba.js",
+    "./views/modals.js",
+    "./views/overview.js",
+    "./views/refs-stats.js"
+  ];
+  assert.deepEqual(listDesktopViewFiles(), expectedViews);
+
+  for (const rel of expectedViews) {
+    const src = readRel(`../web/${rel.slice(2)}`);
+    assert.equal(/from\s+["']\.\.\/app\.js["']/.test(src), false, `${rel} tidak boleh import app.js (0 circular import)`);
+    assert.equal(/from\s+["']\.\/[^"']+["']/.test(src), false, `${rel} tidak boleh import view saudara (0 cross-view import)`);
+    assert.match(src, /export function create[A-Za-z]+View\(ctx\)/, `${rel} wajib mengekspor factory create*View(ctx)`);
+    assert.match(src, /let bound = false;/, `${rel} wajib memiliki guard anti double-binding`);
+  }
+
+  const appSrc = readRel("../web/app.js");
+  const appLineCount = appSrc.split("\n").length;
+  assert.ok(appLineCount < 1900, `app.js wajib ramping (< 1900 baris), dapat ${appLineCount} baris`);
+  for (const call of [
+    "overviewView.bindEvents();",
+    "kotobaView.bindEvents();",
+    "kanjiView.bindEvents();",
+    "chapterView.bindEvents();",
+    "finalExamView.bindEvents();",
+    "refsStatsView.bindEvents();",
+    "modalsView.bindEvents();"
+  ]) {
+    assert.ok(appSrc.includes(call), `app.js wajib memanggil ${call}`);
+  }
 });

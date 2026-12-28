@@ -9,6 +9,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { readDesktopSrc } from "../tests/lib/read-desktop-src.mjs";
 
 import {
   applyKomplit4SkillPreset,
@@ -160,7 +161,7 @@ assert.equal(migratedSetup.timerMode, "total_min");
 assert.equal(migratedSetup.totalMinutes, 60);
 
 // 9. Pastikan PC (app.js) & Mobile Ujian Akhir (ujian-akhir.js) memanggil renderOptionBreakdownHtml pada Drill & Result
-const appJsSrc = readFileSync(join(root, "web", "app.js"), "utf8");
+const appJsSrc = readDesktopSrc();
 const uaJsSrc = readFileSync(join(root, "web", "mobile", "ujian-akhir", "ujian-akhir.js"), "utf8");
 assert.match(appJsSrc, /renderOptionBreakdownHtml\(/);
 assert.ok((uaJsSrc.match(/renderOptionBreakdownHtml\(/g) || []).length >= 2, "ujian-akhir.js wajib memanggil renderOptionBreakdownHtml di Drill dan Result");

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
+import { listDesktopViewFiles } from "./lib/read-desktop-src.mjs";
 
 const n4Root = fileURLToPath(new URL("..", import.meta.url));
 const PORT = 18766;
@@ -63,8 +64,10 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
       "mobile/index.html tidak boleh punya inline <script>"
     );
 
+    const desktopHttpParts = [];
     for (const jsPath of [
       "/app.js",
+      ...listDesktopViewFiles().map((rel) => rel.slice(1)),
       "/core/store.js",
       "/core/device.js",
       "/core/edition.js",
@@ -142,46 +145,49 @@ test("Seam 3 HTTP & Dual-Shell PWA Smoke: Desktop + /mobile/, strict route-guard
         assert.equal(/Uji Cepat Referensi/.test(bodyText), false, "Nama kuis Referensi lama tidak boleh tersisa");
         assert.equal(/\[10,\s*20,\s*50,\s*100\]/.test(bodyText), false, "Mobile Kuis Modul tidak boleh menyertakan 50 atau 100");
       }
-      if (jsPath === "/app.js") {
-        assert.match(bodyText, /btnKaiwaToggleIntro/);
-        assert.match(bodyText, /finalSetupWarnings/);
-        assert.match(bodyText, /examBadgeLabel\(q\)/);
-        assert.match(bodyText, /data-emoji-size/);
-        assert.match(bodyText, /data-kotoba-legacy/);
-        assert.match(bodyText, /data-kstyle/);
-        assert.match(bodyText, /linkGoN5/);
-        assert.match(bodyText, /linkOpenJft/);
-        assert.match(bodyText, /jftHistory/);
-        assert.match(bodyText, /btnN3N2ComingSoon/);
-        assert.equal(/controllerchange|location\.reload\(/.test(bodyText), false, "Desktop tidak boleh auto-reload");
-        assert.match(bodyText, /btnRenameProfile/);
-        assert.match(bodyText, /selProfVoiceMale/);
-        assert.match(bodyText, /renderQuestionExplainBox/);
-        assert.match(bodyText, /mountActiveKanjiWriter/);
-        assert.match(bodyText, /strokesLoaded/);
-        assert.match(bodyText, /MNN_N4_FONDASI/);
-        assert.match(bodyText, /MNN_N4_MENSETSU/);
-        assert.match(bodyText, /MNN_N4_KAIWA_SITUASI/);
-        assert.match(bodyText, /kotoba-multi-grid/);
-        assert.match(bodyText, /data-kcard-flip/);
-        assert.match(bodyText, /data-kbatch/);
-        assert.match(bodyText, /data-dk-peek-line/);
-        assert.match(bodyText, /data-dk-peek-q/);
-        assert.match(bodyText, /optionsId/);
-        assert.match(bodyText, /assessAudioSupport/);
-        assert.match(bodyText, /btnPlayChoukaiQ/);
-        assert.match(bodyText, /evaluateN4Achievements/);
-        assert.match(bodyText, /buildN4KanjiQuizDeck/);
-        assert.match(bodyText, /summarizeKotobaRecallAchievements/);
-        assert.match(bodyText, /seenBankCounts/);
-        assert.match(bodyText, /__N4_BOOTED__/);
-        assert.equal(/SKIP_WAITING|skipWaiting/.test(bodyText), false, "Desktop tidak boleh memaksa SW langsung aktif");
-        assert.match(bodyText, /buildN4RefQuizDeck/);
-        assert.match(bodyText, /data-ref-quiz-start/);
-        assert.equal(/Uji Cepat Referensi/.test(bodyText), false, "Nama kuis Referensi lama tidak boleh tersisa");
-        assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(bodyText), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
+      if (jsPath === "/app.js" || jsPath.startsWith("/views/")) {
+        desktopHttpParts.push(bodyText);
+        assert.equal(/controllerchange|location\.reload\(/.test(bodyText), false, `Desktop (${jsPath}) tidak boleh auto-reload`);
+        assert.equal(/SKIP_WAITING|skipWaiting/.test(bodyText), false, `Desktop (${jsPath}) tidak boleh memaksa SW langsung aktif`);
       }
     }
+
+    const desktopHttpSrc = desktopHttpParts.join("\n");
+    assert.match(desktopHttpSrc, /btnKaiwaToggleIntro/);
+    assert.match(desktopHttpSrc, /finalSetupWarnings/);
+    assert.match(desktopHttpSrc, /examBadgeLabel\(q\)/);
+    assert.match(desktopHttpSrc, /data-emoji-size/);
+    assert.match(desktopHttpSrc, /data-kotoba-legacy/);
+    assert.match(desktopHttpSrc, /data-kstyle/);
+    assert.match(desktopHttpSrc, /linkGoN5/);
+    assert.match(desktopHttpSrc, /linkOpenJft/);
+    assert.match(desktopHttpSrc, /jftHistory/);
+    assert.match(desktopHttpSrc, /btnN3N2ComingSoon/);
+    assert.match(desktopHttpSrc, /btnRenameProfile/);
+    assert.match(desktopHttpSrc, /selProfVoiceMale/);
+    assert.match(desktopHttpSrc, /renderQuestionExplainBox/);
+    assert.match(desktopHttpSrc, /mountActiveKanjiWriter/);
+    assert.match(desktopHttpSrc, /strokesLoaded/);
+    assert.match(desktopHttpSrc, /MNN_N4_FONDASI/);
+    assert.match(desktopHttpSrc, /MNN_N4_MENSETSU/);
+    assert.match(desktopHttpSrc, /MNN_N4_KAIWA_SITUASI/);
+    assert.match(desktopHttpSrc, /kotoba-multi-grid/);
+    assert.match(desktopHttpSrc, /data-kcard-flip/);
+    assert.match(desktopHttpSrc, /data-kbatch/);
+    assert.match(desktopHttpSrc, /data-dk-peek-line/);
+    assert.match(desktopHttpSrc, /data-dk-peek-q/);
+    assert.match(desktopHttpSrc, /optionsId/);
+    assert.match(desktopHttpSrc, /assessAudioSupport/);
+    assert.match(desktopHttpSrc, /btnPlayChoukaiQ/);
+    assert.match(desktopHttpSrc, /evaluateN4Achievements/);
+    assert.match(desktopHttpSrc, /buildN4KanjiQuizDeck/);
+    assert.match(desktopHttpSrc, /summarizeKotobaRecallAchievements/);
+    assert.match(desktopHttpSrc, /seenBankCounts/);
+    assert.match(desktopHttpSrc, /__N4_BOOTED__/);
+    assert.match(desktopHttpSrc, /buildN4RefQuizDeck/);
+    assert.match(desktopHttpSrc, /data-ref-quiz-start/);
+    assert.equal(/Uji Cepat Referensi/.test(desktopHttpSrc), false, "Nama kuis Referensi lama tidak boleh tersisa");
+    assert.equal(/\[15,\s*25,\s*50,\s*100\]/.test(desktopHttpSrc), false, "Desktop Kuis Bab tidak boleh menyertakan 50 atau 100");
 
     const cssRes = await fetch(`${BASE_URL}/styles.css`, { headers: { connection: "close" } });
     assert.equal(cssRes.status, 200);

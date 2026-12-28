@@ -10,7 +10,7 @@
 import { BAB_RANGE } from "./config.js";
 import { filterTestablePool, isLegacyOnlyItem } from "./edition.js";
 import { inferKotobaEmoji } from "./emot-visual.js";
-import { jpFuriganaToRomaji } from "./furigana.js";
+import { jpFuriganaToRomaji, katakanaToHiragana } from "./furigana.js";
 
 export const MAX_FLASHCARD_REQUEUE = 2;
 
@@ -1931,4 +1931,115 @@ export function buildN4RefQuizDeck(refs, { scope = "all", count = 10, direction 
       correctIdx
     };
   });
+}
+
+export function sanitizeKotobaSearchDir(dir) {
+  return dir === "jp-id" || dir === "id-jp" ? dir : "all";
+}
+
+function scoreSearchMatchN4(target, q, isCompact) {
+  if (!target || !q) return 0;
+  if (target === q) return 1;
+  if (target.startsWith(q)) return 2;
+  if (!isCompact) {
+    const words = target.split(/[\s,;/()（）・「」『』、。.!！?？\-]+/);
+    for (let i = 0; i < words.length; i++) {
+      if (words[i] && words[i].startsWith(q)) return 2;
+    }
+  }
+  if (target.includes(q)) return 3;
+  return 0;
+}
+
+export function searchGlobalKotobaN4(items, query, opts = {}) {
+  const dir = sanitizeKotobaSearchDir(opts && opts.dir);
+  const rawQ = String(query || "").trim();
+  if (!rawQ) {
+    return { query: "", dir, total: 0, results: [], hasMore: false };
+  }
+  const list = Array.isArray(items) ? items : [];
+  const qLow = rawQ.toLowerCase();
+  const qCompact = qLow.replace(/[\s'-]+/g, "");
+  const qHira = katakanaToHiragana(rawQ).toLowerCase().replace(/\s+/g, "");
+
+  const matched = [];
+  for (let idx = 0; idx < list.length; idx++) {
+    const item = list[idx];
+    if (!item || typeof item !== "object") continue;
+
+    const jpSource = String(item.kanji || item.jp || "");
+    const jpPlain = stripKanjiBracketMarkup(jpSource).toLowerCase();
+    const jpPlainAlt = item.jp ? stripKanjiBracketMarkup(String(item.jp)).toLowerCase() : "";
+    const kanaRaw = String(
+      item.kana
+      || (jpSource ? extractKanjiBracketReading(jpSource) : "")
+      || stripKanjiBracketMarkup(String(item.jp || ""))
+      || ""
+    );
+    const kanaLow = kanaRaw.toLowerCase();
+    const kanaHira = katakanaToHiragana(kanaRaw).toLowerCase().replace(/\s+/g, "");
+    const jpHira = jpSource ? katakanaToHiragana(stripKanjiBracketMarkup(jpSource)).toLowerCase().replace(/\s+/g, "") : "";
+    const furiganaReadHira = jpSource ? katakanaToHiragana(extractKanjiBracketReading(jpSource)).toLowerCase().replace(/\s+/g, "") : "";
+    const romajiRaw = item.romaji != null ? String(item.romaji) : (jpSource ? jpFuriganaToRomaji(jpSource) : "");
+    const romajiLow = romajiRaw.toLowerCase().trim();
+    const romajiCompact = romajiLow.replace(/[\s'-]+/g, "");
+
+    const artiRaw = item.arti != null
+      ? String(item.arti)
+      : (item.meaning != null
+        ? String(item.meaning)
+        : (item.jp != null ? String(item.id || "") : ""));
+    const artiLow = artiRaw.toLowerCase();
+
+    let jpScore = 0;
+    if (dir === "all" || dir === "jp-id") {
+      const scores = [
+        scoreSearchMatchN4(jpPlain, qLow, false),
+        jpPlainAlt ? scoreSearchMatchN4(jpPlainAlt, qLow, false) : 0,
+        scoreSearchMatchN4(kanaLow, qLow, false),
+        scoreSearchMatchN4(kanaHira, qHira, true),
+        jpHira ? scoreSearchMatchN4(jpHira, qHira, true) : 0,
+        furiganaReadHira ? scoreSearchMatchN4(furiganaReadHira, qHira, true) : 0,
+        scoreSearchMatchN4(romajiLow, qLow, false),
+        qCompact ? scoreSearchMatchN4(romajiCompact, qCompact, true) : 0
+      ];
+      for (let s = 0; s < scores.length; s++) {
+        if (scores[s] > 0 && (jpScore === 0 || scores[s] < jpScore)) jpScore = scores[s];
+      }
+    }
+
+    let idScore = 0;
+    if (dir === "all" || dir === "id-jp") {
+      idScore = scoreSearchMatchN4(artiLow, qLow, false);
+    }
+
+    let best = 0;
+    if (dir === "jp-id") best = jpScore;
+    else if (dir === "id-jp") best = idScore;
+    else best = jpScore && idScore ? Math.min(jpScore, idScore) : (jpScore || idScore);
+
+    if (best > 0) {
+      matched.push({
+        item,
+        rank: best,
+        bab: Number(item.bab || item.babNum) || 0,
+        idx
+      });
+    }
+  }
+
+  matched.sort((a, b) => (a.rank - b.rank) || (a.bab - b.bab) || (a.idx - b.idx));
+  const total = matched.length;
+  const rawLimit = opts ? opts.limit : undefined;
+  const limit = rawLimit === 0 || rawLimit === "all"
+    ? total
+    : (Number.isFinite(Number(rawLimit)) && Number(rawLimit) > 0 ? Math.floor(Number(rawLimit)) : 20);
+  const sliced = matched.slice(0, limit).map((m) => m.item);
+  return {
+    query: rawQ,
+    dir,
+    total,
+    results: sliced,
+    hasMore: total > sliced.length
+  };
 }

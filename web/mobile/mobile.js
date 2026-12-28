@@ -76,6 +76,8 @@ import {
   orderKotobaEd2First,
   recordSkillSessionScore,
   sanitizeKotobaRecallCount,
+  sanitizeKotobaSearchDir,
+  searchGlobalKotobaN4,
   shouldShowKotobaPromptEmoji,
   summarizeKotobaRecallAchievements,
   summarizeSeenCounts,
@@ -108,6 +110,17 @@ const state = {
   tab: "kotoba",
   bab: BAB_RANGE.MIN,
   kotobaSearch: "",
+  kotobaSearchDir: "all",
+  kotobaSearchGlobal: false,
+  kotobaFocusId: "",
+  globalPanelOpen: false,
+  globalQuery: "",
+  globalDir: "all",
+  globalSrcMinna: true,
+  globalSrcIrodori: false,
+  globalShowAll: false,
+  irodoriA2VocabLoading: false,
+  irodoriA2VocabError: false,
   kotobaShowLegacy: false,
   kotobaPoolFilter: "all", // "all" | "unmastered" | "mastered" | "review"
   kotobaMode: "flip", // "flip" | "list" | "flash"
@@ -1258,10 +1271,18 @@ function renderKotobaTab() {
     `;
   }
 
-  const q = state.kotobaSearch.trim().toLowerCase();
-  const list = q
-    ? poolStats.filtered.filter((w) => [w.kana, w.kanji, w.romaji, w.arti].some((f) => String(f || "").toLowerCase().includes(q)))
+  const q = state.kotobaSearch.trim();
+  const allGlobal = getAllKotobaRaw();
+  const allGlobalFiltered = orderKotobaEd2First(state.kotobaShowLegacy ? allGlobal : filterTestablePool(allGlobal, false));
+  const searchBase = (state.kotobaSearchGlobal && q)
+    ? filterKotobaPool(allGlobalFiltered, state.kotobaPoolFilter, masteredSet, reviewSet).filtered
     : poolStats.filtered;
+  const list = q
+    ? searchGlobalKotobaN4(searchBase, q, { dir: state.kotobaSearchDir, limit: 0 }).results
+    : searchBase;
+  const crossBabHits = (list.length === 0 && q && !state.kotobaSearchGlobal)
+    ? searchGlobalKotobaN4(allGlobalFiltered, q, { dir: state.kotobaSearchDir, limit: 0 }).total
+    : 0;
 
   if (activeMode === "flip") {
     const batchRaw = String(state.kotobaBatchSize || "10");
@@ -1293,6 +1314,12 @@ function renderKotobaTab() {
           <button type="button" class="m-chip m-quick-emoji-btn ${emojiOff ? "" : "is-active"}" id="btnMobQuickToggleEmoji" aria-pressed="${!emojiOff}">${emojiOff ? "🖼️ Tampilkan Gambar" : "🙈 Sembunyikan Gambar"}</button>
         </div>
         <input type="search" id="mSearchKotoba" class="m-search" placeholder="🔍 Cari kana / kanji / romaji / arti..." value="${escapeHtml(state.kotobaSearch)}">
+        <div class="m-chip-row">
+          <button type="button" class="m-chip ${state.kotobaSearchGlobal ? "is-active" : ""}" id="btnMobKotobaGlobal" aria-pressed="${state.kotobaSearchGlobal}">🌐 Semua Bab</button>
+          <button type="button" class="m-chip ${state.kotobaSearchDir === "all" ? "is-active" : ""}" data-mksearch-dir="all">Semua</button>
+          <button type="button" class="m-chip ${state.kotobaSearchDir === "jp-id" ? "is-active" : ""}" data-mksearch-dir="jp-id">JP → ID</button>
+          <button type="button" class="m-chip ${state.kotobaSearchDir === "id-jp" ? "is-active" : ""}" data-mksearch-dir="id-jp">ID → JP</button>
+        </div>
         ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
       </article>
     `;
@@ -1310,7 +1337,7 @@ function renderKotobaTab() {
       : "";
 
     const multiCards = visible.length === 0
-      ? `<article class="m-card" style="text-align:center;"><p>Tidak ada kartu cocok pada filter ini.</p><button type="button" class="m-btn-primary" id="btnMobResetKotobaFilter" style="margin-top:8px;">Tampilkan Semua (${poolStats.counts.all})</button></article>`
+      ? `<article class="m-card" style="text-align:center;"><p>${crossBabHits > 0 ? `Tidak ditemukan di Bab ${state.bab}. Ditemukan <strong>${crossBabHits} kata</strong> di bab lain.` : "Tidak ada kartu cocok pada filter ini."}</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px;">${crossBabHits > 0 ? `<button type="button" class="m-btn-primary" id="btnMobEnableGlobalSearch">🌐 Tampilkan ${crossBabHits} Hasil Lintas Bab</button>` : ""}<button type="button" class="m-btn-soft" id="btnMobResetKotobaFilter">Tampilkan Semua (${poolStats.counts.all})</button></div></article>`
       : `<div class="m-multi-grid">
           ${visible.map((w) => {
             const flipped = Boolean(state.kotobaFlippedMap[w.id]);
@@ -1318,8 +1345,9 @@ function renderKotobaTab() {
             const isR = !isM && reviewSet.has(w.id);
             const jp = w.kanji || w.kana;
             const kChars = extractKanjiChars(w.kanji || "");
+            const isFocus = state.kotobaFocusId && state.kotobaFocusId === w.id;
             return `
-              <article class="m-multi-card ${flipped ? "is-flipped" : ""} ${isM ? "is-mastered" : isR ? "is-review" : ""} ${isLegacyOnlyItem(w) ? "is-ed1-archive" : ""}">
+              <article data-mcard-wrap="${escapeHtml(w.id)}" class="m-multi-card ${flipped ? "is-flipped" : ""} ${isM ? "is-mastered" : isR ? "is-review" : ""} ${isLegacyOnlyItem(w) ? "is-ed1-archive" : ""} ${isFocus ? "is-search-highlight" : ""}">
                 <div class="m-multi-face" role="button" tabindex="0" data-mkcard-flip="${escapeHtml(w.id)}" aria-pressed="${flipped}">
                   <div class="m-multi-top">
                     <span>${isM ? "✅ Hafal" : isR ? "🔁 Ulang" : `Bab ${w.bab}`} ${editionBadgeHtml(w, "m-ed-pill")}</span>
@@ -1374,11 +1402,12 @@ function renderKotobaTab() {
     const isR = reviewSet.has(w.id);
     const kChars = extractKanjiChars(w.kanji || "");
     const masked = hideMeaning && !state.kotobaTableRevealed?.[w.id];
+    const isFocus = state.kotobaFocusId && state.kotobaFocusId === w.id;
     return `
-      <article class="m-item-card ${isM ? "is-mastered" : ""}" data-mktable-reveal="${escapeHtml(w.id)}">
+      <article data-mitem-wrap="${escapeHtml(w.id)}" class="m-item-card ${isM ? "is-mastered" : ""} ${isFocus ? "is-search-highlight" : ""}" data-mktable-reveal="${escapeHtml(w.id)}">
         <div class="m-row-between">
           <div>
-            <div class="m-jp">${mobEmojiHtml(w)}${renderFuriganaHtml(jp)}</div>
+            <div class="m-jp">${mobEmojiHtml(w)}${renderFuriganaHtml(jp)}${state.kotobaSearchGlobal ? ` <span class="m-gkb-badge m-gkb-minna">Bab ${w.bab}</span>` : ""}</div>
             ${state.kotobaRomajiMode !== "off" ? `<div class="romaji">${escapeHtml(w.romaji || "")}</div>` : ""}
           </div>
           <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(jp)}">🔊</button>
@@ -1389,7 +1418,7 @@ function renderKotobaTab() {
           <div class="m-chip-row">
             <button type="button" class="m-chip ${isM ? "is-active" : ""}" data-mkm-toggle="${escapeHtml(w.id)}">${isM ? "✓ Hafal" : "Belum"}</button>
             <button type="button" class="m-chip ${isR ? "is-active" : ""}" data-mkr-toggle="${escapeHtml(w.id)}">🔁</button>
-            ${kChars.length ? `<button type="button" class="m-chip" data-mwrite-word="${escapeHtml(kChars.join(""))}" data-mwrite-bab="${state.bab}">✍️</button>` : ""}
+            ${kChars.length ? `<button type="button" class="m-chip" data-mwrite-word="${escapeHtml(kChars.join(""))}" data-mwrite-bab="${w.bab || state.bab}">✍️</button>` : ""}
           </div>
         </div>
       </article>
@@ -1405,12 +1434,18 @@ function renderKotobaTab() {
         <button type="button" class="m-btn-soft ${hideMeaning ? "is-active" : ""}" id="btnMobHideMeaning">${hideMeaning ? "👀 Buka Arti" : "🙈 Tutup Arti"}</button>
       </div>
       <div class="m-chip-row">
+        <button type="button" class="m-chip ${state.kotobaSearchGlobal ? "is-active" : ""}" id="btnMobKotobaGlobal" aria-pressed="${state.kotobaSearchGlobal}">🌐 Semua Bab</button>
+        <button type="button" class="m-chip ${state.kotobaSearchDir === "all" ? "is-active" : ""}" data-mksearch-dir="all">Semua</button>
+        <button type="button" class="m-chip ${state.kotobaSearchDir === "jp-id" ? "is-active" : ""}" data-mksearch-dir="jp-id">JP → ID</button>
+        <button type="button" class="m-chip ${state.kotobaSearchDir === "id-jp" ? "is-active" : ""}" data-mksearch-dir="id-jp">ID → JP</button>
+      </div>
+      <div class="m-chip-row">
         <button type="button" class="m-chip m-quick-emoji-btn ${emojiOff ? "" : "is-active"}" id="btnMobQuickToggleEmoji" aria-pressed="${!emojiOff}">${emojiOff ? "🖼️ Tampilkan Gambar" : "🙈 Sembunyikan Gambar"}</button>
       </div>
       ${poolStats.counts.unmastered > 0 ? `<button type="button" class="m-btn-primary" id="btnMobQuizUnmastered" style="width:100%;">🎯 Uji ${poolStats.counts.unmastered} Kata Belum Hafal</button>` : ""}
-      <p style="font-size:12px;">Menampilkan ${list.length} kotoba Bab ${state.bab} (${poolStats.counts.unmastered} belum hafal).</p>
+      <p style="font-size:12px;">${state.kotobaSearchGlobal && q ? `Menampilkan ${list.length} hasil lintas Bab 26–50.` : `Menampilkan ${list.length} kotoba Bab ${state.bab} (${poolStats.counts.unmastered} belum hafal).`}</p>
     </article>
-    <div class="m-item-list">${cards || `<article class="m-card"><p>Tidak ada kotoba cocok.</p></article>`}</div>
+    <div class="m-item-list">${cards || `<article class="m-card" style="text-align:center;"><p>${crossBabHits > 0 ? `Tidak ditemukan di Bab ${state.bab}. Ditemukan <strong>${crossBabHits} kata</strong> di bab lain.` : "Tidak ada kotoba cocok."}</p>${crossBabHits > 0 ? `<button type="button" class="m-btn-primary" id="btnMobEnableGlobalSearch" style="margin-top:8px;">🌐 Tampilkan ${crossBabHits} Hasil Lintas Bab</button>` : ""}</article>`}</div>
   `;
 }
 
@@ -3845,6 +3880,7 @@ function bindEvents() {
   $("mApp")?.addEventListener("input", (e) => {
     if (e.target.id === "mSearchKotoba") {
       state.kotobaSearch = e.target.value;
+      state.kotobaFocusId = "";
       state.kotobaGridPage = 0;
       renderTab();
       const inp = $("mSearchKotoba");
@@ -4044,6 +4080,25 @@ function bindEvents() {
       else set.add(mid);
       prof.mensetsu.practicedIds = [...set];
       showQuotaBanner(persistProfileStore(window.localStorage, state.store));
+      renderTab();
+      return;
+    }
+    if (e.target.closest("#btnMobKotobaGlobal")) {
+      state.kotobaSearchGlobal = !state.kotobaSearchGlobal;
+      state.kotobaGridPage = 0;
+      renderTab();
+      return;
+    }
+    if (e.target.closest("#btnMobEnableGlobalSearch")) {
+      state.kotobaSearchGlobal = true;
+      state.kotobaGridPage = 0;
+      renderTab();
+      return;
+    }
+    const mkDirBtn = e.target.closest("[data-mksearch-dir]");
+    if (mkDirBtn) {
+      state.kotobaSearchDir = sanitizeKotobaSearchDir(mkDirBtn.getAttribute("data-mksearch-dir"));
+      state.kotobaGridPage = 0;
       renderTab();
       return;
     }
@@ -5273,6 +5328,285 @@ function initMobilePwa() {
   });
 }
 
+function flattenMobIrodoriA2Vocab() {
+  const rootObj = window.MNN_IRODORI_A2_VOCAB;
+  if (!rootObj || typeof rootObj !== "object") return [];
+  const out = [];
+  for (const vol of ["s1", "s2"]) {
+    const volData = rootObj[vol];
+    if (!volData || typeof volData !== "object") continue;
+    for (let bab = 1; bab <= 18; bab++) {
+      const groups = Array.isArray(volData[bab]) ? volData[bab] : [];
+      groups.forEach((g, gi) => {
+        const items = Array.isArray(g && g.items) ? g.items : [];
+        items.forEach((it, ii) => {
+          if (!it || !it.jp) return;
+          out.push({
+            uid: `ir-a2-${vol}-${bab}-${gi}-${ii}`,
+            vol,
+            bab,
+            jp: String(it.jp),
+            romaji: String(it.romaji || ""),
+            arti: String(it.id || ""),
+            audio: String(it.audio || it.jp),
+            emoji: String(it.emoji || ""),
+            kind: it.kind === "statement" ? "Ungkapan" : "Kata"
+          });
+        });
+      });
+    }
+  }
+  return out;
+}
+
+function loadMobScriptOnceN4(src) {
+  return new Promise((resolve) => {
+    const existing = document.querySelector(`script[data-lazy-src="${src}"]`);
+    if (existing) {
+      resolve(existing.dataset.lazyOk === "1");
+      return;
+    }
+    const s = document.createElement("script");
+    s.src = src;
+    s.async = false;
+    s.dataset.lazySrc = src;
+    s.onload = () => { s.dataset.lazyOk = "1"; resolve(true); };
+    s.onerror = () => { s.dataset.lazyOk = "0"; resolve(false); };
+    document.body.appendChild(s);
+  });
+}
+
+function ensureMobIrodoriA2Vocab() {
+  const v = window.MNN_IRODORI_A2_VOCAB;
+  const hasS1 = v && v.s1 && Object.keys(v.s1).length > 0;
+  const hasS2 = v && v.s2 && Object.keys(v.s2).length > 0;
+  if (hasS1 && hasS2) {
+    state.irodoriA2VocabLoading = false;
+    state.irodoriA2VocabError = false;
+    return;
+  }
+  if (state.irodoriA2VocabLoading) return;
+  state.irodoriA2VocabLoading = true;
+  state.irodoriA2VocabError = false;
+  const qv = encodeURIComponent(ASSET_VERSION || "");
+  Promise.all([
+    hasS1 ? Promise.resolve(true) : loadMobScriptOnceN4(`../irodori/data/s1-vocab.js?v=${qv}`),
+    hasS2 ? Promise.resolve(true) : loadMobScriptOnceN4(`../irodori/data/s2-vocab.js?v=${qv}`)
+  ])
+    .then(([ok1, ok2]) => {
+      state.irodoriA2VocabLoading = false;
+      state.irodoriA2VocabError = !ok1 && !ok2;
+      renderMobGlobalSearchResults();
+    })
+    .catch(() => {
+      state.irodoriA2VocabLoading = false;
+      state.irodoriA2VocabError = true;
+      renderMobGlobalSearchResults();
+    });
+}
+
+function renderMobGlobalSearchResults() {
+  const box = $("mGlobalKotobaResults");
+  if (!box) return;
+  const q = (state.globalQuery || "").trim();
+  const dir = sanitizeKotobaSearchDir(state.globalDir);
+  const limitVal = state.globalShowAll ? 0 : 15;
+  if (!q) {
+    if (state.globalSrcIrodori && state.irodoriA2VocabLoading) {
+      box.innerHTML = `<div class="m-gkb-status">⏳ Memuat kosakata Irodori A2…</div>`;
+    } else if (state.globalSrcIrodori && state.irodoriA2VocabError) {
+      box.innerHTML = `<div class="m-gkb-status is-err">⚠️ Gagal memuat Irodori A2.</div>`;
+    } else {
+      box.innerHTML = `<div class="m-gkb-status">Ketik kata Jepang, romaji, atau arti Indonesia.</div>`;
+    }
+    return;
+  }
+  const parts = [];
+  let totalAll = 0;
+  let anyMore = false;
+  if (state.globalSrcMinna) {
+    const allRaw = getAllKotobaRaw();
+    const pool = orderKotobaEd2First(state.kotobaShowLegacy ? allRaw : filterTestablePool(allRaw, false));
+    const res = searchGlobalKotobaN4(pool, q, { dir, limit: limitVal });
+    totalAll += res.total;
+    if (res.hasMore) anyMore = true;
+    parts.push(`
+      <div class="m-gkb-group">
+        <div class="m-gkb-group-head"><span>📘 Minna N4 (26–50)</span><span>${res.total}</span></div>
+        ${res.total === 0 ? `<div class="m-gkb-status">Tidak ada di Minna N4.</div>` : res.results.map((w) => {
+          const jpDisp = w.kanji || w.kana;
+          return `
+            <div class="m-gkb-card">
+              <div class="m-gkb-top">
+                <span class="m-gkb-badge m-gkb-minna">📘 Minna N4 · Bab ${w.bab}</span>
+                <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(jpDisp)}" aria-label="Audio">🔊</button>
+              </div>
+              <div class="m-gkb-jp">${mobEmojiSize() !== "off" ? `${inferKotobaEmoji(w)} ` : ""}${renderFuriganaHtml(jpDisp)}</div>
+              ${w.romaji ? `<div class="m-gkb-romaji">${escapeHtml(w.romaji)}</div>` : ""}
+              <div class="m-gkb-arti">${escapeHtml(w.arti || "")}</div>
+              <button type="button" class="m-gkb-link" data-mgk-open-minna="${w.bab}" data-mgk-word-id="${escapeHtml(w.id)}">Buka di Kotoba Bab ${w.bab} →</button>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    `);
+  }
+  if (state.globalSrcIrodori) {
+    if (state.irodoriA2VocabLoading) {
+      parts.push(`<div class="m-gkb-status">⏳ Memuat kosakata Irodori A2…</div>`);
+    } else if (state.irodoriA2VocabError) {
+      parts.push(`<div class="m-gkb-status is-err">⚠️ Gagal memuat Irodori A2.</div>`);
+    } else {
+      const res = searchGlobalKotobaN4(flattenMobIrodoriA2Vocab(), q, { dir, limit: limitVal });
+      totalAll += res.total;
+      if (res.hasMore) anyMore = true;
+      parts.push(`
+        <div class="m-gkb-group">
+          <div class="m-gkb-group-head"><span>🎨 Irodori A2 (S1 &amp; S2)</span><span>${res.total}</span></div>
+          ${res.total === 0 ? `<div class="m-gkb-status">Tidak ada di Irodori A2.</div>` : res.results.map((it) => {
+            const volLbl = it.vol === "s2" ? "A2-2" : "A2-1";
+            return `
+              <div class="m-gkb-card is-irodori">
+                <div class="m-gkb-top">
+                  <span class="m-gkb-badge m-gkb-irodori">🎨 Irodori ${volLbl} · Bab ${String(it.bab).padStart(2, "0")}</span>
+                  <button type="button" class="m-top-pill" data-mspeak="${escapeHtml(it.audio || it.jp)}" aria-label="Audio">🔊</button>
+                </div>
+                <div class="m-gkb-jp">${mobEmojiSize() !== "off" && it.emoji ? `${escapeHtml(it.emoji)} ` : ""}${renderFuriganaHtml(it.jp)}</div>
+                ${it.romaji ? `<div class="m-gkb-romaji">${escapeHtml(it.romaji)}</div>` : ""}
+                <div class="m-gkb-arti">${escapeHtml(it.arti)}</div>
+                <a class="m-gkb-link" href="../irodori/#/bab/${it.vol}/${it.bab}/vocab">Buka Irodori ${volLbl} Bab ${it.bab} →</a>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `);
+    }
+  }
+  box.innerHTML = parts.join("") + (anyMore && !state.globalShowAll
+    ? `<button type="button" class="m-btn-soft" id="btnMobGlobalShowAll" style="width:100%;margin-top:8px;">Tampilkan semua (${totalAll} hasil)</button>`
+    : "");
+}
+
+function renderMobGlobalSearchPanel() {
+  const panel = $("mGlobalSearchPanel");
+  if (!panel) return;
+  panel.hidden = !state.globalPanelOpen;
+  const trig = $("btnMobGlobalSearch");
+  if (trig) {
+    trig.classList.toggle("is-active", state.globalPanelOpen);
+    trig.setAttribute("aria-expanded", String(state.globalPanelOpen));
+  }
+  if (!state.globalPanelOpen) return;
+  panel.innerHTML = `
+    <div class="m-gkb-panel-head">
+      <strong>🔍 Global Search Kotoba N4</strong>
+      <button type="button" class="m-top-pill" id="btnCloseMobGlobalSearch" aria-label="Tutup">✕</button>
+    </div>
+    <div class="m-chip-row">
+      <button type="button" class="m-chip ${state.globalSrcMinna ? "is-active" : ""}" id="btnMobGlobalSrcMinna">📘 Minna N4 (26–50)</button>
+      <button type="button" class="m-chip m-chip-irodori ${state.globalSrcIrodori ? "is-active" : ""}" id="btnMobGlobalSrcIrodori">🎨 + Irodori A2</button>
+    </div>
+    <div class="m-gkb-input-wrap">
+      <input type="search" class="m-search" id="mGlobalKotobaInput" value="${escapeHtml(state.globalQuery)}" placeholder="🔍 Cari kanji / kana / romaji / arti...">
+      <button type="button" class="m-gkb-clear" id="btnMobGlobalClear" ${state.globalQuery ? "" : "hidden"}>×</button>
+    </div>
+    <div class="m-chip-row">
+      <button type="button" class="m-chip ${state.globalDir === "all" ? "is-active" : ""}" data-mgk-dir="all">Semua</button>
+      <button type="button" class="m-chip ${state.globalDir === "jp-id" ? "is-active" : ""}" data-mgk-dir="jp-id">JP → ID</button>
+      <button type="button" class="m-chip ${state.globalDir === "id-jp" ? "is-active" : ""}" data-mgk-dir="id-jp">ID → JP</button>
+    </div>
+    <div id="mGlobalKotobaResults"></div>
+  `;
+  renderMobGlobalSearchResults();
+}
+
+function bindMobGlobalSearchEvents() {
+  $("btnMobGlobalSearch")?.addEventListener("click", () => {
+    state.globalPanelOpen = !state.globalPanelOpen;
+    renderMobGlobalSearchPanel();
+    if (state.globalPanelOpen) $("mGlobalKotobaInput")?.focus();
+  });
+  const panel = $("mGlobalSearchPanel");
+  if (!panel) return;
+  panel.addEventListener("input", (e) => {
+    if (e.target.id === "mGlobalKotobaInput") {
+      state.globalQuery = e.target.value;
+      state.globalShowAll = false;
+      const clr = $("btnMobGlobalClear");
+      if (clr) clr.hidden = !state.globalQuery;
+      renderMobGlobalSearchResults();
+    }
+  });
+  panel.addEventListener("click", (e) => {
+    const sp = e.target.closest("[data-mspeak]");
+    if (sp) {
+      stopSpeech();
+      speakJa(sp.getAttribute("data-mspeak"), sp);
+      return;
+    }
+    if (e.target.closest("#btnCloseMobGlobalSearch")) {
+      state.globalPanelOpen = false;
+      renderMobGlobalSearchPanel();
+      return;
+    }
+    if (e.target.closest("#btnMobGlobalClear")) {
+      state.globalQuery = "";
+      state.globalShowAll = false;
+      const inp = $("mGlobalKotobaInput");
+      if (inp) { inp.value = ""; inp.focus(); }
+      const clr = $("btnMobGlobalClear");
+      if (clr) clr.hidden = true;
+      renderMobGlobalSearchResults();
+      return;
+    }
+    if (e.target.closest("#btnMobGlobalSrcMinna")) {
+      if (state.globalSrcMinna && !state.globalSrcIrodori) { state.globalSrcMinna = false; state.globalSrcIrodori = true; ensureMobIrodoriA2Vocab(); }
+      else state.globalSrcMinna = !state.globalSrcMinna;
+      renderMobGlobalSearchPanel();
+      return;
+    }
+    if (e.target.closest("#btnMobGlobalSrcIrodori")) {
+      if (state.globalSrcIrodori && !state.globalSrcMinna) { state.globalSrcIrodori = false; state.globalSrcMinna = true; }
+      else state.globalSrcIrodori = !state.globalSrcIrodori;
+      if (state.globalSrcIrodori) ensureMobIrodoriA2Vocab();
+      renderMobGlobalSearchPanel();
+      return;
+    }
+    const dirBtn = e.target.closest("[data-mgk-dir]");
+    if (dirBtn) {
+      state.globalDir = sanitizeKotobaSearchDir(dirBtn.getAttribute("data-mgk-dir"));
+      panel.querySelectorAll("[data-mgk-dir]").forEach((b) => b.classList.toggle("is-active", b.getAttribute("data-mgk-dir") === state.globalDir));
+      renderMobGlobalSearchResults();
+      return;
+    }
+    if (e.target.closest("#btnMobGlobalShowAll")) {
+      state.globalShowAll = true;
+      renderMobGlobalSearchResults();
+      return;
+    }
+    const openMinna = e.target.closest("[data-mgk-open-minna]");
+    if (openMinna) {
+      const targetBab = clampRouteBab(Number(openMinna.getAttribute("data-mgk-open-minna")) || BAB_RANGE.MIN);
+      const wid = openMinna.getAttribute("data-mgk-word-id") || "";
+      state.globalPanelOpen = false;
+      renderMobGlobalSearchPanel();
+      state.bab = targetBab;
+      state.tab = "kotoba";
+      state.kotobaMode = "list";
+      state.kotobaPoolFilter = "all";
+      state.kotobaSearch = "";
+      state.kotobaSearchGlobal = false;
+      state.kotobaFocusId = wid;
+      renderTab();
+      setTimeout(() => {
+        const safeId = CSS && CSS.escape ? CSS.escape(wid) : wid;
+        const el = document.querySelector(`[data-mitem-wrap="${safeId}"], [data-mcard-wrap="${safeId}"]`);
+        if (el && typeof el.scrollIntoView === "function") el.scrollIntoView({ behavior: "smooth", block: "center" });
+      }, 50);
+    }
+  });
+}
+
 function init() {
   try {
     const params = new URLSearchParams(window.location.search);
@@ -5302,6 +5636,7 @@ function init() {
 
   syncChrome();
   bindEvents();
+  bindMobGlobalSearchEvents();
   initMobilePwa();
   if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
     window.speechSynthesis.addEventListener("voiceschanged", () => {

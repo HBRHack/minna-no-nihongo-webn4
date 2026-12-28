@@ -592,3 +592,109 @@ body[data-reading-aid="romaji"] .ir-romaji { display: block !important; color: v
   .ir-main { padding: 12px 12px 36px; }
   .ir-card, .ir-hero { padding: 14px; }
 }
+
+/* ===== GLOBAL SEARCH KOTOBA IRODORI A2 ===== */
+.ir-gkb-panel {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ir-gkb-sub {
+  font-size: 12.5px;
+  color: var(--ir-muted);
+}
+.ir-gkb-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.ir-gkb-input {
+  width: 100%;
+  padding: 9px 34px 9px 12px;
+  border-radius: var(--ir-radius-sm, 10px);
+  border: 1px solid var(--ir-border-strong, var(--ir-border));
+  background: var(--ir-bg);
+  color: var(--ir-ink);
+  font-size: 14px;
+}
+.ir-gkb-clear {
+  position: absolute;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(127, 127, 127, 0.2);
+  color: var(--ir-ink);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+.ir-gkb-studio-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.ir-gkb-studio-row .ir-gkb-input {
+  flex: 1 1 220px;
+  padding-right: 12px;
+}
+.ir-gkb-meta {
+  font-size: 12.5px;
+  color: var(--ir-muted);
+  margin-bottom: 8px;
+}
+.ir-gkb-empty {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px dashed var(--ir-border-strong, var(--ir-border));
+  font-size: 13px;
+  color: var(--ir-muted);
+}
+.ir-gkb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+.ir-gkb-card {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--ir-border);
+  background: var(--ir-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ir-pill-a2 {
+  background: rgba(217, 119, 6, 0.16);
+  color: #b45309;
+  font-weight: 700;
+}
+[data-theme="dark"] .ir-pill-a2 {
+  color: #fbbf24;
+}
+.ir-btn-s2-load {
+  border-color: #16a34a;
+  color: #15803d;
+}
+[data-theme="dark"] .ir-btn-s2-load {
+  color: #4ade80;
+}
+.ir-gkb-jp {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.ir-gkb-id {
+  font-size: 13.5px;
+}
+.ir-gkb-actions {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
